@@ -1,57 +1,166 @@
 {
-  "updatedAt": "2026-11-28T00:01:00+02:00",
-  "featuredId": "man-united-brentford-nov28",
+  "updatedAt": "2026-11-28T23:56:00+02:00",
+  "featuredId": "everton-liverpool-nov29",
   "events": [
     {
-      "id": "man-united-brentford-nov28",
+      "id": "everton-liverpool-nov29",
+      "home": "Everton",
+      "away": "Liverpool",
+      "time": "14:00 EET",
+      "featured": true,
       "type": "event",
       "sport": "Football",
-      "date": "28 Nov",
-      "time": "17:00 EET",
-      "title": "Manchester United vs Brentford",
-      "home": "Man United",
-      "away": "Brentford",
+      "date": "29 Nov",
+      "title": "Everton vs Liverpool",
       "competition": "Premier League",
       "stage": "Matchweek 12",
       "status": "Featured",
       "signals": [
         "Official Premier League fixture",
-        "Kick-off 17:00 EET (Europe/Tallinn)"
+        "Kick-off 14:00 EET (Europe/Tallinn)"
       ]
     },
     {
-      "id": "leeds-coventry-nov28",
+      "id": "brighton-newcastle-nov29",
+      "home": "Brighton",
+      "away": "Newcastle",
+      "time": "16:05 EET",
       "type": "event",
       "sport": "Football",
+      "date": "29 Nov",
+      "title": "Brighton vs Newcastle",
+      "competition": "Premier League",
+      "stage": "Matchweek 12",
+      "status": "Upcoming",
+      "signals": [
+        "Official Premier League fixture",
+        "Kick-off 16:05 EET (Europe/Tallinn)"
+      ]
+    },
+    {
+      "id": "palace-hull-nov29",
+      "home": "Crystal Palace",
+      "away": "Hull City",
+      "time": "16:05 EET",
+      "type": "event",
+      "sport": "Football",
+      "date": "29 Nov",
+      "title": "Crystal Palace vs Hull City",
+      "competition": "Premier League",
+      "stage": "Matchweek 12",
+      "status": "Upcoming",
+      "signals": [
+        "Official Premier League fixture",
+        "Kick-off 16:05 EET (Europe/Tallinn)"
+      ]
+    },
+    {
+      "id": "fulham-bournemouth-nov29",
+      "home": "Fulham",
+      "away": "Bournemouth",
+      "time": "16:05 EET",
+      "type": "event",
+      "sport": "Football",
+      "date": "29 Nov",
+      "title": "Fulham vs Bournemouth",
+      "competition": "Premier League",
+      "stage": "Matchweek 12",
+      "status": "Upcoming",
+      "signals": [
+        "Official Premier League fixture",
+        "Kick-off 16:05 EET (Europe/Tallinn)"
+      ]
+    },
+    {
+      "id": "sunderland-tottenham-nov29",
+      "home": "Sunderland",
+      "away": "Tottenham",
+      "time": "16:05 EET",
+      "type": "event",
+      "sport": "Football",
+      "date": "29 Nov",
+      "title": "Sunderland vs Tottenham",
+      "competition": "Premier League",
+      "stage": "Matchweek 12",
+      "status": "Upcoming",
+      "signals": [
+        "Official Premier League fixture",
+        "Kick-off 16:05 EET (Europe/Tallinn)"
+      ]
+    },
+    {
+      "id": "arsenal-man-city-nov29",
+      "home": "Arsenal",
+      "away": "Man City",
+      "time": "18:30 EET",
+      "type": "event",
+      "sport": "Football",
+      "date": "29 Nov",
+      "title": "Arsenal vs Man City",
+      "competition": "Premier League",
+      "stage": "Matchweek 12",
+      "status": "Upcoming",
+      "signals": [
+        "Official Premier League fixture",
+        "Kick-off 18:30 EET (Europe/Tallinn)"
+      ]
+    },
+    {
+      "id": "man-united-brentford-nov28",
+      "type": "result",
+      "sport": "Football",
       "date": "28 Nov",
-      "time": "17:00 EET",
-      "title": "Leeds United vs Coventry City",
+      "time": "Final",
+      "title": "Man United 0-4 Brentford",
+      "home": "Man United",
+      "away": "Brentford",
+      "competition": "Premier League",
+      "stage": "Matchweek 12",
+      "status": "Result",
+      "signals": [
+        "Verified final score",
+        "Premier League Matchweek 12"
+      ],
+      "homeScore": "0",
+      "awayScore": "4"
+    },
+    {
+      "id": "leeds-coventry-nov28",
+      "type": "result",
+      "sport": "Football",
+      "date": "28 Nov",
+      "time": "Final",
+      "title": "Leeds United 3-0 Coventry City",
       "home": "Leeds United",
       "away": "Coventry City",
       "competition": "Premier League",
       "stage": "Matchweek 12",
-      "status": "Upcoming",
+      "status": "Result",
       "signals": [
-        "Official Premier League fixture",
-        "Kick-off 17:00 EET (Europe/Tallinn)"
-      ]
+        "Verified final score",
+        "Premier League Matchweek 12"
+      ],
+      "homeScore": "3",
+      "awayScore": "0"
     },
     {
       "id": "ipswich-villa-nov28",
-      "type": "event",
+      "type": "result",
       "sport": "Football",
       "date": "28 Nov",
-      "time": "19:30 EET",
-      "title": "Ipswich Town vs Aston Villa",
+      "time": "Final",
+      "title": "Ipswich Town 2-2 Aston Villa",
       "home": "Ipswich Town",
       "away": "Aston Villa",
       "competition": "Premier League",
       "stage": "Matchweek 12",
-      "status": "Upcoming",
+      "status": "Result",
       "signals": [
-        "Official Premier League fixture",
-        "Kick-off 19:30 EET (Europe/Tallinn)"
-      ]
+        "Verified final score",
+        "Premier League Matchweek 12"
+      ],
+      "homeScore": "2",
+      "awayScore": "2"
     },
     {
       "id": "forest-chelsea-nov27",
@@ -1330,114 +1439,6 @@
       ],
       "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t40.png",
       "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t7.png"
-    },
-    {
-      "id": "everton-liverpool-nov29",
-      "type": "event",
-      "sport": "Football",
-      "date": "29 Nov",
-      "time": "12:00 GMT",
-      "title": "Everton vs Liverpool",
-      "home": "Everton",
-      "away": "Liverpool",
-      "competition": "Premier League",
-      "stage": "Matchweek 12",
-      "status": "Upcoming",
-      "signals": [
-        "Premier League Matchweek 12"
-      ],
-      "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t11.png",
-      "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t14.png"
-    },
-    {
-      "id": "brighton-newcastle-nov29",
-      "type": "event",
-      "sport": "Football",
-      "date": "29 Nov",
-      "time": "14:05 GMT",
-      "title": "Brighton vs Newcastle",
-      "home": "Brighton",
-      "away": "Newcastle",
-      "competition": "Premier League",
-      "stage": "Matchweek 12",
-      "status": "Upcoming",
-      "signals": [
-        "Premier League Matchweek 12"
-      ],
-      "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t36.png",
-      "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t4.png"
-    },
-    {
-      "id": "palace-hull-nov29",
-      "type": "event",
-      "sport": "Football",
-      "date": "29 Nov",
-      "time": "14:05 GMT",
-      "title": "Crystal Palace vs Hull City",
-      "home": "Crystal Palace",
-      "away": "Hull City",
-      "competition": "Premier League",
-      "stage": "Matchweek 12",
-      "status": "Upcoming",
-      "signals": [
-        "Premier League Matchweek 12"
-      ],
-      "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t31.png",
-      "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8667.png"
-    },
-    {
-      "id": "fulham-bournemouth-nov29",
-      "type": "event",
-      "sport": "Football",
-      "date": "29 Nov",
-      "time": "14:05 GMT",
-      "title": "Fulham vs Bournemouth",
-      "home": "Fulham",
-      "away": "Bournemouth",
-      "competition": "Premier League",
-      "stage": "Matchweek 12",
-      "status": "Upcoming",
-      "signals": [
-        "Premier League Matchweek 12"
-      ],
-      "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t54.png",
-      "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t91.png"
-    },
-    {
-      "id": "sunderland-tottenham-nov29",
-      "type": "event",
-      "sport": "Football",
-      "date": "29 Nov",
-      "time": "14:05 GMT",
-      "title": "Sunderland vs Tottenham",
-      "home": "Sunderland",
-      "away": "Tottenham",
-      "competition": "Premier League",
-      "stage": "Matchweek 12",
-      "status": "Upcoming",
-      "signals": [
-        "Premier League Matchweek 12"
-      ],
-      "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t56.png",
-      "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t6.png"
-    },
-    {
-      "id": "arsenal-man-city-nov29",
-      "type": "event",
-      "sport": "Football",
-      "date": "29 Nov",
-      "time": "16:30 GMT",
-      "title": "Arsenal vs Man City",
-      "home": "Arsenal",
-      "away": "Man City",
-      "competition": "Premier League",
-      "stage": "Matchweek 12",
-      "status": "Upcoming",
-      "signals": [
-        "Premier League Matchweek 12"
-      ],
-      "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t3.png",
-      "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t43.png"
     },
     {
       "id": "denmark-norway-nov17",
