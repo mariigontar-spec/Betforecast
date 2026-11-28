@@ -48,10 +48,10 @@ function updateNewsPageLabels() {
     c.innerHTML = `<a class="sidebar-link-card" href="news.html#football">Football</a><a class="sidebar-link-card" href="news.html#tennis">Tennis</a><a class="sidebar-link-card" href="news.html#cycling">Cycling</a><a class="sidebar-link-card" href="news.html#f1">Formula 1</a><a class="sidebar-link-card" href="news.html#transfers">Transfers</a><a class="sidebar-link-card" href="news.html#ai-sports">AI Sports</a>`;
   const tr = document.querySelector(".trending-list");
   if (tr)
-    tr.innerHTML = `<a class="sidebar-link-card" href="results.html">Nottm Forest 3-2 Chelsea</a><a class="sidebar-link-card" href="results.html">Nordsjælland 3-2 Panathinaikos</a><a class="sidebar-link-card" href="match.html?id=man-united-brentford-nov28">Man United–Brentford · 28 Nov · 17:00 EET</a><a class="sidebar-link-card" href="match.html?id=ipswich-villa-nov28">Ipswich–Aston Villa · 28 Nov · 19:30 EET</a><a class="sidebar-link-card" href="standings.html">EPL Matchweek 12 live schedule</a>`;
+    tr.innerHTML = `<a class="sidebar-link-card" href="results.html">Man United 0-4 Brentford</a><a class="sidebar-link-card" href="results.html">Leeds United 3-0 Coventry</a><a class="sidebar-link-card" href="results.html">Ipswich Town 2-2 Aston Villa</a><a class="sidebar-link-card" href="match.html?id=everton-liverpool-nov29">Everton–Liverpool · 29 Nov · 14:00 EET</a><a class="sidebar-link-card" href="standings.html">EPL Matchweek 12 table</a>`;
   const f = document.querySelector(".news-focus-box");
   if (f)
-    f.innerHTML = `<strong>Latest verified sports focus</strong><p>Nottingham Forest 3-2 Chelsea is in Results and the Premier League table. All 18 Conference League Matchday 4 scores are now verified by UEFA. Today’s confirmed EPL schedule features Man United–Brentford and Leeds–Coventry at 17:00 EET, followed by Ipswich–Aston Villa at 19:30 EET.</p>`;
+    f.innerHTML = `<strong>Latest verified sports focus</strong><p>Saturday’s three Premier League results are verified and included in the table. Six confirmed Sunday fixtures remain: Everton–Liverpool at 14:00 EET, four matches at 16:05 EET and Arsenal–Man City at 18:30 EET.</p>`;
 }
 async function loadCachedNews() {
   const f = document.getElementById("featured-story"),
