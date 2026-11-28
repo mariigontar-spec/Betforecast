@@ -38,35 +38,35 @@
     const lead = document.querySelector(".hero-lead");
     if (lead)
       lead.textContent =
-        "Premier League Matchweek 12 continues today with three verified fixtures. Manchester United–Brentford is the featured match at 17:00 EET.";
+        "Saturday’s Premier League results are confirmed. The next verified fixture is Everton–Liverpool on 29 November at 14:00 EET.";
 
     const radar = document.querySelector(".hero-radar");
     if (radar) {
       radar.innerHTML = `
-        <div><strong>Featured</strong><span>Manchester United–Brentford · 28 Nov · 17:00 EET</span></div>
-        <div><strong>Latest result</strong><span>Nottm Forest 3-2 Chelsea</span></div>
+        <div><strong>Featured</strong><span>Everton–Liverpool · 29 Nov · 14:00 EET</span></div>
+        <div><strong>Latest result</strong><span>Man United 0-4 Brentford</span></div>
         <div><strong>EPL table</strong><span>Arsenal lead · 28 points</span></div>
       `;
     }
 
     const input = document.getElementById("home-search-input");
     if (input)
-      input.placeholder = "Try: Man United, Brentford, Ipswich";
+      input.placeholder = "Try: Everton, Liverpool, Arsenal";
 
     const chips = document.querySelector(".search-chips");
     if (chips) {
       chips.innerHTML = `
-        <button type="button" data-query="Manchester United Brentford">Man United–Brentford</button>
-        <button type="button" data-query="Leeds Coventry">Leeds–Coventry</button>
-        <button type="button" data-query="Ipswich Aston Villa">Ipswich–Aston Villa</button>
+        <button type="button" data-query="Everton Liverpool">Everton–Liverpool</button>
+        <button type="button" data-query="Arsenal Man City">Arsenal–Man City</button>
+        <button type="button" data-query="Brighton Newcastle">Brighton–Newcastle</button>
       `;
     }
 
     const lines = document.querySelectorAll(".competition-line");
     const content = [
-      { href: "match.html?id=man-united-brentford-nov28", title: "Manchester United vs Brentford", detail: "28 Nov · Premier League · 17:00 EET", tag: "Featured" },
-      { href: "match.html?id=leeds-coventry-nov28", title: "Leeds United vs Coventry City", detail: "28 Nov · Premier League · 17:00 EET", tag: "Upcoming" },
-      { href: "match.html?id=ipswich-villa-nov28", title: "Ipswich Town vs Aston Villa", detail: "28 Nov · Premier League · 19:30 EET", tag: "Upcoming" },
+      { href: "match.html?id=everton-liverpool-nov29", title: "Everton vs Liverpool", detail: "29 Nov · Premier League · 14:00 EET", tag: "Featured" },
+      { href: "results.html", title: "Manchester United 0-4 Brentford", detail: "28 Nov · Premier League · Final", tag: "Result" },
+      { href: "results.html", title: "Leeds United 3-0 Coventry City", detail: "28 Nov · Premier League · Final", tag: "Result" },
       { href: "standings.html", title: "Premier League · Matchweek 12", detail: "Underway · checked 28 Nov", tag: "Table" },
     ];
 
