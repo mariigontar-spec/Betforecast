@@ -7,7 +7,7 @@
       "name": "Premier League",
       "season": "2026/27 season",
       "insightTitle": "Matchweek 12 underway · Arsenal lead on 28 points · checked 28 Nov",
-      "insightText": "Nottingham Forest 3-2 Chelsea is included in the verified table. Positions, played, wins, draws, losses, goals, goal difference and points have been recalculated; Recent and Upcoming now agree with the published Matchweek 12 schedule in EET.",
+      "insightText": "Manchester United 0-4 Brentford, Leeds United 3-0 Coventry City and Ipswich Town 2-2 Aston Villa are included with Nottingham Forest 3-2 Chelsea. Positions, played, wins, draws, losses, goals, goal difference and points are recalculated; six Sunday fixtures remain in Upcoming, shown in EET.",
       "table": [
         {
           "pos": 1,
@@ -91,6 +91,46 @@
         },
         {
           "pos": 5,
+          "team": "Brentford",
+          "played": 12,
+          "wins": 5,
+          "draws": 5,
+          "losses": 2,
+          "gf": 24,
+          "ga": 11,
+          "points": 20,
+          "form": [
+            "D",
+            "W",
+            "L",
+            "W",
+            "W"
+          ],
+          "zone": "safe",
+          "gd": 13
+        },
+        {
+          "pos": 6,
+          "team": "Leeds United",
+          "played": 12,
+          "wins": 5,
+          "draws": 5,
+          "losses": 2,
+          "gf": 17,
+          "ga": 9,
+          "points": 20,
+          "form": [
+            "D",
+            "L",
+            "W",
+            "W",
+            "W"
+          ],
+          "zone": "safe",
+          "gd": 8
+        },
+        {
+          "pos": 7,
           "team": "Bournemouth",
           "played": 11,
           "wins": 5,
@@ -108,46 +148,6 @@
           ],
           "zone": "safe",
           "gd": 4
-        },
-        {
-          "pos": 6,
-          "team": "Brentford",
-          "played": 11,
-          "wins": 4,
-          "draws": 5,
-          "losses": 2,
-          "gf": 20,
-          "ga": 11,
-          "points": 17,
-          "form": [
-            "W",
-            "D",
-            "W",
-            "L",
-            "W"
-          ],
-          "zone": "safe",
-          "gd": 9
-        },
-        {
-          "pos": 7,
-          "team": "Leeds United",
-          "played": 11,
-          "wins": 4,
-          "draws": 5,
-          "losses": 2,
-          "gf": 14,
-          "ga": 9,
-          "points": 17,
-          "form": [
-            "D",
-            "D",
-            "L",
-            "W",
-            "W"
-          ],
-          "zone": "safe",
-          "gd": 5
         },
         {
           "pos": 8,
@@ -211,6 +211,26 @@
         },
         {
           "pos": 11,
+          "team": "Aston Villa",
+          "played": 12,
+          "wins": 3,
+          "draws": 6,
+          "losses": 3,
+          "gf": 16,
+          "ga": 19,
+          "points": 15,
+          "form": [
+            "W",
+            "D",
+            "D",
+            "D",
+            "D"
+          ],
+          "zone": "safe",
+          "gd": -3
+        },
+        {
+          "pos": 12,
           "team": "Hull City",
           "played": 11,
           "wins": 3,
@@ -228,26 +248,6 @@
           ],
           "zone": "safe",
           "gd": 2
-        },
-        {
-          "pos": 12,
-          "team": "Aston Villa",
-          "played": 11,
-          "wins": 3,
-          "draws": 5,
-          "losses": 3,
-          "gf": 14,
-          "ga": 17,
-          "points": 14,
-          "form": [
-            "W",
-            "W",
-            "D",
-            "D",
-            "D"
-          ],
-          "zone": "safe",
-          "gd": -3
         },
         {
           "pos": 13,
@@ -291,26 +291,46 @@
         },
         {
           "pos": 15,
-          "team": "Coventry City",
-          "played": 11,
-          "wins": 4,
-          "draws": 0,
-          "losses": 7,
-          "gf": 13,
-          "ga": 21,
+          "team": "Ipswich Town",
+          "played": 12,
+          "wins": 3,
+          "draws": 3,
+          "losses": 6,
+          "gf": 17,
+          "ga": 24,
           "points": 12,
           "form": [
+            "D",
+            "D",
             "L",
             "L",
-            "W",
-            "L",
-            "W"
+            "D"
           ],
           "zone": "safe",
-          "gd": -8
+          "gd": -7
         },
         {
           "pos": 16,
+          "team": "Coventry City",
+          "played": 12,
+          "wins": 4,
+          "draws": 0,
+          "losses": 8,
+          "gf": 13,
+          "ga": 24,
+          "points": 12,
+          "form": [
+            "L",
+            "W",
+            "L",
+            "W",
+            "L"
+          ],
+          "zone": "safe",
+          "gd": -11
+        },
+        {
+          "pos": 17,
           "team": "Fulham",
           "played": 11,
           "wins": 2,
@@ -328,26 +348,6 @@
           ],
           "zone": "safe",
           "gd": -2
-        },
-        {
-          "pos": 17,
-          "team": "Ipswich Town",
-          "played": 11,
-          "wins": 3,
-          "draws": 2,
-          "losses": 6,
-          "gf": 15,
-          "ga": 22,
-          "points": 11,
-          "form": [
-            "L",
-            "D",
-            "D",
-            "L",
-            "L"
-          ],
-          "zone": "safe",
-          "gd": -7
         },
         {
           "pos": 18,
@@ -372,22 +372,22 @@
         {
           "pos": 19,
           "team": "Man United",
-          "played": 11,
+          "played": 12,
           "wins": 1,
           "draws": 5,
-          "losses": 5,
+          "losses": 6,
           "gf": 14,
-          "ga": 23,
+          "ga": 27,
           "points": 8,
           "form": [
-            "D",
             "L",
             "L",
             "D",
+            "L",
             "L"
           ],
           "zone": "relegation",
-          "gd": -9
+          "gd": -13
         },
         {
           "pos": 20,
@@ -411,6 +411,24 @@
         }
       ],
       "lastMatches": [
+        {
+          "time": "28 Nov",
+          "match": "Ipswich Town vs Aston Villa",
+          "score": "2:2",
+          "status": "finished"
+        },
+        {
+          "time": "28 Nov",
+          "match": "Leeds United vs Coventry City",
+          "score": "3:0",
+          "status": "finished"
+        },
+        {
+          "time": "28 Nov",
+          "match": "Man United vs Brentford",
+          "score": "0:4",
+          "status": "finished"
+        },
         {
           "time": "27 Nov",
           "match": "Nottm Forest vs Chelsea",
@@ -452,42 +470,9 @@
           "match": "Bournemouth vs Nottm Forest",
           "score": "2:0",
           "status": "finished"
-        },
-        {
-          "time": "21 Nov",
-          "match": "Aston Villa vs Sunderland",
-          "score": "0:0",
-          "status": "finished"
-        },
-        {
-          "time": "21 Nov",
-          "match": "Chelsea vs Leeds United",
-          "score": "1:4",
-          "status": "finished"
-        },
-        {
-          "time": "21 Nov",
-          "match": "Coventry City vs Crystal Palace",
-          "score": "3:2",
-          "status": "finished"
         }
       ],
       "upcomingMatches": [
-        {
-          "time": "28 Nov · 17:00 EET",
-          "match": "Leeds United vs Coventry City",
-          "status": "upcoming"
-        },
-        {
-          "time": "28 Nov · 17:00 EET",
-          "match": "Man United vs Brentford",
-          "status": "upcoming"
-        },
-        {
-          "time": "28 Nov · 19:30 EET",
-          "match": "Ipswich Town vs Aston Villa",
-          "status": "upcoming"
-        },
         {
           "time": "29 Nov · 14:00 EET",
           "match": "Everton vs Liverpool",
