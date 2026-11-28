@@ -4,6 +4,9 @@
   const statusEl = document.getElementById("results-status");
   if (!grid) return;
   const GLOBAL_RESULTS = [
+    { round: "Football · Premier League Matchweek 12", status: "FINAL", homeName: "Man United", awayName: "Brentford", homeGoals: "0", awayGoals: "4", venue: "Old Trafford", date: "28 Nov", href: "match.html?id=man-united-brentford-nov28" },
+    { round: "Football · Premier League Matchweek 12", status: "FINAL", homeName: "Leeds United", awayName: "Coventry City", homeGoals: "3", awayGoals: "0", venue: "Elland Road", date: "28 Nov", href: "match.html?id=leeds-coventry-nov28" },
+    { round: "Football · Premier League Matchweek 12", status: "FINAL", homeName: "Ipswich Town", awayName: "Aston Villa", homeGoals: "2", awayGoals: "2", venue: "Portman Road", date: "28 Nov", href: "match.html?id=ipswich-villa-nov28" },
     { round: "Football · Premier League Matchweek 12", status: "FINAL", homeName: "Nottm Forest", awayName: "Chelsea", homeGoals: "3", awayGoals: "2", venue: "City Ground", date: "27 Nov", href: "match.html?id=forest-chelsea-nov27" },
     { round: "Football · UEFA Conference League League phase · Matchday 4", status: "FINAL", homeName: "Nordsjælland", awayName: "Panathinaikos", homeGoals: "3", awayGoals: "2", venue: "UEFA Conference League", date: "26 Nov", href: "match.html?id=nordsjaelland-panathinaikos-nov26" },
     { round: "Football · UEFA Conference League League phase · Matchday 4", status: "FINAL", homeName: "Borac", awayName: "Atalanta", homeGoals: "2", awayGoals: "3", venue: "UEFA Conference League", date: "26 Nov", href: "match.html?id=borac-atalanta-nov26" },
@@ -362,7 +365,7 @@
     document.title = "World Sports Results | Betforecast.ai";
     if (badge) badge.textContent = "World sports results";
     if (title) title.textContent = "Latest verified results.";
-    if (intro) intro.textContent = "All 36 UEFA results from 26 November and Nottingham Forest 3-2 Chelsea from 27 November are verified and archived. Three confirmed Premier League fixtures are scheduled for 28 November.";
+    if (intro) intro.textContent = "Saturday’s three verified Premier League results are archived. Four Matchweek 12 matches are complete; six confirmed Sunday fixtures remain.";
     if (heading) heading.textContent = "Global Sports Result Board";
   }
   function run() { copy(); render(GLOBAL_RESULTS); }
