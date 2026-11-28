@@ -1,13 +1,130 @@
 const GLOBAL_MATCH_RADAR = [
   {
-    "id": "man-united-brentford-nov28",
+    "id": "everton-liverpool-nov29",
     "league": "Football · Premier League",
-    "date": "28 Nov 2026",
-    "time": "17:00 EET",
+    "date": "29 Nov 2026",
+    "time": "14:00 EET",
     "stadium": "Official Premier League fixture · Matchweek 12",
-    "home": "Man United",
-    "away": "Brentford",
-    "homeShort": "MU",
+    "home": "Everton",
+    "away": "Liverpool",
+    "homeShort": "E",
+    "awayShort": "L",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Everton face Liverpool in Premier League Matchweek 12. Kick-off is 14:00 EET in Europe/Tallinn.",
+    "bestTip": "Official fixture",
+    "goalsLean": "No score forecast",
+    "btts": "Kick-off · 14:00 EET",
+    "factors": [
+      "Official Premier League fixture",
+      "Matchweek 12",
+      "No unverified prediction"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 28 Nov"
+    ],
+    "awayStats": [
+      "Schedule verified 28 Nov"
+    ],
+    "quickInsightTitle": "Verified match information",
+    "quickInsight": "The competition, date and 14:00 EET kick-off are confirmed. No odds, probabilities or predicted score are published.",
+    "related": []
+  },
+  {
+    "id": "brighton-newcastle-nov29",
+    "league": "Football · Premier League",
+    "date": "29 Nov 2026",
+    "time": "16:05 EET",
+    "stadium": "Official Premier League fixture · Matchweek 12",
+    "home": "Brighton",
+    "away": "Newcastle",
+    "homeShort": "B",
+    "awayShort": "N",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Brighton face Newcastle in Premier League Matchweek 12. Kick-off is 16:05 EET in Europe/Tallinn.",
+    "bestTip": "Official fixture",
+    "goalsLean": "No score forecast",
+    "btts": "Kick-off · 16:05 EET",
+    "factors": [
+      "Official Premier League fixture",
+      "Matchweek 12",
+      "No unverified prediction"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 28 Nov"
+    ],
+    "awayStats": [
+      "Schedule verified 28 Nov"
+    ],
+    "quickInsightTitle": "Verified match information",
+    "quickInsight": "The competition, date and 16:05 EET kick-off are confirmed. No odds, probabilities or predicted score are published.",
+    "related": []
+  },
+  {
+    "id": "palace-hull-nov29",
+    "league": "Football · Premier League",
+    "date": "29 Nov 2026",
+    "time": "16:05 EET",
+    "stadium": "Official Premier League fixture · Matchweek 12",
+    "home": "Crystal Palace",
+    "away": "Hull City",
+    "homeShort": "CP",
+    "awayShort": "HC",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Crystal Palace face Hull City in Premier League Matchweek 12. Kick-off is 16:05 EET in Europe/Tallinn.",
+    "bestTip": "Official fixture",
+    "goalsLean": "No score forecast",
+    "btts": "Kick-off · 16:05 EET",
+    "factors": [
+      "Official Premier League fixture",
+      "Matchweek 12",
+      "No unverified prediction"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 28 Nov"
+    ],
+    "awayStats": [
+      "Schedule verified 28 Nov"
+    ],
+    "quickInsightTitle": "Verified match information",
+    "quickInsight": "The competition, date and 16:05 EET kick-off are confirmed. No odds, probabilities or predicted score are published.",
+    "related": []
+  },
+  {
+    "id": "fulham-bournemouth-nov29",
+    "league": "Football · Premier League",
+    "date": "29 Nov 2026",
+    "time": "16:05 EET",
+    "stadium": "Official Premier League fixture · Matchweek 12",
+    "home": "Fulham",
+    "away": "Bournemouth",
+    "homeShort": "F",
     "awayShort": "B",
     "homeLogo": "assets/bet-logo.png?v=2",
     "awayLogo": "assets/bet-logo.png?v=2",
@@ -17,10 +134,10 @@ const GLOBAL_MATCH_RADAR = [
     "awayPct": 0,
     "confidence": 100,
     "confidenceLabel": "Verified schedule",
-    "summary": "Man United face Brentford in Premier League Matchweek 12. Kick-off is 17:00 EET in Europe/Tallinn.",
+    "summary": "Fulham face Bournemouth in Premier League Matchweek 12. Kick-off is 16:05 EET in Europe/Tallinn.",
     "bestTip": "Official fixture",
     "goalsLean": "No score forecast",
-    "btts": "Kick-off · 17:00 EET",
+    "btts": "Kick-off · 16:05 EET",
     "factors": [
       "Official Premier League fixture",
       "Matchweek 12",
@@ -35,85 +152,202 @@ const GLOBAL_MATCH_RADAR = [
       "Schedule verified 28 Nov"
     ],
     "quickInsightTitle": "Verified match information",
-    "quickInsight": "The competition, date and 17:00 EET kick-off are confirmed. No odds, probabilities or predicted score are published.",
+    "quickInsight": "The competition, date and 16:05 EET kick-off are confirmed. No odds, probabilities or predicted score are published.",
+    "related": []
+  },
+  {
+    "id": "sunderland-tottenham-nov29",
+    "league": "Football · Premier League",
+    "date": "29 Nov 2026",
+    "time": "16:05 EET",
+    "stadium": "Official Premier League fixture · Matchweek 12",
+    "home": "Sunderland",
+    "away": "Tottenham",
+    "homeShort": "S",
+    "awayShort": "T",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Sunderland face Tottenham in Premier League Matchweek 12. Kick-off is 16:05 EET in Europe/Tallinn.",
+    "bestTip": "Official fixture",
+    "goalsLean": "No score forecast",
+    "btts": "Kick-off · 16:05 EET",
+    "factors": [
+      "Official Premier League fixture",
+      "Matchweek 12",
+      "No unverified prediction"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 28 Nov"
+    ],
+    "awayStats": [
+      "Schedule verified 28 Nov"
+    ],
+    "quickInsightTitle": "Verified match information",
+    "quickInsight": "The competition, date and 16:05 EET kick-off are confirmed. No odds, probabilities or predicted score are published.",
+    "related": []
+  },
+  {
+    "id": "arsenal-man-city-nov29",
+    "league": "Football · Premier League",
+    "date": "29 Nov 2026",
+    "time": "18:30 EET",
+    "stadium": "Official Premier League fixture · Matchweek 12",
+    "home": "Arsenal",
+    "away": "Man City",
+    "homeShort": "A",
+    "awayShort": "MC",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Arsenal face Man City in Premier League Matchweek 12. Kick-off is 18:30 EET in Europe/Tallinn.",
+    "bestTip": "Official fixture",
+    "goalsLean": "No score forecast",
+    "btts": "Kick-off · 18:30 EET",
+    "factors": [
+      "Official Premier League fixture",
+      "Matchweek 12",
+      "No unverified prediction"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 28 Nov"
+    ],
+    "awayStats": [
+      "Schedule verified 28 Nov"
+    ],
+    "quickInsightTitle": "Verified match information",
+    "quickInsight": "The competition, date and 18:30 EET kick-off are confirmed. No odds, probabilities or predicted score are published.",
+    "related": []
+  },
+  {
+    "id": "man-united-brentford-nov28",
+    "league": "Football · Premier League",
+    "date": "28 Nov 2026",
+    "time": "Final",
+    "stadium": "Final · Premier League",
+    "home": "Man United",
+    "away": "Brentford",
+    "homeShort": "MU",
+    "awayShort": "B",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "0 - 4",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Final score verified",
+    "summary": "Man United 0-4 Brentford. Final score verified.",
+    "bestTip": "Final score verified",
+    "goalsLean": "Verified result",
+    "btts": "Final · 28 November",
+    "factors": [
+      "Final score verified",
+      "Premier League",
+      "No forecast"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Result verified 28 Nov"
+    ],
+    "awayStats": [
+      "Result verified 28 Nov"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Man United 0-4 Brentford.",
     "related": []
   },
   {
     "id": "leeds-coventry-nov28",
     "league": "Football · Premier League",
     "date": "28 Nov 2026",
-    "time": "17:00 EET",
-    "stadium": "Official Premier League fixture · Matchweek 12",
+    "time": "Final",
+    "stadium": "Final · Premier League",
     "home": "Leeds United",
     "away": "Coventry City",
     "homeShort": "LU",
     "awayShort": "CC",
     "homeLogo": "assets/bet-logo.png?v=2",
     "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "UPCOMING",
+    "projectedScore": "3 - 0",
     "homePct": 0,
     "drawPct": 0,
     "awayPct": 0,
     "confidence": 100,
-    "confidenceLabel": "Verified schedule",
-    "summary": "Leeds United face Coventry City in Premier League Matchweek 12. Kick-off is 17:00 EET in Europe/Tallinn.",
-    "bestTip": "Official fixture",
-    "goalsLean": "No score forecast",
-    "btts": "Kick-off · 17:00 EET",
+    "confidenceLabel": "Final score verified",
+    "summary": "Leeds United 3-0 Coventry City. Final score verified.",
+    "bestTip": "Final score verified",
+    "goalsLean": "Verified result",
+    "btts": "Final · 28 November",
     "factors": [
-      "Official Premier League fixture",
-      "Matchweek 12",
-      "No unverified prediction"
+      "Final score verified",
+      "Premier League",
+      "No forecast"
     ],
     "formHome": [],
     "formAway": [],
     "homeStats": [
-      "Schedule verified 28 Nov"
+      "Result verified 28 Nov"
     ],
     "awayStats": [
-      "Schedule verified 28 Nov"
+      "Result verified 28 Nov"
     ],
-    "quickInsightTitle": "Verified match information",
-    "quickInsight": "The competition, date and 17:00 EET kick-off are confirmed. No odds, probabilities or predicted score are published.",
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Leeds United 3-0 Coventry City.",
     "related": []
   },
   {
     "id": "ipswich-villa-nov28",
     "league": "Football · Premier League",
     "date": "28 Nov 2026",
-    "time": "19:30 EET",
-    "stadium": "Official Premier League fixture · Matchweek 12",
+    "time": "Final",
+    "stadium": "Final · Premier League",
     "home": "Ipswich Town",
     "away": "Aston Villa",
     "homeShort": "IT",
     "awayShort": "AV",
     "homeLogo": "assets/bet-logo.png?v=2",
     "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "UPCOMING",
+    "projectedScore": "2 - 2",
     "homePct": 0,
     "drawPct": 0,
     "awayPct": 0,
     "confidence": 100,
-    "confidenceLabel": "Verified schedule",
-    "summary": "Ipswich Town face Aston Villa in Premier League Matchweek 12. Kick-off is 19:30 EET in Europe/Tallinn.",
-    "bestTip": "Official fixture",
-    "goalsLean": "No score forecast",
-    "btts": "Kick-off · 19:30 EET",
+    "confidenceLabel": "Final score verified",
+    "summary": "Ipswich Town 2-2 Aston Villa. Final score verified.",
+    "bestTip": "Final score verified",
+    "goalsLean": "Verified result",
+    "btts": "Final · 28 November",
     "factors": [
-      "Official Premier League fixture",
-      "Matchweek 12",
-      "No unverified prediction"
+      "Final score verified",
+      "Premier League",
+      "No forecast"
     ],
     "formHome": [],
     "formAway": [],
     "homeStats": [
-      "Schedule verified 28 Nov"
+      "Result verified 28 Nov"
     ],
     "awayStats": [
-      "Schedule verified 28 Nov"
+      "Result verified 28 Nov"
     ],
-    "quickInsightTitle": "Verified match information",
-    "quickInsight": "The competition, date and 19:30 EET kick-off are confirmed. No odds, probabilities or predicted score are published.",
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Ipswich Town 2-2 Aston Villa.",
     "related": []
   },
   {
