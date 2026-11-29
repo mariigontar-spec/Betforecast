@@ -1,14 +1,14 @@
 const GLOBAL_MATCH_RADAR = [
   {
-    "id": "everton-liverpool-nov29",
+    "id": "coventry-ipswich-dec1",
     "league": "Football · Premier League",
-    "date": "29 Nov 2026",
-    "time": "14:00 EET",
-    "stadium": "Official Premier League fixture · Matchweek 12",
-    "home": "Everton",
-    "away": "Liverpool",
-    "homeShort": "E",
-    "awayShort": "L",
+    "date": "1 Dec 2026",
+    "time": "22:00 EET",
+    "stadium": "Official Premier League fixture · Matchweek 13",
+    "home": "Coventry City",
+    "away": "Ipswich Town",
+    "homeShort": "CC",
+    "awayShort": "IT",
     "homeLogo": "assets/bet-logo.png?v=2",
     "awayLogo": "assets/bet-logo.png?v=2",
     "projectedScore": "UPCOMING",
@@ -17,114 +17,192 @@ const GLOBAL_MATCH_RADAR = [
     "awayPct": 0,
     "confidence": 100,
     "confidenceLabel": "Verified schedule",
-    "summary": "Everton face Liverpool in Premier League Matchweek 12. Kick-off is 14:00 EET in Europe/Tallinn.",
+    "summary": "Coventry City face Ipswich Town in Premier League Matchweek 13. Kick-off is 22:00 EET in Europe/Tallinn.",
     "bestTip": "Official fixture",
     "goalsLean": "No score forecast",
-    "btts": "Kick-off · 14:00 EET",
+    "btts": "Kick-off · 22:00 EET",
     "factors": [
       "Official Premier League fixture",
-      "Matchweek 12",
+      "Matchweek 13",
       "No unverified prediction"
     ],
     "formHome": [],
     "formAway": [],
     "homeStats": [
-      "Schedule verified 28 Nov"
+      "Schedule verified 30 Nov"
     ],
     "awayStats": [
-      "Schedule verified 28 Nov"
+      "Schedule verified 30 Nov"
     ],
     "quickInsightTitle": "Verified match information",
-    "quickInsight": "The competition, date and 14:00 EET kick-off are confirmed. No odds, probabilities or predicted score are published.",
+    "quickInsight": "The competition, date and 22:00 EET kick-off are confirmed. No odds, probabilities or predicted score are published.",
     "related": []
   },
   {
-    "id": "brighton-newcastle-nov29",
+    "id": "chelsea-palace-dec2",
     "league": "Football · Premier League",
-    "date": "29 Nov 2026",
-    "time": "16:05 EET",
-    "stadium": "Official Premier League fixture · Matchweek 12",
-    "home": "Brighton",
-    "away": "Newcastle",
+    "date": "2 Dec 2026",
+    "time": "21:30 EET",
+    "stadium": "Official Premier League fixture · Matchweek 13",
+    "home": "Chelsea",
+    "away": "Crystal Palace",
+    "homeShort": "C",
+    "awayShort": "CP",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Chelsea face Crystal Palace in Premier League Matchweek 13. Kick-off is 21:30 EET in Europe/Tallinn.",
+    "bestTip": "Official fixture",
+    "goalsLean": "No score forecast",
+    "btts": "Kick-off · 21:30 EET",
+    "factors": [
+      "Official Premier League fixture",
+      "Matchweek 13",
+      "No unverified prediction"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 30 Nov"
+    ],
+    "awayStats": [
+      "Schedule verified 30 Nov"
+    ],
+    "quickInsightTitle": "Verified match information",
+    "quickInsight": "The competition, date and 21:30 EET kick-off are confirmed. No odds, probabilities or predicted score are published.",
+    "related": []
+  },
+  {
+    "id": "hull-forest-dec2",
+    "league": "Football · Premier League",
+    "date": "2 Dec 2026",
+    "time": "21:30 EET",
+    "stadium": "Official Premier League fixture · Matchweek 13",
+    "home": "Hull City",
+    "away": "Nottm Forest",
+    "homeShort": "HC",
+    "awayShort": "NF",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Hull City face Nottm Forest in Premier League Matchweek 13. Kick-off is 21:30 EET in Europe/Tallinn.",
+    "bestTip": "Official fixture",
+    "goalsLean": "No score forecast",
+    "btts": "Kick-off · 21:30 EET",
+    "factors": [
+      "Official Premier League fixture",
+      "Matchweek 13",
+      "No unverified prediction"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 30 Nov"
+    ],
+    "awayStats": [
+      "Schedule verified 30 Nov"
+    ],
+    "quickInsightTitle": "Verified match information",
+    "quickInsight": "The competition, date and 21:30 EET kick-off are confirmed. No odds, probabilities or predicted score are published.",
+    "related": []
+  },
+  {
+    "id": "liverpool-sunderland-dec2",
+    "league": "Football · Premier League",
+    "date": "2 Dec 2026",
+    "time": "21:30 EET",
+    "stadium": "Official Premier League fixture · Matchweek 13",
+    "home": "Liverpool",
+    "away": "Sunderland",
+    "homeShort": "L",
+    "awayShort": "S",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Liverpool face Sunderland in Premier League Matchweek 13. Kick-off is 21:30 EET in Europe/Tallinn.",
+    "bestTip": "Official fixture",
+    "goalsLean": "No score forecast",
+    "btts": "Kick-off · 21:30 EET",
+    "factors": [
+      "Official Premier League fixture",
+      "Matchweek 13",
+      "No unverified prediction"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 30 Nov"
+    ],
+    "awayStats": [
+      "Schedule verified 30 Nov"
+    ],
+    "quickInsightTitle": "Verified match information",
+    "quickInsight": "The competition, date and 21:30 EET kick-off are confirmed. No odds, probabilities or predicted score are published.",
+    "related": []
+  },
+  {
+    "id": "man-city-leeds-dec2",
+    "league": "Football · Premier League",
+    "date": "2 Dec 2026",
+    "time": "21:30 EET",
+    "stadium": "Official Premier League fixture · Matchweek 13",
+    "home": "Man City",
+    "away": "Leeds United",
+    "homeShort": "MC",
+    "awayShort": "LU",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Man City face Leeds United in Premier League Matchweek 13. Kick-off is 21:30 EET in Europe/Tallinn.",
+    "bestTip": "Official fixture",
+    "goalsLean": "No score forecast",
+    "btts": "Kick-off · 21:30 EET",
+    "factors": [
+      "Official Premier League fixture",
+      "Matchweek 13",
+      "No unverified prediction"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 30 Nov"
+    ],
+    "awayStats": [
+      "Schedule verified 30 Nov"
+    ],
+    "quickInsightTitle": "Verified match information",
+    "quickInsight": "The competition, date and 21:30 EET kick-off are confirmed. No odds, probabilities or predicted score are published.",
+    "related": []
+  },
+  {
+    "id": "bournemouth-brighton-dec2",
+    "league": "Football · Premier League",
+    "date": "2 Dec 2026",
+    "time": "22:15 EET",
+    "stadium": "Official Premier League fixture · Matchweek 13",
+    "home": "Bournemouth",
+    "away": "Brighton",
     "homeShort": "B",
-    "awayShort": "N",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "UPCOMING",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified schedule",
-    "summary": "Brighton face Newcastle in Premier League Matchweek 12. Kick-off is 16:05 EET in Europe/Tallinn.",
-    "bestTip": "Official fixture",
-    "goalsLean": "No score forecast",
-    "btts": "Kick-off · 16:05 EET",
-    "factors": [
-      "Official Premier League fixture",
-      "Matchweek 12",
-      "No unverified prediction"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Schedule verified 28 Nov"
-    ],
-    "awayStats": [
-      "Schedule verified 28 Nov"
-    ],
-    "quickInsightTitle": "Verified match information",
-    "quickInsight": "The competition, date and 16:05 EET kick-off are confirmed. No odds, probabilities or predicted score are published.",
-    "related": []
-  },
-  {
-    "id": "palace-hull-nov29",
-    "league": "Football · Premier League",
-    "date": "29 Nov 2026",
-    "time": "16:05 EET",
-    "stadium": "Official Premier League fixture · Matchweek 12",
-    "home": "Crystal Palace",
-    "away": "Hull City",
-    "homeShort": "CP",
-    "awayShort": "HC",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "UPCOMING",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified schedule",
-    "summary": "Crystal Palace face Hull City in Premier League Matchweek 12. Kick-off is 16:05 EET in Europe/Tallinn.",
-    "bestTip": "Official fixture",
-    "goalsLean": "No score forecast",
-    "btts": "Kick-off · 16:05 EET",
-    "factors": [
-      "Official Premier League fixture",
-      "Matchweek 12",
-      "No unverified prediction"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Schedule verified 28 Nov"
-    ],
-    "awayStats": [
-      "Schedule verified 28 Nov"
-    ],
-    "quickInsightTitle": "Verified match information",
-    "quickInsight": "The competition, date and 16:05 EET kick-off are confirmed. No odds, probabilities or predicted score are published.",
-    "related": []
-  },
-  {
-    "id": "fulham-bournemouth-nov29",
-    "league": "Football · Premier League",
-    "date": "29 Nov 2026",
-    "time": "16:05 EET",
-    "stadium": "Official Premier League fixture · Matchweek 12",
-    "home": "Fulham",
-    "away": "Bournemouth",
-    "homeShort": "F",
     "awayShort": "B",
     "homeLogo": "assets/bet-logo.png?v=2",
     "awayLogo": "assets/bet-logo.png?v=2",
@@ -134,103 +212,415 @@ const GLOBAL_MATCH_RADAR = [
     "awayPct": 0,
     "confidence": 100,
     "confidenceLabel": "Verified schedule",
-    "summary": "Fulham face Bournemouth in Premier League Matchweek 12. Kick-off is 16:05 EET in Europe/Tallinn.",
+    "summary": "Bournemouth face Brighton in Premier League Matchweek 13. Kick-off is 22:15 EET in Europe/Tallinn.",
     "bestTip": "Official fixture",
     "goalsLean": "No score forecast",
-    "btts": "Kick-off · 16:05 EET",
+    "btts": "Kick-off · 22:15 EET",
     "factors": [
       "Official Premier League fixture",
-      "Matchweek 12",
+      "Matchweek 13",
       "No unverified prediction"
     ],
     "formHome": [],
     "formAway": [],
     "homeStats": [
-      "Schedule verified 28 Nov"
+      "Schedule verified 30 Nov"
     ],
     "awayStats": [
-      "Schedule verified 28 Nov"
+      "Schedule verified 30 Nov"
     ],
     "quickInsightTitle": "Verified match information",
-    "quickInsight": "The competition, date and 16:05 EET kick-off are confirmed. No odds, probabilities or predicted score are published.",
+    "quickInsight": "The competition, date and 22:15 EET kick-off are confirmed. No odds, probabilities or predicted score are published.",
+    "related": []
+  },
+  {
+    "id": "villa-everton-dec2",
+    "league": "Football · Premier League",
+    "date": "2 Dec 2026",
+    "time": "22:15 EET",
+    "stadium": "Official Premier League fixture · Matchweek 13",
+    "home": "Aston Villa",
+    "away": "Everton",
+    "homeShort": "AV",
+    "awayShort": "E",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Aston Villa face Everton in Premier League Matchweek 13. Kick-off is 22:15 EET in Europe/Tallinn.",
+    "bestTip": "Official fixture",
+    "goalsLean": "No score forecast",
+    "btts": "Kick-off · 22:15 EET",
+    "factors": [
+      "Official Premier League fixture",
+      "Matchweek 13",
+      "No unverified prediction"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 30 Nov"
+    ],
+    "awayStats": [
+      "Schedule verified 30 Nov"
+    ],
+    "quickInsightTitle": "Verified match information",
+    "quickInsight": "The competition, date and 22:15 EET kick-off are confirmed. No odds, probabilities or predicted score are published.",
+    "related": []
+  },
+  {
+    "id": "brentford-arsenal-dec2",
+    "league": "Football · Premier League",
+    "date": "2 Dec 2026",
+    "time": "22:15 EET",
+    "stadium": "Official Premier League fixture · Matchweek 13",
+    "home": "Brentford",
+    "away": "Arsenal",
+    "homeShort": "B",
+    "awayShort": "A",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Brentford face Arsenal in Premier League Matchweek 13. Kick-off is 22:15 EET in Europe/Tallinn.",
+    "bestTip": "Official fixture",
+    "goalsLean": "No score forecast",
+    "btts": "Kick-off · 22:15 EET",
+    "factors": [
+      "Official Premier League fixture",
+      "Matchweek 13",
+      "No unverified prediction"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 30 Nov"
+    ],
+    "awayStats": [
+      "Schedule verified 30 Nov"
+    ],
+    "quickInsightTitle": "Verified match information",
+    "quickInsight": "The competition, date and 22:15 EET kick-off are confirmed. No odds, probabilities or predicted score are published.",
+    "related": []
+  },
+  {
+    "id": "newcastle-man-united-dec2",
+    "league": "Football · Premier League",
+    "date": "2 Dec 2026",
+    "time": "22:15 EET",
+    "stadium": "Official Premier League fixture · Matchweek 13",
+    "home": "Newcastle",
+    "away": "Man United",
+    "homeShort": "N",
+    "awayShort": "MU",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Newcastle face Man United in Premier League Matchweek 13. Kick-off is 22:15 EET in Europe/Tallinn.",
+    "bestTip": "Official fixture",
+    "goalsLean": "No score forecast",
+    "btts": "Kick-off · 22:15 EET",
+    "factors": [
+      "Official Premier League fixture",
+      "Matchweek 13",
+      "No unverified prediction"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 30 Nov"
+    ],
+    "awayStats": [
+      "Schedule verified 30 Nov"
+    ],
+    "quickInsightTitle": "Verified match information",
+    "quickInsight": "The competition, date and 22:15 EET kick-off are confirmed. No odds, probabilities or predicted score are published.",
+    "related": []
+  },
+  {
+    "id": "tottenham-fulham-dec3",
+    "league": "Football · Premier League",
+    "date": "3 Dec 2026",
+    "time": "22:00 EET",
+    "stadium": "Official Premier League fixture · Matchweek 13",
+    "home": "Tottenham",
+    "away": "Fulham",
+    "homeShort": "T",
+    "awayShort": "F",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Tottenham face Fulham in Premier League Matchweek 13. Kick-off is 22:00 EET in Europe/Tallinn.",
+    "bestTip": "Official fixture",
+    "goalsLean": "No score forecast",
+    "btts": "Kick-off · 22:00 EET",
+    "factors": [
+      "Official Premier League fixture",
+      "Matchweek 13",
+      "No unverified prediction"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 30 Nov"
+    ],
+    "awayStats": [
+      "Schedule verified 30 Nov"
+    ],
+    "quickInsightTitle": "Verified match information",
+    "quickInsight": "The competition, date and 22:00 EET kick-off are confirmed. No odds, probabilities or predicted score are published.",
+    "related": []
+  },
+  {
+    "id": "everton-liverpool-nov29",
+    "league": "Football · Premier League",
+    "date": "29 Nov 2026",
+    "time": "Final",
+    "stadium": "Hill Dickinson Stadium · Matchweek 12",
+    "home": "Everton",
+    "away": "Liverpool",
+    "homeShort": "E",
+    "awayShort": "L",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "1-1",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified final",
+    "summary": "Everton 1-1 Liverpool. Final score verified.",
+    "bestTip": "Final score",
+    "goalsLean": "No forecast",
+    "btts": "Finished",
+    "factors": [
+      "Verified final score",
+      "Premier League Matchweek 12",
+      "No inferred metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final · 1"
+    ],
+    "awayStats": [
+      "Final · 1"
+    ],
+    "quickInsightTitle": "Verified final score",
+    "quickInsight": "Everton 1-1 Liverpool.",
+    "related": []
+  },
+  {
+    "id": "brighton-newcastle-nov29",
+    "league": "Football · Premier League",
+    "date": "29 Nov 2026",
+    "time": "Final",
+    "stadium": "Amex Stadium · Matchweek 12",
+    "home": "Brighton",
+    "away": "Newcastle",
+    "homeShort": "B",
+    "awayShort": "N",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "0-1",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified final",
+    "summary": "Brighton 0-1 Newcastle. Final score verified.",
+    "bestTip": "Final score",
+    "goalsLean": "No forecast",
+    "btts": "Finished",
+    "factors": [
+      "Verified final score",
+      "Premier League Matchweek 12",
+      "No inferred metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final · 0"
+    ],
+    "awayStats": [
+      "Final · 1"
+    ],
+    "quickInsightTitle": "Verified final score",
+    "quickInsight": "Brighton 0-1 Newcastle.",
+    "related": []
+  },
+  {
+    "id": "palace-hull-nov29",
+    "league": "Football · Premier League",
+    "date": "29 Nov 2026",
+    "time": "Final",
+    "stadium": "Selhurst Park · Matchweek 12",
+    "home": "Crystal Palace",
+    "away": "Hull City",
+    "homeShort": "CP",
+    "awayShort": "HC",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "2-3",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified final",
+    "summary": "Crystal Palace 2-3 Hull City. Final score verified.",
+    "bestTip": "Final score",
+    "goalsLean": "No forecast",
+    "btts": "Finished",
+    "factors": [
+      "Verified final score",
+      "Premier League Matchweek 12",
+      "No inferred metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final · 2"
+    ],
+    "awayStats": [
+      "Final · 3"
+    ],
+    "quickInsightTitle": "Verified final score",
+    "quickInsight": "Crystal Palace 2-3 Hull City.",
+    "related": []
+  },
+  {
+    "id": "fulham-bournemouth-nov29",
+    "league": "Football · Premier League",
+    "date": "29 Nov 2026",
+    "time": "Final",
+    "stadium": "Craven Cottage · Matchweek 12",
+    "home": "Fulham",
+    "away": "Bournemouth",
+    "homeShort": "F",
+    "awayShort": "B",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "1-2",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified final",
+    "summary": "Fulham 1-2 Bournemouth. Final score verified.",
+    "bestTip": "Final score",
+    "goalsLean": "No forecast",
+    "btts": "Finished",
+    "factors": [
+      "Verified final score",
+      "Premier League Matchweek 12",
+      "No inferred metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final · 1"
+    ],
+    "awayStats": [
+      "Final · 2"
+    ],
+    "quickInsightTitle": "Verified final score",
+    "quickInsight": "Fulham 1-2 Bournemouth.",
     "related": []
   },
   {
     "id": "sunderland-tottenham-nov29",
     "league": "Football · Premier League",
     "date": "29 Nov 2026",
-    "time": "16:05 EET",
-    "stadium": "Official Premier League fixture · Matchweek 12",
+    "time": "Final",
+    "stadium": "Stadium of Light · Matchweek 12",
     "home": "Sunderland",
     "away": "Tottenham",
     "homeShort": "S",
     "awayShort": "T",
     "homeLogo": "assets/bet-logo.png?v=2",
     "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "UPCOMING",
+    "projectedScore": "0-2",
     "homePct": 0,
     "drawPct": 0,
     "awayPct": 0,
     "confidence": 100,
-    "confidenceLabel": "Verified schedule",
-    "summary": "Sunderland face Tottenham in Premier League Matchweek 12. Kick-off is 16:05 EET in Europe/Tallinn.",
-    "bestTip": "Official fixture",
-    "goalsLean": "No score forecast",
-    "btts": "Kick-off · 16:05 EET",
+    "confidenceLabel": "Verified final",
+    "summary": "Sunderland 0-2 Tottenham. Final score verified.",
+    "bestTip": "Final score",
+    "goalsLean": "No forecast",
+    "btts": "Finished",
     "factors": [
-      "Official Premier League fixture",
-      "Matchweek 12",
-      "No unverified prediction"
+      "Verified final score",
+      "Premier League Matchweek 12",
+      "No inferred metrics"
     ],
     "formHome": [],
     "formAway": [],
     "homeStats": [
-      "Schedule verified 28 Nov"
+      "Final · 0"
     ],
     "awayStats": [
-      "Schedule verified 28 Nov"
+      "Final · 2"
     ],
-    "quickInsightTitle": "Verified match information",
-    "quickInsight": "The competition, date and 16:05 EET kick-off are confirmed. No odds, probabilities or predicted score are published.",
+    "quickInsightTitle": "Verified final score",
+    "quickInsight": "Sunderland 0-2 Tottenham.",
     "related": []
   },
   {
     "id": "arsenal-man-city-nov29",
     "league": "Football · Premier League",
     "date": "29 Nov 2026",
-    "time": "18:30 EET",
-    "stadium": "Official Premier League fixture · Matchweek 12",
+    "time": "Final",
+    "stadium": "Emirates Stadium · Matchweek 12",
     "home": "Arsenal",
     "away": "Man City",
     "homeShort": "A",
     "awayShort": "MC",
     "homeLogo": "assets/bet-logo.png?v=2",
     "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "UPCOMING",
+    "projectedScore": "2-2",
     "homePct": 0,
     "drawPct": 0,
     "awayPct": 0,
     "confidence": 100,
-    "confidenceLabel": "Verified schedule",
-    "summary": "Arsenal face Man City in Premier League Matchweek 12. Kick-off is 18:30 EET in Europe/Tallinn.",
-    "bestTip": "Official fixture",
-    "goalsLean": "No score forecast",
-    "btts": "Kick-off · 18:30 EET",
+    "confidenceLabel": "Verified final",
+    "summary": "Arsenal 2-2 Man City. Final score verified.",
+    "bestTip": "Final score",
+    "goalsLean": "No forecast",
+    "btts": "Finished",
     "factors": [
-      "Official Premier League fixture",
-      "Matchweek 12",
-      "No unverified prediction"
+      "Verified final score",
+      "Premier League Matchweek 12",
+      "No inferred metrics"
     ],
     "formHome": [],
     "formAway": [],
     "homeStats": [
-      "Schedule verified 28 Nov"
+      "Final · 2"
     ],
     "awayStats": [
-      "Schedule verified 28 Nov"
+      "Final · 2"
     ],
-    "quickInsightTitle": "Verified match information",
-    "quickInsight": "The competition, date and 18:30 EET kick-off are confirmed. No odds, probabilities or predicted score are published.",
+    "quickInsightTitle": "Verified final score",
+    "quickInsight": "Arsenal 2-2 Man City.",
     "related": []
   },
   {
