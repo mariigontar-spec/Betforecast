@@ -38,36 +38,36 @@
     const lead = document.querySelector(".hero-lead");
     if (lead)
       lead.textContent =
-        "Saturday’s Premier League results are confirmed. The next verified fixture is Everton–Liverpool on 29 November at 14:00 EET.";
+        "Premier League Matchweek 12 is complete. The next verified fixture is Coventry City–Ipswich Town on 1 December at 22:00 EET.";
 
     const radar = document.querySelector(".hero-radar");
     if (radar) {
       radar.innerHTML = `
-        <div><strong>Featured</strong><span>Everton–Liverpool · 29 Nov · 14:00 EET</span></div>
-        <div><strong>Latest result</strong><span>Man United 0-4 Brentford</span></div>
-        <div><strong>EPL table</strong><span>Arsenal lead · 28 points</span></div>
+        <div><strong>Featured</strong><span>Coventry–Ipswich · 1 Dec · 22:00 EET</span></div>
+        <div><strong>Latest result</strong><span>Arsenal 2-2 Man City</span></div>
+        <div><strong>EPL table</strong><span>Arsenal lead · 29 points</span></div>
       `;
     }
 
     const input = document.getElementById("home-search-input");
     if (input)
-      input.placeholder = "Try: Everton, Liverpool, Arsenal";
+      input.placeholder = "Try: Coventry, Ipswich, Arsenal";
 
     const chips = document.querySelector(".search-chips");
     if (chips) {
       chips.innerHTML = `
-        <button type="button" data-query="Everton Liverpool">Everton–Liverpool</button>
-        <button type="button" data-query="Arsenal Man City">Arsenal–Man City</button>
-        <button type="button" data-query="Brighton Newcastle">Brighton–Newcastle</button>
+        <button type="button" data-query="Coventry Ipswich">Coventry–Ipswich</button>
+        <button type="button" data-query="Brentford Arsenal">Brentford–Arsenal</button>
+        <button type="button" data-query="Liverpool Sunderland">Liverpool–Sunderland</button>
       `;
     }
 
     const lines = document.querySelectorAll(".competition-line");
     const content = [
-      { href: "match.html?id=everton-liverpool-nov29", title: "Everton vs Liverpool", detail: "29 Nov · Premier League · 14:00 EET", tag: "Featured" },
-      { href: "results.html", title: "Manchester United 0-4 Brentford", detail: "28 Nov · Premier League · Final", tag: "Result" },
-      { href: "results.html", title: "Leeds United 3-0 Coventry City", detail: "28 Nov · Premier League · Final", tag: "Result" },
-      { href: "standings.html", title: "Premier League · Matchweek 12", detail: "Underway · checked 28 Nov", tag: "Table" },
+      { href: "match.html?id=coventry-ipswich-dec1", title: "Coventry City vs Ipswich Town", detail: "1 Dec · Premier League · 22:00 EET", tag: "Featured" },
+      { href: "results.html", title: "Arsenal 2-2 Man City", detail: "29 Nov · Premier League · Final", tag: "Result" },
+      { href: "results.html", title: "Everton 1-1 Liverpool", detail: "29 Nov · Premier League · Final", tag: "Result" },
+      { href: "standings.html", title: "Premier League · Matchweek 12", detail: "Complete · checked 30 Nov", tag: "Table" },
     ];
 
     lines.forEach((line, index) => {
