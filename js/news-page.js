@@ -37,7 +37,7 @@ function updateNewsPageLabels() {
   document.title = "World Sports News | Betforecast.ai";
   const k = document.querySelector(".news-title-strip span"),
     t = document.querySelector(".news-title-strip h1");
-  if (k) k.textContent = "World Sports News · 28 Nov 2026";
+  if (k) k.textContent = "World Sports News · 30 Nov 2026";
   if (t) t.textContent = "World sports · latest verified updates";
   const heads = document.querySelectorAll(".news-sidebar-v2 .panel-head h2");
   if (heads[0]) heads[0].textContent = "Top Categories";
@@ -48,10 +48,10 @@ function updateNewsPageLabels() {
     c.innerHTML = `<a class="sidebar-link-card" href="news.html#football">Football</a><a class="sidebar-link-card" href="news.html#tennis">Tennis</a><a class="sidebar-link-card" href="news.html#cycling">Cycling</a><a class="sidebar-link-card" href="news.html#f1">Formula 1</a><a class="sidebar-link-card" href="news.html#transfers">Transfers</a><a class="sidebar-link-card" href="news.html#ai-sports">AI Sports</a>`;
   const tr = document.querySelector(".trending-list");
   if (tr)
-    tr.innerHTML = `<a class="sidebar-link-card" href="results.html">Man United 0-4 Brentford</a><a class="sidebar-link-card" href="results.html">Leeds United 3-0 Coventry</a><a class="sidebar-link-card" href="results.html">Ipswich Town 2-2 Aston Villa</a><a class="sidebar-link-card" href="match.html?id=everton-liverpool-nov29">Everton–Liverpool · 29 Nov · 14:00 EET</a><a class="sidebar-link-card" href="standings.html">EPL Matchweek 12 table</a>`;
+    tr.innerHTML = `<a class="sidebar-link-card" href="results.html">Arsenal 2-2 Man City</a><a class="sidebar-link-card" href="results.html">Everton 1-1 Liverpool</a><a class="sidebar-link-card" href="results.html">Crystal Palace 2-3 Hull City</a><a class="sidebar-link-card" href="match.html?id=coventry-ipswich-dec1">Coventry–Ipswich · 1 Dec · 22:00 EET</a><a class="sidebar-link-card" href="standings.html">EPL Matchweek 12 final table</a>`;
   const f = document.querySelector(".news-focus-box");
   if (f)
-    f.innerHTML = `<strong>Latest verified sports focus</strong><p>Saturday’s three Premier League results are verified and included in the table. Six confirmed Sunday fixtures remain: Everton–Liverpool at 14:00 EET, four matches at 16:05 EET and Arsenal–Man City at 18:30 EET.</p>`;
+    f.innerHTML = `<strong>Latest verified sports focus</strong><p>Premier League Matchweek 12 is complete. All six Sunday results are archived, the table is recalculated, and the next official fixture is Coventry City–Ipswich Town on 1 December at 22:00 EET.</p>`;
 }
 async function loadCachedNews() {
   const f = document.getElementById("featured-story"),
