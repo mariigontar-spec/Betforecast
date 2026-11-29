@@ -4,6 +4,12 @@
   const statusEl = document.getElementById("results-status");
   if (!grid) return;
   const GLOBAL_RESULTS = [
+    { round: "Football · Premier League Matchweek 12", status: "FINAL", homeName: "Everton", awayName: "Liverpool", homeGoals: "1", awayGoals: "1", venue: "Hill Dickinson Stadium", date: "29 Nov", href: "match.html?id=everton-liverpool-nov29" },
+    { round: "Football · Premier League Matchweek 12", status: "FINAL", homeName: "Brighton", awayName: "Newcastle", homeGoals: "0", awayGoals: "1", venue: "Amex Stadium", date: "29 Nov", href: "match.html?id=brighton-newcastle-nov29" },
+    { round: "Football · Premier League Matchweek 12", status: "FINAL", homeName: "Crystal Palace", awayName: "Hull City", homeGoals: "2", awayGoals: "3", venue: "Selhurst Park", date: "29 Nov", href: "match.html?id=palace-hull-nov29" },
+    { round: "Football · Premier League Matchweek 12", status: "FINAL", homeName: "Fulham", awayName: "Bournemouth", homeGoals: "1", awayGoals: "2", venue: "Craven Cottage", date: "29 Nov", href: "match.html?id=fulham-bournemouth-nov29" },
+    { round: "Football · Premier League Matchweek 12", status: "FINAL", homeName: "Sunderland", awayName: "Tottenham", homeGoals: "0", awayGoals: "2", venue: "Stadium of Light", date: "29 Nov", href: "match.html?id=sunderland-tottenham-nov29" },
+    { round: "Football · Premier League Matchweek 12", status: "FINAL", homeName: "Arsenal", awayName: "Man City", homeGoals: "2", awayGoals: "2", venue: "Emirates Stadium", date: "29 Nov", href: "match.html?id=arsenal-man-city-nov29" },
     { round: "Football · Premier League Matchweek 12", status: "FINAL", homeName: "Man United", awayName: "Brentford", homeGoals: "0", awayGoals: "4", venue: "Old Trafford", date: "28 Nov", href: "match.html?id=man-united-brentford-nov28" },
     { round: "Football · Premier League Matchweek 12", status: "FINAL", homeName: "Leeds United", awayName: "Coventry City", homeGoals: "3", awayGoals: "0", venue: "Elland Road", date: "28 Nov", href: "match.html?id=leeds-coventry-nov28" },
     { round: "Football · Premier League Matchweek 12", status: "FINAL", homeName: "Ipswich Town", awayName: "Aston Villa", homeGoals: "2", awayGoals: "2", venue: "Portman Road", date: "28 Nov", href: "match.html?id=ipswich-villa-nov28" },
@@ -365,7 +371,7 @@
     document.title = "World Sports Results | Betforecast.ai";
     if (badge) badge.textContent = "World sports results";
     if (title) title.textContent = "Latest verified results.";
-    if (intro) intro.textContent = "Saturday’s three verified Premier League results are archived. Four Matchweek 12 matches are complete; six confirmed Sunday fixtures remain.";
+    if (intro) intro.textContent = "All ten Premier League Matchweek 12 results are verified and archived. The table and Recent view are fully reconciled.";
     if (heading) heading.textContent = "Global Sports Result Board";
   }
   function run() { copy(); render(GLOBAL_RESULTS); }
