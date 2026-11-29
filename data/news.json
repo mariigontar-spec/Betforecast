@@ -1,9 +1,39 @@
 [
   {
+    "id": "pl-sunday-lessons-20261129",
+    "category": "Football",
+    "title": "Arsenal and City share the points as Matchweek 12 concludes",
+    "excerpt": "Arsenal came from behind twice to draw 2-2 with Manchester City and remain six points clear at the top of the Premier League.",
+    "date": "2026-11-29",
+    "readTime": "3 min read",
+    "image": "assets/news/arsenal.jpg",
+    "source": "Premier League",
+    "sourceUrl": "https://www.premierleague.com/en/news/4775157/what-we-learned-from-sundays-premier-league-matches/",
+    "content": [
+      "Arsenal and Manchester City drew 2-2 as the Premier League completed Sunday’s six-match programme.",
+      "Source: Premier League, published 29 November 2026."
+    ]
+  },
+  {
+    "id": "reuters-pl-wrap-20261129",
+    "category": "Football",
+    "title": "Arsenal and City draw 2-2; Liverpool held by Everton",
+    "excerpt": "Arsenal maintained a six-point lead over Manchester City after a 2-2 draw, while Everton and Liverpool drew 1-1.",
+    "date": "2026-11-29T14:06:24.000Z",
+    "readTime": "3 min read",
+    "image": "assets/news/arsenal.jpg",
+    "source": "Reuters",
+    "sourceUrl": "https://www.reuters.com/sports/soccer/liverpool-everton-share-spoils-thrilling-merseyside-derby-2026-11-29/",
+    "content": [
+      "Arsenal and Manchester City drew 2-2, while Everton and Liverpool shared a 1-1 Merseyside derby draw.",
+      "Source: Reuters, published 29 November 2026."
+    ]
+  },
+  {
     "id": "1",
     "category": "Football",
     "title": "Premier League live updates: Four games including Spurs and high-flying Brighton",
-    "excerpt": "null",
+    "excerpt": "Live coverage from 29 November has concluded; confirmed final scores are available in Results.",
     "time": "32 min ago",
     "date": "2026-11-29T14:15:46.000Z",
     "readTime": "2 min read",
@@ -11,7 +41,7 @@
     "source": "ESPN Soccer",
     "sourceUrl": "https://www.espn.com/soccer/story/_/id/50614433/live-updates-everton-liverpool-arsenal-manchester-city",
     "content": [
-      "null",
+      "Live coverage from 29 November has concluded; confirmed final scores are available in Results.",
       "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
       "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
       "Source feed: ESPN Soccer."
