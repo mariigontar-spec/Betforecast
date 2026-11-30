@@ -44,7 +44,7 @@
     if (radar) {
       radar.innerHTML = `
         <div><strong>Featured</strong><span>Coventry–Ipswich · 1 Dec · 22:00 EET</span></div>
-        <div><strong>Latest result</strong><span>Arsenal 2-2 Man City</span></div>
+        <div><strong>Latest result</strong><span>Cagliari 0-1 AC Milan</span></div>
         <div><strong>EPL table</strong><span>Arsenal lead · 29 points</span></div>
       `;
     }
@@ -65,8 +65,8 @@
     const lines = document.querySelectorAll(".competition-line");
     const content = [
       { href: "match.html?id=coventry-ipswich-dec1", title: "Coventry City vs Ipswich Town", detail: "1 Dec · Premier League · 22:00 EET", tag: "Featured" },
-      { href: "results.html", title: "Arsenal 2-2 Man City", detail: "29 Nov · Premier League · Final", tag: "Result" },
-      { href: "results.html", title: "Everton 1-1 Liverpool", detail: "29 Nov · Premier League · Final", tag: "Result" },
+      { href: "results.html", title: "Cagliari 0-1 AC Milan", detail: "30 Nov · Serie A · Final", tag: "Result" },
+      { href: "results.html", title: "Lecce 1-2 Atalanta", detail: "30 Nov · Serie A · Final", tag: "Result" },
       { href: "standings.html", title: "Premier League · Matchweek 12", detail: "Complete · checked 30 Nov", tag: "Table" },
     ];
 
