@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T00:04:00+02:00",
+  "updatedAt": "2026-11-30T23:58:00+02:00",
   "featuredId": "coventry-ipswich-dec1",
   "events": [
     {
@@ -181,6 +181,63 @@
         "Official Premier League fixture",
         "Kick-off 22:00 EET (Europe/Tallinn)"
       ]
+    },
+    {
+      "id": "cagliari-milan-nov30",
+      "type": "result",
+      "sport": "Football",
+      "date": "30 Nov",
+      "time": "Final",
+      "title": "Cagliari 0-1 AC Milan",
+      "home": "Cagliari",
+      "away": "AC Milan",
+      "competition": "Serie A",
+      "stage": "Matchday 13",
+      "status": "Result",
+      "signals": [
+        "Verified final score",
+        "Serie A Matchday 13"
+      ],
+      "homeScore": "0",
+      "awayScore": "1"
+    },
+    {
+      "id": "lecce-atalanta-nov30",
+      "type": "result",
+      "sport": "Football",
+      "date": "30 Nov",
+      "time": "Final",
+      "title": "Lecce 1-2 Atalanta",
+      "home": "Lecce",
+      "away": "Atalanta",
+      "competition": "Serie A",
+      "stage": "Matchday 13",
+      "status": "Result",
+      "signals": [
+        "Verified final score",
+        "Serie A Matchday 13"
+      ],
+      "homeScore": "1",
+      "awayScore": "2"
+    },
+    {
+      "id": "espanyol-getafe-nov30",
+      "type": "result",
+      "sport": "Football",
+      "date": "30 Nov",
+      "time": "Final",
+      "title": "Espanyol 0-0 Getafe",
+      "home": "Espanyol",
+      "away": "Getafe",
+      "competition": "La Liga",
+      "stage": "Matchday 14",
+      "status": "Result",
+      "signals": [
+        "Verified final score",
+        "La Liga Matchday 14"
+      ],
+      "homeScore": "0",
+      "awayScore": "0"
     },
     {
       "id": "everton-liverpool-nov29",
