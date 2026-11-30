@@ -1,5 +1,50 @@
 [
   {
+    "id": "reuters-milan-cagliari-20261130",
+    "category": "Football",
+    "title": "AC Milan beat Cagliari 1-0 to return to Serie A top four",
+    "excerpt": "Adrien Rabiot scored the only goal as AC Milan won 1-0 at Cagliari and climbed to fourth place.",
+    "date": "2026-11-30T21:56:09.000Z",
+    "readTime": "2 min read",
+    "image": "assets/news/default-1.jpg",
+    "source": "Reuters",
+    "sourceUrl": "https://www.reuters.com/sports/soccer/rabiot-makes-difference-milan-beat-cagliari-go-fourth-2026-11-30/",
+    "content": [
+      "AC Milan won 1-0 at Cagliari, while Atalanta beat Lecce 2-1 earlier on Monday.",
+      "Source: Reuters, published 30 November 2026."
+    ]
+  },
+  {
+    "id": "atalanta-lecce-20261130",
+    "category": "Football",
+    "title": "Atalanta strike early to beat Lecce 2-1",
+    "excerpt": "Early goals from Eljif Elmas and Nikola Krstović secured Atalanta a 2-1 away win at Lecce.",
+    "date": "2026-11-30",
+    "readTime": "2 min read",
+    "image": "assets/news/default-2.jpg",
+    "source": "Atalanta BC",
+    "sourceUrl": "https://en.atalanta.it/news/atalanta-strike-early-to-claim-three-points-at-lecce",
+    "content": [
+      "Atalanta won 2-1 at Lecce in Serie A Matchday 13.",
+      "Source: Atalanta BC, published 30 November 2026."
+    ]
+  },
+  {
+    "id": "espanyol-getafe-20261130",
+    "category": "Football",
+    "title": "Espanyol and Getafe finish goalless",
+    "excerpt": "Espanyol and Getafe drew 0-0 in the final match of La Liga Matchday 14.",
+    "date": "2026-11-30T21:57:35.000Z",
+    "readTime": "2 min read",
+    "image": "assets/news/default-3.jpg",
+    "source": "Cadena SER",
+    "sourceUrl": "https://cadenaser.com/nacional/2026/11/30/rcd-espanyol-0-0-getafe-resumen-resultado-y-goles-del-partido-de-la-jornada-14-en-laliga-ea-sports-cadena-ser/",
+    "content": [
+      "Espanyol and Getafe drew 0-0 at RCDE Stadium.",
+      "Source: Cadena SER, published 30 November 2026."
+    ]
+  },
+  {
     "id": "1",
     "category": "Football",
     "title": "Man City contact Pro Ref over five incidents in Arsenal draw",
