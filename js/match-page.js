@@ -390,6 +390,123 @@ const GLOBAL_MATCH_RADAR = [
     "related": []
   },
   {
+    "id": "cagliari-milan-nov30",
+    "league": "Football · Serie A",
+    "date": "30 Nov 2026",
+    "time": "Final",
+    "stadium": "Unipol Domus · Matchday 13",
+    "home": "Cagliari",
+    "away": "AC Milan",
+    "homeShort": "C",
+    "awayShort": "AM",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "0-1",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified final",
+    "summary": "Cagliari 0-1 AC Milan. Final score verified.",
+    "bestTip": "Final score",
+    "goalsLean": "No forecast",
+    "btts": "Finished",
+    "factors": [
+      "Verified final score",
+      "Serie A Matchday 13",
+      "No inferred metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final · 0"
+    ],
+    "awayStats": [
+      "Final · 1"
+    ],
+    "quickInsightTitle": "Verified final score",
+    "quickInsight": "Cagliari 0-1 AC Milan.",
+    "related": []
+  },
+  {
+    "id": "lecce-atalanta-nov30",
+    "league": "Football · Serie A",
+    "date": "30 Nov 2026",
+    "time": "Final",
+    "stadium": "Stadio Via del Mare · Matchday 13",
+    "home": "Lecce",
+    "away": "Atalanta",
+    "homeShort": "L",
+    "awayShort": "A",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "1-2",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified final",
+    "summary": "Lecce 1-2 Atalanta. Final score verified.",
+    "bestTip": "Final score",
+    "goalsLean": "No forecast",
+    "btts": "Finished",
+    "factors": [
+      "Verified final score",
+      "Serie A Matchday 13",
+      "No inferred metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final · 1"
+    ],
+    "awayStats": [
+      "Final · 2"
+    ],
+    "quickInsightTitle": "Verified final score",
+    "quickInsight": "Lecce 1-2 Atalanta.",
+    "related": []
+  },
+  {
+    "id": "espanyol-getafe-nov30",
+    "league": "Football · La Liga",
+    "date": "30 Nov 2026",
+    "time": "Final",
+    "stadium": "RCDE Stadium · Matchday 14",
+    "home": "Espanyol",
+    "away": "Getafe",
+    "homeShort": "E",
+    "awayShort": "G",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "0-0",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified final",
+    "summary": "Espanyol 0-0 Getafe. Final score verified.",
+    "bestTip": "Final score",
+    "goalsLean": "No forecast",
+    "btts": "Finished",
+    "factors": [
+      "Verified final score",
+      "La Liga Matchday 14",
+      "No inferred metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final · 0"
+    ],
+    "awayStats": [
+      "Final · 0"
+    ],
+    "quickInsightTitle": "Verified final score",
+    "quickInsight": "Espanyol 0-0 Getafe.",
+    "related": []
+  },
+  {
     "id": "everton-liverpool-nov29",
     "league": "Football · Premier League",
     "date": "29 Nov 2026",
