@@ -4,6 +4,9 @@
   const statusEl = document.getElementById("results-status");
   if (!grid) return;
   const GLOBAL_RESULTS = [
+    { round: "Football · Serie A Matchday 13", status: "FINAL", homeName: "Cagliari", awayName: "AC Milan", homeGoals: "0", awayGoals: "1", venue: "Unipol Domus", date: "30 Nov", href: "match.html?id=cagliari-milan-nov30" },
+    { round: "Football · Serie A Matchday 13", status: "FINAL", homeName: "Lecce", awayName: "Atalanta", homeGoals: "1", awayGoals: "2", venue: "Stadio Via del Mare", date: "30 Nov", href: "match.html?id=lecce-atalanta-nov30" },
+    { round: "Football · La Liga Matchday 14", status: "FINAL", homeName: "Espanyol", awayName: "Getafe", homeGoals: "0", awayGoals: "0", venue: "RCDE Stadium", date: "30 Nov", href: "match.html?id=espanyol-getafe-nov30" },
     { round: "Football · Premier League Matchweek 12", status: "FINAL", homeName: "Everton", awayName: "Liverpool", homeGoals: "1", awayGoals: "1", venue: "Hill Dickinson Stadium", date: "29 Nov", href: "match.html?id=everton-liverpool-nov29" },
     { round: "Football · Premier League Matchweek 12", status: "FINAL", homeName: "Brighton", awayName: "Newcastle", homeGoals: "0", awayGoals: "1", venue: "Amex Stadium", date: "29 Nov", href: "match.html?id=brighton-newcastle-nov29" },
     { round: "Football · Premier League Matchweek 12", status: "FINAL", homeName: "Crystal Palace", awayName: "Hull City", homeGoals: "2", awayGoals: "3", venue: "Selhurst Park", date: "29 Nov", href: "match.html?id=palace-hull-nov29" },
@@ -371,7 +374,7 @@
     document.title = "World Sports Results | Betforecast.ai";
     if (badge) badge.textContent = "World sports results";
     if (title) title.textContent = "Latest verified results.";
-    if (intro) intro.textContent = "All ten Premier League Matchweek 12 results are verified and archived. The table and Recent view are fully reconciled.";
+    if (intro) intro.textContent = "Verified European results from 30 November are archived alongside the complete Premier League Matchweek 12 results.";
     if (heading) heading.textContent = "Global Sports Result Board";
   }
   function run() { copy(); render(GLOBAL_RESULTS); }
