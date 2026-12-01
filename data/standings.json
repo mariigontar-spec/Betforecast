@@ -6,8 +6,8 @@
       "country": "England",
       "name": "Premier League",
       "season": "2026/27 season",
-      "insightTitle": "Matchweek 12 complete · Arsenal lead on 29 points · checked 30 Nov",
-      "insightText": "All ten Matchweek 12 results are included. Positions, played, wins, draws, losses, goals, goal difference and points are recalculated; Upcoming now shows Matchweek 13 kick-offs in EET.",
+      "insightTitle": "Matchweek 13 underway · Arsenal lead on 29 points · checked 1 Dec",
+      "insightText": "Coventry City’s 2-0 win over Ipswich Town is included. Positions, played, wins, draws, losses, goals, goal difference and points are recalculated; Upcoming lists the remaining nine Matchweek 13 fixtures in EET.",
       "table": [
         {
           "pos": 1,
@@ -271,6 +271,26 @@
         },
         {
           "pos": 14,
+          "team": "Coventry City",
+          "played": 13,
+          "wins": 5,
+          "draws": 0,
+          "losses": 8,
+          "gf": 15,
+          "ga": 24,
+          "points": 15,
+          "form": [
+            "W",
+            "L",
+            "W",
+            "L",
+            "W"
+          ],
+          "zone": "safe",
+          "gd": -9
+        },
+        {
+          "pos": 15,
           "team": "Nottm Forest",
           "played": 12,
           "wins": 3,
@@ -290,44 +310,24 @@
           "gd": -5
         },
         {
-          "pos": 15,
+          "pos": 16,
           "team": "Ipswich Town",
-          "played": 12,
+          "played": 13,
           "wins": 3,
           "draws": 3,
-          "losses": 6,
+          "losses": 7,
           "gf": 17,
-          "ga": 24,
+          "ga": 26,
           "points": 12,
           "form": [
             "D",
+            "L",
+            "L",
             "D",
-            "L",
-            "L",
-            "D"
-          ],
-          "zone": "safe",
-          "gd": -7
-        },
-        {
-          "pos": 16,
-          "team": "Coventry City",
-          "played": 12,
-          "wins": 4,
-          "draws": 0,
-          "losses": 8,
-          "gf": 13,
-          "ga": 24,
-          "points": 12,
-          "form": [
-            "L",
-            "W",
-            "L",
-            "W",
             "L"
           ],
           "zone": "safe",
-          "gd": -11
+          "gd": -9
         },
         {
           "pos": 17,
@@ -412,6 +412,12 @@
       ],
       "lastMatches": [
         {
+          "time": "1 Dec",
+          "match": "Coventry City vs Ipswich Town",
+          "score": "2:0",
+          "status": "finished"
+        },
+        {
           "time": "29 Nov",
           "match": "Everton vs Liverpool",
           "score": "1:1",
@@ -464,20 +470,9 @@
           "match": "Man United vs Brentford",
           "score": "0:4",
           "status": "finished"
-        },
-        {
-          "time": "27 Nov",
-          "match": "Nottm Forest vs Chelsea",
-          "score": "3:2",
-          "status": "finished"
         }
       ],
       "upcomingMatches": [
-        {
-          "time": "1 Dec · 22:00 EET",
-          "match": "Coventry City vs Ipswich Town",
-          "status": "upcoming"
-        },
         {
           "time": "2 Dec · 21:30 EET",
           "match": "Chelsea vs Crystal Palace",

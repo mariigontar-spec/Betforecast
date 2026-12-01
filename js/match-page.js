@@ -1,44 +1,5 @@
 const GLOBAL_MATCH_RADAR = [
-  {
-    "id": "coventry-ipswich-dec1",
-    "league": "Football · Premier League",
-    "date": "1 Dec 2026",
-    "time": "22:00 EET",
-    "stadium": "Official Premier League fixture · Matchweek 13",
-    "home": "Coventry City",
-    "away": "Ipswich Town",
-    "homeShort": "CC",
-    "awayShort": "IT",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "UPCOMING",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified schedule",
-    "summary": "Coventry City face Ipswich Town in Premier League Matchweek 13. Kick-off is 22:00 EET in Europe/Tallinn.",
-    "bestTip": "Official fixture",
-    "goalsLean": "No score forecast",
-    "btts": "Kick-off · 22:00 EET",
-    "factors": [
-      "Official Premier League fixture",
-      "Matchweek 13",
-      "No unverified prediction"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Schedule verified 30 Nov"
-    ],
-    "awayStats": [
-      "Schedule verified 30 Nov"
-    ],
-    "quickInsightTitle": "Verified match information",
-    "quickInsight": "The competition, date and 22:00 EET kick-off are confirmed. No odds, probabilities or predicted score are published.",
-    "related": []
-  },
-  {
+{
     "id": "chelsea-palace-dec2",
     "league": "Football · Premier League",
     "date": "2 Dec 2026",
@@ -68,13 +29,52 @@ const GLOBAL_MATCH_RADAR = [
     "formHome": [],
     "formAway": [],
     "homeStats": [
-      "Schedule verified 30 Nov"
+      "Schedule verified 1 Dec"
     ],
     "awayStats": [
-      "Schedule verified 30 Nov"
+      "Schedule verified 1 Dec"
     ],
     "quickInsightTitle": "Verified match information",
     "quickInsight": "The competition, date and 21:30 EET kick-off are confirmed. No odds, probabilities or predicted score are published.",
+    "related": []
+  },
+  {
+    "id": "coventry-ipswich-dec1",
+    "league": "Football · Premier League",
+    "date": "1 Dec 2026",
+    "time": "Final",
+    "stadium": "Coventry Building Society Arena · Premier League Matchweek 13",
+    "home": "Coventry City",
+    "away": "Ipswich Town",
+    "homeShort": "CC",
+    "awayShort": "IT",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "2-0",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified final",
+    "summary": "Coventry City beat Ipswich Town 2-0 in Premier League Matchweek 13.",
+    "bestTip": "Final score",
+    "goalsLean": "No forecast",
+    "btts": "Finished",
+    "factors": [
+      "Verified final score",
+      "Premier League Matchweek 13",
+      "No inferred metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final · 2"
+    ],
+    "awayStats": [
+      "Final · 0"
+    ],
+    "quickInsightTitle": "Verified final score",
+    "quickInsight": "Coventry City 2-0 Ipswich Town.",
     "related": []
   },
   {

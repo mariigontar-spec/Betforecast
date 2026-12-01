@@ -38,25 +38,25 @@
     const lead = document.querySelector(".hero-lead");
     if (lead)
       lead.textContent =
-        "Premier League Matchweek 12 is complete. The next verified fixture is Coventry City–Ipswich Town on 1 December at 22:00 EET.";
+        "Premier League Matchweek 13 is underway. The next verified fixture is Chelsea–Crystal Palace on 2 December at 21:30 EET.";
 
     const radar = document.querySelector(".hero-radar");
     if (radar) {
       radar.innerHTML = `
-        <div><strong>Featured</strong><span>Coventry–Ipswich · 1 Dec · 22:00 EET</span></div>
-        <div><strong>Latest result</strong><span>Cagliari 0-1 AC Milan</span></div>
+        <div><strong>Featured</strong><span>Chelsea–Crystal Palace · 2 Dec · 21:30 EET</span></div>
+        <div><strong>Latest result</strong><span>Coventry City 2-0 Ipswich Town</span></div>
         <div><strong>EPL table</strong><span>Arsenal lead · 29 points</span></div>
       `;
     }
 
     const input = document.getElementById("home-search-input");
     if (input)
-      input.placeholder = "Try: Coventry, Ipswich, Arsenal";
+      input.placeholder = "Try: Chelsea, Crystal Palace, Arsenal";
 
     const chips = document.querySelector(".search-chips");
     if (chips) {
       chips.innerHTML = `
-        <button type="button" data-query="Coventry Ipswich">Coventry–Ipswich</button>
+        <button type="button" data-query="Chelsea Crystal Palace">Chelsea–Crystal Palace</button>
         <button type="button" data-query="Brentford Arsenal">Brentford–Arsenal</button>
         <button type="button" data-query="Liverpool Sunderland">Liverpool–Sunderland</button>
       `;
@@ -64,10 +64,10 @@
 
     const lines = document.querySelectorAll(".competition-line");
     const content = [
-      { href: "match.html?id=coventry-ipswich-dec1", title: "Coventry City vs Ipswich Town", detail: "1 Dec · Premier League · 22:00 EET", tag: "Featured" },
-      { href: "results.html", title: "Cagliari 0-1 AC Milan", detail: "30 Nov · Serie A · Final", tag: "Result" },
+      { href: "match.html?id=chelsea-palace-dec2", title: "Chelsea vs Crystal Palace", detail: "2 Dec · Premier League · 21:30 EET", tag: "Featured" },
+      { href: "results.html", title: "Coventry City 2-0 Ipswich Town", detail: "1 Dec · Premier League · Final", tag: "Result" },
       { href: "results.html", title: "Lecce 1-2 Atalanta", detail: "30 Nov · Serie A · Final", tag: "Result" },
-      { href: "standings.html", title: "Premier League · Matchweek 12", detail: "Complete · checked 30 Nov", tag: "Table" },
+      { href: "standings.html", title: "Premier League · Matchweek 13", detail: "Underway · checked 1 Dec", tag: "Table" },
     ];
 
     lines.forEach((line, index) => {

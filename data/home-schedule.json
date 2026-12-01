@@ -1,41 +1,41 @@
 {
-  "updatedAt": "2026-11-30T23:58:00+02:00",
-  "featuredId": "coventry-ipswich-dec1",
+  "updatedAt": "2026-12-01T23:58:00+02:00",
+  "featuredId": "chelsea-palace-dec2",
   "events": [
-    {
-      "id": "coventry-ipswich-dec1",
-      "home": "Coventry City",
-      "away": "Ipswich Town",
-      "time": "22:00 EET",
-      "featured": true,
-      "type": "event",
-      "sport": "Football",
-      "date": "1 Dec",
-      "title": "Coventry City vs Ipswich Town",
-      "competition": "Premier League",
-      "stage": "Matchweek 13",
-      "status": "Featured",
-      "signals": [
-        "Official Premier League fixture",
-        "Kick-off 22:00 EET (Europe/Tallinn)"
-      ]
-    },
     {
       "id": "chelsea-palace-dec2",
       "home": "Chelsea",
       "away": "Crystal Palace",
       "time": "21:30 EET",
-      "featured": false,
+      "featured": true,
       "type": "event",
       "sport": "Football",
       "date": "2 Dec",
       "title": "Chelsea vs Crystal Palace",
       "competition": "Premier League",
       "stage": "Matchweek 13",
-      "status": "Upcoming",
+      "status": "Featured",
       "signals": [
         "Official Premier League fixture",
         "Kick-off 21:30 EET (Europe/Tallinn)"
+      ]
+    },
+    {
+      "id": "coventry-ipswich-dec1",
+      "home": "Coventry City",
+      "away": "Ipswich Town",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "1 Dec",
+      "title": "Coventry City 2-0 Ipswich Town",
+      "competition": "Premier League",
+      "stage": "Matchweek 13",
+      "status": "Result",
+      "signals": [
+        "Final score: 2-0",
+        "Result verified after full time"
       ]
     },
     {

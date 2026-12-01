@@ -4,6 +4,7 @@
   const statusEl = document.getElementById("results-status");
   if (!grid) return;
   const GLOBAL_RESULTS = [
+    { round: "Football · Premier League Matchweek 13", status: "FINAL", homeName: "Coventry City", awayName: "Ipswich Town", homeGoals: "2", awayGoals: "0", venue: "Coventry Building Society Arena", date: "1 Dec", href: "match.html?id=coventry-ipswich-dec1" },
     { round: "Football · Serie A Matchday 13", status: "FINAL", homeName: "Cagliari", awayName: "AC Milan", homeGoals: "0", awayGoals: "1", venue: "Unipol Domus", date: "30 Nov", href: "match.html?id=cagliari-milan-nov30" },
     { round: "Football · Serie A Matchday 13", status: "FINAL", homeName: "Lecce", awayName: "Atalanta", homeGoals: "1", awayGoals: "2", venue: "Stadio Via del Mare", date: "30 Nov", href: "match.html?id=lecce-atalanta-nov30" },
     { round: "Football · La Liga Matchday 14", status: "FINAL", homeName: "Espanyol", awayName: "Getafe", homeGoals: "0", awayGoals: "0", venue: "RCDE Stadium", date: "30 Nov", href: "match.html?id=espanyol-getafe-nov30" },
@@ -364,7 +365,7 @@
   function render(items) {
     grid.className = "wc-results-grid";
     grid.innerHTML = items.map((item) => `<a class="wc-result-card" href="${esc(item.href || "news.html")}"><div class="wc-result-round"><span>${esc(item.round)}</span><strong class="wc-status-pill">${esc(item.status)}</strong></div><div class="wc-score-stack">${team(item.homeName, item.homeGoals)}${team(item.awayName, item.awayGoals)}</div><div class="wc-result-meta"><span>${esc(item.venue)}</span><span>${esc(item.date)}</span></div></a>`).join("");
-    setStatus("World sports results · checked 30 Nov 2026");
+    setStatus("World sports results · checked 1 Dec 2026");
   }
   function copy() {
     const badge = document.querySelector(".results-hero .hero-ai-badge");
@@ -374,7 +375,7 @@
     document.title = "World Sports Results | Betforecast.ai";
     if (badge) badge.textContent = "World sports results";
     if (title) title.textContent = "Latest verified results.";
-    if (intro) intro.textContent = "Verified European results from 30 November are archived alongside the complete Premier League Matchweek 12 results.";
+    if (intro) intro.textContent = "Coventry City’s verified 2-0 win over Ipswich Town opens Premier League Matchweek 13 and is archived with the latest European results.";
     if (heading) heading.textContent = "Global Sports Result Board";
   }
   function run() { copy(); render(GLOBAL_RESULTS); }
