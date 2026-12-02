@@ -37,7 +37,7 @@ function updateNewsPageLabels() {
   document.title = "World Sports News | Betforecast.ai";
   const k = document.querySelector(".news-title-strip span"),
     t = document.querySelector(".news-title-strip h1");
-  if (k) k.textContent = "World Sports News · 1 Dec 2026";
+  if (k) k.textContent = "World Sports News · 2 Dec 2026";
   if (t) t.textContent = "World sports · latest verified updates";
   const heads = document.querySelectorAll(".news-sidebar-v2 .panel-head h2");
   if (heads[0]) heads[0].textContent = "Top Categories";
@@ -48,10 +48,10 @@ function updateNewsPageLabels() {
     c.innerHTML = `<a class="sidebar-link-card" href="news.html#football">Football</a><a class="sidebar-link-card" href="news.html#tennis">Tennis</a><a class="sidebar-link-card" href="news.html#cycling">Cycling</a><a class="sidebar-link-card" href="news.html#f1">Formula 1</a><a class="sidebar-link-card" href="news.html#transfers">Transfers</a><a class="sidebar-link-card" href="news.html#ai-sports">AI Sports</a>`;
   const tr = document.querySelector(".trending-list");
   if (tr)
-    tr.innerHTML = `<a class="sidebar-link-card" href="results.html">Coventry City 2-0 Ipswich Town</a><a class="sidebar-link-card" href="match.html?id=chelsea-palace-dec2">Chelsea–Crystal Palace · 2 Dec · 21:30 EET</a><a class="sidebar-link-card" href="match.html?id=brentford-arsenal-dec2">Brentford–Arsenal · 2 Dec · 22:15 EET</a><a class="sidebar-link-card" href="standings.html">EPL Matchweek 13 table</a><a class="sidebar-link-card" href="ai-insights.html">Verified schedule insights</a>`;
+    tr.innerHTML = `<a class="sidebar-link-card" href="results.html">Newcastle 2-0 Man United</a><a class="sidebar-link-card" href="results.html">Chelsea 2-1 Crystal Palace</a><a class="sidebar-link-card" href="results.html">Liverpool 2-1 Sunderland</a><a class="sidebar-link-card" href="match.html?id=tottenham-fulham-dec3">Tottenham–Fulham · 3 Dec · 22:00 EET</a><a class="sidebar-link-card" href="standings.html">EPL Matchweek 13 table</a>`;
   const f = document.querySelector(".news-focus-box");
   if (f)
-    f.innerHTML = `<strong>Latest verified sports focus</strong><p>Coventry City’s 2-0 win over Ipswich Town is archived. Chelsea–Crystal Palace is the next official Premier League fixture on 2 December at 21:30 EET.</p>`;
+    f.innerHTML = `<strong>Latest verified sports focus</strong><p>Eight Premier League results from 2 December are archived. Tottenham–Fulham is the remaining Matchweek 13 fixture on 3 December at 22:00 EET.</p>`;
 }
 async function loadCachedNews() {
   const f = document.getElementById("featured-story"),

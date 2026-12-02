@@ -1,24 +1,184 @@
 {
-  "updatedAt": "2026-12-01T23:58:00+02:00",
-  "featuredId": "chelsea-palace-dec2",
+  "updatedAt": "2026-12-02T23:59:00+02:00",
+  "featuredId": "tottenham-fulham-dec3",
   "events": [
     {
-      "id": "chelsea-palace-dec2",
-      "home": "Chelsea",
-      "away": "Crystal Palace",
-      "time": "21:30 EET",
+      "id": "tottenham-fulham-dec3",
+      "home": "Tottenham",
+      "away": "Fulham",
+      "time": "22:00 EET",
       "featured": true,
       "type": "event",
       "sport": "Football",
-      "date": "2 Dec",
-      "title": "Chelsea vs Crystal Palace",
+      "date": "3 Dec",
+      "title": "Tottenham vs Fulham",
       "competition": "Premier League",
       "stage": "Matchweek 13",
       "status": "Featured",
       "signals": [
         "Official Premier League fixture",
-        "Kick-off 21:30 EET (Europe/Tallinn)"
+        "Kick-off 22:00 EET (Europe/Tallinn)"
       ]
+    },
+    {
+      "id": "chelsea-palace-dec2",
+      "home": "Chelsea",
+      "away": "Crystal Palace",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "2 Dec",
+      "title": "Chelsea 2-1 Crystal Palace",
+      "competition": "Premier League",
+      "stage": "Matchweek 13",
+      "status": "Result",
+      "signals": [
+        "Final score: 2-1",
+        "Result verified after full time"
+      ],
+      "homeScore": "2",
+      "awayScore": "1"
+    },
+    {
+      "id": "hull-forest-dec2",
+      "home": "Hull City",
+      "away": "Nottm Forest",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "2 Dec",
+      "title": "Hull City 1-1 Nottm Forest",
+      "competition": "Premier League",
+      "stage": "Matchweek 13",
+      "status": "Result",
+      "signals": [
+        "Final score: 1-1",
+        "Result verified after full time"
+      ],
+      "homeScore": "1",
+      "awayScore": "1"
+    },
+    {
+      "id": "liverpool-sunderland-dec2",
+      "home": "Liverpool",
+      "away": "Sunderland",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "2 Dec",
+      "title": "Liverpool 2-1 Sunderland",
+      "competition": "Premier League",
+      "stage": "Matchweek 13",
+      "status": "Result",
+      "signals": [
+        "Final score: 2-1",
+        "Result verified after full time"
+      ],
+      "homeScore": "2",
+      "awayScore": "1"
+    },
+    {
+      "id": "man-city-leeds-dec2",
+      "home": "Man City",
+      "away": "Leeds United",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "2 Dec",
+      "title": "Man City 2-0 Leeds United",
+      "competition": "Premier League",
+      "stage": "Matchweek 13",
+      "status": "Result",
+      "signals": [
+        "Final score: 2-0",
+        "Result verified after full time"
+      ],
+      "homeScore": "2",
+      "awayScore": "0"
+    },
+    {
+      "id": "bournemouth-brighton-dec2",
+      "home": "Bournemouth",
+      "away": "Brighton",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "2 Dec",
+      "title": "Bournemouth 0-0 Brighton",
+      "competition": "Premier League",
+      "stage": "Matchweek 13",
+      "status": "Result",
+      "signals": [
+        "Final score: 0-0",
+        "Result verified after full time"
+      ],
+      "homeScore": "0",
+      "awayScore": "0"
+    },
+    {
+      "id": "villa-everton-dec2",
+      "home": "Aston Villa",
+      "away": "Everton",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "2 Dec",
+      "title": "Aston Villa 2-1 Everton",
+      "competition": "Premier League",
+      "stage": "Matchweek 13",
+      "status": "Result",
+      "signals": [
+        "Final score: 2-1",
+        "Result verified after full time"
+      ],
+      "homeScore": "2",
+      "awayScore": "1"
+    },
+    {
+      "id": "brentford-arsenal-dec2",
+      "home": "Brentford",
+      "away": "Arsenal",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "2 Dec",
+      "title": "Brentford 0-1 Arsenal",
+      "competition": "Premier League",
+      "stage": "Matchweek 13",
+      "status": "Result",
+      "signals": [
+        "Final score: 0-1",
+        "Result verified after full time"
+      ],
+      "homeScore": "0",
+      "awayScore": "1"
+    },
+    {
+      "id": "newcastle-man-united-dec2",
+      "home": "Newcastle",
+      "away": "Man United",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "2 Dec",
+      "title": "Newcastle 2-0 Man United",
+      "competition": "Premier League",
+      "stage": "Matchweek 13",
+      "status": "Result",
+      "signals": [
+        "Final score: 2-0",
+        "Result verified after full time"
+      ],
+      "homeScore": "2",
+      "awayScore": "0"
     },
     {
       "id": "coventry-ipswich-dec1",
@@ -36,150 +196,6 @@
       "signals": [
         "Final score: 2-0",
         "Result verified after full time"
-      ]
-    },
-    {
-      "id": "hull-forest-dec2",
-      "home": "Hull City",
-      "away": "Nottm Forest",
-      "time": "21:30 EET",
-      "featured": false,
-      "type": "event",
-      "sport": "Football",
-      "date": "2 Dec",
-      "title": "Hull City vs Nottm Forest",
-      "competition": "Premier League",
-      "stage": "Matchweek 13",
-      "status": "Upcoming",
-      "signals": [
-        "Official Premier League fixture",
-        "Kick-off 21:30 EET (Europe/Tallinn)"
-      ]
-    },
-    {
-      "id": "liverpool-sunderland-dec2",
-      "home": "Liverpool",
-      "away": "Sunderland",
-      "time": "21:30 EET",
-      "featured": false,
-      "type": "event",
-      "sport": "Football",
-      "date": "2 Dec",
-      "title": "Liverpool vs Sunderland",
-      "competition": "Premier League",
-      "stage": "Matchweek 13",
-      "status": "Upcoming",
-      "signals": [
-        "Official Premier League fixture",
-        "Kick-off 21:30 EET (Europe/Tallinn)"
-      ]
-    },
-    {
-      "id": "man-city-leeds-dec2",
-      "home": "Man City",
-      "away": "Leeds United",
-      "time": "21:30 EET",
-      "featured": false,
-      "type": "event",
-      "sport": "Football",
-      "date": "2 Dec",
-      "title": "Man City vs Leeds United",
-      "competition": "Premier League",
-      "stage": "Matchweek 13",
-      "status": "Upcoming",
-      "signals": [
-        "Official Premier League fixture",
-        "Kick-off 21:30 EET (Europe/Tallinn)"
-      ]
-    },
-    {
-      "id": "bournemouth-brighton-dec2",
-      "home": "Bournemouth",
-      "away": "Brighton",
-      "time": "22:15 EET",
-      "featured": false,
-      "type": "event",
-      "sport": "Football",
-      "date": "2 Dec",
-      "title": "Bournemouth vs Brighton",
-      "competition": "Premier League",
-      "stage": "Matchweek 13",
-      "status": "Upcoming",
-      "signals": [
-        "Official Premier League fixture",
-        "Kick-off 22:15 EET (Europe/Tallinn)"
-      ]
-    },
-    {
-      "id": "villa-everton-dec2",
-      "home": "Aston Villa",
-      "away": "Everton",
-      "time": "22:15 EET",
-      "featured": false,
-      "type": "event",
-      "sport": "Football",
-      "date": "2 Dec",
-      "title": "Aston Villa vs Everton",
-      "competition": "Premier League",
-      "stage": "Matchweek 13",
-      "status": "Upcoming",
-      "signals": [
-        "Official Premier League fixture",
-        "Kick-off 22:15 EET (Europe/Tallinn)"
-      ]
-    },
-    {
-      "id": "brentford-arsenal-dec2",
-      "home": "Brentford",
-      "away": "Arsenal",
-      "time": "22:15 EET",
-      "featured": false,
-      "type": "event",
-      "sport": "Football",
-      "date": "2 Dec",
-      "title": "Brentford vs Arsenal",
-      "competition": "Premier League",
-      "stage": "Matchweek 13",
-      "status": "Upcoming",
-      "signals": [
-        "Official Premier League fixture",
-        "Kick-off 22:15 EET (Europe/Tallinn)"
-      ]
-    },
-    {
-      "id": "newcastle-man-united-dec2",
-      "home": "Newcastle",
-      "away": "Man United",
-      "time": "22:15 EET",
-      "featured": false,
-      "type": "event",
-      "sport": "Football",
-      "date": "2 Dec",
-      "title": "Newcastle vs Man United",
-      "competition": "Premier League",
-      "stage": "Matchweek 13",
-      "status": "Upcoming",
-      "signals": [
-        "Official Premier League fixture",
-        "Kick-off 22:15 EET (Europe/Tallinn)"
-      ]
-    },
-    {
-      "id": "tottenham-fulham-dec3",
-      "home": "Tottenham",
-      "away": "Fulham",
-      "time": "22:00 EET",
-      "featured": false,
-      "type": "event",
-      "sport": "Football",
-      "date": "3 Dec",
-      "title": "Tottenham vs Fulham",
-      "competition": "Premier League",
-      "stage": "Matchweek 13",
-      "status": "Upcoming",
-      "signals": [
-        "Official Premier League fixture",
-        "Kick-off 22:00 EET (Europe/Tallinn)"
       ]
     },
     {

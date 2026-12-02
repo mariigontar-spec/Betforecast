@@ -2,6 +2,23 @@
   {
     "id": "1",
     "category": "Football",
+    "title": "Manchester City, Liverpool and Chelsea win in Premier League midweek action",
+    "excerpt": "Manchester City beat Leeds 2-0, Liverpool edged Sunderland 2-1 and Chelsea completed a late 2-1 turnaround against Crystal Palace on 2 December.",
+    "time": "",
+    "date": "2026-12-02T21:40:36.000Z",
+    "readTime": "2 min read",
+    "image": "assets/news/premier-league.jpg",
+    "source": "Reuters",
+    "sourceUrl": "https://www.reuters.com/sports/soccer/haaland-reaches-100-home-goals-manchester-city-return-winning-ways-2026-12-02/",
+    "content": [
+      "Manchester City returned to winning ways against Leeds, while Liverpool and Chelsea secured late victories in Premier League Matchweek 13.",
+      "The published scores and standings on Betforecast are updated only from confirmed full-time results.",
+      "Source: Reuters, published 2 December 2026."
+    ]
+  },
+  {
+    "id": "2",
+    "category": "Football",
     "title": "'Old Firm ready to compete for Hearts' McPake' - gossip",
     "excerpt": "Both Old Firm clubs are reportedly interested in Heart of Midlothian's Josh McPake as Aberdeen are said to have started contract talks with Findlay Marshall",
     "time": "1 hr ago",
@@ -18,7 +35,7 @@
     ]
   },
   {
-    "id": "2",
+    "id": "3",
     "category": "Football",
     "title": "'Every cap gets better' - O'Sullivan equals Republic of Ireland record",
     "excerpt": "Republic of Ireland midfielder Denise O'Sullivan reflects on equalling Emma Byrne's record of 134 caps against Poland in the first leg of the Women's World Cup play-off.",
@@ -36,7 +53,7 @@
     ]
   },
   {
-    "id": "3",
+    "id": "4",
     "category": "Football",
     "title": "Listen: Frick's biggest test yet? Midweek Premiership preview",
     "excerpt": "Can Rangers kick on as Celtic struggle and Hearts dream of another title challenge?",
@@ -54,27 +71,9 @@
     ]
   },
   {
-    "id": "4",
-    "category": "Football",
-    "title": "Lack of cutting edge proves costly for 'surprised' Scotland",
-    "excerpt": "Scotland fell to 2-0 defeat in the first leg of their World Cup play-off against Sweden, but captain for the night Erin Cuthbert is defiant and taking comfort from a dominant first-half display.",
-    "time": "3 hrs ago",
-    "date": "2026-12-02T07:11:04.000Z",
-    "readTime": "2 min read",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a43c/live/afffa750-edef-11f1-99b6-a35a62fa4264.jpg",
-    "source": "BBC Football",
-    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmqj5gqzw1vqo?at_medium=RSS&at_campaign=rss",
-    "content": [
-      "Scotland fell to 2-0 defeat in the first leg of their World Cup play-off against Sweden, but captain for the night Erin Cuthbert is defiant and taking comfort from a dominant first-half display.",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: BBC Football."
-    ]
-  },
-  {
     "id": "5",
     "category": "Football",
-    "title": "Cutting edge proves costly for 'surprised' Scotland",
+    "title": "Lack of cutting edge proves costly for 'surprised' Scotland",
     "excerpt": "Scotland fell to 2-0 defeat in the first leg of their World Cup play-off against Sweden, but captain for the night Erin Cuthbert is defiant and taking comfort from a dominant first-half display.",
     "time": "3 hrs ago",
     "date": "2026-12-02T07:11:04.000Z",
@@ -326,24 +325,6 @@
   {
     "id": "19",
     "category": "Football",
-    "title": "Highlights: Scotland 0-2 Sweden",
-    "excerpt": "Scotland face an uphill task in their Women's World Cup play-off after losing the first leg at home to Sweden.",
-    "time": "11 hrs ago",
-    "date": "2026-12-01T22:21:46.000Z",
-    "readTime": "2 min read",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/47c8/live/5cac2ac0-edd5-11f1-99a1-253766e7ad8b.jpg",
-    "source": "BBC Football",
-    "sourceUrl": "https://www.bbc.co.uk/sport/videos/c3wy0pqzv992o?at_medium=RSS&at_campaign=rss",
-    "content": [
-      "Scotland face an uphill task in their Women's World Cup play-off after losing the first leg at home to Sweden.",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: BBC Football."
-    ]
-  },
-  {
-    "id": "20",
-    "category": "Football",
     "title": "Norway comeback sinks Wales in World Cup play-off",
     "excerpt": "Watch highlights as Norway hit back to beat Wales in World Cup qualification in Cardiff.",
     "time": "12 hrs ago",
@@ -360,7 +341,7 @@
     ]
   },
   {
-    "id": "21",
+    "id": "20",
     "category": "Football",
     "title": "Have England made most of lengthy World Cup qualification?",
     "excerpt": "England have one foot in the 2027 Women's World Cup finals having beaten Ukraine 4-0 in the first leg of their play-off final.",
@@ -378,7 +359,7 @@
     ]
   },
   {
-    "id": "22",
+    "id": "21",
     "category": "Football",
     "title": "Republic of Ireland's first-leg display 'deserves credit' - Ward",
     "excerpt": "Republic of Ireland boss Carla Ward says her side \"dug deep and stuck together\" in their 1-0 Women's World Cup play-off first leg victory against Poland.",
@@ -396,7 +377,7 @@
     ]
   },
   {
-    "id": "23",
+    "id": "22",
     "category": "Football",
     "title": "Freedman in talks over Forest sporting director job",
     "excerpt": "Nottingham Forest are in talks with Dougie Freedman over becoming the club's new sporting director.",
@@ -414,7 +395,7 @@
     ]
   },
   {
-    "id": "24",
+    "id": "23",
     "category": "Football",
     "title": "Football Daily",
     "excerpt": "Reaction to Jason Wilcox's sacking from Manchester United.",
@@ -432,7 +413,7 @@
     ]
   },
   {
-    "id": "25",
+    "id": "24",
     "category": "Football",
     "title": "Wilcox out, anyone else? What does it mean for Pochettino and Man Utd?",
     "excerpt": "Manchester United director of football Jason Wilcox has followed head coach Michael Carrick out of the club. What is going on at Old Trafford?",
@@ -450,7 +431,7 @@
     ]
   },
   {
-    "id": "26",
+    "id": "25",
     "category": "Football",
     "title": "Highlights: Northern Ireland beat Greece in friendly",
     "excerpt": "Watch highlights as Northern Ireland beat Greece 4-1 in a friendly international at Inver Park.",
@@ -468,7 +449,7 @@
     ]
   },
   {
-    "id": "27",
+    "id": "26",
     "category": "Football",
     "title": "Manager ins and outs - 2026-27",
     "excerpt": "BBC Sport tracks all the manager ins and outs in the Premier League, Scottish Premiership, Women's Super League, English Football League and National League.",
@@ -486,7 +467,7 @@
     ]
   },
   {
-    "id": "28",
+    "id": "27",
     "category": "Football",
     "title": "'Bellingham would never lie' - Mourinho defends red card",
     "excerpt": "Jose Mourinho says Jude Bellingham \"would never lie\" to him as Real Madrid hope to have his red card against Alaves overturned.",
@@ -504,7 +485,7 @@
     ]
   },
   {
-    "id": "29",
+    "id": "28",
     "category": "Football",
     "title": "Chelsea fans 'entitled' to boo Fofana, says boss Alonso",
     "excerpt": "Chelsea manager Xabi Alonso says their fans are \"entitled to those reactions\" after booing Wesley Fofana during Friday's loss at Nottingham Forest.",
@@ -522,7 +503,7 @@
     ]
   },
   {
-    "id": "30",
+    "id": "29",
     "category": "Football",
     "title": "Rodgers fostered division at Celtic for own ends, claims Desmond",
     "excerpt": "Ross Desmond claims Brendan Rodgers was in talks over a move to Saudi Arabia before resigning as Celtic manager and deliberately sowing division between fans and the board to hasten his departure last year.",
