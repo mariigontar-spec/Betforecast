@@ -1,24 +1,116 @@
 {
-  "updatedAt": "2026-12-02T23:59:00+02:00",
-  "featuredId": "tottenham-fulham-dec3",
+  "updatedAt": "2026-12-04T00:03:00+02:00",
+  "featuredId": "bayern-paderborn-dec4",
   "events": [
+    {
+      "id": "bayern-paderborn-dec4",
+      "home": "Bayern München",
+      "away": "SC Paderborn 07",
+      "time": "21:30 EET",
+      "featured": true,
+      "type": "event",
+      "sport": "Football",
+      "date": "4 Dec",
+      "title": "Bayern München vs SC Paderborn 07",
+      "competition": "Bundesliga",
+      "stage": "Matchday 12",
+      "status": "Featured",
+      "signals": [
+        "Official Bundesliga fixture",
+        "Kick-off 21:30 EET (Europe/Tallinn)"
+      ]
+    },
+    {
+      "id": "bologna-roma-dec4",
+      "home": "Bologna",
+      "away": "Roma",
+      "time": "21:45 EET",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "4 Dec",
+      "title": "Bologna vs Roma",
+      "competition": "Serie A",
+      "stage": "Matchday 14",
+      "status": "Upcoming",
+      "signals": [
+        "Official Serie A fixture",
+        "Kick-off 21:45 EET (Europe/Tallinn)"
+      ]
+    },
+    {
+      "id": "toulouse-psg-dec4",
+      "home": "Toulouse",
+      "away": "Paris Saint-Germain",
+      "time": "21:45 EET",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "4 Dec",
+      "title": "Toulouse vs Paris Saint-Germain",
+      "competition": "Ligue 1",
+      "stage": "Matchday 13",
+      "status": "Upcoming",
+      "signals": [
+        "Confirmed fixture",
+        "Kick-off 21:45 EET (Europe/Tallinn)"
+      ]
+    },
+    {
+      "id": "alaves-espanyol-dec4",
+      "home": "Alavés",
+      "away": "Espanyol",
+      "time": "22:00 EET",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "4 Dec",
+      "title": "Alavés vs Espanyol",
+      "competition": "La Liga",
+      "stage": "Matchday 15",
+      "status": "Upcoming",
+      "signals": [
+        "Confirmed fixture",
+        "Kick-off 22:00 EET (Europe/Tallinn)"
+      ]
+    },
+    {
+      "id": "chelsea-liverpool-dec5",
+      "home": "Chelsea",
+      "away": "Liverpool",
+      "time": "14:30 EET",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "5 Dec",
+      "title": "Chelsea vs Liverpool",
+      "competition": "Premier League",
+      "stage": "Matchweek 14",
+      "status": "Upcoming",
+      "signals": [
+        "Official Premier League fixture",
+        "Kick-off 14:30 EET (Europe/Tallinn)"
+      ]
+    },
     {
       "id": "tottenham-fulham-dec3",
       "home": "Tottenham",
       "away": "Fulham",
-      "time": "22:00 EET",
-      "featured": true,
+      "time": "Final",
+      "featured": false,
       "type": "event",
       "sport": "Football",
       "date": "3 Dec",
-      "title": "Tottenham vs Fulham",
+      "title": "Tottenham 1-1 Fulham",
       "competition": "Premier League",
       "stage": "Matchweek 13",
-      "status": "Featured",
+      "status": "Result",
       "signals": [
-        "Official Premier League fixture",
-        "Kick-off 22:00 EET (Europe/Tallinn)"
-      ]
+        "Final score: 1-1",
+        "Result verified after full time"
+      ],
+      "homeScore": "1",
+      "awayScore": "1"
     },
     {
       "id": "chelsea-palace-dec2",

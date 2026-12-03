@@ -38,36 +38,36 @@
     const lead = document.querySelector(".hero-lead");
     if (lead)
       lead.textContent =
-        "Nine Matchweek 13 results are confirmed. The remaining fixture is Tottenham–Fulham on 3 December at 22:00 EET.";
+        "Premier League Matchweek 13 is complete. Four major European league fixtures are scheduled for 4 December.";
 
     const radar = document.querySelector(".hero-radar");
     if (radar) {
       radar.innerHTML = `
-        <div><strong>Featured</strong><span>Tottenham–Fulham · 3 Dec · 22:00 EET</span></div>
-        <div><strong>Latest result</strong><span>Newcastle 2-0 Man United</span></div>
+        <div><strong>Featured</strong><span>Bayern–Paderborn · 4 Dec · 21:30 EET</span></div>
+        <div><strong>Latest result</strong><span>Tottenham 1-1 Fulham</span></div>
         <div><strong>EPL table</strong><span>Arsenal lead · 32 points</span></div>
       `;
     }
 
     const input = document.getElementById("home-search-input");
     if (input)
-      input.placeholder = "Try: Tottenham, Fulham, Arsenal";
+      input.placeholder = "Try: Bayern, Roma, PSG";
 
     const chips = document.querySelector(".search-chips");
     if (chips) {
       chips.innerHTML = `
-        <button type="button" data-query="Tottenham Fulham">Tottenham–Fulham</button>
-        <button type="button" data-query="Arsenal Brentford">Arsenal result</button>
-        <button type="button" data-query="Newcastle Man United">Newcastle result</button>
+        <button type="button" data-query="Bayern Paderborn">Bayern–Paderborn</button>
+        <button type="button" data-query="Bologna Roma">Bologna–Roma</button>
+        <button type="button" data-query="Toulouse PSG">Toulouse–PSG</button>
       `;
     }
 
     const lines = document.querySelectorAll(".competition-line");
     const content = [
-      { href: "match.html?id=tottenham-fulham-dec3", title: "Tottenham vs Fulham", detail: "3 Dec · Premier League · 22:00 EET", tag: "Featured" },
-      { href: "results.html", title: "Newcastle 2-0 Man United", detail: "2 Dec · Premier League · Final", tag: "Result" },
-      { href: "results.html", title: "Chelsea 2-1 Crystal Palace", detail: "2 Dec · Premier League · Final", tag: "Result" },
-      { href: "standings.html", title: "Premier League · Matchweek 13", detail: "Nine complete · checked 2 Dec", tag: "Table" },
+      { href: "match.html?id=bayern-paderborn-dec4", title: "Bayern München vs Paderborn", detail: "4 Dec · Bundesliga · 21:30 EET", tag: "Featured" },
+      { href: "results.html", title: "Tottenham 1-1 Fulham", detail: "3 Dec · Premier League · Final", tag: "Result" },
+      { href: "match.html?id=bologna-roma-dec4", title: "Bologna vs Roma", detail: "4 Dec · Serie A · 21:45 EET", tag: "Upcoming" },
+      { href: "standings.html", title: "Premier League · Matchweek 13", detail: "Complete · checked 4 Dec", tag: "Table" },
     ];
 
     lines.forEach((line, index) => {

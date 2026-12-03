@@ -37,7 +37,7 @@ function updateNewsPageLabels() {
   document.title = "World Sports News | Betforecast.ai";
   const k = document.querySelector(".news-title-strip span"),
     t = document.querySelector(".news-title-strip h1");
-  if (k) k.textContent = "World Sports News · 2 Dec 2026";
+  if (k) k.textContent = "World Sports News · 4 Dec 2026";
   if (t) t.textContent = "World sports · latest verified updates";
   const heads = document.querySelectorAll(".news-sidebar-v2 .panel-head h2");
   if (heads[0]) heads[0].textContent = "Top Categories";
@@ -48,10 +48,10 @@ function updateNewsPageLabels() {
     c.innerHTML = `<a class="sidebar-link-card" href="news.html#football">Football</a><a class="sidebar-link-card" href="news.html#tennis">Tennis</a><a class="sidebar-link-card" href="news.html#cycling">Cycling</a><a class="sidebar-link-card" href="news.html#f1">Formula 1</a><a class="sidebar-link-card" href="news.html#transfers">Transfers</a><a class="sidebar-link-card" href="news.html#ai-sports">AI Sports</a>`;
   const tr = document.querySelector(".trending-list");
   if (tr)
-    tr.innerHTML = `<a class="sidebar-link-card" href="results.html">Newcastle 2-0 Man United</a><a class="sidebar-link-card" href="results.html">Chelsea 2-1 Crystal Palace</a><a class="sidebar-link-card" href="results.html">Liverpool 2-1 Sunderland</a><a class="sidebar-link-card" href="match.html?id=tottenham-fulham-dec3">Tottenham–Fulham · 3 Dec · 22:00 EET</a><a class="sidebar-link-card" href="standings.html">EPL Matchweek 13 table</a>`;
+    tr.innerHTML = `<a class="sidebar-link-card" href="results.html">Tottenham 1-1 Fulham</a><a class="sidebar-link-card" href="match.html?id=bayern-paderborn-dec4">Bayern–Paderborn · 4 Dec · 21:30 EET</a><a class="sidebar-link-card" href="match.html?id=bologna-roma-dec4">Bologna–Roma · 4 Dec · 21:45 EET</a><a class="sidebar-link-card" href="match.html?id=toulouse-psg-dec4">Toulouse–PSG · 4 Dec · 21:45 EET</a><a class="sidebar-link-card" href="standings.html">EPL Matchweek 13 complete</a>`;
   const f = document.querySelector(".news-focus-box");
   if (f)
-    f.innerHTML = `<strong>Latest verified sports focus</strong><p>Eight Premier League results from 2 December are archived. Tottenham–Fulham is the remaining Matchweek 13 fixture on 3 December at 22:00 EET.</p>`;
+    f.innerHTML = `<strong>Latest verified sports focus</strong><p>Premier League Matchweek 13 is complete after Tottenham–Fulham finished 1-1. Four major European league fixtures are scheduled for 4 December.</p>`;
 }
 async function loadCachedNews() {
   const f = document.getElementById("featured-story"),

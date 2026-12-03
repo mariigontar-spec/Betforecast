@@ -1,14 +1,14 @@
 const GLOBAL_MATCH_RADAR = [
   {
-    "id": "tottenham-fulham-dec3",
-    "league": "Football · Premier League",
-    "date": "3 Dec 2026",
-    "time": "22:00 EET",
-    "stadium": "Official Premier League fixture · Matchweek 13",
-    "home": "Tottenham",
-    "away": "Fulham",
-    "homeShort": "T",
-    "awayShort": "F",
+    "id": "bayern-paderborn-dec4",
+    "league": "Football · Bundesliga",
+    "date": "4 Dec 2026",
+    "time": "21:30 EET",
+    "stadium": "Allianz Arena · Bundesliga Matchday 12",
+    "home": "Bayern München",
+    "away": "SC Paderborn 07",
+    "homeShort": "BM",
+    "awayShort": "SP",
     "homeLogo": "assets/bet-logo.png?v=2",
     "awayLogo": "assets/bet-logo.png?v=2",
     "projectedScore": "UPCOMING",
@@ -17,25 +17,219 @@ const GLOBAL_MATCH_RADAR = [
     "awayPct": 0,
     "confidence": 100,
     "confidenceLabel": "Verified schedule",
-    "summary": "Tottenham face Fulham in the final Premier League Matchweek 13 fixture. Kick-off is 22:00 EET in Europe/Tallinn.",
+    "summary": "Bayern München face SC Paderborn 07 in the Bundesliga. Kick-off is 21:30 EET in Europe/Tallinn.",
     "bestTip": "No verified prediction",
     "goalsLean": "No verified metric",
     "btts": "No verified metric",
     "factors": [
-      "Official Premier League fixture",
+      "Official fixture",
+      "21:30 EET",
+      "No invented odds"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 4 Dec"
+    ],
+    "awayStats": [
+      "Schedule verified 4 Dec"
+    ],
+    "quickInsightTitle": "Verified fixture",
+    "quickInsight": "Bayern München vs SC Paderborn 07 · 4 December · 21:30 EET.",
+    "related": []
+  },
+  {
+    "id": "bologna-roma-dec4",
+    "league": "Football · Serie A",
+    "date": "4 Dec 2026",
+    "time": "21:45 EET",
+    "stadium": "Stadio Renato Dall'Ara · Serie A Matchday 14",
+    "home": "Bologna",
+    "away": "Roma",
+    "homeShort": "B",
+    "awayShort": "R",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Bologna face Roma in Serie A. Kick-off is 21:45 EET in Europe/Tallinn.",
+    "bestTip": "No verified prediction",
+    "goalsLean": "No verified metric",
+    "btts": "No verified metric",
+    "factors": [
+      "Official fixture",
+      "21:45 EET",
+      "No invented odds"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 4 Dec"
+    ],
+    "awayStats": [
+      "Schedule verified 4 Dec"
+    ],
+    "quickInsightTitle": "Verified fixture",
+    "quickInsight": "Bologna vs Roma · 4 December · 21:45 EET.",
+    "related": []
+  },
+  {
+    "id": "toulouse-psg-dec4",
+    "league": "Football · Ligue 1",
+    "date": "4 Dec 2026",
+    "time": "21:45 EET",
+    "stadium": "Stadium de Toulouse · Ligue 1 Matchday 13",
+    "home": "Toulouse",
+    "away": "Paris Saint-Germain",
+    "homeShort": "T",
+    "awayShort": "PSG",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Toulouse face Paris Saint-Germain in Ligue 1. Kick-off is 21:45 EET in Europe/Tallinn.",
+    "bestTip": "No verified prediction",
+    "goalsLean": "No verified metric",
+    "btts": "No verified metric",
+    "factors": [
+      "Official fixture",
+      "21:45 EET",
+      "No invented odds"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 4 Dec"
+    ],
+    "awayStats": [
+      "Schedule verified 4 Dec"
+    ],
+    "quickInsightTitle": "Verified fixture",
+    "quickInsight": "Toulouse vs Paris Saint-Germain · 4 December · 21:45 EET.",
+    "related": []
+  },
+  {
+    "id": "alaves-espanyol-dec4",
+    "league": "Football · La Liga",
+    "date": "4 Dec 2026",
+    "time": "22:00 EET",
+    "stadium": "Mendizorroza · La Liga Matchday 15",
+    "home": "Alavés",
+    "away": "Espanyol",
+    "homeShort": "A",
+    "awayShort": "E",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Alavés face Espanyol in La Liga. Kick-off is 22:00 EET in Europe/Tallinn.",
+    "bestTip": "No verified prediction",
+    "goalsLean": "No verified metric",
+    "btts": "No verified metric",
+    "factors": [
+      "Official fixture",
       "22:00 EET",
       "No invented odds"
     ],
     "formHome": [],
     "formAway": [],
     "homeStats": [
-      "Schedule verified 30 Nov"
+      "Schedule verified 4 Dec"
     ],
     "awayStats": [
-      "Schedule verified 30 Nov"
+      "Schedule verified 4 Dec"
     ],
     "quickInsightTitle": "Verified fixture",
-    "quickInsight": "Tottenham vs Fulham · 3 December · 22:00 EET.",
+    "quickInsight": "Alavés vs Espanyol · 4 December · 22:00 EET.",
+    "related": []
+  },
+  {
+    "id": "chelsea-liverpool-dec5",
+    "league": "Football · Premier League",
+    "date": "5 Dec 2026",
+    "time": "14:30 EET",
+    "stadium": "Stamford Bridge · Premier League Matchweek 14",
+    "home": "Chelsea",
+    "away": "Liverpool",
+    "homeShort": "C",
+    "awayShort": "L",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Chelsea face Liverpool in the opening Premier League fixture of Matchweek 14. Kick-off is 14:30 EET.",
+    "bestTip": "No verified prediction",
+    "goalsLean": "No verified metric",
+    "btts": "No verified metric",
+    "factors": [
+      "Official fixture",
+      "14:30 EET",
+      "No invented odds"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 4 Dec"
+    ],
+    "awayStats": [
+      "Schedule verified 4 Dec"
+    ],
+    "quickInsightTitle": "Verified fixture",
+    "quickInsight": "Chelsea vs Liverpool · 5 December · 14:30 EET.",
+    "related": []
+  },
+  {
+    "id": "tottenham-fulham-dec3",
+    "league": "Football · Premier League",
+    "date": "3 Dec 2026",
+    "time": "Final",
+    "stadium": "Tottenham Hotspur Stadium · Premier League Matchweek 13",
+    "home": "Tottenham",
+    "away": "Fulham",
+    "homeShort": "T",
+    "awayShort": "F",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "1-1",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified final",
+    "summary": "Tottenham 1-1 Fulham. Final score verified.",
+    "bestTip": "Final result",
+    "goalsLean": "Final score 1-1",
+    "btts": "Verified final",
+    "factors": [
+      "Verified final score",
+      "Premier League Matchweek 13"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Result verified 3 Dec"
+    ],
+    "awayStats": [
+      "Result verified 3 Dec"
+    ],
+    "quickInsightTitle": "Verified result",
+    "quickInsight": "Tottenham 1-1 Fulham.",
     "related": []
   },
   {

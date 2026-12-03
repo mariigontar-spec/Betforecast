@@ -6,8 +6,8 @@
       "country": "England",
       "name": "Premier League",
       "season": "2026/27 season",
-      "insightTitle": "Matchweek 13 · nine matches complete · Arsenal lead on 32 points · checked 2 Dec",
-      "insightText": "All eight verified 2 December results are included. Positions, played, wins, draws, losses, goals, goal difference and points are recalculated; Tottenham–Fulham remains in Upcoming for 3 December at 22:00 EET.",
+      "insightTitle": "Matchweek 13 complete · Arsenal lead on 32 points · checked 4 Dec",
+      "insightText": "Tottenham–Fulham finished 1-1. All positions, played, wins, draws, losses, goals, goal difference and points are updated; Matchweek 14 fixtures are listed in Upcoming.",
       "table": [
         {
           "pos": 1,
@@ -151,6 +151,26 @@
         },
         {
           "pos": 8,
+          "team": "Tottenham",
+          "played": 13,
+          "wins": 5,
+          "draws": 4,
+          "losses": 4,
+          "gf": 15,
+          "ga": 12,
+          "points": 19,
+          "form": [
+            "W",
+            "L",
+            "W",
+            "W",
+            "D"
+          ],
+          "zone": "safe",
+          "gd": 3
+        },
+        {
+          "pos": 9,
           "team": "Chelsea",
           "played": 13,
           "wins": 6,
@@ -170,7 +190,7 @@
           "gd": 0
         },
         {
-          "pos": 9,
+          "pos": 10,
           "team": "Newcastle",
           "played": 13,
           "wins": 5,
@@ -190,7 +210,7 @@
           "gd": 0
         },
         {
-          "pos": 10,
+          "pos": 11,
           "team": "Hull City",
           "played": 13,
           "wins": 4,
@@ -205,26 +225,6 @@
             "W",
             "W",
             "D"
-          ],
-          "zone": "safe",
-          "gd": 3
-        },
-        {
-          "pos": 11,
-          "team": "Tottenham",
-          "played": 12,
-          "wins": 5,
-          "draws": 3,
-          "losses": 4,
-          "gf": 14,
-          "ga": 11,
-          "points": 18,
-          "form": [
-            "W",
-            "W",
-            "L",
-            "W",
-            "W"
           ],
           "zone": "safe",
           "gd": 3
@@ -311,6 +311,26 @@
         },
         {
           "pos": 16,
+          "team": "Fulham",
+          "played": 13,
+          "wins": 2,
+          "draws": 6,
+          "losses": 5,
+          "gf": 13,
+          "ga": 16,
+          "points": 12,
+          "form": [
+            "D",
+            "D",
+            "D",
+            "L",
+            "D"
+          ],
+          "zone": "safe",
+          "gd": -3
+        },
+        {
+          "pos": 17,
           "team": "Ipswich Town",
           "played": 13,
           "wins": 3,
@@ -328,26 +348,6 @@
           ],
           "zone": "safe",
           "gd": -9
-        },
-        {
-          "pos": 17,
-          "team": "Fulham",
-          "played": 12,
-          "wins": 2,
-          "draws": 5,
-          "losses": 5,
-          "gf": 12,
-          "ga": 15,
-          "points": 11,
-          "form": [
-            "W",
-            "D",
-            "D",
-            "D",
-            "L"
-          ],
-          "zone": "safe",
-          "gd": -3
         },
         {
           "pos": 18,
@@ -412,6 +412,12 @@
       ],
       "lastMatches": [
         {
+          "time": "3 Dec",
+          "match": "Tottenham vs Fulham",
+          "score": "1:1",
+          "status": "finished"
+        },
+        {
           "time": "2 Dec",
           "match": "Chelsea vs Crystal Palace",
           "score": "2:1",
@@ -464,18 +470,57 @@
           "match": "Coventry City vs Ipswich Town",
           "score": "2:0",
           "status": "finished"
-        },
-        {
-          "time": "29 Nov",
-          "match": "Everton vs Liverpool",
-          "score": "1:1",
-          "status": "finished"
         }
       ],
       "upcomingMatches": [
         {
-          "time": "3 Dec · 22:00 EET",
-          "match": "Tottenham vs Fulham",
+          "time": "5 Dec · 14:30 EET",
+          "match": "Chelsea vs Liverpool",
+          "status": "upcoming"
+        },
+        {
+          "time": "5 Dec · 17:00 EET",
+          "match": "Aston Villa vs Crystal Palace",
+          "status": "upcoming"
+        },
+        {
+          "time": "5 Dec · 17:00 EET",
+          "match": "Bournemouth vs Hull City",
+          "status": "upcoming"
+        },
+        {
+          "time": "5 Dec · 17:00 EET",
+          "match": "Man United vs Coventry City",
+          "status": "upcoming"
+        },
+        {
+          "time": "5 Dec · 17:00 EET",
+          "match": "Leeds United vs Ipswich Town",
+          "status": "upcoming"
+        },
+        {
+          "time": "5 Dec · 19:30 EET",
+          "match": "Nottm Forest vs Brighton",
+          "status": "upcoming"
+        },
+        {
+          "time": "5 Dec · 22:00 EET",
+          "match": "Brentford vs Man City",
+          "status": "upcoming"
+        },
+        {
+          "time": "6 Dec · 16:00 EET",
+          "match": "Everton vs Fulham",
+          "status": "upcoming"
+        },
+        {
+          "time": "6 Dec · 16:00 EET",
+          "match": "Newcastle vs Sunderland",
+          "status": "upcoming"
+        },
+        {
+          "time": "6 Dec · 18:30 EET",
+          "match": "Tottenham vs Arsenal",
           "status": "upcoming"
         }
       ]
