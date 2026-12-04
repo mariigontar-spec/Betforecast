@@ -1198,7 +1198,7 @@
       <a href="index.html">Home</a>
       <a href="news.html">News</a>
       <a href="standings.html">Standings</a>
-      <a href="match.html" aria-current="page">Matches</a>
+      <a href="/matches/">Matches</a>
       <a href="results.html">Results</a>
       <a href="sports.html">Sports</a>
       <a href="ai-insights.html">AI Insights</a>
@@ -1656,9 +1656,23 @@
 
   </main>
 
+  <template id="archive-match-template">
+    <section class="match-pro-hero">
+      <div class="match-pro-left">
+        <span class="hero-badge" data-archive-league hidden></span>
+        <h1 data-archive-title></h1>
+        <p data-archive-details></p>
+        <div class="match-hero-actions">
+          <a class="bf-main-btn" href="/matches/">Browse matches</a>
+          <a class="bf-ghost-btn" href="/results.html">Latest results</a>
+        </div>
+      </div>
+    </section>
+  </template>
+
   <script src="api-config.js"></script>
 
-  <script src="js/match-page.js?v=20261204a"></script>
+  <script src="js/match-page.js?v=20261204b"></script>
 
     <script src="/js/site-skin-manager.js?v=38"></script>
 <script

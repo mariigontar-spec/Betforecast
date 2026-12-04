@@ -1,0 +1,92 @@
+.matches-page {
+  padding-top: 16px;
+}
+
+.matches-content {
+  max-width: 1020px;
+}
+
+.matches-hero,
+.matches-panel {
+  padding: clamp(20px, 4vw, 36px);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--panel);
+}
+
+.matches-hero {
+  background: linear-gradient(90deg, #0a1726 15%, rgba(10, 23, 38, .82)),
+    url("../assets/stadium-dark.jpg") center / cover;
+}
+
+.matches-hero h1 {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 3.75rem);
+  line-height: 1.12;
+  letter-spacing: -.04em;
+}
+
+.matches-hero p {
+  max-width: 62ch;
+  margin: 12px 0 0;
+}
+
+.matches-hero .section-kicker {
+  margin: 0 0 8px;
+}
+
+.matches-panel {
+  margin-top: 16px;
+}
+
+.matches-panel h2 {
+  margin: 0 0 12px;
+  font-size: clamp(1.25rem, 3vw, 1.65rem);
+  line-height: 1.25;
+}
+
+.matches-panel p {
+  max-width: 68ch;
+  margin: 12px 0 0;
+}
+
+.matches-panel a {
+  color: var(--green);
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.fixture-list,
+.match-facts {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.fixture-list li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 4px 16px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.fixture-list .fixture-time,
+.fixture-list time {
+  color: var(--muted);
+}
+
+.match-facts {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr));
+}
+
+.match-facts dt {
+  font-weight: 750;
+}
+
+.match-facts dd {
+  margin: 2px 0 0;
+}
