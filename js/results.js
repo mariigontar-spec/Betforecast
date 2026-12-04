@@ -4,6 +4,10 @@
   const statusEl = document.getElementById("results-status");
   if (!grid) return;
   const GLOBAL_RESULTS = [
+    { round: "Football · Bundesliga Matchday 12", status: "FINAL", homeName: "Bayern München", awayName: "SC Paderborn 07", homeGoals: "1", awayGoals: "0", venue: "Allianz Arena", date: "4 Dec", href: "match.html?id=bayern-paderborn-dec4" },
+    { round: "Football · Serie A Matchday 14", status: "FINAL", homeName: "Bologna", awayName: "Roma", homeGoals: "1", awayGoals: "0", venue: "Stadio Renato Dall'Ara", date: "4 Dec", href: "match.html?id=bologna-roma-dec4" },
+    { round: "Football · Ligue 1 Matchday 13", status: "FINAL", homeName: "Toulouse", awayName: "Paris Saint-Germain", homeGoals: "0", awayGoals: "2", venue: "Stadium de Toulouse", date: "4 Dec", href: "match.html?id=toulouse-psg-dec4" },
+    { round: "Football · La Liga Matchday 15", status: "FINAL", homeName: "Alavés", awayName: "Espanyol", homeGoals: "2", awayGoals: "2", venue: "Mendizorroza", date: "4 Dec", href: "match.html?id=alaves-espanyol-dec4" },
     { round: "Football · Premier League Matchweek 13", status: "FINAL", homeName: "Tottenham", awayName: "Fulham", homeGoals: "1", awayGoals: "1", venue: "Tottenham Hotspur Stadium", date: "3 Dec", href: "match.html?id=tottenham-fulham-dec3" },
     { round: "Football · Premier League Matchweek 13", status: "FINAL", homeName: "Chelsea", awayName: "Crystal Palace", homeGoals: "2", awayGoals: "1", venue: "Stamford Bridge", date: "2 Dec", href: "match.html?id=chelsea-palace-dec2" },
     { round: "Football · Premier League Matchweek 13", status: "FINAL", homeName: "Hull City", awayName: "Nottm Forest", homeGoals: "1", awayGoals: "1", venue: "MKM Stadium", date: "2 Dec", href: "match.html?id=hull-forest-dec2" },
@@ -374,7 +378,7 @@
   function render(items) {
     grid.className = "wc-results-grid";
     grid.innerHTML = items.map((item) => `<a class="wc-result-card" href="${esc(item.href || "news.html")}"><div class="wc-result-round"><span>${esc(item.round)}</span><strong class="wc-status-pill">${esc(item.status)}</strong></div><div class="wc-score-stack">${team(item.homeName, item.homeGoals)}${team(item.awayName, item.awayGoals)}</div><div class="wc-result-meta"><span>${esc(item.venue)}</span><span>${esc(item.date)}</span></div></a>`).join("");
-    setStatus("World sports results · checked 4 Dec 2026");
+    setStatus("World sports results · checked 5 Dec 2026");
   }
   function copy() {
     const badge = document.querySelector(".results-hero .hero-ai-badge");
@@ -384,7 +388,7 @@
     document.title = "World Sports Results | Betforecast.ai";
     if (badge) badge.textContent = "World sports results";
     if (title) title.textContent = "Latest verified results.";
-    if (intro) intro.textContent = "Premier League Matchweek 13 is complete. Tottenham–Fulham finished 1-1 on 3 December.";
+    if (intro) intro.textContent = "Four verified European league results from 4 December have been added. Premier League Matchweek 14 begins today.";
     if (heading) heading.textContent = "Global Sports Result Board";
   }
   function run() { copy(); render(GLOBAL_RESULTS); }

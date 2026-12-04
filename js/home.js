@@ -38,34 +38,34 @@
     const lead = document.querySelector(".hero-lead");
     if (lead)
       lead.textContent =
-        "Premier League Matchweek 13 is complete. Four major European league fixtures are scheduled for 4 December.";
+        "Premier League Matchweek 14 begins today with seven fixtures; Chelsea–Liverpool is the early featured match.";
 
     const radar = document.querySelector(".hero-radar");
     if (radar) {
       radar.innerHTML = `
-        <div><strong>Featured</strong><span>Bayern–Paderborn · 4 Dec · 21:30 EET</span></div>
-        <div><strong>Latest result</strong><span>Tottenham 1-1 Fulham</span></div>
+        <div><strong>Featured</strong><span>Chelsea–Liverpool · 5 Dec · 14:30 EET</span></div>
+        <div><strong>Latest result</strong><span>Bayern 1-0 Paderborn</span></div>
         <div><strong>EPL table</strong><span>Arsenal lead · 30 points</span></div>
       `;
     }
 
     const input = document.getElementById("home-search-input");
     if (input)
-      input.placeholder = "Try: Bayern, Roma, PSG";
+      input.placeholder = "Try: Chelsea, Liverpool, Man City";
 
     const chips = document.querySelector(".search-chips");
     if (chips) {
       chips.innerHTML = `
-        <button type="button" data-query="Bayern Paderborn">Bayern–Paderborn</button>
-        <button type="button" data-query="Bologna Roma">Bologna–Roma</button>
-        <button type="button" data-query="Toulouse PSG">Toulouse–PSG</button>
+        <button type="button" data-query="Chelsea Liverpool">Chelsea–Liverpool</button>
+        <button type="button" data-query="Brentford Man City">Brentford–Man City</button>
+        <button type="button" data-query="Forest Brighton">Forest–Brighton</button>
       `;
     }
 
     const lines = document.querySelectorAll(".competition-line");
     const content = [
       { href: "match.html?id=bayern-paderborn-dec4", title: "Bayern München vs Paderborn", detail: "4 Dec · Bundesliga · 21:30 EET", tag: "Featured" },
-      { href: "results.html", title: "Tottenham 1-1 Fulham", detail: "3 Dec · Premier League · Final", tag: "Result" },
+      { href: "results.html", title: "Bayern 1-0 Paderborn", detail: "3 Dec · Premier League · Final", tag: "Result" },
       { href: "match.html?id=bologna-roma-dec4", title: "Bologna vs Roma", detail: "4 Dec · Serie A · 21:45 EET", tag: "Upcoming" },
       { href: "standings.html", title: "Premier League · Matchweek 13", detail: "Complete · checked 4 Dec", tag: "Table" },
     ];

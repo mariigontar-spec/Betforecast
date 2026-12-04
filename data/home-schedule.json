@@ -1,35 +1,215 @@
 {
-  "updatedAt": "2026-12-04T00:03:00+02:00",
-  "featuredId": "bayern-paderborn-dec4",
+  "updatedAt": "2026-12-05T00:04:00+02:00",
+  "featuredId": "chelsea-liverpool-dec5",
   "events": [
     {
-      "id": "bayern-paderborn-dec4",
-      "home": "Bayern München",
-      "away": "SC Paderborn 07",
-      "time": "21:30 EET",
+      "id": "chelsea-liverpool-dec5",
+      "home": "Chelsea",
+      "away": "Liverpool",
+      "time": "14:30 EET",
       "featured": true,
       "type": "event",
       "sport": "Football",
-      "date": "4 Dec",
-      "title": "Bayern München vs SC Paderborn 07",
-      "competition": "Bundesliga",
-      "stage": "Matchday 12",
+      "date": "5 Dec",
+      "title": "Chelsea vs Liverpool",
+      "competition": "Premier League",
+      "stage": "Matchweek 14",
       "status": "Featured",
       "signals": [
-        "Official Bundesliga fixture",
-        "Kick-off 21:30 EET (Europe/Tallinn)"
+        "Official Premier League fixture",
+        "Kick-off 14:30 EET (Europe/Tallinn)"
       ]
     },
     {
-      "id": "bologna-roma-dec4",
-      "home": "Bologna",
-      "away": "Roma",
+      "id": "monza-como-dec5",
+      "home": "Monza",
+      "away": "Como",
+      "time": "16:00 EET",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "5 Dec",
+      "title": "Monza vs Como",
+      "competition": "Serie A",
+      "stage": "Matchday 14",
+      "status": "Upcoming",
+      "signals": [
+        "Official Serie A fixture",
+        "Kick-off 16:00 EET (Europe/Tallinn)"
+      ]
+    },
+    {
+      "id": "leipzig-mainz-dec5",
+      "home": "RB Leipzig",
+      "away": "Mainz 05",
+      "time": "16:30 EET",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "5 Dec",
+      "title": "RB Leipzig vs Mainz 05",
+      "competition": "Bundesliga",
+      "stage": "Matchday 12",
+      "status": "Upcoming",
+      "signals": [
+        "Official Bundesliga fixture",
+        "Kick-off 16:30 EET (Europe/Tallinn)"
+      ]
+    },
+    {
+      "id": "leverkusen-gladbach-dec5",
+      "home": "Bayer Leverkusen",
+      "away": "Borussia Mönchengladbach",
+      "time": "16:30 EET",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "5 Dec",
+      "title": "Bayer Leverkusen vs Borussia Mönchengladbach",
+      "competition": "Bundesliga",
+      "stage": "Matchday 12",
+      "status": "Upcoming",
+      "signals": [
+        "Official Bundesliga fixture",
+        "Kick-off 16:30 EET (Europe/Tallinn)"
+      ]
+    },
+    {
+      "id": "villa-palace-dec5",
+      "home": "Aston Villa",
+      "away": "Crystal Palace",
+      "time": "17:00 EET",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "5 Dec",
+      "title": "Aston Villa vs Crystal Palace",
+      "competition": "Premier League",
+      "stage": "Matchweek 14",
+      "status": "Upcoming",
+      "signals": [
+        "Official Premier League fixture",
+        "Kick-off 17:00 EET (Europe/Tallinn)"
+      ]
+    },
+    {
+      "id": "bournemouth-hull-dec5",
+      "home": "Bournemouth",
+      "away": "Hull City",
+      "time": "17:00 EET",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "5 Dec",
+      "title": "Bournemouth vs Hull City",
+      "competition": "Premier League",
+      "stage": "Matchweek 14",
+      "status": "Upcoming",
+      "signals": [
+        "Official Premier League fixture",
+        "Kick-off 17:00 EET (Europe/Tallinn)"
+      ]
+    },
+    {
+      "id": "man-united-coventry-dec5",
+      "home": "Man United",
+      "away": "Coventry City",
+      "time": "17:00 EET",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "5 Dec",
+      "title": "Man United vs Coventry City",
+      "competition": "Premier League",
+      "stage": "Matchweek 14",
+      "status": "Upcoming",
+      "signals": [
+        "Official Premier League fixture",
+        "Kick-off 17:00 EET (Europe/Tallinn)"
+      ]
+    },
+    {
+      "id": "leeds-ipswich-dec5",
+      "home": "Leeds United",
+      "away": "Ipswich Town",
+      "time": "17:00 EET",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "5 Dec",
+      "title": "Leeds United vs Ipswich Town",
+      "competition": "Premier League",
+      "stage": "Matchweek 14",
+      "status": "Upcoming",
+      "signals": [
+        "Official Premier League fixture",
+        "Kick-off 17:00 EET (Europe/Tallinn)"
+      ]
+    },
+    {
+      "id": "frosinone-inter-dec5",
+      "home": "Frosinone",
+      "away": "Inter",
+      "time": "19:00 EET",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "5 Dec",
+      "title": "Frosinone vs Inter",
+      "competition": "Serie A",
+      "stage": "Matchday 14",
+      "status": "Upcoming",
+      "signals": [
+        "Official Serie A fixture",
+        "Kick-off 19:00 EET (Europe/Tallinn)"
+      ]
+    },
+    {
+      "id": "forest-brighton-dec5",
+      "home": "Nottm Forest",
+      "away": "Brighton",
+      "time": "19:30 EET",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "5 Dec",
+      "title": "Nottm Forest vs Brighton",
+      "competition": "Premier League",
+      "stage": "Matchweek 14",
+      "status": "Upcoming",
+      "signals": [
+        "Official Premier League fixture",
+        "Kick-off 19:30 EET (Europe/Tallinn)"
+      ]
+    },
+    {
+      "id": "frankfurt-werder-dec5",
+      "home": "Eintracht Frankfurt",
+      "away": "Werder Bremen",
+      "time": "19:30 EET",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "5 Dec",
+      "title": "Eintracht Frankfurt vs Werder Bremen",
+      "competition": "Bundesliga",
+      "stage": "Matchday 12",
+      "status": "Upcoming",
+      "signals": [
+        "Official Bundesliga fixture",
+        "Kick-off 19:30 EET (Europe/Tallinn)"
+      ]
+    },
+    {
+      "id": "napoli-lecce-dec5",
+      "home": "Napoli",
+      "away": "Lecce",
       "time": "21:45 EET",
       "featured": false,
       "type": "event",
       "sport": "Football",
-      "date": "4 Dec",
-      "title": "Bologna vs Roma",
+      "date": "5 Dec",
+      "title": "Napoli vs Lecce",
       "competition": "Serie A",
       "stage": "Matchday 14",
       "status": "Upcoming",
@@ -39,58 +219,128 @@
       ]
     },
     {
-      "id": "toulouse-psg-dec4",
-      "home": "Toulouse",
-      "away": "Paris Saint-Germain",
-      "time": "21:45 EET",
-      "featured": false,
-      "type": "event",
-      "sport": "Football",
-      "date": "4 Dec",
-      "title": "Toulouse vs Paris Saint-Germain",
-      "competition": "Ligue 1",
-      "stage": "Matchday 13",
-      "status": "Upcoming",
-      "signals": [
-        "Confirmed fixture",
-        "Kick-off 21:45 EET (Europe/Tallinn)"
-      ]
-    },
-    {
-      "id": "alaves-espanyol-dec4",
-      "home": "Alavés",
-      "away": "Espanyol",
+      "id": "brentford-man-city-dec5",
+      "home": "Brentford",
+      "away": "Man City",
       "time": "22:00 EET",
       "featured": false,
       "type": "event",
       "sport": "Football",
-      "date": "4 Dec",
-      "title": "Alavés vs Espanyol",
-      "competition": "La Liga",
-      "stage": "Matchday 15",
-      "status": "Upcoming",
-      "signals": [
-        "Confirmed fixture",
-        "Kick-off 22:00 EET (Europe/Tallinn)"
-      ]
-    },
-    {
-      "id": "chelsea-liverpool-dec5",
-      "home": "Chelsea",
-      "away": "Liverpool",
-      "time": "14:30 EET",
-      "featured": false,
-      "type": "event",
-      "sport": "Football",
       "date": "5 Dec",
-      "title": "Chelsea vs Liverpool",
+      "title": "Brentford vs Man City",
       "competition": "Premier League",
       "stage": "Matchweek 14",
       "status": "Upcoming",
       "signals": [
         "Official Premier League fixture",
-        "Kick-off 14:30 EET (Europe/Tallinn)"
+        "Kick-off 22:00 EET (Europe/Tallinn)"
       ]
+    },
+    {
+      "id": "barcelona-man-city-dec8",
+      "home": "Barcelona",
+      "away": "Manchester City",
+      "time": "22:00 EET",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "8 Dec",
+      "title": "Barcelona vs Manchester City",
+      "competition": "UEFA Champions League",
+      "stage": "League phase · Matchday 6",
+      "status": "Upcoming",
+      "signals": [
+        "Official UEFA fixture",
+        "Next Champions League matchday begins 8 December"
+      ]
+    },
+    {
+      "id": "bayern-paderborn-dec4",
+      "home": "Bayern München",
+      "away": "SC Paderborn 07",
+      "hs": "1",
+      "as": "0",
+      "competition": "Bundesliga",
+      "stage": "Matchday 12",
+      "title": "Bayern München 1-0 SC Paderborn 07",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "4 Dec",
+      "status": "Result",
+      "signals": [
+        "Final score: 1-0",
+        "Result verified after full time"
+      ],
+      "homeScore": "1",
+      "awayScore": "0"
+    },
+    {
+      "id": "bologna-roma-dec4",
+      "home": "Bologna",
+      "away": "Roma",
+      "hs": "1",
+      "as": "0",
+      "competition": "Serie A",
+      "stage": "Matchday 14",
+      "title": "Bologna 1-0 Roma",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "4 Dec",
+      "status": "Result",
+      "signals": [
+        "Final score: 1-0",
+        "Result verified after full time"
+      ],
+      "homeScore": "1",
+      "awayScore": "0"
+    },
+    {
+      "id": "toulouse-psg-dec4",
+      "home": "Toulouse",
+      "away": "Paris Saint-Germain",
+      "hs": "0",
+      "as": "2",
+      "competition": "Ligue 1",
+      "stage": "Matchday 13",
+      "title": "Toulouse 0-2 Paris Saint-Germain",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "4 Dec",
+      "status": "Result",
+      "signals": [
+        "Final score: 0-2",
+        "Result verified after full time"
+      ],
+      "homeScore": "0",
+      "awayScore": "2"
+    },
+    {
+      "id": "alaves-espanyol-dec4",
+      "home": "Alavés",
+      "away": "Espanyol",
+      "hs": "2",
+      "as": "2",
+      "competition": "La Liga",
+      "stage": "Matchday 15",
+      "title": "Alavés 2-2 Espanyol",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "4 Dec",
+      "status": "Result",
+      "signals": [
+        "Final score: 2-2",
+        "Result verified after full time"
+      ],
+      "homeScore": "2",
+      "awayScore": "2"
     },
     {
       "id": "tottenham-fulham-dec3",
