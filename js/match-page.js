@@ -472,15 +472,15 @@ const GLOBAL_MATCH_RADAR = [
     "awayShort": "A",
     "homeLogo": "assets/bet-logo.png?v=2",
     "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "0-1",
+    "projectedScore": "1-1",
     "homePct": 0,
     "drawPct": 0,
     "awayPct": 0,
     "confidence": 100,
     "confidenceLabel": "Verified final",
-    "summary": "Brentford 0-1 Arsenal. Final score verified.",
+    "summary": "Brentford 1-1 Arsenal. Final score verified.",
     "bestTip": "Final result",
-    "goalsLean": "Final score 0-1",
+    "goalsLean": "Final score 1-1",
     "btts": "Verified final",
     "factors": [
       "Verified final score",
@@ -495,7 +495,7 @@ const GLOBAL_MATCH_RADAR = [
       "Schedule verified 30 Nov"
     ],
     "quickInsightTitle": "Verified result",
-    "quickInsight": "Brentford 0-1 Arsenal.",
+    "quickInsight": "Brentford 1-1 Arsenal.",
     "related": []
   },
   {
@@ -510,15 +510,15 @@ const GLOBAL_MATCH_RADAR = [
     "awayShort": "MU",
     "homeLogo": "assets/bet-logo.png?v=2",
     "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2-0",
+    "projectedScore": "2-1",
     "homePct": 0,
     "drawPct": 0,
     "awayPct": 0,
     "confidence": 100,
     "confidenceLabel": "Verified final",
-    "summary": "Newcastle 2-0 Man United. Final score verified.",
+    "summary": "Newcastle 2-1 Man United. Final score verified.",
     "bestTip": "Final result",
-    "goalsLean": "Final score 2-0",
+    "goalsLean": "Final score 2-1",
     "btts": "Verified final",
     "factors": [
       "Verified final score",
@@ -533,7 +533,7 @@ const GLOBAL_MATCH_RADAR = [
       "Schedule verified 30 Nov"
     ],
     "quickInsightTitle": "Verified result",
-    "quickInsight": "Newcastle 2-0 Man United.",
+    "quickInsight": "Newcastle 2-1 Man United.",
     "related": []
   },
   {
