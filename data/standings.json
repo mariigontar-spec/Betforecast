@@ -6,28 +6,28 @@
       "country": "England",
       "name": "Premier League",
       "season": "2026/27 season",
-      "insightTitle": "Matchweek 13 complete · Arsenal lead on 32 points · checked 4 Dec",
+      "insightTitle": "Matchweek 13 complete · Arsenal lead on 30 points · checked 4 Dec",
       "insightText": "Tottenham–Fulham finished 1-1. All positions, played, wins, draws, losses, goals, goal difference and points are updated; Matchweek 14 fixtures are listed in Upcoming.",
       "table": [
         {
           "pos": 1,
           "team": "Arsenal",
           "played": 13,
-          "wins": 10,
-          "draws": 2,
+          "wins": 9,
+          "draws": 3,
           "losses": 1,
           "gf": 20,
-          "ga": 9,
-          "points": 32,
+          "ga": 10,
+          "points": 30,
           "form": [
             "W",
             "W",
             "D",
             "D",
-            "W"
+            "D"
           ],
           "zone": "cl",
-          "gd": 11
+          "gd": 10
         },
         {
           "pos": 2,
@@ -114,20 +114,20 @@
           "team": "Brentford",
           "played": 13,
           "wins": 5,
-          "draws": 5,
-          "losses": 3,
-          "gf": 24,
+          "draws": 6,
+          "losses": 2,
+          "gf": 25,
           "ga": 12,
-          "points": 20,
+          "points": 21,
           "form": [
             "W",
             "L",
             "W",
             "W",
-            "L"
+            "D"
           ],
           "zone": "safe",
-          "gd": 12
+          "gd": 13
         },
         {
           "pos": 7,
@@ -161,7 +161,7 @@
           "points": 19,
           "form": [
             "W",
-            "L",
+            "W",
             "W",
             "W",
             "D"
@@ -197,7 +197,7 @@
           "draws": 4,
           "losses": 4,
           "gf": 18,
-          "ga": 18,
+          "ga": 19,
           "points": 19,
           "form": [
             "L",
@@ -207,7 +207,7 @@
             "W"
           ],
           "zone": "safe",
-          "gd": 0
+          "gd": -1
         },
         {
           "pos": 11,
@@ -376,7 +376,7 @@
           "wins": 1,
           "draws": 5,
           "losses": 7,
-          "gf": 14,
+          "gf": 15,
           "ga": 29,
           "points": 8,
           "form": [
@@ -387,7 +387,7 @@
             "L"
           ],
           "zone": "relegation",
-          "gd": -15
+          "gd": -14
         },
         {
           "pos": 20,
@@ -456,13 +456,13 @@
         {
           "time": "2 Dec",
           "match": "Brentford vs Arsenal",
-          "score": "0:1",
+          "score": "1:1",
           "status": "finished"
         },
         {
           "time": "2 Dec",
           "match": "Newcastle vs Man United",
-          "score": "2:0",
+          "score": "2:1",
           "status": "finished"
         },
         {

@@ -472,15 +472,15 @@ const GLOBAL_MATCH_RADAR = [
     "awayShort": "A",
     "homeLogo": "assets/bet-logo.png?v=2",
     "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "0-1",
+    "projectedScore": "1-1",
     "homePct": 0,
     "drawPct": 0,
     "awayPct": 0,
     "confidence": 100,
     "confidenceLabel": "Verified final",
-    "summary": "Brentford 0-1 Arsenal. Final score verified.",
+    "summary": "Brentford 1-1 Arsenal. Final score verified.",
     "bestTip": "Final result",
-    "goalsLean": "Final score 0-1",
+    "goalsLean": "Final score 1-1",
     "btts": "Verified final",
     "factors": [
       "Verified final score",
@@ -495,7 +495,7 @@ const GLOBAL_MATCH_RADAR = [
       "Schedule verified 30 Nov"
     ],
     "quickInsightTitle": "Verified result",
-    "quickInsight": "Brentford 0-1 Arsenal.",
+    "quickInsight": "Brentford 1-1 Arsenal.",
     "related": []
   },
   {
@@ -510,15 +510,15 @@ const GLOBAL_MATCH_RADAR = [
     "awayShort": "MU",
     "homeLogo": "assets/bet-logo.png?v=2",
     "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2-0",
+    "projectedScore": "2-1",
     "homePct": 0,
     "drawPct": 0,
     "awayPct": 0,
     "confidence": 100,
     "confidenceLabel": "Verified final",
-    "summary": "Newcastle 2-0 Man United. Final score verified.",
+    "summary": "Newcastle 2-1 Man United. Final score verified.",
     "bestTip": "Final result",
-    "goalsLean": "Final score 2-0",
+    "goalsLean": "Final score 2-1",
     "btts": "Verified final",
     "factors": [
       "Verified final score",
@@ -533,7 +533,7 @@ const GLOBAL_MATCH_RADAR = [
       "Schedule verified 30 Nov"
     ],
     "quickInsightTitle": "Verified result",
-    "quickInsight": "Newcastle 2-0 Man United.",
+    "quickInsight": "Newcastle 2-1 Man United.",
     "related": []
   },
   {
@@ -3624,7 +3624,6 @@ const GLOBAL_MATCH_RADAR = [
   }
 ]
 function normalizeAlias(value){return String(value||"").toLowerCase().replace(/&/g,"and").replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"")}
-function getSelectedEvent(){const params=new URLSearchParams(window.location.search);const requested=normalizeAlias(params.get("id")||params.get("match")||params.get("fixture"));return GLOBAL_MATCH_RADAR.find(item=>normalizeAlias(item.id)===requested)||GLOBAL_MATCH_RADAR[0]}
 function setText(id,value){const element=document.getElementById(id);if(element)element.textContent=value}
 function setHtml(id,value){const element=document.getElementById(id);if(element)element.innerHTML=value}
 function setImage(id,alt,src){const element=document.getElementById(id);if(element){element.src=src||"assets/default.jpg";element.alt=alt}}
@@ -3632,6 +3631,65 @@ function renderBadges(id,items=[]){setHtml(id,items.map(item=>`<span>${item}</sp
 function renderList(id,items=[]){setHtml(id,items.map(item=>`<li>${item}</li>`).join(""))}
 function renderKeySignals(event){setHtml("key-signal-list",`<div class="key-signal-item"><span>Status</span><strong>${event.league}</strong></div><div class="key-signal-item"><span>Focus</span><strong>${event.bestTip}</strong></div><div class="key-signal-item"><span>Context</span><strong>${event.goalsLean}</strong></div><div class="key-signal-item"><span>Update</span><strong>${event.btts}</strong></div>`)}
 function renderRelated(event){setHtml("related-match-list",(event.related||[]).map(item=>`<a class="related-match-card" href="match.html?id=${encodeURIComponent(item.id)}"><span>${item.league}</span><strong>${item.home} vs ${item.away}</strong></a>`).join(""))}
-function renderEvent(event){document.title="World Sports Matches | Betforecast.ai";setText("match-league-badge",event.league);setText("match-title",`${event.home} vs ${event.away}`);setText("match-subtitle",event.summary);setText("match-date",event.date);setText("match-time",event.time);setText("match-stadium",event.stadium);setText("match-confidence-pill",event.confidenceLabel || `Update ${event.confidence}%`);setText("team-home-short",event.homeShort);setText("team-away-short",event.awayShort);setText("team-home-name",event.home);setText("team-away-name",event.away);setText("projected-score",event.projectedScore);setImage("team-home-logo",event.home,event.homeLogo);setImage("team-away-logo",event.away,event.awayLogo);const hasProbabilities = event.homePct + event.drawPct + event.awayPct > 0;setText("prob-home",hasProbabilities ? `${event.homePct}%` : "—");setText("prob-draw",hasProbabilities ? `${event.drawPct}%` : "—");setText("prob-away",hasProbabilities ? `${event.awayPct}%` : "—");setText("prob-home-label",`${event.homeShort} Status`);setText("prob-away-label",`${event.awayShort} Status`);[["hero-bar-home",event.homePct],["hero-bar-draw",event.drawPct],["hero-bar-away",event.awayPct]].forEach(([id,width])=>{const bar=document.getElementById(id);if(bar)bar.style.width=`${width}%`});setText("match-summary",event.summary);setText("best-tip",event.bestTip);setText("goals-lean",event.goalsLean);setText("btts-signal",event.btts);setHtml("factor-tags",event.factors.map(factor=>`<span>${factor}</span>`).join(""));setText("form-home-title",event.home);setText("form-away-title",event.away);renderBadges("form-home-badges",event.formHome);renderBadges("form-away-badges",event.formAway);renderList("form-home-list",event.homeStats);renderList("form-away-list",event.awayStats);renderKeySignals(event);renderRelated(event);setText("quick-insight-title",event.quickInsightTitle);setText("quick-insight-text",event.quickInsight)}
-function loadMatchPage(){renderEvent(getSelectedEvent())}
+function renderEvent(event){setText("match-league-badge",event.league);setText("match-title",`${event.home} vs ${event.away}`);setText("match-subtitle",event.summary);setText("match-date",event.date);setText("match-time",event.time);setText("match-stadium",event.stadium);setText("match-confidence-pill",event.confidenceLabel || `Update ${event.confidence}%`);setText("team-home-short",event.homeShort);setText("team-away-short",event.awayShort);setText("team-home-name",event.home);setText("team-away-name",event.away);setText("projected-score",event.projectedScore);setImage("team-home-logo",event.home,event.homeLogo);setImage("team-away-logo",event.away,event.awayLogo);const hasProbabilities = event.homePct + event.drawPct + event.awayPct > 0;setText("prob-home",hasProbabilities ? `${event.homePct}%` : "—");setText("prob-draw",hasProbabilities ? `${event.drawPct}%` : "—");setText("prob-away",hasProbabilities ? `${event.awayPct}%` : "—");setText("prob-home-label",`${event.homeShort} Status`);setText("prob-away-label",`${event.awayShort} Status`);[["hero-bar-home",event.homePct],["hero-bar-draw",event.drawPct],["hero-bar-away",event.awayPct]].forEach(([id,width])=>{const bar=document.getElementById(id);if(bar)bar.style.width=`${width}%`});setText("match-summary",event.summary);setText("best-tip",event.bestTip);setText("goals-lean",event.goalsLean);setText("btts-signal",event.btts);setHtml("factor-tags",event.factors.map(factor=>`<span>${factor}</span>`).join(""));setText("form-home-title",event.home);setText("form-away-title",event.away);renderBadges("form-home-badges",event.formHome);renderBadges("form-away-badges",event.formAway);renderList("form-home-list",event.homeStats);renderList("form-away-list",event.awayStats);renderKeySignals(event);renderRelated(event);setText("quick-insight-title",event.quickInsightTitle);setText("quick-insight-text",event.quickInsight)}
+async function findArchivedEvent(matchId) {
+  try {
+    const response = await fetch("/data/home-schedule.json");
+    if (!response.ok) return;
+    const { events } = await response.json();
+    return events.find((event) => (
+      event.home && event.away && normalizeAlias(event.id) === matchId
+    ));
+  } catch {
+    return undefined;
+  }
+}
+
+function renderArchivePage(main, event) {
+  const content = document.getElementById("archive-match-template").content.cloneNode(true);
+  const title = event ? `${event.home} vs ${event.away}` : "Match unavailable";
+  content.querySelector("[data-archive-title]").textContent = title;
+  document.title = `${title} | Betforecast.ai`;
+
+  const details = content.querySelector("[data-archive-details]");
+  if (event) {
+    const league = content.querySelector("[data-archive-league]");
+    league.textContent = event.competition ?? "";
+    league.hidden = !league.textContent;
+    const score = [event.homeScore, event.awayScore];
+    const result = score.every((goals) => /^\d+$/.test(String(goals)))
+      ? `Full time ${score.join("–")}`
+      : event.time;
+    details.textContent = [event.date, event.stage, result].filter(Boolean).join(" · ");
+  } else {
+    details.textContent = "Browse the fixture list for available match pages.";
+    const robots = document.createElement("meta");
+    robots.name = "robots";
+    robots.content = "noindex";
+    document.head.append(robots);
+  }
+
+  main.replaceChildren(content);
+  main.removeAttribute("aria-busy");
+}
+
+async function loadMatchPage() {
+  const params = new URLSearchParams(window.location.search);
+  const requested = params.get("id") || params.get("match") || params.get("fixture");
+  const matchId = normalizeAlias(requested);
+  const event = requested
+    ? GLOBAL_MATCH_RADAR.find((item) => normalizeAlias(item.id) === matchId)
+    : GLOBAL_MATCH_RADAR[0];
+
+  if (event) {
+    renderEvent(event);
+    document.title = `${event.home} vs ${event.away} | Betforecast.ai`;
+    return;
+  }
+
+  const main = document.querySelector("main");
+  main.setAttribute("aria-busy", "true");
+  main.replaceChildren();
+  renderArchivePage(main, matchId ? await findArchivedEvent(matchId) : undefined);
+}
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",loadMatchPage);else loadMatchPage();

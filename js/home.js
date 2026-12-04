@@ -45,7 +45,7 @@
       radar.innerHTML = `
         <div><strong>Featured</strong><span>Bayern–Paderborn · 4 Dec · 21:30 EET</span></div>
         <div><strong>Latest result</strong><span>Tottenham 1-1 Fulham</span></div>
-        <div><strong>EPL table</strong><span>Arsenal lead · 32 points</span></div>
+        <div><strong>EPL table</strong><span>Arsenal lead · 30 points</span></div>
       `;
     }
 

@@ -241,15 +241,15 @@
       "type": "event",
       "sport": "Football",
       "date": "2 Dec",
-      "title": "Brentford 0-1 Arsenal",
+      "title": "Brentford 1-1 Arsenal",
       "competition": "Premier League",
       "stage": "Matchweek 13",
       "status": "Result",
       "signals": [
-        "Final score: 0-1",
+        "Final score: 1-1",
         "Result verified after full time"
       ],
-      "homeScore": "0",
+      "homeScore": "1",
       "awayScore": "1"
     },
     {
@@ -261,16 +261,16 @@
       "type": "event",
       "sport": "Football",
       "date": "2 Dec",
-      "title": "Newcastle 2-0 Man United",
+      "title": "Newcastle 2-1 Man United",
       "competition": "Premier League",
       "stage": "Matchweek 13",
       "status": "Result",
       "signals": [
-        "Final score: 2-0",
+        "Final score: 2-1",
         "Result verified after full time"
       ],
       "homeScore": "2",
-      "awayScore": "0"
+      "awayScore": "1"
     },
     {
       "id": "coventry-ipswich-dec1",
