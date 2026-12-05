@@ -1,14 +1,14 @@
 const GLOBAL_MATCH_RADAR = [
   {
-    "id": "chelsea-liverpool-dec5",
+    "id": "tottenham-arsenal-dec6",
     "league": "Football · Premier League",
-    "date": "5 Dec 2026",
-    "time": "14:30 EET",
-    "stadium": "Stamford Bridge · Premier League Matchweek 14",
-    "home": "Chelsea",
-    "away": "Liverpool",
-    "homeShort": "CH",
-    "awayShort": "LI",
+    "date": "6 Dec 2026",
+    "time": "18:30 EET",
+    "stadium": "Tottenham Hotspur Stadium · Premier League Matchweek 14",
+    "home": "Tottenham",
+    "away": "Arsenal",
+    "homeShort": "TO",
+    "awayShort": "AR",
     "homeLogo": "assets/bet-logo.png?v=2",
     "awayLogo": "assets/bet-logo.png?v=2",
     "projectedScore": "UPCOMING",
@@ -17,25 +17,64 @@ const GLOBAL_MATCH_RADAR = [
     "awayPct": 0,
     "confidence": 100,
     "confidenceLabel": "Verified schedule",
-    "summary": "Chelsea host Liverpool in Premier League Matchweek 14. Kick-off is 14:30 EET in Europe/Tallinn.",
+    "summary": "Tottenham host Arsenal in Premier League Matchweek 14. Kick-off is 18:30 EET in Europe/Tallinn.",
     "bestTip": "No verified prediction",
     "goalsLean": "No verified metric",
     "btts": "No verified metric",
     "factors": [
       "Official Premier League fixture",
-      "14:30 EET",
+      "18:30 EET",
       "No invented odds"
     ],
     "formHome": [],
     "formAway": [],
     "homeStats": [
-      "Schedule verified 5 Dec"
+      "Schedule verified 6 Dec"
     ],
     "awayStats": [
-      "Schedule verified 5 Dec"
+      "Schedule verified 6 Dec"
     ],
     "quickInsightTitle": "Verified fixture",
-    "quickInsight": "Chelsea vs Liverpool · 5 December · 14:30 EET.",
+    "quickInsight": "Tottenham vs Arsenal · 6 December · 18:30 EET.",
+    "related": []
+  },
+  {
+    "id": "chelsea-liverpool-dec5",
+    "league": "Football · Premier League",
+    "date": "5 Dec 2026",
+    "time": "Final",
+    "stadium": "Stamford Bridge · Premier League Matchweek 14",
+    "home": "Chelsea",
+    "away": "Liverpool",
+    "homeShort": "CH",
+    "awayShort": "LI",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "3-0",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Chelsea beat Liverpool 3-0. Final score verified after full time.",
+    "bestTip": "Final",
+    "goalsLean": "Final score 3-0",
+    "btts": "No",
+    "factors": [
+      "Verified final score",
+      "Premier League Matchweek 14",
+      "No invented odds"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score: 3"
+    ],
+    "awayStats": [
+      "Final score: 0"
+    ],
+    "quickInsightTitle": "Verified result",
+    "quickInsight": "Chelsea 3-0 Liverpool.",
     "related": []
   },
   {
