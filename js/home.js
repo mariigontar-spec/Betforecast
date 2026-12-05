@@ -44,7 +44,7 @@
     if (radar) {
       radar.innerHTML = `
         <div><strong>Featured</strong><span>Tottenham–Arsenal · 6 Dec · 18:30 EET</span></div>
-        <div><strong>Latest result</strong><span>Bayern 1-0 Paderborn</span></div>
+        <div><strong>Latest result</strong><span>Brentford 1-1 Man City</span></div>
         <div><strong>EPL table</strong><span>Arsenal lead · 30 points</span></div>
       `;
     }
@@ -56,7 +56,86 @@
     const chips = document.querySelector(".search-chips");
     if (chips) {
       chips.innerHTML = `
-        <button type="button" data-query="Tottenham Arsenal">Tottenham–Arsenal</button><button type="button" data-query="Newcastle Sunderland">Newcastle–Sunderland</button><button type="button" data-query="Everton Fulham">Everton–Fulham</button></div>`;
+        <button type="button" data-query="Tottenham Arsenal">Tottenham–Arsenal</button>
+        <button type="button" data-query="Newcastle Sunderland">Newcastle–Sunderland</button>
+        <button type="button" data-query="Everton Fulham">Everton–Fulham</button>
+      `;
+    }
+
+    const lines = document.querySelectorAll(".competition-line");
+    const content = [
+      { href: "match.html?id=tottenham-arsenal-dec6", title: "Tottenham vs Arsenal", detail: "6 Dec · Premier League · 18:30 EET", tag: "Featured" },
+      { href: "results.html", title: "Chelsea 3-0 Liverpool", detail: "5 Dec · Premier League · Final", tag: "Result" },
+      { href: "match.html?id=barcelona-man-city-dec8", title: "Barcelona vs Manchester City", detail: "8 Dec · UEFA Champions League · 22:00 EET", tag: "Upcoming" },
+      { href: "standings.html", title: "Premier League · Matchweek 14", detail: "Seven results · checked 6 Dec", tag: "Table" },
+    ];
+
+    lines.forEach((line, index) => {
+      const item = content[index];
+      if (!item) return;
+      line.href = item.href;
+      const title = line.querySelector("strong");
+      const detail = line.querySelector("small");
+      const tag = line.querySelector(".competition-tag");
+      if (title) title.textContent = item.title;
+      if (detail) detail.textContent = item.detail;
+      if (tag) tag.textContent = item.tag;
+    });
+  }
+
+  function renderFeatured(event) {
+    const container = document.getElementById("featured-match");
+    if (!container) return;
+
+    if (!event) {
+      container.innerHTML = `
+        <p class="loading-state">The featured match will be updated shortly.</p>
+        <a class="button button-primary" href="#match-schedule">Open sports calendar</a>
+      `;
+      return;
+    }
+
+    const home = event.home || event.title;
+    const away = event.away || event.sport;
+    const signals = Array.isArray(event.signals) ? event.signals : [];
+    const homeForm = Array.isArray(event.homeForm)
+      ? event.homeForm.slice(0, 5)
+      : [];
+    const awayForm = Array.isArray(event.awayForm)
+      ? event.awayForm.slice(0, 5)
+      : [];
+    const probabilities = event.probabilities || {};
+    const homeProbability = Math.max(
+      0,
+      Math.min(100, Number(probabilities.home) || 0),
+    );
+    const drawProbability = Math.max(
+      0,
+      Math.min(100, Number(probabilities.draw) || 0),
+    );
+    const awayProbability = Math.max(
+      0,
+      Math.min(100, Number(probabilities.away) || 0),
+    );
+    const hasModel = homeProbability + drawProbability + awayProbability > 0;
+
+    function teamMark(name, logo) {
+      const fallback = escapeHtml(initials(name));
+      if (!logo)
+        return `<span class="featured-team-fallback">${fallback}</span>`;
+      return `<img src="${escapeHtml(logo)}" alt="" loading="eager" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="featured-team-fallback" hidden>${fallback}</span>`;
+    }
+
+    function formBadges(form) {
+      if (!form.length) return "";
+      return `<div class="featured-form" aria-label="Recent form">${form
+        .map((result) => {
+          const value = String(result).toUpperCase().charAt(0);
+          const className =
+            value === "W" ? "is-win" : value === "L" ? "is-loss" : "is-draw";
+          return `<span class="${className}">${escapeHtml(value)}</span>`;
+        })
+        .join("")}</div>`;
     }
 
     container.innerHTML = `
