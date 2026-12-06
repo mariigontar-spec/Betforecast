@@ -1,14 +1,14 @@
 const GLOBAL_MATCH_RADAR = [
   {
-    "id": "tottenham-arsenal-dec6",
-    "league": "Football · Premier League",
-    "date": "6 Dec 2026",
-    "time": "18:30 EET",
-    "stadium": "Tottenham Hotspur Stadium · Premier League Matchweek 14",
-    "home": "Tottenham",
-    "away": "Arsenal",
-    "homeShort": "TO",
-    "awayShort": "AR",
+    "id": "sevilla-malaga-dec7",
+    "league": "Football · La Liga",
+    "date": "7 Dec 2026",
+    "time": "22:00 EET",
+    "stadium": "Ramón Sánchez-Pizjuán · La Liga Matchday 15",
+    "home": "Sevilla",
+    "away": "Málaga",
+    "homeShort": "SE",
+    "awayShort": "MA",
     "homeLogo": "assets/bet-logo.png?v=2",
     "awayLogo": "assets/bet-logo.png?v=2",
     "projectedScore": "UPCOMING",
@@ -17,25 +17,64 @@ const GLOBAL_MATCH_RADAR = [
     "awayPct": 0,
     "confidence": 100,
     "confidenceLabel": "Verified schedule",
-    "summary": "Tottenham host Arsenal in Premier League Matchweek 14. Kick-off is 18:30 EET in Europe/Tallinn.",
+    "summary": "Sevilla host Málaga in La Liga Matchday 15. Kick-off is 22:00 EET in Europe/Tallinn.",
     "bestTip": "No verified prediction",
     "goalsLean": "No verified metric",
     "btts": "No verified metric",
     "factors": [
-      "Official Premier League fixture",
-      "18:30 EET",
+      "Official La Liga fixture",
+      "22:00 EET",
       "No invented odds"
     ],
     "formHome": [],
     "formAway": [],
     "homeStats": [
-      "Schedule verified 6 Dec"
+      "Schedule verified 7 Dec"
     ],
     "awayStats": [
-      "Schedule verified 6 Dec"
+      "Schedule verified 7 Dec"
     ],
     "quickInsightTitle": "Verified fixture",
-    "quickInsight": "Tottenham vs Arsenal · 6 December · 18:30 EET.",
+    "quickInsight": "Sevilla vs Málaga · 7 December · 22:00 EET.",
+    "related": []
+  },
+  {
+    "id": "tottenham-arsenal-dec6",
+    "league": "Football · Premier League",
+    "date": "6 Dec 2026",
+    "time": "Final",
+    "stadium": "Tottenham Hotspur Stadium · Premier League Matchweek 14",
+    "home": "Tottenham",
+    "away": "Arsenal",
+    "homeShort": "TO",
+    "awayShort": "AR",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "1-1",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Tottenham and Arsenal drew 1-1. Final score verified after full time.",
+    "bestTip": "Final",
+    "goalsLean": "Final score 1-1",
+    "btts": "Yes",
+    "factors": [
+      "Verified final score",
+      "Premier League Matchweek 14",
+      "No invented odds"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score: 1"
+    ],
+    "awayStats": [
+      "Final score: 1"
+    ],
+    "quickInsightTitle": "Verified result",
+    "quickInsight": "Tottenham 1-1 Arsenal.",
     "related": []
   },
   {

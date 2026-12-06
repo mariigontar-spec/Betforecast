@@ -4,6 +4,19 @@
   const statusEl = document.getElementById("results-status");
   if (!grid) return;
   const GLOBAL_RESULTS = [
+    { round: "Football · Premier League Matchweek 14", status: "FINAL", homeName: "Everton", awayName: "Fulham", homeGoals: "2", awayGoals: "2", venue: "Hill Dickinson Stadium", date: "6 Dec", href: "match.html?id=everton-fulham-dec6" },
+    { round: "Football · Premier League Matchweek 14", status: "FINAL", homeName: "Newcastle", awayName: "Sunderland", homeGoals: "0", awayGoals: "1", venue: "St James' Park", date: "6 Dec", href: "match.html?id=newcastle-sunderland-dec6" },
+    { round: "Football · Premier League Matchweek 14", status: "FINAL", homeName: "Tottenham", awayName: "Arsenal", homeGoals: "1", awayGoals: "1", venue: "Tottenham Hotspur Stadium", date: "6 Dec", href: "match.html?id=tottenham-arsenal-dec6" },
+    { round: "Football · Bundesliga Matchday 12", status: "FINAL", homeName: "Schalke 04", awayName: "Borussia Dortmund", homeGoals: "0", awayGoals: "1", venue: "Bundesliga", date: "6 Dec", href: "match.html?id=schalke-dortmund-dec6" },
+    { round: "Football · Bundesliga Matchday 12", status: "FINAL", homeName: "Elversberg", awayName: "Stuttgart", homeGoals: "5", awayGoals: "2", venue: "Bundesliga", date: "6 Dec", href: "match.html?id=elversberg-stuttgart-dec6" },
+    { round: "Football · Serie A Matchday 14", status: "FINAL", homeName: "Genoa", awayName: "Torino", homeGoals: "2", awayGoals: "2", venue: "Serie A", date: "6 Dec", href: "match.html?id=genoa-torino-dec6" },
+    { round: "Football · Serie A Matchday 14", status: "FINAL", homeName: "Lazio", awayName: "Atalanta", homeGoals: "2", awayGoals: "2", venue: "Serie A", date: "6 Dec", href: "match.html?id=lazio-atalanta-dec6" },
+    { round: "Football · Serie A Matchday 14", status: "FINAL", homeName: "Juventus", awayName: "Udinese", homeGoals: "4", awayGoals: "0", venue: "Serie A", date: "6 Dec", href: "match.html?id=juventus-udinese-dec6" },
+    { round: "Football · Serie A Matchday 14", status: "FINAL", homeName: "AC Milan", awayName: "Parma", homeGoals: "0", awayGoals: "0", venue: "San Siro", date: "6 Dec", href: "match.html?id=milan-parma-dec6" },
+    { round: "Football · La Liga Matchday 15", status: "FINAL", homeName: "Osasuna", awayName: "Elche", homeGoals: "2", awayGoals: "0", venue: "La Liga", date: "6 Dec", href: "match.html?id=osasuna-elche-dec6" },
+    { round: "Football · La Liga Matchday 15", status: "FINAL", homeName: "Athletic Club", awayName: "Real Madrid", homeGoals: "1", awayGoals: "1", venue: "La Liga", date: "6 Dec", href: "match.html?id=athletic-real-madrid-dec6" },
+    { round: "Football · La Liga Matchday 15", status: "FINAL", homeName: "Getafe", awayName: "Valencia", homeGoals: "0", awayGoals: "3", venue: "La Liga", date: "6 Dec", href: "match.html?id=getafe-valencia-dec6" },
+    { round: "Football · La Liga Matchday 15", status: "FINAL", homeName: "Atlético Madrid", awayName: "Real Betis", homeGoals: "2", awayGoals: "1", venue: "Riyadh Air Metropolitano", date: "6 Dec", href: "match.html?id=atletico-betis-dec6" },
     { round: "Football · Premier League Matchweek 14", status: "FINAL", homeName: "Chelsea", awayName: "Liverpool", homeGoals: "3", awayGoals: "0", venue: "Stamford Bridge", date: "5 Dec", href: "match.html?id=chelsea-liverpool-dec5" },
     { round: "Football · Premier League Matchweek 14", status: "FINAL", homeName: "Leeds United", awayName: "Ipswich Town", homeGoals: "2", awayGoals: "1", venue: "Elland Road", date: "5 Dec", href: "match.html?id=leeds-ipswich-dec5" },
     { round: "Football · Premier League Matchweek 14", status: "FINAL", homeName: "Bournemouth", awayName: "Hull City", homeGoals: "0", awayGoals: "2", venue: "Vitality Stadium", date: "5 Dec", href: "match.html?id=bournemouth-hull-dec5" },
@@ -391,7 +404,7 @@
   function render(items) {
     grid.className = "wc-results-grid";
     grid.innerHTML = items.map((item) => `<a class="wc-result-card" href="${esc(item.href || "news.html")}"><div class="wc-result-round"><span>${esc(item.round)}</span><strong class="wc-status-pill">${esc(item.status)}</strong></div><div class="wc-score-stack">${team(item.homeName, item.homeGoals)}${team(item.awayName, item.awayGoals)}</div><div class="wc-result-meta"><span>${esc(item.venue)}</span><span>${esc(item.date)}</span></div></a>`).join("");
-    setStatus("World sports results · checked 6 Dec 2026");
+    setStatus("World sports results · checked 7 Dec 2026");
   }
   function copy() {
     const badge = document.querySelector(".results-hero .hero-ai-badge");
@@ -401,7 +414,7 @@
     document.title = "World Sports Results | Betforecast.ai";
     if (badge) badge.textContent = "World sports results";
     if (title) title.textContent = "Latest verified results.";
-    if (intro) intro.textContent = "Thirteen verified top-flight results from 5 December have been added. Three Premier League Matchweek 14 fixtures remain on Sunday.";
+    if (intro) intro.textContent = "Thirteen verified top-flight results from 6 December have been added. Premier League Matchweek 14 is complete.";
     if (heading) heading.textContent = "Global Sports Result Board";
   }
   function run() { copy(); render(GLOBAL_RESULTS); }

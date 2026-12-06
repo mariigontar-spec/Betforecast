@@ -6,23 +6,23 @@
       "country": "England",
       "name": "Premier League",
       "season": "2026/27 season",
-      "insightTitle": "Seven Matchweek 14 results confirmed · Arsenal lead on 30 points · checked 6 Dec",
-      "insightText": "Seven Premier League matches from 5 December are reflected in the table. Arsenal lead on 30 points, Manchester City have 27; Everton–Fulham, Newcastle–Sunderland and Tottenham–Arsenal remain on 6 December.",
+      "insightTitle": "Matchweek 14 complete · Arsenal lead on 31 points · checked 7 Dec",
+      "insightText": "All ten Premier League Matchweek 14 results are reflected in the table. Arsenal lead on 31 points, Manchester City have 27; Matchweek 15 begins on 12 December.",
       "table": [
         {
           "pos": 1,
           "team": "Arsenal",
-          "played": 13,
+          "played": 14,
           "wins": 9,
-          "draws": 3,
+          "draws": 4,
           "losses": 1,
-          "gf": 20,
-          "ga": 10,
-          "points": 30,
+          "gf": 21,
+          "ga": 11,
+          "points": 31,
           "form": [
-            "W",
-            "W",
             "D",
+            "W",
+            "W",
             "D",
             "D"
           ],
@@ -192,45 +192,25 @@
         {
           "pos": 10,
           "team": "Tottenham",
-          "played": 13,
+          "played": 14,
           "wins": 5,
-          "draws": 4,
+          "draws": 5,
           "losses": 4,
-          "gf": 15,
-          "ga": 12,
-          "points": 19,
+          "gf": 16,
+          "ga": 13,
+          "points": 20,
           "form": [
+            "D",
             "W",
             "W",
             "W",
-            "W",
-            "D"
+            "W"
           ],
           "zone": "safe",
           "gd": 3
         },
         {
           "pos": 11,
-          "team": "Newcastle",
-          "played": 13,
-          "wins": 5,
-          "draws": 4,
-          "losses": 4,
-          "gf": 18,
-          "ga": 19,
-          "points": 19,
-          "form": [
-            "L",
-            "D",
-            "D",
-            "W",
-            "W"
-          ],
-          "zone": "safe",
-          "gd": -1
-        },
-        {
-          "pos": 12,
           "team": "Aston Villa",
           "played": 14,
           "wins": 4,
@@ -250,21 +230,41 @@
           "gd": -2
         },
         {
+          "pos": 12,
+          "team": "Newcastle",
+          "played": 14,
+          "wins": 5,
+          "draws": 4,
+          "losses": 5,
+          "gf": 18,
+          "ga": 20,
+          "points": 19,
+          "form": [
+            "L",
+            "L",
+            "D",
+            "D",
+            "W"
+          ],
+          "zone": "safe",
+          "gd": -2
+        },
+        {
           "pos": 13,
           "team": "Everton",
-          "played": 13,
+          "played": 14,
           "wins": 4,
-          "draws": 5,
+          "draws": 6,
           "losses": 4,
-          "gf": 14,
-          "ga": 17,
-          "points": 17,
+          "gf": 16,
+          "ga": 19,
+          "points": 18,
           "form": [
+            "D",
             "W",
             "W",
             "L",
-            "D",
-            "L"
+            "D"
           ],
           "zone": "safe",
           "gd": -3
@@ -312,19 +312,19 @@
         {
           "pos": 16,
           "team": "Fulham",
-          "played": 13,
+          "played": 14,
           "wins": 2,
-          "draws": 6,
+          "draws": 7,
           "losses": 5,
-          "gf": 13,
-          "ga": 16,
-          "points": 12,
+          "gf": 15,
+          "ga": 18,
+          "points": 13,
           "form": [
             "D",
             "D",
             "D",
-            "L",
-            "D"
+            "D",
+            "L"
           ],
           "zone": "safe",
           "gd": -3
@@ -351,6 +351,26 @@
         },
         {
           "pos": 18,
+          "team": "Sunderland",
+          "played": 14,
+          "wins": 3,
+          "draws": 3,
+          "losses": 8,
+          "gf": 10,
+          "ga": 21,
+          "points": 12,
+          "form": [
+            "W",
+            "L",
+            "W",
+            "D",
+            "L"
+          ],
+          "zone": "relegation",
+          "gd": -11
+        },
+        {
+          "pos": 19,
           "team": "Man United",
           "played": 14,
           "wins": 2,
@@ -362,26 +382,6 @@
           "form": [
             "W",
             "L",
-            "D",
-            "L",
-            "L"
-          ],
-          "zone": "relegation",
-          "gd": -12
-        },
-        {
-          "pos": 19,
-          "team": "Sunderland",
-          "played": 13,
-          "wins": 2,
-          "draws": 3,
-          "losses": 8,
-          "gf": 9,
-          "ga": 21,
-          "points": 9,
-          "form": [
-            "L",
-            "W",
             "D",
             "L",
             "L"
@@ -411,6 +411,24 @@
         }
       ],
       "lastMatches": [
+        {
+          "time": "6 Dec",
+          "match": "Everton vs Fulham",
+          "score": "2:2",
+          "status": "finished"
+        },
+        {
+          "time": "6 Dec",
+          "match": "Newcastle vs Sunderland",
+          "score": "0:1",
+          "status": "finished"
+        },
+        {
+          "time": "6 Dec",
+          "match": "Tottenham vs Arsenal",
+          "score": "1:1",
+          "status": "finished"
+        },
         {
           "time": "5 Dec",
           "match": "Chelsea vs Liverpool",
@@ -516,18 +534,53 @@
       ],
       "upcomingMatches": [
         {
-          "time": "6 Dec · 16:00 EET",
-          "match": "Everton vs Fulham",
+          "time": "12 Dec · 17:00 EET",
+          "match": "Fulham vs Brentford",
           "status": "upcoming"
         },
         {
-          "time": "6 Dec · 16:00 EET",
-          "match": "Newcastle vs Sunderland",
+          "time": "12 Dec · 17:00 EET",
+          "match": "Ipswich Town vs Newcastle",
           "status": "upcoming"
         },
         {
-          "time": "6 Dec · 18:30 EET",
-          "match": "Tottenham vs Arsenal",
+          "time": "12 Dec · 17:00 EET",
+          "match": "Liverpool vs Leeds United",
+          "status": "upcoming"
+        },
+        {
+          "time": "12 Dec · 19:30 EET",
+          "match": "Man City vs Chelsea",
+          "status": "upcoming"
+        },
+        {
+          "time": "13 Dec · 16:00 EET",
+          "match": "Arsenal vs Bournemouth",
+          "status": "upcoming"
+        },
+        {
+          "time": "13 Dec · 16:00 EET",
+          "match": "Brighton vs Everton",
+          "status": "upcoming"
+        },
+        {
+          "time": "13 Dec · 16:00 EET",
+          "match": "Sunderland vs Nottm Forest",
+          "status": "upcoming"
+        },
+        {
+          "time": "13 Dec · 18:30 EET",
+          "match": "Coventry City vs Aston Villa",
+          "status": "upcoming"
+        },
+        {
+          "time": "13 Dec · 21:00 EET",
+          "match": "Crystal Palace vs Man United",
+          "status": "upcoming"
+        },
+        {
+          "time": "14 Dec · 22:00 EET",
+          "match": "Hull City vs Tottenham",
           "status": "upcoming"
         }
       ]

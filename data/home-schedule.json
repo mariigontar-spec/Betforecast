@@ -1,161 +1,71 @@
 {
-  "updatedAt": "2026-12-06T00:01:00+02:00",
-  "featuredId": "tottenham-arsenal-dec6",
+  "updatedAt": "2026-12-07T00:01:00+02:00",
+  "featuredId": "sevilla-malaga-dec7",
   "events": [
     {
-      "id": "tottenham-arsenal-dec6",
-      "home": "Tottenham",
-      "away": "Arsenal",
-      "time": "18:30 EET",
+      "id": "sevilla-malaga-dec7",
+      "home": "Sevilla",
+      "away": "Málaga",
+      "time": "22:00 EET",
       "featured": true,
       "type": "event",
       "sport": "Football",
-      "date": "6 Dec",
-      "title": "Tottenham vs Arsenal",
-      "competition": "Premier League",
-      "stage": "Matchweek 14",
+      "date": "7 Dec",
+      "title": "Sevilla vs Málaga",
+      "competition": "La Liga",
+      "stage": "Matchday 15",
       "status": "Featured",
       "signals": [
-        "Official Premier League fixture",
-        "Kick-off 18:30 EET (Europe/Tallinn)"
+        "Official La Liga fixture",
+        "Kick-off 22:00 EET (Europe/Tallinn)"
       ]
     },
     {
-      "id": "genoa-torino-dec6",
-      "home": "Genoa",
-      "away": "Torino",
-      "time": "13:30 EET",
+      "id": "venezia-sassuolo-dec7",
+      "home": "Venezia",
+      "away": "Sassuolo",
+      "time": "19:30 EET",
       "featured": false,
       "type": "event",
       "sport": "Football",
-      "date": "6 Dec",
-      "title": "Genoa vs Torino",
+      "date": "7 Dec",
+      "title": "Venezia vs Sassuolo",
       "competition": "Serie A",
       "stage": "Matchday 14",
       "status": "Upcoming",
       "signals": [
         "Official Serie A fixture",
-        "Kick-off 13:30 EET (Europe/Tallinn)"
+        "Kick-off 19:30 EET (Europe/Tallinn)"
       ]
     },
     {
-      "id": "everton-fulham-dec6",
-      "home": "Everton",
-      "away": "Fulham",
-      "time": "16:00 EET",
+      "id": "guiseley-notts-county-dec7",
+      "home": "Guiseley",
+      "away": "Notts County",
+      "time": "21:30 EET",
       "featured": false,
       "type": "event",
       "sport": "Football",
-      "date": "6 Dec",
-      "title": "Everton vs Fulham",
-      "competition": "Premier League",
-      "stage": "Matchweek 14",
+      "date": "7 Dec",
+      "title": "Guiseley vs Notts County",
+      "competition": "FA Cup",
+      "stage": "Second Round",
       "status": "Upcoming",
       "signals": [
-        "Official Premier League fixture",
-        "Kick-off 16:00 EET (Europe/Tallinn)"
+        "Official FA Cup fixture",
+        "Kick-off 21:30 EET (Europe/Tallinn)"
       ]
     },
     {
-      "id": "lazio-atalanta-dec6",
-      "home": "Lazio",
-      "away": "Atalanta",
-      "time": "16:00 EET",
-      "featured": false,
-      "type": "event",
-      "sport": "Football",
-      "date": "6 Dec",
-      "title": "Lazio vs Atalanta",
-      "competition": "Serie A",
-      "stage": "Matchday 14",
-      "status": "Upcoming",
-      "signals": [
-        "Official Serie A fixture",
-        "Kick-off 16:00 EET (Europe/Tallinn)"
-      ]
-    },
-    {
-      "id": "newcastle-sunderland-dec6",
-      "home": "Newcastle",
-      "away": "Sunderland",
-      "time": "16:00 EET",
-      "featured": false,
-      "type": "event",
-      "sport": "Football",
-      "date": "6 Dec",
-      "title": "Newcastle vs Sunderland",
-      "competition": "Premier League",
-      "stage": "Matchweek 14",
-      "status": "Upcoming",
-      "signals": [
-        "Official Premier League fixture",
-        "Kick-off 16:00 EET (Europe/Tallinn)"
-      ]
-    },
-    {
-      "id": "schalke-dortmund-dec6",
-      "home": "Schalke 04",
-      "away": "Borussia Dortmund",
-      "time": "16:30 EET",
-      "featured": false,
-      "type": "event",
-      "sport": "Football",
-      "date": "6 Dec",
-      "title": "Schalke 04 vs Borussia Dortmund",
-      "competition": "Bundesliga",
-      "stage": "Matchday 12",
-      "status": "Upcoming",
-      "signals": [
-        "Official Bundesliga fixture",
-        "Kick-off 16:30 EET (Europe/Tallinn)"
-      ]
-    },
-    {
-      "id": "elversberg-stuttgart-dec6",
-      "home": "Elversberg",
-      "away": "Stuttgart",
-      "time": "18:30 EET",
-      "featured": false,
-      "type": "event",
-      "sport": "Football",
-      "date": "6 Dec",
-      "title": "Elversberg vs Stuttgart",
-      "competition": "Bundesliga",
-      "stage": "Matchday 12",
-      "status": "Upcoming",
-      "signals": [
-        "Official Bundesliga fixture",
-        "Kick-off 18:30 EET (Europe/Tallinn)"
-      ]
-    },
-    {
-      "id": "juventus-udinese-dec6",
-      "home": "Juventus",
-      "away": "Udinese",
-      "time": "19:00 EET",
-      "featured": false,
-      "type": "event",
-      "sport": "Football",
-      "date": "6 Dec",
-      "title": "Juventus vs Udinese",
-      "competition": "Serie A",
-      "stage": "Matchday 14",
-      "status": "Upcoming",
-      "signals": [
-        "Official Serie A fixture",
-        "Kick-off 19:00 EET (Europe/Tallinn)"
-      ]
-    },
-    {
-      "id": "milan-parma-dec6",
-      "home": "AC Milan",
-      "away": "Parma",
+      "id": "fiorentina-cagliari-dec7",
+      "home": "Fiorentina",
+      "away": "Cagliari",
       "time": "21:45 EET",
       "featured": false,
       "type": "event",
       "sport": "Football",
-      "date": "6 Dec",
-      "title": "AC Milan vs Parma",
+      "date": "7 Dec",
+      "title": "Fiorentina vs Cagliari",
       "competition": "Serie A",
       "stage": "Matchday 14",
       "status": "Upcoming",
@@ -163,6 +73,384 @@
         "Official Serie A fixture",
         "Kick-off 21:45 EET (Europe/Tallinn)"
       ]
+    },
+    {
+      "id": "hibernian-rangers-dec7",
+      "home": "Hibernian",
+      "away": "Rangers",
+      "time": "22:00 EET",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "7 Dec",
+      "title": "Hibernian vs Rangers",
+      "competition": "Scottish Premiership",
+      "stage": "League fixture",
+      "status": "Upcoming",
+      "signals": [
+        "Official Scottish Premiership fixture",
+        "Kick-off 22:00 EET (Europe/Tallinn)"
+      ]
+    },
+    {
+      "id": "viking-feyenoord-dec8",
+      "home": "Viking",
+      "away": "Feyenoord",
+      "time": "19:45 EET",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "8 Dec",
+      "title": "Viking vs Feyenoord",
+      "competition": "UEFA Champions League",
+      "stage": "League phase · Matchday 6",
+      "status": "Upcoming",
+      "signals": [
+        "Official UEFA Champions League fixture",
+        "Kick-off 19:45 EET (Europe/Tallinn)"
+      ]
+    },
+    {
+      "id": "villarreal-sabah-dec8",
+      "home": "Villarreal",
+      "away": "Sabah",
+      "time": "19:45 EET",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "8 Dec",
+      "title": "Villarreal vs Sabah",
+      "competition": "UEFA Champions League",
+      "stage": "League phase · Matchday 6",
+      "status": "Upcoming",
+      "signals": [
+        "Official UEFA Champions League fixture",
+        "Kick-off 19:45 EET (Europe/Tallinn)"
+      ]
+    },
+    {
+      "id": "aek-galatasaray-dec8",
+      "home": "AEK Athens",
+      "away": "Galatasaray",
+      "time": "22:00 EET",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "8 Dec",
+      "title": "AEK Athens vs Galatasaray",
+      "competition": "UEFA Champions League",
+      "stage": "League phase · Matchday 6",
+      "status": "Upcoming",
+      "signals": [
+        "Official UEFA Champions League fixture",
+        "Kick-off 22:00 EET (Europe/Tallinn)"
+      ]
+    },
+    {
+      "id": "roma-sporting-dec8",
+      "home": "Roma",
+      "away": "Sporting CP",
+      "time": "22:00 EET",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "8 Dec",
+      "title": "Roma vs Sporting CP",
+      "competition": "UEFA Champions League",
+      "stage": "League phase · Matchday 6",
+      "status": "Upcoming",
+      "signals": [
+        "Official UEFA Champions League fixture",
+        "Kick-off 22:00 EET (Europe/Tallinn)"
+      ]
+    },
+    {
+      "id": "villa-psg-dec8",
+      "home": "Aston Villa",
+      "away": "Paris Saint-Germain",
+      "time": "22:00 EET",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "8 Dec",
+      "title": "Aston Villa vs Paris Saint-Germain",
+      "competition": "UEFA Champions League",
+      "stage": "League phase · Matchday 6",
+      "status": "Upcoming",
+      "signals": [
+        "Official UEFA Champions League fixture",
+        "Kick-off 22:00 EET (Europe/Tallinn)"
+      ]
+    },
+    {
+      "id": "barcelona-man-city-dec8",
+      "home": "Barcelona",
+      "away": "Manchester City",
+      "time": "22:00 EET",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "8 Dec",
+      "title": "Barcelona vs Manchester City",
+      "competition": "UEFA Champions League",
+      "stage": "League phase · Matchday 6",
+      "status": "Upcoming",
+      "signals": [
+        "Official UEFA Champions League fixture",
+        "Kick-off 22:00 EET (Europe/Tallinn)"
+      ]
+    },
+    {
+      "id": "bayern-slavia-dec8",
+      "home": "Bayern München",
+      "away": "Slavia Praha",
+      "time": "22:00 EET",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "8 Dec",
+      "title": "Bayern München vs Slavia Praha",
+      "competition": "UEFA Champions League",
+      "stage": "League phase · Matchday 6",
+      "status": "Upcoming",
+      "signals": [
+        "Official UEFA Champions League fixture",
+        "Kick-off 22:00 EET (Europe/Tallinn)"
+      ]
+    },
+    {
+      "id": "man-united-leipzig-dec8",
+      "home": "Manchester United",
+      "away": "RB Leipzig",
+      "time": "22:00 EET",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "8 Dec",
+      "title": "Manchester United vs RB Leipzig",
+      "competition": "UEFA Champions League",
+      "stage": "League phase · Matchday 6",
+      "status": "Upcoming",
+      "signals": [
+        "Official UEFA Champions League fixture",
+        "Kick-off 22:00 EET (Europe/Tallinn)"
+      ]
+    },
+    {
+      "id": "napoli-brugge-dec8",
+      "home": "Napoli",
+      "away": "Club Brugge",
+      "time": "22:00 EET",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "8 Dec",
+      "title": "Napoli vs Club Brugge",
+      "competition": "UEFA Champions League",
+      "stage": "League phase · Matchday 6",
+      "status": "Upcoming",
+      "signals": [
+        "Official UEFA Champions League fixture",
+        "Kick-off 22:00 EET (Europe/Tallinn)"
+      ]
+    },
+    {
+      "id": "tottenham-arsenal-dec6",
+      "home": "Tottenham",
+      "away": "Arsenal",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "6 Dec",
+      "title": "Tottenham 1-1 Arsenal",
+      "competition": "Premier League",
+      "stage": "Matchweek 14",
+      "status": "Result",
+      "signals": [
+        "Final score: 1-1",
+        "Result verified after full time"
+      ],
+      "hs": "1",
+      "as": "1",
+      "homeScore": "1",
+      "awayScore": "1"
+    },
+    {
+      "id": "genoa-torino-dec6",
+      "home": "Genoa",
+      "away": "Torino",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "6 Dec",
+      "title": "Genoa 2-2 Torino",
+      "competition": "Serie A",
+      "stage": "Matchday 14",
+      "status": "Result",
+      "signals": [
+        "Final score: 2-2",
+        "Result verified after full time"
+      ],
+      "hs": "2",
+      "as": "2",
+      "homeScore": "2",
+      "awayScore": "2"
+    },
+    {
+      "id": "everton-fulham-dec6",
+      "home": "Everton",
+      "away": "Fulham",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "6 Dec",
+      "title": "Everton 2-2 Fulham",
+      "competition": "Premier League",
+      "stage": "Matchweek 14",
+      "status": "Result",
+      "signals": [
+        "Final score: 2-2",
+        "Result verified after full time"
+      ],
+      "hs": "2",
+      "as": "2",
+      "homeScore": "2",
+      "awayScore": "2"
+    },
+    {
+      "id": "lazio-atalanta-dec6",
+      "home": "Lazio",
+      "away": "Atalanta",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "6 Dec",
+      "title": "Lazio 2-2 Atalanta",
+      "competition": "Serie A",
+      "stage": "Matchday 14",
+      "status": "Result",
+      "signals": [
+        "Final score: 2-2",
+        "Result verified after full time"
+      ],
+      "hs": "2",
+      "as": "2",
+      "homeScore": "2",
+      "awayScore": "2"
+    },
+    {
+      "id": "newcastle-sunderland-dec6",
+      "home": "Newcastle",
+      "away": "Sunderland",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "6 Dec",
+      "title": "Newcastle 0-1 Sunderland",
+      "competition": "Premier League",
+      "stage": "Matchweek 14",
+      "status": "Result",
+      "signals": [
+        "Final score: 0-1",
+        "Result verified after full time"
+      ],
+      "hs": "0",
+      "as": "1",
+      "homeScore": "0",
+      "awayScore": "1"
+    },
+    {
+      "id": "schalke-dortmund-dec6",
+      "home": "Schalke 04",
+      "away": "Borussia Dortmund",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "6 Dec",
+      "title": "Schalke 04 0-1 Borussia Dortmund",
+      "competition": "Bundesliga",
+      "stage": "Matchday 12",
+      "status": "Result",
+      "signals": [
+        "Final score: 0-1",
+        "Result verified after full time"
+      ],
+      "hs": "0",
+      "as": "1",
+      "homeScore": "0",
+      "awayScore": "1"
+    },
+    {
+      "id": "elversberg-stuttgart-dec6",
+      "home": "Elversberg",
+      "away": "Stuttgart",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "6 Dec",
+      "title": "Elversberg 5-2 Stuttgart",
+      "competition": "Bundesliga",
+      "stage": "Matchday 12",
+      "status": "Result",
+      "signals": [
+        "Final score: 5-2",
+        "Result verified after full time"
+      ],
+      "hs": "5",
+      "as": "2",
+      "homeScore": "5",
+      "awayScore": "2"
+    },
+    {
+      "id": "juventus-udinese-dec6",
+      "home": "Juventus",
+      "away": "Udinese",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "6 Dec",
+      "title": "Juventus 4-0 Udinese",
+      "competition": "Serie A",
+      "stage": "Matchday 14",
+      "status": "Result",
+      "signals": [
+        "Final score: 4-0",
+        "Result verified after full time"
+      ],
+      "hs": "4",
+      "as": "0",
+      "homeScore": "4",
+      "awayScore": "0"
+    },
+    {
+      "id": "milan-parma-dec6",
+      "home": "AC Milan",
+      "away": "Parma",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "6 Dec",
+      "title": "AC Milan 0-0 Parma",
+      "competition": "Serie A",
+      "stage": "Matchday 14",
+      "status": "Result",
+      "signals": [
+        "Final score: 0-0",
+        "Result verified after full time"
+      ],
+      "hs": "0",
+      "as": "0",
+      "homeScore": "0",
+      "awayScore": "0"
     },
     {
       "id": "chelsea-liverpool-dec5",
@@ -449,24 +737,6 @@
       "as": "1",
       "homeScore": "1",
       "awayScore": "1"
-    },
-    {
-      "id": "barcelona-man-city-dec8",
-      "home": "Barcelona",
-      "away": "Manchester City",
-      "time": "22:00 EET",
-      "featured": false,
-      "type": "event",
-      "sport": "Football",
-      "date": "8 Dec",
-      "title": "Barcelona vs Manchester City",
-      "competition": "UEFA Champions League",
-      "stage": "League phase · Matchday 6",
-      "status": "Upcoming",
-      "signals": [
-        "Official UEFA fixture",
-        "Next Champions League matchday begins 8 December"
-      ]
     },
     {
       "id": "bayern-paderborn-dec4",
