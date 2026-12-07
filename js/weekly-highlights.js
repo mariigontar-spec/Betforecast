@@ -4,7 +4,6 @@
   const status = document.getElementById("highlights-status");
   const source = document.getElementById("highlights-source");
   const list = document.getElementById("highlights-clips");
-  const CLIP_SECONDS = 4;
   let clips = [];
   let current = 0;
   let player;
@@ -58,7 +57,6 @@
       player = new window.YT.Player(host, {
         videoId: clips[current].videoId,
         playerVars: {
-          autoplay: 1,
           mute: 1,
           playsinline: 1,
           start: clips[current].startSeconds,
@@ -124,8 +122,8 @@
         /^[A-Za-z0-9_-]{11}$/.test(videoId) &&
         Number.isInteger(startSeconds) && startSeconds >= 0 &&
         Number.isInteger(endSeconds) && endSeconds - startSeconds >= 3 &&
-        endSeconds - startSeconds <= 5
-      ).slice(0, 7).map(clip => ({ ...clip, endSeconds: clip.startSeconds + CLIP_SECONDS }));
+        endSeconds - startSeconds <= 20
+      ).slice(0, 7);
       if (!clips.length) throw new Error("No valid highlights");
       document.getElementById("highlights-edition").textContent = data.edition;
       clips.forEach(({ title }, index) => {

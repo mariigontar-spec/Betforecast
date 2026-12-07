@@ -1,11 +1,41 @@
 {
-  "edition": "22 November 2026 · Bundesliga Matchday 10",
+  "edition": "4–6 December 2026 · Bundesliga Matchday 12",
   "clips": [
-    {"title": "Bayern Munich vs Köln", "videoId": "mWFkG18O6qM", "startSeconds": 0, "endSeconds": 4},
-    {"title": "Leverkusen vs Paderborn", "videoId": "mWFkG18O6qM", "startSeconds": 246, "endSeconds": 250},
-    {"title": "Frankfurt vs Hoffenheim", "videoId": "mWFkG18O6qM", "startSeconds": 441, "endSeconds": 445},
-    {"title": "Union Berlin vs Leipzig", "videoId": "mWFkG18O6qM", "startSeconds": 635, "endSeconds": 639},
-    {"title": "Mönchengladbach vs Dortmund", "videoId": "mWFkG18O6qM", "startSeconds": 831, "endSeconds": 835},
-    {"title": "Werder Bremen vs Hamburg", "videoId": "mWFkG18O6qM", "startSeconds": 1743, "endSeconds": 1747}
+    {
+      "title": "Bayern Munich 1–0 Paderborn",
+      "videoId": "XkcX_NBqIy8",
+      "startSeconds": 12,
+      "endSeconds": 25
+    },
+    {
+      "title": "RB Leipzig 1–3 Mainz",
+      "videoId": "XkcX_NBqIy8",
+      "startSeconds": 239,
+      "endSeconds": 253
+    },
+    {
+      "title": "Leverkusen 3–1 Mönchengladbach",
+      "videoId": "XkcX_NBqIy8",
+      "startSeconds": 516,
+      "endSeconds": 529
+    },
+    {
+      "title": "Union Berlin 1–2 Hamburg",
+      "videoId": "XkcX_NBqIy8",
+      "startSeconds": 740,
+      "endSeconds": 754
+    },
+    {
+      "title": "Schalke 0–1 Dortmund",
+      "videoId": "XkcX_NBqIy8",
+      "startSeconds": 1308,
+      "endSeconds": 1322
+    },
+    {
+      "title": "Elversberg 5–2 Stuttgart",
+      "videoId": "XkcX_NBqIy8",
+      "startSeconds": 1542,
+      "endSeconds": 1556
+    }
   ]
 }
