@@ -100,6 +100,7 @@ function renderNewsCard(a, j = 0) {
 function formatArticleAge(value) {
   const published = new Date(value);
   if (!value || Number.isNaN(published.getTime())) return "Latest update";
+  if (/^\d{4}-\d{2}-\d{2}$/.test(String(value))) return new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "Europe/Tallinn" }).format(published);
   const diff = Math.max(0, Date.now() - published.getTime());
   const minutes = Math.floor(diff / 60000);
   if (minutes < 1) return "just now";

@@ -38,36 +38,36 @@
     const lead = document.querySelector(".hero-lead");
     if (lead)
       lead.textContent =
-        "Premier League Matchweek 14 is complete; Arsenal lead on 31 points. Monday's featured match is Sevilla–Málaga at 22:00 EET.";
+        "Nine Champions League fixtures headline Tuesday. Barcelona–Manchester City is the featured match at 22:00 EET; Arsenal still lead the Premier League on 31 points.";
 
     const radar = document.querySelector(".hero-radar");
     if (radar) {
       radar.innerHTML = `
-        <div><strong>Featured</strong><span>Sevilla–Málaga · 7 Dec · 22:00 EET</span></div>
-        <div><strong>Latest result</strong><span>Tottenham 1-1 Arsenal</span></div>
+        <div><strong>Featured</strong><span>Barcelona–Man City · 8 Dec · 22:00 EET</span></div>
+        <div><strong>Latest result</strong><span>Sevilla 6-1 Málaga</span></div>
         <div><strong>EPL table</strong><span>Arsenal lead · 31 points</span></div>
       `;
     }
 
     const input = document.getElementById("home-search-input");
     if (input)
-      input.placeholder = "Try: Sevilla, Málaga, Champions League";
+      input.placeholder = "Try: Barcelona, Man City, Champions League";
 
     const chips = document.querySelector(".search-chips");
     if (chips) {
       chips.innerHTML = `
-        <button type="button" data-query="Sevilla Malaga">Sevilla–Málaga</button>
-        <button type="button" data-query="Fiorentina Cagliari">Fiorentina–Cagliari</button>
         <button type="button" data-query="Barcelona Man City">Barcelona–Man City</button>
+        <button type="button" data-query="Aston Villa PSG">Aston Villa–PSG</button>
+        <button type="button" data-query="Manchester United Leipzig">Man United–Leipzig</button>
       `;
     }
 
     const lines = document.querySelectorAll(".competition-line");
     const content = [
-      { href: "match.html?id=sevilla-malaga-dec7", title: "Sevilla vs Málaga", detail: "7 Dec · La Liga · 22:00 EET", tag: "Featured" },
-      { href: "results.html", title: "Tottenham 1-1 Arsenal", detail: "6 Dec · Premier League · Final", tag: "Result" },
-      { href: "match.html?id=barcelona-man-city-dec8", title: "Barcelona vs Manchester City", detail: "8 Dec · UEFA Champions League · 22:00 EET", tag: "Upcoming" },
-      { href: "standings.html", title: "Premier League · Matchweek 14", detail: "Complete · checked 7 Dec", tag: "Table" },
+      { href: "match.html?id=barcelona-man-city-dec8", title: "Barcelona vs Manchester City", detail: "8 Dec · Champions League · 22:00 EET", tag: "Featured" },
+      { href: "results.html", title: "Sevilla 6-1 Málaga", detail: "7 Dec · La Liga · Final", tag: "Result" },
+      { href: "match.html?id=viking-feyenoord-dec8", title: "Viking vs Feyenoord", detail: "8 Dec · Champions League · 19:45 EET", tag: "Upcoming" },
+      { href: "standings.html", title: "Premier League · Matchweek 14", detail: "Complete · checked 8 Dec", tag: "Table" },
     ];
 
     lines.forEach((line, index) => {

@@ -1,14 +1,14 @@
 const GLOBAL_MATCH_RADAR = [
   {
-    "id": "sevilla-malaga-dec7",
-    "league": "Football · La Liga",
-    "date": "7 Dec 2026",
+    "id": "barcelona-man-city-dec8",
+    "league": "Football · UEFA Champions League",
+    "date": "8 Dec 2026",
     "time": "22:00 EET",
-    "stadium": "Ramón Sánchez-Pizjuán · La Liga Matchday 15",
-    "home": "Sevilla",
-    "away": "Málaga",
-    "homeShort": "SE",
-    "awayShort": "MA",
+    "stadium": "League phase · Matchday 6",
+    "home": "Barcelona",
+    "away": "Manchester City",
+    "homeShort": "B",
+    "awayShort": "MC",
     "homeLogo": "assets/bet-logo.png?v=2",
     "awayLogo": "assets/bet-logo.png?v=2",
     "projectedScore": "UPCOMING",
@@ -17,25 +17,532 @@ const GLOBAL_MATCH_RADAR = [
     "awayPct": 0,
     "confidence": 100,
     "confidenceLabel": "Verified schedule",
-    "summary": "Sevilla host Málaga in La Liga Matchday 15. Kick-off is 22:00 EET in Europe/Tallinn.",
+    "summary": "Barcelona face Manchester City in Champions League Matchday 6. Kick-off is 22:00 EET in Europe/Tallinn.",
     "bestTip": "No verified prediction",
     "goalsLean": "No verified metric",
     "btts": "No verified metric",
     "factors": [
-      "Official La Liga fixture",
+      "Official UEFA fixture",
       "22:00 EET",
       "No invented odds"
     ],
     "formHome": [],
     "formAway": [],
     "homeStats": [
-      "Schedule verified 7 Dec"
+      "Schedule verified 8 Dec"
     ],
     "awayStats": [
-      "Schedule verified 7 Dec"
+      "Schedule verified 8 Dec"
     ],
     "quickInsightTitle": "Verified fixture",
-    "quickInsight": "Sevilla vs Málaga · 7 December · 22:00 EET.",
+    "quickInsight": "Barcelona vs Manchester City · 8 December · 22:00 EET.",
+    "related": []
+  },
+  {
+    "id": "viking-feyenoord-dec8",
+    "league": "Football · UEFA Champions League",
+    "date": "8 Dec 2026",
+    "time": "19:45 EET",
+    "stadium": "League phase · Matchday 6",
+    "home": "Viking",
+    "away": "Feyenoord",
+    "homeShort": "V",
+    "awayShort": "F",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Viking face Feyenoord in Champions League Matchday 6. Kick-off is 19:45 EET in Europe/Tallinn.",
+    "bestTip": "No verified prediction",
+    "goalsLean": "No verified metric",
+    "btts": "No verified metric",
+    "factors": [
+      "Official UEFA fixture",
+      "19:45 EET",
+      "No invented odds"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 8 Dec"
+    ],
+    "awayStats": [
+      "Schedule verified 8 Dec"
+    ],
+    "quickInsightTitle": "Verified fixture",
+    "quickInsight": "Viking vs Feyenoord · 8 December · 19:45 EET.",
+    "related": []
+  },
+  {
+    "id": "villarreal-sabah-dec8",
+    "league": "Football · UEFA Champions League",
+    "date": "8 Dec 2026",
+    "time": "19:45 EET",
+    "stadium": "League phase · Matchday 6",
+    "home": "Villarreal",
+    "away": "Sabah",
+    "homeShort": "V",
+    "awayShort": "S",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Villarreal face Sabah in Champions League Matchday 6. Kick-off is 19:45 EET in Europe/Tallinn.",
+    "bestTip": "No verified prediction",
+    "goalsLean": "No verified metric",
+    "btts": "No verified metric",
+    "factors": [
+      "Official UEFA fixture",
+      "19:45 EET",
+      "No invented odds"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 8 Dec"
+    ],
+    "awayStats": [
+      "Schedule verified 8 Dec"
+    ],
+    "quickInsightTitle": "Verified fixture",
+    "quickInsight": "Villarreal vs Sabah · 8 December · 19:45 EET.",
+    "related": []
+  },
+  {
+    "id": "aek-galatasaray-dec8",
+    "league": "Football · UEFA Champions League",
+    "date": "8 Dec 2026",
+    "time": "22:00 EET",
+    "stadium": "League phase · Matchday 6",
+    "home": "AEK Athens",
+    "away": "Galatasaray",
+    "homeShort": "AA",
+    "awayShort": "G",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "AEK Athens face Galatasaray in Champions League Matchday 6. Kick-off is 22:00 EET in Europe/Tallinn.",
+    "bestTip": "No verified prediction",
+    "goalsLean": "No verified metric",
+    "btts": "No verified metric",
+    "factors": [
+      "Official UEFA fixture",
+      "22:00 EET",
+      "No invented odds"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 8 Dec"
+    ],
+    "awayStats": [
+      "Schedule verified 8 Dec"
+    ],
+    "quickInsightTitle": "Verified fixture",
+    "quickInsight": "AEK Athens vs Galatasaray · 8 December · 22:00 EET.",
+    "related": []
+  },
+  {
+    "id": "roma-sporting-dec8",
+    "league": "Football · UEFA Champions League",
+    "date": "8 Dec 2026",
+    "time": "22:00 EET",
+    "stadium": "League phase · Matchday 6",
+    "home": "Roma",
+    "away": "Sporting CP",
+    "homeShort": "R",
+    "awayShort": "SC",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Roma face Sporting CP in Champions League Matchday 6. Kick-off is 22:00 EET in Europe/Tallinn.",
+    "bestTip": "No verified prediction",
+    "goalsLean": "No verified metric",
+    "btts": "No verified metric",
+    "factors": [
+      "Official UEFA fixture",
+      "22:00 EET",
+      "No invented odds"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 8 Dec"
+    ],
+    "awayStats": [
+      "Schedule verified 8 Dec"
+    ],
+    "quickInsightTitle": "Verified fixture",
+    "quickInsight": "Roma vs Sporting CP · 8 December · 22:00 EET.",
+    "related": []
+  },
+  {
+    "id": "villa-psg-dec8",
+    "league": "Football · UEFA Champions League",
+    "date": "8 Dec 2026",
+    "time": "22:00 EET",
+    "stadium": "League phase · Matchday 6",
+    "home": "Aston Villa",
+    "away": "Paris Saint-Germain",
+    "homeShort": "AV",
+    "awayShort": "PS",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Aston Villa face Paris Saint-Germain in Champions League Matchday 6. Kick-off is 22:00 EET in Europe/Tallinn.",
+    "bestTip": "No verified prediction",
+    "goalsLean": "No verified metric",
+    "btts": "No verified metric",
+    "factors": [
+      "Official UEFA fixture",
+      "22:00 EET",
+      "No invented odds"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 8 Dec"
+    ],
+    "awayStats": [
+      "Schedule verified 8 Dec"
+    ],
+    "quickInsightTitle": "Verified fixture",
+    "quickInsight": "Aston Villa vs Paris Saint-Germain · 8 December · 22:00 EET.",
+    "related": []
+  },
+  {
+    "id": "bayern-slavia-dec8",
+    "league": "Football · UEFA Champions League",
+    "date": "8 Dec 2026",
+    "time": "22:00 EET",
+    "stadium": "League phase · Matchday 6",
+    "home": "Bayern München",
+    "away": "Slavia Praha",
+    "homeShort": "BM",
+    "awayShort": "SP",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Bayern München face Slavia Praha in Champions League Matchday 6. Kick-off is 22:00 EET in Europe/Tallinn.",
+    "bestTip": "No verified prediction",
+    "goalsLean": "No verified metric",
+    "btts": "No verified metric",
+    "factors": [
+      "Official UEFA fixture",
+      "22:00 EET",
+      "No invented odds"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 8 Dec"
+    ],
+    "awayStats": [
+      "Schedule verified 8 Dec"
+    ],
+    "quickInsightTitle": "Verified fixture",
+    "quickInsight": "Bayern München vs Slavia Praha · 8 December · 22:00 EET.",
+    "related": []
+  },
+  {
+    "id": "man-united-leipzig-dec8",
+    "league": "Football · UEFA Champions League",
+    "date": "8 Dec 2026",
+    "time": "22:00 EET",
+    "stadium": "League phase · Matchday 6",
+    "home": "Manchester United",
+    "away": "RB Leipzig",
+    "homeShort": "MU",
+    "awayShort": "RL",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Manchester United face RB Leipzig in Champions League Matchday 6. Kick-off is 22:00 EET in Europe/Tallinn.",
+    "bestTip": "No verified prediction",
+    "goalsLean": "No verified metric",
+    "btts": "No verified metric",
+    "factors": [
+      "Official UEFA fixture",
+      "22:00 EET",
+      "No invented odds"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 8 Dec"
+    ],
+    "awayStats": [
+      "Schedule verified 8 Dec"
+    ],
+    "quickInsightTitle": "Verified fixture",
+    "quickInsight": "Manchester United vs RB Leipzig · 8 December · 22:00 EET.",
+    "related": []
+  },
+  {
+    "id": "napoli-brugge-dec8",
+    "league": "Football · UEFA Champions League",
+    "date": "8 Dec 2026",
+    "time": "22:00 EET",
+    "stadium": "League phase · Matchday 6",
+    "home": "Napoli",
+    "away": "Club Brugge",
+    "homeShort": "N",
+    "awayShort": "CB",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Napoli face Club Brugge in Champions League Matchday 6. Kick-off is 22:00 EET in Europe/Tallinn.",
+    "bestTip": "No verified prediction",
+    "goalsLean": "No verified metric",
+    "btts": "No verified metric",
+    "factors": [
+      "Official UEFA fixture",
+      "22:00 EET",
+      "No invented odds"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 8 Dec"
+    ],
+    "awayStats": [
+      "Schedule verified 8 Dec"
+    ],
+    "quickInsightTitle": "Verified fixture",
+    "quickInsight": "Napoli vs Club Brugge · 8 December · 22:00 EET.",
+    "related": []
+  },
+  {
+    "id": "sevilla-malaga-dec7",
+    "league": "Football · La Liga",
+    "date": "7 Dec 2026",
+    "time": "Final",
+    "stadium": "La Liga · Matchday 15",
+    "home": "Sevilla",
+    "away": "Málaga",
+    "homeShort": "S",
+    "awayShort": "M",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "6-1",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Sevilla 6-1 Málaga. Final score verified after full time.",
+    "bestTip": "Final",
+    "goalsLean": "Final score 6-1",
+    "btts": "Yes",
+    "factors": [
+      "Verified final score",
+      "La Liga",
+      "No invented odds"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score: 6"
+    ],
+    "awayStats": [
+      "Final score: 1"
+    ],
+    "quickInsightTitle": "Verified result",
+    "quickInsight": "Sevilla 6-1 Málaga.",
+    "related": []
+  },
+  {
+    "id": "venezia-sassuolo-dec7",
+    "league": "Football · Serie A",
+    "date": "7 Dec 2026",
+    "time": "Final",
+    "stadium": "Serie A · Matchday 14",
+    "home": "Venezia",
+    "away": "Sassuolo",
+    "homeShort": "V",
+    "awayShort": "S",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "2-1",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Venezia 2-1 Sassuolo. Final score verified after full time.",
+    "bestTip": "Final",
+    "goalsLean": "Final score 2-1",
+    "btts": "Yes",
+    "factors": [
+      "Verified final score",
+      "Serie A",
+      "No invented odds"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score: 2"
+    ],
+    "awayStats": [
+      "Final score: 1"
+    ],
+    "quickInsightTitle": "Verified result",
+    "quickInsight": "Venezia 2-1 Sassuolo.",
+    "related": []
+  },
+  {
+    "id": "guiseley-notts-county-dec7",
+    "league": "Football · FA Cup",
+    "date": "7 Dec 2026",
+    "time": "Final",
+    "stadium": "FA Cup · Second Round",
+    "home": "Guiseley",
+    "away": "Notts County",
+    "homeShort": "G",
+    "awayShort": "NC",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "2-4",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Guiseley 2-4 Notts County. Final score verified after full time.",
+    "bestTip": "Final",
+    "goalsLean": "Final score 2-4",
+    "btts": "Yes",
+    "factors": [
+      "Verified final score",
+      "FA Cup",
+      "No invented odds"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score: 2"
+    ],
+    "awayStats": [
+      "Final score: 4"
+    ],
+    "quickInsightTitle": "Verified result",
+    "quickInsight": "Guiseley 2-4 Notts County.",
+    "related": []
+  },
+  {
+    "id": "fiorentina-cagliari-dec7",
+    "league": "Football · Serie A",
+    "date": "7 Dec 2026",
+    "time": "Final",
+    "stadium": "Serie A · Matchday 14",
+    "home": "Fiorentina",
+    "away": "Cagliari",
+    "homeShort": "F",
+    "awayShort": "C",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "3-1",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Fiorentina 3-1 Cagliari. Final score verified after full time.",
+    "bestTip": "Final",
+    "goalsLean": "Final score 3-1",
+    "btts": "Yes",
+    "factors": [
+      "Verified final score",
+      "Serie A",
+      "No invented odds"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score: 3"
+    ],
+    "awayStats": [
+      "Final score: 1"
+    ],
+    "quickInsightTitle": "Verified result",
+    "quickInsight": "Fiorentina 3-1 Cagliari.",
+    "related": []
+  },
+  {
+    "id": "hibernian-rangers-dec7",
+    "league": "Football · Scottish Premiership",
+    "date": "7 Dec 2026",
+    "time": "Final",
+    "stadium": "Scottish Premiership · League fixture",
+    "home": "Hibernian",
+    "away": "Rangers",
+    "homeShort": "H",
+    "awayShort": "R",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "1-2",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Hibernian 1-2 Rangers. Final score verified after full time.",
+    "bestTip": "Final",
+    "goalsLean": "Final score 1-2",
+    "btts": "Yes",
+    "factors": [
+      "Verified final score",
+      "Scottish Premiership",
+      "No invented odds"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score: 1"
+    ],
+    "awayStats": [
+      "Final score: 2"
+    ],
+    "quickInsightTitle": "Verified result",
+    "quickInsight": "Hibernian 1-2 Rangers.",
     "related": []
   },
   {

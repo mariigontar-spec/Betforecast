@@ -1,94 +1,22 @@
 {
-  "updatedAt": "2026-12-07T00:01:00+02:00",
-  "featuredId": "sevilla-malaga-dec7",
+  "updatedAt": "2026-12-08T00:01:00+02:00",
+  "featuredId": "barcelona-man-city-dec8",
   "events": [
     {
-      "id": "sevilla-malaga-dec7",
-      "home": "Sevilla",
-      "away": "Málaga",
+      "id": "barcelona-man-city-dec8",
+      "home": "Barcelona",
+      "away": "Manchester City",
       "time": "22:00 EET",
       "featured": true,
       "type": "event",
       "sport": "Football",
-      "date": "7 Dec",
-      "title": "Sevilla vs Málaga",
-      "competition": "La Liga",
-      "stage": "Matchday 15",
+      "date": "8 Dec",
+      "title": "Barcelona vs Manchester City",
+      "competition": "UEFA Champions League",
+      "stage": "League phase · Matchday 6",
       "status": "Featured",
       "signals": [
-        "Official La Liga fixture",
-        "Kick-off 22:00 EET (Europe/Tallinn)"
-      ]
-    },
-    {
-      "id": "venezia-sassuolo-dec7",
-      "home": "Venezia",
-      "away": "Sassuolo",
-      "time": "19:30 EET",
-      "featured": false,
-      "type": "event",
-      "sport": "Football",
-      "date": "7 Dec",
-      "title": "Venezia vs Sassuolo",
-      "competition": "Serie A",
-      "stage": "Matchday 14",
-      "status": "Upcoming",
-      "signals": [
-        "Official Serie A fixture",
-        "Kick-off 19:30 EET (Europe/Tallinn)"
-      ]
-    },
-    {
-      "id": "guiseley-notts-county-dec7",
-      "home": "Guiseley",
-      "away": "Notts County",
-      "time": "21:30 EET",
-      "featured": false,
-      "type": "event",
-      "sport": "Football",
-      "date": "7 Dec",
-      "title": "Guiseley vs Notts County",
-      "competition": "FA Cup",
-      "stage": "Second Round",
-      "status": "Upcoming",
-      "signals": [
-        "Official FA Cup fixture",
-        "Kick-off 21:30 EET (Europe/Tallinn)"
-      ]
-    },
-    {
-      "id": "fiorentina-cagliari-dec7",
-      "home": "Fiorentina",
-      "away": "Cagliari",
-      "time": "21:45 EET",
-      "featured": false,
-      "type": "event",
-      "sport": "Football",
-      "date": "7 Dec",
-      "title": "Fiorentina vs Cagliari",
-      "competition": "Serie A",
-      "stage": "Matchday 14",
-      "status": "Upcoming",
-      "signals": [
-        "Official Serie A fixture",
-        "Kick-off 21:45 EET (Europe/Tallinn)"
-      ]
-    },
-    {
-      "id": "hibernian-rangers-dec7",
-      "home": "Hibernian",
-      "away": "Rangers",
-      "time": "22:00 EET",
-      "featured": false,
-      "type": "event",
-      "sport": "Football",
-      "date": "7 Dec",
-      "title": "Hibernian vs Rangers",
-      "competition": "Scottish Premiership",
-      "stage": "League fixture",
-      "status": "Upcoming",
-      "signals": [
-        "Official Scottish Premiership fixture",
+        "Official UEFA Champions League fixture",
         "Kick-off 22:00 EET (Europe/Tallinn)"
       ]
     },
@@ -183,24 +111,6 @@
       ]
     },
     {
-      "id": "barcelona-man-city-dec8",
-      "home": "Barcelona",
-      "away": "Manchester City",
-      "time": "22:00 EET",
-      "featured": false,
-      "type": "event",
-      "sport": "Football",
-      "date": "8 Dec",
-      "title": "Barcelona vs Manchester City",
-      "competition": "UEFA Champions League",
-      "stage": "League phase · Matchday 6",
-      "status": "Upcoming",
-      "signals": [
-        "Official UEFA Champions League fixture",
-        "Kick-off 22:00 EET (Europe/Tallinn)"
-      ]
-    },
-    {
       "id": "bayern-slavia-dec8",
       "home": "Bayern München",
       "away": "Slavia Praha",
@@ -253,6 +163,116 @@
         "Official UEFA Champions League fixture",
         "Kick-off 22:00 EET (Europe/Tallinn)"
       ]
+    },
+    {
+      "id": "sevilla-malaga-dec7",
+      "home": "Sevilla",
+      "away": "Málaga",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "7 Dec",
+      "title": "Sevilla 6-1 Málaga",
+      "competition": "La Liga",
+      "stage": "Matchday 15",
+      "status": "Result",
+      "signals": [
+        "Final score: 6-1",
+        "Result verified after full time"
+      ],
+      "hs": "6",
+      "as": "1",
+      "homeScore": "6",
+      "awayScore": "1"
+    },
+    {
+      "id": "venezia-sassuolo-dec7",
+      "home": "Venezia",
+      "away": "Sassuolo",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "7 Dec",
+      "title": "Venezia 2-1 Sassuolo",
+      "competition": "Serie A",
+      "stage": "Matchday 14",
+      "status": "Result",
+      "signals": [
+        "Final score: 2-1",
+        "Result verified after full time"
+      ],
+      "hs": "2",
+      "as": "1",
+      "homeScore": "2",
+      "awayScore": "1"
+    },
+    {
+      "id": "guiseley-notts-county-dec7",
+      "home": "Guiseley",
+      "away": "Notts County",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "7 Dec",
+      "title": "Guiseley 2-4 Notts County",
+      "competition": "FA Cup",
+      "stage": "Second Round",
+      "status": "Result",
+      "signals": [
+        "Final score: 2-4",
+        "Result verified after full time"
+      ],
+      "hs": "2",
+      "as": "4",
+      "homeScore": "2",
+      "awayScore": "4"
+    },
+    {
+      "id": "fiorentina-cagliari-dec7",
+      "home": "Fiorentina",
+      "away": "Cagliari",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "7 Dec",
+      "title": "Fiorentina 3-1 Cagliari",
+      "competition": "Serie A",
+      "stage": "Matchday 14",
+      "status": "Result",
+      "signals": [
+        "Final score: 3-1",
+        "Result verified after full time"
+      ],
+      "hs": "3",
+      "as": "1",
+      "homeScore": "3",
+      "awayScore": "1"
+    },
+    {
+      "id": "hibernian-rangers-dec7",
+      "home": "Hibernian",
+      "away": "Rangers",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "7 Dec",
+      "title": "Hibernian 1-2 Rangers",
+      "competition": "Scottish Premiership",
+      "stage": "League fixture",
+      "status": "Result",
+      "signals": [
+        "Final score: 1-2",
+        "Result verified after full time"
+      ],
+      "hs": "1",
+      "as": "2",
+      "homeScore": "1",
+      "awayScore": "2"
     },
     {
       "id": "tottenham-arsenal-dec6",
