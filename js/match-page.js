@@ -1,91 +1,13 @@
 const GLOBAL_MATCH_RADAR = [
   {
-    "id": "barcelona-man-city-dec8",
-    "league": "Football · UEFA Champions League",
-    "date": "8 Dec 2026",
+    "id": "elche-sevilla-dec11",
+    "league": "Football · La Liga",
+    "date": "11 Dec 2026",
     "time": "22:00 EET",
-    "stadium": "League phase · Matchday 6",
-    "home": "Barcelona",
-    "away": "Manchester City",
-    "homeShort": "B",
-    "awayShort": "MC",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "UPCOMING",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified schedule",
-    "summary": "Barcelona face Manchester City in Champions League Matchday 6. Kick-off is 22:00 EET in Europe/Tallinn.",
-    "bestTip": "No verified prediction",
-    "goalsLean": "No verified metric",
-    "btts": "No verified metric",
-    "factors": [
-      "Official UEFA fixture",
-      "22:00 EET",
-      "No invented odds"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Schedule verified 8 Dec"
-    ],
-    "awayStats": [
-      "Schedule verified 8 Dec"
-    ],
-    "quickInsightTitle": "Verified fixture",
-    "quickInsight": "Barcelona vs Manchester City · 8 December · 22:00 EET.",
-    "related": []
-  },
-  {
-    "id": "viking-feyenoord-dec8",
-    "league": "Football · UEFA Champions League",
-    "date": "8 Dec 2026",
-    "time": "19:45 EET",
-    "stadium": "League phase · Matchday 6",
-    "home": "Viking",
-    "away": "Feyenoord",
-    "homeShort": "V",
-    "awayShort": "F",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "UPCOMING",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified schedule",
-    "summary": "Viking face Feyenoord in Champions League Matchday 6. Kick-off is 19:45 EET in Europe/Tallinn.",
-    "bestTip": "No verified prediction",
-    "goalsLean": "No verified metric",
-    "btts": "No verified metric",
-    "factors": [
-      "Official UEFA fixture",
-      "19:45 EET",
-      "No invented odds"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Schedule verified 8 Dec"
-    ],
-    "awayStats": [
-      "Schedule verified 8 Dec"
-    ],
-    "quickInsightTitle": "Verified fixture",
-    "quickInsight": "Viking vs Feyenoord · 8 December · 19:45 EET.",
-    "related": []
-  },
-  {
-    "id": "villarreal-sabah-dec8",
-    "league": "Football · UEFA Champions League",
-    "date": "8 Dec 2026",
-    "time": "19:45 EET",
-    "stadium": "League phase · Matchday 6",
-    "home": "Villarreal",
-    "away": "Sabah",
-    "homeShort": "V",
+    "stadium": "Matchday 16",
+    "home": "Elche",
+    "away": "Sevilla",
+    "homeShort": "E",
     "awayShort": "S",
     "homeLogo": "assets/bet-logo.png?v=2",
     "awayLogo": "assets/bet-logo.png?v=2",
@@ -95,37 +17,37 @@ const GLOBAL_MATCH_RADAR = [
     "awayPct": 0,
     "confidence": 100,
     "confidenceLabel": "Verified schedule",
-    "summary": "Villarreal face Sabah in Champions League Matchday 6. Kick-off is 19:45 EET in Europe/Tallinn.",
+    "summary": "Elche face Sevilla on 11 December. Kick-off is 22:00 EET in Europe/Tallinn.",
     "bestTip": "No verified prediction",
     "goalsLean": "No verified metric",
     "btts": "No verified metric",
     "factors": [
-      "Official UEFA fixture",
-      "19:45 EET",
+      "Official La Liga fixture",
+      "22:00 EET",
       "No invented odds"
     ],
     "formHome": [],
     "formAway": [],
     "homeStats": [
-      "Schedule verified 8 Dec"
+      "Schedule verified 11 Dec"
     ],
     "awayStats": [
-      "Schedule verified 8 Dec"
+      "Schedule verified 11 Dec"
     ],
     "quickInsightTitle": "Verified fixture",
-    "quickInsight": "Villarreal vs Sabah · 8 December · 19:45 EET.",
+    "quickInsight": "Elche vs Sevilla · 11 December · 22:00 EET.",
     "related": []
   },
   {
-    "id": "aek-galatasaray-dec8",
-    "league": "Football · UEFA Champions League",
-    "date": "8 Dec 2026",
-    "time": "22:00 EET",
-    "stadium": "League phase · Matchday 6",
-    "home": "AEK Athens",
-    "away": "Galatasaray",
-    "homeShort": "AA",
-    "awayShort": "G",
+    "id": "auxerre-toulouse-dec11",
+    "league": "Football · Ligue 1",
+    "date": "11 Dec 2026",
+    "time": "21:45 EET",
+    "stadium": "Matchday 14",
+    "home": "Auxerre",
+    "away": "Toulouse",
+    "homeShort": "A",
+    "awayShort": "T",
     "homeLogo": "assets/bet-logo.png?v=2",
     "awayLogo": "assets/bet-logo.png?v=2",
     "projectedScore": "UPCOMING",
@@ -134,32 +56,656 @@ const GLOBAL_MATCH_RADAR = [
     "awayPct": 0,
     "confidence": 100,
     "confidenceLabel": "Verified schedule",
-    "summary": "AEK Athens face Galatasaray in Champions League Matchday 6. Kick-off is 22:00 EET in Europe/Tallinn.",
+    "summary": "Auxerre face Toulouse on 11 December. Kick-off is 21:45 EET in Europe/Tallinn.",
     "bestTip": "No verified prediction",
     "goalsLean": "No verified metric",
     "btts": "No verified metric",
     "factors": [
-      "Official UEFA fixture",
-      "22:00 EET",
+      "Official Ligue 1 fixture",
+      "21:45 EET",
       "No invented odds"
     ],
     "formHome": [],
     "formAway": [],
     "homeStats": [
-      "Schedule verified 8 Dec"
+      "Schedule verified 11 Dec"
     ],
     "awayStats": [
-      "Schedule verified 8 Dec"
+      "Schedule verified 11 Dec"
     ],
     "quickInsightTitle": "Verified fixture",
-    "quickInsight": "AEK Athens vs Galatasaray · 8 December · 22:00 EET.",
+    "quickInsight": "Auxerre vs Toulouse · 11 December · 21:45 EET.",
+    "related": []
+  },
+  {
+    "id": "hamburg-schalke-dec11",
+    "league": "Football · Bundesliga",
+    "date": "11 Dec 2026",
+    "time": "21:30 EET",
+    "stadium": "Matchday 13",
+    "home": "Hamburg",
+    "away": "Schalke 04",
+    "homeShort": "H",
+    "awayShort": "S0",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Hamburg face Schalke 04 on 11 December. Kick-off is 21:30 EET in Europe/Tallinn.",
+    "bestTip": "No verified prediction",
+    "goalsLean": "No verified metric",
+    "btts": "No verified metric",
+    "factors": [
+      "Official Bundesliga fixture",
+      "21:30 EET",
+      "No invented odds"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 11 Dec"
+    ],
+    "awayStats": [
+      "Schedule verified 11 Dec"
+    ],
+    "quickInsightTitle": "Verified fixture",
+    "quickInsight": "Hamburg vs Schalke 04 · 11 December · 21:30 EET.",
+    "related": []
+  },
+  {
+    "id": "udinese-frosinone-dec11",
+    "league": "Football · Serie A",
+    "date": "11 Dec 2026",
+    "time": "20:45 EET",
+    "stadium": "Matchday 15",
+    "home": "Udinese",
+    "away": "Frosinone",
+    "homeShort": "U",
+    "awayShort": "F",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Udinese face Frosinone on 11 December. Kick-off is 20:45 EET in Europe/Tallinn.",
+    "bestTip": "No verified prediction",
+    "goalsLean": "No verified metric",
+    "btts": "No verified metric",
+    "factors": [
+      "Official Serie A fixture",
+      "20:45 EET",
+      "No invented odds"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 11 Dec"
+    ],
+    "awayStats": [
+      "Schedule verified 11 Dec"
+    ],
+    "quickInsightTitle": "Verified fixture",
+    "quickInsight": "Udinese vs Frosinone · 11 December · 20:45 EET.",
+    "related": []
+  },
+  {
+    "id": "stuttgart-lille-dec9",
+    "league": "Football · UEFA Champions League",
+    "date": "9 Dec 2026",
+    "time": "Final",
+    "stadium": "League phase · Matchday 6",
+    "home": "Stuttgart",
+    "away": "Lille",
+    "homeShort": "S",
+    "awayShort": "L",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "0-1 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Stuttgart 0-1 Lille. Final score verified by UEFA.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 0-1",
+    "btts": "No verified metric",
+    "factors": [
+      "Official UEFA result",
+      "9 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Stuttgart 0-1 Lille · 9 Dec.",
+    "related": []
+  },
+  {
+    "id": "psv-atletico-dec9",
+    "league": "Football · UEFA Champions League",
+    "date": "9 Dec 2026",
+    "time": "Final",
+    "stadium": "League phase · Matchday 6",
+    "home": "PSV",
+    "away": "Atlético de Madrid",
+    "homeShort": "P",
+    "awayShort": "AD",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "1-1 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "PSV 1-1 Atlético de Madrid. Final score verified by UEFA.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 1-1",
+    "btts": "No verified metric",
+    "factors": [
+      "Official UEFA result",
+      "9 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "PSV 1-1 Atlético de Madrid · 9 Dec.",
+    "related": []
+  },
+  {
+    "id": "lens-bodo-glimt-dec9",
+    "league": "Football · UEFA Champions League",
+    "date": "9 Dec 2026",
+    "time": "Final",
+    "stadium": "League phase · Matchday 6",
+    "home": "Lens",
+    "away": "Bodø/Glimt",
+    "homeShort": "L",
+    "awayShort": "B",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "4-0 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Lens 4-0 Bodø/Glimt. Final score verified by UEFA.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 4-0",
+    "btts": "No verified metric",
+    "factors": [
+      "Official UEFA result",
+      "9 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Lens 4-0 Bodø/Glimt · 9 Dec.",
+    "related": []
+  },
+  {
+    "id": "liverpool-porto-dec9",
+    "league": "Football · UEFA Champions League",
+    "date": "9 Dec 2026",
+    "time": "Final",
+    "stadium": "League phase · Matchday 6",
+    "home": "Liverpool",
+    "away": "Porto",
+    "homeShort": "L",
+    "awayShort": "P",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "1-2 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Liverpool 1-2 Porto. Final score verified by UEFA.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 1-2",
+    "btts": "No verified metric",
+    "factors": [
+      "Official UEFA result",
+      "9 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Liverpool 1-2 Porto · 9 Dec.",
+    "related": []
+  },
+  {
+    "id": "lask-fenerbahce-dec9",
+    "league": "Football · UEFA Champions League",
+    "date": "9 Dec 2026",
+    "time": "Final",
+    "stadium": "League phase · Matchday 6",
+    "home": "LASK",
+    "away": "Fenerbahçe",
+    "homeShort": "L",
+    "awayShort": "F",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "2-2 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "LASK 2-2 Fenerbahçe. Final score verified by UEFA.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 2-2",
+    "btts": "No verified metric",
+    "factors": [
+      "Official UEFA result",
+      "9 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "LASK 2-2 Fenerbahçe · 9 Dec.",
+    "related": []
+  },
+  {
+    "id": "dortmund-inter-dec9",
+    "league": "Football · UEFA Champions League",
+    "date": "9 Dec 2026",
+    "time": "Final",
+    "stadium": "League phase · Matchday 6",
+    "home": "Borussia Dortmund",
+    "away": "Inter",
+    "homeShort": "BD",
+    "awayShort": "I",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "2-1 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Borussia Dortmund 2-1 Inter. Final score verified by UEFA.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 2-1",
+    "btts": "No verified metric",
+    "factors": [
+      "Official UEFA result",
+      "9 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Borussia Dortmund 2-1 Inter · 9 Dec.",
+    "related": []
+  },
+  {
+    "id": "arsenal-real-madrid-dec9",
+    "league": "Football · UEFA Champions League",
+    "date": "9 Dec 2026",
+    "time": "Final",
+    "stadium": "League phase · Matchday 6",
+    "home": "Arsenal",
+    "away": "Real Madrid",
+    "homeShort": "A",
+    "awayShort": "RM",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "2-4 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Arsenal 2-4 Real Madrid. Final score verified by UEFA.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 2-4",
+    "btts": "No verified metric",
+    "factors": [
+      "Official UEFA result",
+      "9 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Arsenal 2-4 Real Madrid · 9 Dec.",
+    "related": []
+  },
+  {
+    "id": "slovan-shakhtar-dec9",
+    "league": "Football · UEFA Champions League",
+    "date": "9 Dec 2026",
+    "time": "Final",
+    "stadium": "League phase · Matchday 6",
+    "home": "Slovan Bratislava",
+    "away": "Shakhtar Donetsk",
+    "homeShort": "SB",
+    "awayShort": "SD",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "0-3 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Slovan Bratislava 0-3 Shakhtar Donetsk. Final score verified by UEFA.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 0-3",
+    "btts": "No verified metric",
+    "factors": [
+      "Official UEFA result",
+      "9 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Slovan Bratislava 0-3 Shakhtar Donetsk · 9 Dec.",
+    "related": []
+  },
+  {
+    "id": "real-betis-como-dec9",
+    "league": "Football · UEFA Champions League",
+    "date": "9 Dec 2026",
+    "time": "Final",
+    "stadium": "League phase · Matchday 6",
+    "home": "Real Betis",
+    "away": "Como",
+    "homeShort": "RB",
+    "awayShort": "C",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "0-0 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Real Betis 0-0 Como. Final score verified by UEFA.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 0-0",
+    "btts": "No verified metric",
+    "factors": [
+      "Official UEFA result",
+      "9 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Real Betis 0-0 Como · 9 Dec.",
+    "related": []
+  },
+  {
+    "id": "napoli-club-brugge-dec8",
+    "league": "Football · UEFA Champions League",
+    "date": "8 Dec 2026",
+    "time": "Final",
+    "stadium": "League phase · Matchday 6",
+    "home": "Napoli",
+    "away": "Club Brugge",
+    "homeShort": "N",
+    "awayShort": "CB",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "2-1 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Napoli 2-1 Club Brugge. Final score verified by UEFA.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 2-1",
+    "btts": "No verified metric",
+    "factors": [
+      "Official UEFA result",
+      "8 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Napoli 2-1 Club Brugge · 8 Dec.",
+    "related": []
+  },
+  {
+    "id": "man-united-leipzig-dec8",
+    "league": "Football · UEFA Champions League",
+    "date": "8 Dec 2026",
+    "time": "Final",
+    "stadium": "League phase · Matchday 6",
+    "home": "Manchester United",
+    "away": "RB Leipzig",
+    "homeShort": "MU",
+    "awayShort": "RL",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "1-1 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Manchester United 1-1 RB Leipzig. Final score verified by UEFA.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 1-1",
+    "btts": "No verified metric",
+    "factors": [
+      "Official UEFA result",
+      "8 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Manchester United 1-1 RB Leipzig · 8 Dec.",
+    "related": []
+  },
+  {
+    "id": "bayern-slavia-dec8",
+    "league": "Football · UEFA Champions League",
+    "date": "8 Dec 2026",
+    "time": "Final",
+    "stadium": "League phase · Matchday 6",
+    "home": "Bayern München",
+    "away": "Slavia Praha",
+    "homeShort": "BM",
+    "awayShort": "SP",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "3-5 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Bayern München 3-5 Slavia Praha. Final score verified by UEFA.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 3-5",
+    "btts": "No verified metric",
+    "factors": [
+      "Official UEFA result",
+      "8 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Bayern München 3-5 Slavia Praha · 8 Dec.",
+    "related": []
+  },
+  {
+    "id": "barcelona-man-city-dec8",
+    "league": "Football · UEFA Champions League",
+    "date": "8 Dec 2026",
+    "time": "Final",
+    "stadium": "League phase · Matchday 6",
+    "home": "Barcelona",
+    "away": "Manchester City",
+    "homeShort": "B",
+    "awayShort": "MC",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "2-1 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Barcelona 2-1 Manchester City. Final score verified by UEFA.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 2-1",
+    "btts": "No verified metric",
+    "factors": [
+      "Official UEFA result",
+      "8 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Barcelona 2-1 Manchester City · 8 Dec.",
+    "related": []
+  },
+  {
+    "id": "aston-villa-psg-dec8",
+    "league": "Football · UEFA Champions League",
+    "date": "8 Dec 2026",
+    "time": "Final",
+    "stadium": "League phase · Matchday 6",
+    "home": "Aston Villa",
+    "away": "Paris Saint-Germain",
+    "homeShort": "AV",
+    "awayShort": "PS",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "1-1 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Aston Villa 1-1 Paris Saint-Germain. Final score verified by UEFA.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 1-1",
+    "btts": "No verified metric",
+    "factors": [
+      "Official UEFA result",
+      "8 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Aston Villa 1-1 Paris Saint-Germain · 8 Dec.",
     "related": []
   },
   {
     "id": "roma-sporting-dec8",
     "league": "Football · UEFA Champions League",
     "date": "8 Dec 2026",
-    "time": "22:00 EET",
+    "time": "Final",
     "stadium": "League phase · Matchday 6",
     "home": "Roma",
     "away": "Sporting CP",
@@ -167,31 +713,148 @@ const GLOBAL_MATCH_RADAR = [
     "awayShort": "SC",
     "homeLogo": "assets/bet-logo.png?v=2",
     "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "UPCOMING",
+    "projectedScore": "0-0 FINAL",
     "homePct": 0,
     "drawPct": 0,
     "awayPct": 0,
     "confidence": 100,
-    "confidenceLabel": "Verified schedule",
-    "summary": "Roma face Sporting CP in Champions League Matchday 6. Kick-off is 22:00 EET in Europe/Tallinn.",
-    "bestTip": "No verified prediction",
-    "goalsLean": "No verified metric",
+    "confidenceLabel": "Verified result",
+    "summary": "Roma 0-0 Sporting CP. Final score verified by UEFA.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 0-0",
     "btts": "No verified metric",
     "factors": [
-      "Official UEFA fixture",
-      "22:00 EET",
-      "No invented odds"
+      "Official UEFA result",
+      "8 Dec 2026",
+      "No invented metrics"
     ],
     "formHome": [],
     "formAway": [],
     "homeStats": [
-      "Schedule verified 8 Dec"
+      "Final score verified"
     ],
     "awayStats": [
-      "Schedule verified 8 Dec"
+      "Final score verified"
     ],
-    "quickInsightTitle": "Verified fixture",
-    "quickInsight": "Roma vs Sporting CP · 8 December · 22:00 EET.",
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Roma 0-0 Sporting CP · 8 Dec.",
+    "related": []
+  },
+  {
+    "id": "aek-galatasaray-dec8",
+    "league": "Football · UEFA Champions League",
+    "date": "8 Dec 2026",
+    "time": "Final",
+    "stadium": "League phase · Matchday 6",
+    "home": "AEK Athens",
+    "away": "Galatasaray",
+    "homeShort": "AA",
+    "awayShort": "G",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "3-3 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "AEK Athens 3-3 Galatasaray. Final score verified by UEFA.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 3-3",
+    "btts": "No verified metric",
+    "factors": [
+      "Official UEFA result",
+      "8 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "AEK Athens 3-3 Galatasaray · 8 Dec.",
+    "related": []
+  },
+  {
+    "id": "villarreal-sabah-dec8",
+    "league": "Football · UEFA Champions League",
+    "date": "8 Dec 2026",
+    "time": "Final",
+    "stadium": "League phase · Matchday 6",
+    "home": "Villarreal",
+    "away": "Sabah",
+    "homeShort": "V",
+    "awayShort": "S",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "4-2 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Villarreal 4-2 Sabah. Final score verified by UEFA.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 4-2",
+    "btts": "No verified metric",
+    "factors": [
+      "Official UEFA result",
+      "8 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Villarreal 4-2 Sabah · 8 Dec.",
+    "related": []
+  },
+  {
+    "id": "viking-feyenoord-dec8",
+    "league": "Football · UEFA Champions League",
+    "date": "8 Dec 2026",
+    "time": "Final",
+    "stadium": "League phase · Matchday 6",
+    "home": "Viking",
+    "away": "Feyenoord",
+    "homeShort": "V",
+    "awayShort": "F",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "3-2 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Viking 3-2 Feyenoord. Final score verified by UEFA.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 3-2",
+    "btts": "No verified metric",
+    "factors": [
+      "Official UEFA result",
+      "8 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Viking 3-2 Feyenoord · 8 Dec.",
     "related": []
   },
   {
@@ -231,84 +894,6 @@ const GLOBAL_MATCH_RADAR = [
     ],
     "quickInsightTitle": "Verified fixture",
     "quickInsight": "Aston Villa vs Paris Saint-Germain · 8 December · 22:00 EET.",
-    "related": []
-  },
-  {
-    "id": "bayern-slavia-dec8",
-    "league": "Football · UEFA Champions League",
-    "date": "8 Dec 2026",
-    "time": "22:00 EET",
-    "stadium": "League phase · Matchday 6",
-    "home": "Bayern München",
-    "away": "Slavia Praha",
-    "homeShort": "BM",
-    "awayShort": "SP",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "UPCOMING",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified schedule",
-    "summary": "Bayern München face Slavia Praha in Champions League Matchday 6. Kick-off is 22:00 EET in Europe/Tallinn.",
-    "bestTip": "No verified prediction",
-    "goalsLean": "No verified metric",
-    "btts": "No verified metric",
-    "factors": [
-      "Official UEFA fixture",
-      "22:00 EET",
-      "No invented odds"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Schedule verified 8 Dec"
-    ],
-    "awayStats": [
-      "Schedule verified 8 Dec"
-    ],
-    "quickInsightTitle": "Verified fixture",
-    "quickInsight": "Bayern München vs Slavia Praha · 8 December · 22:00 EET.",
-    "related": []
-  },
-  {
-    "id": "man-united-leipzig-dec8",
-    "league": "Football · UEFA Champions League",
-    "date": "8 Dec 2026",
-    "time": "22:00 EET",
-    "stadium": "League phase · Matchday 6",
-    "home": "Manchester United",
-    "away": "RB Leipzig",
-    "homeShort": "MU",
-    "awayShort": "RL",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "UPCOMING",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified schedule",
-    "summary": "Manchester United face RB Leipzig in Champions League Matchday 6. Kick-off is 22:00 EET in Europe/Tallinn.",
-    "bestTip": "No verified prediction",
-    "goalsLean": "No verified metric",
-    "btts": "No verified metric",
-    "factors": [
-      "Official UEFA fixture",
-      "22:00 EET",
-      "No invented odds"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Schedule verified 8 Dec"
-    ],
-    "awayStats": [
-      "Schedule verified 8 Dec"
-    ],
-    "quickInsightTitle": "Verified fixture",
-    "quickInsight": "Manchester United vs RB Leipzig · 8 December · 22:00 EET.",
     "related": []
   },
   {
@@ -4191,7 +4776,7 @@ const GLOBAL_MATCH_RADAR = [
       }
     ]
   }
-]
+];
 function normalizeAlias(value){return String(value||"").toLowerCase().replace(/&/g,"and").replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"")}
 function setText(id,value){const element=document.getElementById(id);if(element)element.textContent=value}
 function setHtml(id,value){const element=document.getElementById(id);if(element)element.innerHTML=value}

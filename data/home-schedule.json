@@ -1,95 +1,797 @@
 {
-  "updatedAt": "2026-12-08T00:01:00+02:00",
-  "featuredId": "barcelona-man-city-dec8",
+  "updatedAt": "2026-12-11T00:01:00+02:00",
+  "featuredId": "elche-sevilla-dec11",
   "events": [
     {
-      "id": "barcelona-man-city-dec8",
-      "home": "Barcelona",
-      "away": "Manchester City",
+      "id": "elche-sevilla-dec11",
+      "home": "Elche",
+      "away": "Sevilla",
       "time": "22:00 EET",
+      "date": "11 Dec",
+      "competition": "La Liga",
+      "stage": "Matchday 16",
+      "status": "Featured",
       "featured": true,
+      "signals": [
+        "Official LaLiga fixture",
+        "Kick-off 22:00 EET (Europe/Tallinn)"
+      ],
       "type": "event",
       "sport": "Football",
-      "date": "8 Dec",
-      "title": "Barcelona vs Manchester City",
-      "competition": "UEFA Champions League",
-      "stage": "League phase · Matchday 6",
-      "status": "Featured",
+      "title": "Elche vs Sevilla"
+    },
+    {
+      "id": "auxerre-toulouse-dec11",
+      "home": "Auxerre",
+      "away": "Toulouse",
+      "time": "21:45 EET",
+      "date": "11 Dec",
+      "competition": "Ligue 1",
+      "stage": "Matchday 14",
+      "status": "Upcoming",
+      "featured": false,
       "signals": [
-        "Official UEFA Champions League fixture",
-        "Kick-off 22:00 EET (Europe/Tallinn)"
+        "Official Ligue 1 fixture",
+        "Kick-off 21:45 EET (Europe/Tallinn)"
+      ],
+      "type": "event",
+      "sport": "Football",
+      "title": "Auxerre vs Toulouse"
+    },
+    {
+      "id": "hamburg-schalke-dec11",
+      "home": "Hamburg",
+      "away": "Schalke 04",
+      "time": "21:30 EET",
+      "date": "11 Dec",
+      "competition": "Bundesliga",
+      "stage": "Matchday 13",
+      "status": "Upcoming",
+      "featured": false,
+      "signals": [
+        "Official Bundesliga fixture",
+        "Kick-off 21:30 EET (Europe/Tallinn)"
+      ],
+      "type": "event",
+      "sport": "Football",
+      "title": "Hamburg vs Schalke 04"
+    },
+    {
+      "id": "udinese-frosinone-dec11",
+      "home": "Udinese",
+      "away": "Frosinone",
+      "time": "20:45 EET",
+      "date": "11 Dec",
+      "competition": "Serie A",
+      "stage": "Matchday 15",
+      "status": "Upcoming",
+      "featured": false,
+      "signals": [
+        "Official Lega Serie A fixture",
+        "Kick-off 20:45 EET (Europe/Tallinn)"
+      ],
+      "type": "event",
+      "sport": "Football",
+      "title": "Udinese vs Frosinone"
+    },
+    {
+      "id": "az-sturm-dec10",
+      "home": "AZ Alkmaar",
+      "away": "Sturm Graz",
+      "time": "Awaiting verification",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "10 Dec",
+      "title": "AZ Alkmaar vs Sturm Graz",
+      "competition": "UEFA Europa League",
+      "stage": "League phase · Matchday 6",
+      "status": "Awaiting verified final score",
+      "signals": [
+        "Fixture verified by UEFA",
+        "Final score not confirmed at last check"
+      ]
+    },
+    {
+      "id": "ararat-nec-dec10",
+      "home": "Ararat-Armenia",
+      "away": "NEC",
+      "time": "Awaiting verification",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "10 Dec",
+      "title": "Ararat-Armenia vs NEC",
+      "competition": "UEFA Europa League",
+      "stage": "League phase · Matchday 6",
+      "status": "Awaiting verified final score",
+      "signals": [
+        "Fixture verified by UEFA",
+        "Final score not confirmed at last check"
+      ]
+    },
+    {
+      "id": "hapoel-juventus-dec10",
+      "home": "Hapoel Be’er Sheva",
+      "away": "Juventus",
+      "time": "Awaiting verification",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "10 Dec",
+      "title": "Hapoel Be’er Sheva vs Juventus",
+      "competition": "UEFA Europa League",
+      "stage": "League phase · Matchday 6",
+      "status": "Awaiting verified final score",
+      "signals": [
+        "Fixture verified by UEFA",
+        "Final score not confirmed at last check"
+      ]
+    },
+    {
+      "id": "jagiellonia-crystal-palace-dec10",
+      "home": "Jagiellonia",
+      "away": "Crystal Palace",
+      "time": "Awaiting verification",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "10 Dec",
+      "title": "Jagiellonia vs Crystal Palace",
+      "competition": "UEFA Europa League",
+      "stage": "League phase · Matchday 6",
+      "status": "Awaiting verified final score",
+      "signals": [
+        "Fixture verified by UEFA",
+        "Final score not confirmed at last check"
+      ]
+    },
+    {
+      "id": "marseille-celta-dec10",
+      "home": "Marseille",
+      "away": "Celta",
+      "time": "Awaiting verification",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "10 Dec",
+      "title": "Marseille vs Celta",
+      "competition": "UEFA Europa League",
+      "stage": "League phase · Matchday 6",
+      "status": "Awaiting verified final score",
+      "signals": [
+        "Fixture verified by UEFA",
+        "Final score not confirmed at last check"
+      ]
+    },
+    {
+      "id": "omonia-celtic-dec10",
+      "home": "Omonia",
+      "away": "Celtic",
+      "time": "Awaiting verification",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "10 Dec",
+      "title": "Omonia vs Celtic",
+      "competition": "UEFA Europa League",
+      "stage": "League phase · Matchday 6",
+      "status": "Awaiting verified final score",
+      "signals": [
+        "Fixture verified by UEFA",
+        "Final score not confirmed at last check"
+      ]
+    },
+    {
+      "id": "anderlecht-hoffenheim-dec10",
+      "home": "Anderlecht",
+      "away": "Hoffenheim",
+      "time": "Awaiting verification",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "10 Dec",
+      "title": "Anderlecht vs Hoffenheim",
+      "competition": "UEFA Europa League",
+      "stage": "League phase · Matchday 6",
+      "status": "Awaiting verified final score",
+      "signals": [
+        "Fixture verified by UEFA",
+        "Final score not confirmed at last check"
+      ]
+    },
+    {
+      "id": "rennes-dinamo-zagreb-dec10",
+      "home": "Rennes",
+      "away": "Dinamo Zagreb",
+      "time": "Awaiting verification",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "10 Dec",
+      "title": "Rennes vs Dinamo Zagreb",
+      "competition": "UEFA Europa League",
+      "stage": "League phase · Matchday 6",
+      "status": "Awaiting verified final score",
+      "signals": [
+        "Fixture verified by UEFA",
+        "Final score not confirmed at last check"
+      ]
+    },
+    {
+      "id": "celje-olympiacos-dec10",
+      "home": "Celje",
+      "away": "Olympiacos",
+      "time": "Awaiting verification",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "10 Dec",
+      "title": "Celje vs Olympiacos",
+      "competition": "UEFA Europa League",
+      "stage": "League phase · Matchday 6",
+      "status": "Awaiting verified final score",
+      "signals": [
+        "Fixture verified by UEFA",
+        "Final score not confirmed at last check"
+      ]
+    },
+    {
+      "id": "milan-sunderland-dec10",
+      "home": "Milan",
+      "away": "Sunderland",
+      "time": "Awaiting verification",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "10 Dec",
+      "title": "Milan vs Sunderland",
+      "competition": "UEFA Europa League",
+      "stage": "League phase · Matchday 6",
+      "status": "Awaiting verified final score",
+      "signals": [
+        "Fixture verified by UEFA",
+        "Final score not confirmed at last check"
+      ]
+    },
+    {
+      "id": "bournemouth-plzen-dec10",
+      "home": "Bournemouth",
+      "away": "Viktoria Plzeň",
+      "time": "Awaiting verification",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "10 Dec",
+      "title": "Bournemouth vs Viktoria Plzeň",
+      "competition": "UEFA Europa League",
+      "stage": "League phase · Matchday 6",
+      "status": "Awaiting verified final score",
+      "signals": [
+        "Fixture verified by UEFA",
+        "Final score not confirmed at last check"
+      ]
+    },
+    {
+      "id": "leverkusen-besiktas-dec10",
+      "home": "Bayer Leverkusen",
+      "away": "Beşiktaş",
+      "time": "Awaiting verification",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "10 Dec",
+      "title": "Bayer Leverkusen vs Beşiktaş",
+      "competition": "UEFA Europa League",
+      "stage": "League phase · Matchday 6",
+      "status": "Awaiting verified final score",
+      "signals": [
+        "Fixture verified by UEFA",
+        "Final score not confirmed at last check"
+      ]
+    },
+    {
+      "id": "salzburg-sparta-dec10",
+      "home": "Salzburg",
+      "away": "Sparta Praha",
+      "time": "Awaiting verification",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "10 Dec",
+      "title": "Salzburg vs Sparta Praha",
+      "competition": "UEFA Europa League",
+      "stage": "League phase · Matchday 6",
+      "status": "Awaiting verified final score",
+      "signals": [
+        "Fixture verified by UEFA",
+        "Final score not confirmed at last check"
+      ]
+    },
+    {
+      "id": "lech-ferencvaros-dec10",
+      "home": "Lech Poznań",
+      "away": "Ferencváros",
+      "time": "Awaiting verification",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "10 Dec",
+      "title": "Lech Poznań vs Ferencváros",
+      "competition": "UEFA Europa League",
+      "stage": "League phase · Matchday 6",
+      "status": "Awaiting verified final score",
+      "signals": [
+        "Fixture verified by UEFA",
+        "Final score not confirmed at last check"
+      ]
+    },
+    {
+      "id": "lyon-union-sg-dec10",
+      "home": "Lyon",
+      "away": "Union Saint-Gilloise",
+      "time": "Awaiting verification",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "10 Dec",
+      "title": "Lyon vs Union Saint-Gilloise",
+      "competition": "UEFA Europa League",
+      "stage": "League phase · Matchday 6",
+      "status": "Awaiting verified final score",
+      "signals": [
+        "Fixture verified by UEFA",
+        "Final score not confirmed at last check"
+      ]
+    },
+    {
+      "id": "levski-lillestrom-dec10",
+      "home": "Levski Sofia",
+      "away": "Lillestrøm",
+      "time": "Awaiting verification",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "10 Dec",
+      "title": "Levski Sofia vs Lillestrøm",
+      "competition": "UEFA Europa League",
+      "stage": "League phase · Matchday 6",
+      "status": "Awaiting verified final score",
+      "signals": [
+        "Fixture verified by UEFA",
+        "Final score not confirmed at last check"
+      ]
+    },
+    {
+      "id": "real-sociedad-torreense-dec10",
+      "home": "Real Sociedad",
+      "away": "Torreense",
+      "time": "Awaiting verification",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "10 Dec",
+      "title": "Real Sociedad vs Torreense",
+      "competition": "UEFA Europa League",
+      "stage": "League phase · Matchday 6",
+      "status": "Awaiting verified final score",
+      "signals": [
+        "Fixture verified by UEFA",
+        "Final score not confirmed at last check"
+      ]
+    },
+    {
+      "id": "benfica-ofi-dec10",
+      "home": "Benfica",
+      "away": "OFI Crete",
+      "time": "Awaiting verification",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "10 Dec",
+      "title": "Benfica vs OFI Crete",
+      "competition": "UEFA Europa League",
+      "stage": "League phase · Matchday 6",
+      "status": "Awaiting verified final score",
+      "signals": [
+        "Fixture verified by UEFA",
+        "Final score not confirmed at last check"
       ]
     },
     {
       "id": "viking-feyenoord-dec8",
       "home": "Viking",
       "away": "Feyenoord",
-      "time": "19:45 EET",
+      "hs": "3",
+      "as": "2",
+      "homeScore": "3",
+      "awayScore": "2",
+      "time": "Final",
       "featured": false,
       "type": "event",
       "sport": "Football",
       "date": "8 Dec",
-      "title": "Viking vs Feyenoord",
+      "title": "Viking 3-2 Feyenoord",
       "competition": "UEFA Champions League",
       "stage": "League phase · Matchday 6",
-      "status": "Upcoming",
+      "status": "Result",
       "signals": [
-        "Official UEFA Champions League fixture",
-        "Kick-off 19:45 EET (Europe/Tallinn)"
+        "Final score: 3-2",
+        "Result verified by UEFA"
       ]
     },
     {
       "id": "villarreal-sabah-dec8",
       "home": "Villarreal",
       "away": "Sabah",
-      "time": "19:45 EET",
+      "hs": "4",
+      "as": "2",
+      "homeScore": "4",
+      "awayScore": "2",
+      "time": "Final",
       "featured": false,
       "type": "event",
       "sport": "Football",
       "date": "8 Dec",
-      "title": "Villarreal vs Sabah",
+      "title": "Villarreal 4-2 Sabah",
       "competition": "UEFA Champions League",
       "stage": "League phase · Matchday 6",
-      "status": "Upcoming",
+      "status": "Result",
       "signals": [
-        "Official UEFA Champions League fixture",
-        "Kick-off 19:45 EET (Europe/Tallinn)"
+        "Final score: 4-2",
+        "Result verified by UEFA"
       ]
     },
     {
       "id": "aek-galatasaray-dec8",
       "home": "AEK Athens",
       "away": "Galatasaray",
-      "time": "22:00 EET",
+      "hs": "3",
+      "as": "3",
+      "homeScore": "3",
+      "awayScore": "3",
+      "time": "Final",
       "featured": false,
       "type": "event",
       "sport": "Football",
       "date": "8 Dec",
-      "title": "AEK Athens vs Galatasaray",
+      "title": "AEK Athens 3-3 Galatasaray",
       "competition": "UEFA Champions League",
       "stage": "League phase · Matchday 6",
-      "status": "Upcoming",
+      "status": "Result",
       "signals": [
-        "Official UEFA Champions League fixture",
-        "Kick-off 22:00 EET (Europe/Tallinn)"
+        "Final score: 3-3",
+        "Result verified by UEFA"
       ]
     },
     {
       "id": "roma-sporting-dec8",
       "home": "Roma",
       "away": "Sporting CP",
-      "time": "22:00 EET",
+      "hs": "0",
+      "as": "0",
+      "homeScore": "0",
+      "awayScore": "0",
+      "time": "Final",
       "featured": false,
       "type": "event",
       "sport": "Football",
       "date": "8 Dec",
-      "title": "Roma vs Sporting CP",
+      "title": "Roma 0-0 Sporting CP",
       "competition": "UEFA Champions League",
       "stage": "League phase · Matchday 6",
-      "status": "Upcoming",
+      "status": "Result",
       "signals": [
-        "Official UEFA Champions League fixture",
-        "Kick-off 22:00 EET (Europe/Tallinn)"
+        "Final score: 0-0",
+        "Result verified by UEFA"
+      ]
+    },
+    {
+      "id": "aston-villa-psg-dec8",
+      "home": "Aston Villa",
+      "away": "Paris Saint-Germain",
+      "hs": "1",
+      "as": "1",
+      "homeScore": "1",
+      "awayScore": "1",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "8 Dec",
+      "title": "Aston Villa 1-1 Paris Saint-Germain",
+      "competition": "UEFA Champions League",
+      "stage": "League phase · Matchday 6",
+      "status": "Result",
+      "signals": [
+        "Final score: 1-1",
+        "Result verified by UEFA"
+      ]
+    },
+    {
+      "id": "barcelona-man-city-dec8",
+      "home": "Barcelona",
+      "away": "Manchester City",
+      "hs": "2",
+      "as": "1",
+      "homeScore": "2",
+      "awayScore": "1",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "8 Dec",
+      "title": "Barcelona 2-1 Manchester City",
+      "competition": "UEFA Champions League",
+      "stage": "League phase · Matchday 6",
+      "status": "Result",
+      "signals": [
+        "Final score: 2-1",
+        "Result verified by UEFA"
+      ]
+    },
+    {
+      "id": "bayern-slavia-dec8",
+      "home": "Bayern München",
+      "away": "Slavia Praha",
+      "hs": "3",
+      "as": "5",
+      "homeScore": "3",
+      "awayScore": "5",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "8 Dec",
+      "title": "Bayern München 3-5 Slavia Praha",
+      "competition": "UEFA Champions League",
+      "stage": "League phase · Matchday 6",
+      "status": "Result",
+      "signals": [
+        "Final score: 3-5",
+        "Result verified by UEFA"
+      ]
+    },
+    {
+      "id": "man-united-leipzig-dec8",
+      "home": "Manchester United",
+      "away": "RB Leipzig",
+      "hs": "1",
+      "as": "1",
+      "homeScore": "1",
+      "awayScore": "1",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "8 Dec",
+      "title": "Manchester United 1-1 RB Leipzig",
+      "competition": "UEFA Champions League",
+      "stage": "League phase · Matchday 6",
+      "status": "Result",
+      "signals": [
+        "Final score: 1-1",
+        "Result verified by UEFA"
+      ]
+    },
+    {
+      "id": "napoli-club-brugge-dec8",
+      "home": "Napoli",
+      "away": "Club Brugge",
+      "hs": "2",
+      "as": "1",
+      "homeScore": "2",
+      "awayScore": "1",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "8 Dec",
+      "title": "Napoli 2-1 Club Brugge",
+      "competition": "UEFA Champions League",
+      "stage": "League phase · Matchday 6",
+      "status": "Result",
+      "signals": [
+        "Final score: 2-1",
+        "Result verified by UEFA"
+      ]
+    },
+    {
+      "id": "real-betis-como-dec9",
+      "home": "Real Betis",
+      "away": "Como",
+      "hs": "0",
+      "as": "0",
+      "homeScore": "0",
+      "awayScore": "0",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "9 Dec",
+      "title": "Real Betis 0-0 Como",
+      "competition": "UEFA Champions League",
+      "stage": "League phase · Matchday 6",
+      "status": "Result",
+      "signals": [
+        "Final score: 0-0",
+        "Result verified by UEFA"
+      ]
+    },
+    {
+      "id": "slovan-shakhtar-dec9",
+      "home": "Slovan Bratislava",
+      "away": "Shakhtar Donetsk",
+      "hs": "0",
+      "as": "3",
+      "homeScore": "0",
+      "awayScore": "3",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "9 Dec",
+      "title": "Slovan Bratislava 0-3 Shakhtar Donetsk",
+      "competition": "UEFA Champions League",
+      "stage": "League phase · Matchday 6",
+      "status": "Result",
+      "signals": [
+        "Final score: 0-3",
+        "Result verified by UEFA"
+      ]
+    },
+    {
+      "id": "arsenal-real-madrid-dec9",
+      "home": "Arsenal",
+      "away": "Real Madrid",
+      "hs": "2",
+      "as": "4",
+      "homeScore": "2",
+      "awayScore": "4",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "9 Dec",
+      "title": "Arsenal 2-4 Real Madrid",
+      "competition": "UEFA Champions League",
+      "stage": "League phase · Matchday 6",
+      "status": "Result",
+      "signals": [
+        "Final score: 2-4",
+        "Result verified by UEFA"
+      ]
+    },
+    {
+      "id": "dortmund-inter-dec9",
+      "home": "Borussia Dortmund",
+      "away": "Inter",
+      "hs": "2",
+      "as": "1",
+      "homeScore": "2",
+      "awayScore": "1",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "9 Dec",
+      "title": "Borussia Dortmund 2-1 Inter",
+      "competition": "UEFA Champions League",
+      "stage": "League phase · Matchday 6",
+      "status": "Result",
+      "signals": [
+        "Final score: 2-1",
+        "Result verified by UEFA"
+      ]
+    },
+    {
+      "id": "lask-fenerbahce-dec9",
+      "home": "LASK",
+      "away": "Fenerbahçe",
+      "hs": "2",
+      "as": "2",
+      "homeScore": "2",
+      "awayScore": "2",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "9 Dec",
+      "title": "LASK 2-2 Fenerbahçe",
+      "competition": "UEFA Champions League",
+      "stage": "League phase · Matchday 6",
+      "status": "Result",
+      "signals": [
+        "Final score: 2-2",
+        "Result verified by UEFA"
+      ]
+    },
+    {
+      "id": "liverpool-porto-dec9",
+      "home": "Liverpool",
+      "away": "Porto",
+      "hs": "1",
+      "as": "2",
+      "homeScore": "1",
+      "awayScore": "2",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "9 Dec",
+      "title": "Liverpool 1-2 Porto",
+      "competition": "UEFA Champions League",
+      "stage": "League phase · Matchday 6",
+      "status": "Result",
+      "signals": [
+        "Final score: 1-2",
+        "Result verified by UEFA"
+      ]
+    },
+    {
+      "id": "lens-bodo-glimt-dec9",
+      "home": "Lens",
+      "away": "Bodø/Glimt",
+      "hs": "4",
+      "as": "0",
+      "homeScore": "4",
+      "awayScore": "0",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "9 Dec",
+      "title": "Lens 4-0 Bodø/Glimt",
+      "competition": "UEFA Champions League",
+      "stage": "League phase · Matchday 6",
+      "status": "Result",
+      "signals": [
+        "Final score: 4-0",
+        "Result verified by UEFA"
+      ]
+    },
+    {
+      "id": "psv-atletico-dec9",
+      "home": "PSV",
+      "away": "Atlético de Madrid",
+      "hs": "1",
+      "as": "1",
+      "homeScore": "1",
+      "awayScore": "1",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "9 Dec",
+      "title": "PSV 1-1 Atlético de Madrid",
+      "competition": "UEFA Champions League",
+      "stage": "League phase · Matchday 6",
+      "status": "Result",
+      "signals": [
+        "Final score: 1-1",
+        "Result verified by UEFA"
+      ]
+    },
+    {
+      "id": "stuttgart-lille-dec9",
+      "home": "Stuttgart",
+      "away": "Lille",
+      "hs": "0",
+      "as": "1",
+      "homeScore": "0",
+      "awayScore": "1",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "9 Dec",
+      "title": "Stuttgart 0-1 Lille",
+      "competition": "UEFA Champions League",
+      "stage": "League phase · Matchday 6",
+      "status": "Result",
+      "signals": [
+        "Final score: 0-1",
+        "Result verified by UEFA"
       ]
     },
     {
@@ -102,42 +804,6 @@
       "sport": "Football",
       "date": "8 Dec",
       "title": "Aston Villa vs Paris Saint-Germain",
-      "competition": "UEFA Champions League",
-      "stage": "League phase · Matchday 6",
-      "status": "Upcoming",
-      "signals": [
-        "Official UEFA Champions League fixture",
-        "Kick-off 22:00 EET (Europe/Tallinn)"
-      ]
-    },
-    {
-      "id": "bayern-slavia-dec8",
-      "home": "Bayern München",
-      "away": "Slavia Praha",
-      "time": "22:00 EET",
-      "featured": false,
-      "type": "event",
-      "sport": "Football",
-      "date": "8 Dec",
-      "title": "Bayern München vs Slavia Praha",
-      "competition": "UEFA Champions League",
-      "stage": "League phase · Matchday 6",
-      "status": "Upcoming",
-      "signals": [
-        "Official UEFA Champions League fixture",
-        "Kick-off 22:00 EET (Europe/Tallinn)"
-      ]
-    },
-    {
-      "id": "man-united-leipzig-dec8",
-      "home": "Manchester United",
-      "away": "RB Leipzig",
-      "time": "22:00 EET",
-      "featured": false,
-      "type": "event",
-      "sport": "Football",
-      "date": "8 Dec",
-      "title": "Manchester United vs RB Leipzig",
       "competition": "UEFA Champions League",
       "stage": "League phase · Matchday 6",
       "status": "Upcoming",

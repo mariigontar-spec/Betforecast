@@ -36,53 +36,32 @@
 
   function updateHomepageCopy() {
     const lead = document.querySelector(".hero-lead");
-    if (lead)
-      lead.textContent =
-        "Nine Champions League fixtures headline Tuesday. Barcelona–Manchester City is the featured match at 22:00 EET; Arsenal still lead the Premier League on 31 points.";
-
+    if (lead) lead.textContent = "Four verified top-flight fixtures headline Friday. Elche–Sevilla is the featured match at 22:00 EET; Arsenal still lead the Premier League on 31 points.";
     const radar = document.querySelector(".hero-radar");
-    if (radar) {
-      radar.innerHTML = `
-        <div><strong>Featured</strong><span>Barcelona–Man City · 8 Dec · 22:00 EET</span></div>
-        <div><strong>Latest result</strong><span>Sevilla 6-1 Málaga</span></div>
-        <div><strong>EPL table</strong><span>Arsenal lead · 31 points</span></div>
-      `;
-    }
-
+    if (radar) radar.innerHTML = `
+      <div><strong>Featured</strong><span>Elche–Sevilla · 11 Dec · 22:00 EET</span></div>
+      <div><strong>Latest result</strong><span>Arsenal 2-4 Real Madrid</span></div>
+      <div><strong>EPL table</strong><span>Arsenal lead · 31 points</span></div>`;
     const input = document.getElementById("home-search-input");
-    if (input)
-      input.placeholder = "Try: Barcelona, Man City, Champions League";
-
+    if (input) input.placeholder = "Try: Elche, Sevilla, Bundesliga";
     const chips = document.querySelector(".search-chips");
-    if (chips) {
-      chips.innerHTML = `
-        <button type="button" data-query="Barcelona Man City">Barcelona–Man City</button>
-        <button type="button" data-query="Aston Villa PSG">Aston Villa–PSG</button>
-        <button type="button" data-query="Manchester United Leipzig">Man United–Leipzig</button>
-      `;
-    }
-
+    if (chips) chips.innerHTML = `
+      <button type="button" data-query="Elche Sevilla">Elche–Sevilla</button>
+      <button type="button" data-query="Hamburg Schalke">Hamburg–Schalke</button>
+      <button type="button" data-query="Auxerre Toulouse">Auxerre–Toulouse</button>`;
     const lines = document.querySelectorAll(".competition-line");
     const content = [
-      { href: "match.html?id=barcelona-man-city-dec8", title: "Barcelona vs Manchester City", detail: "8 Dec · Champions League · 22:00 EET", tag: "Featured" },
-      { href: "results.html", title: "Sevilla 6-1 Málaga", detail: "7 Dec · La Liga · Final", tag: "Result" },
-      { href: "match.html?id=viking-feyenoord-dec8", title: "Viking vs Feyenoord", detail: "8 Dec · Champions League · 19:45 EET", tag: "Upcoming" },
-      { href: "standings.html", title: "Premier League · Matchweek 14", detail: "Complete · checked 8 Dec", tag: "Table" },
+      { href: "match.html?id=elche-sevilla-dec11", title: "Elche vs Sevilla", detail: "11 Dec · La Liga · 22:00 EET", tag: "Featured" },
+      { href: "results.html", title: "Arsenal 2-4 Real Madrid", detail: "9 Dec · Champions League · Final", tag: "Result" },
+      { href: "match.html?id=hamburg-schalke-dec11", title: "Hamburg vs Schalke 04", detail: "11 Dec · Bundesliga · 21:30 EET", tag: "Upcoming" },
+      { href: "standings.html", title: "Premier League · Matchweek 14", detail: "Complete · checked 11 Dec", tag: "Table" },
     ];
-
     lines.forEach((line, index) => {
-      const item = content[index];
-      if (!item) return;
-      line.href = item.href;
-      const title = line.querySelector("strong");
-      const detail = line.querySelector("small");
-      const tag = line.querySelector(".competition-tag");
-      if (title) title.textContent = item.title;
-      if (detail) detail.textContent = item.detail;
-      if (tag) tag.textContent = item.tag;
+      const item = content[index]; if (!item) return; line.href = item.href;
+      const title = line.querySelector("strong"), detail = line.querySelector("small"), tag = line.querySelector(".competition-tag");
+      if (title) title.textContent = item.title; if (detail) detail.textContent = item.detail; if (tag) tag.textContent = item.tag;
     });
   }
-
   function renderFeatured(event) {
     const container = document.getElementById("featured-match");
     if (!container) return;

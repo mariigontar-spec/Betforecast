@@ -37,7 +37,7 @@ function updateNewsPageLabels() {
   document.title = "World Sports News | Betforecast.ai";
   const k = document.querySelector(".news-title-strip span"),
     t = document.querySelector(".news-title-strip h1");
-  if (k) k.textContent = "World Sports News · 8 Dec 2026";
+  if (k) k.textContent = "World Sports News · 11 Dec 2026";
   if (t) t.textContent = "World sports · latest verified updates";
   const heads = document.querySelectorAll(".news-sidebar-v2 .panel-head h2");
   if (heads[0]) heads[0].textContent = "Top Categories";
@@ -48,10 +48,10 @@ function updateNewsPageLabels() {
     c.innerHTML = `<a class="sidebar-link-card" href="news.html#football">Football</a><a class="sidebar-link-card" href="news.html#tennis">Tennis</a><a class="sidebar-link-card" href="news.html#cycling">Cycling</a><a class="sidebar-link-card" href="news.html#f1">Formula 1</a><a class="sidebar-link-card" href="news.html#transfers">Transfers</a><a class="sidebar-link-card" href="news.html#ai-sports">AI Sports</a>`;
   const tr = document.querySelector(".trending-list");
   if (tr)
-    tr.innerHTML = `<a class="sidebar-link-card" href="match.html?id=barcelona-man-city-dec8">Barcelona–Man City · 22:00 EET</a><a class="sidebar-link-card" href="results.html">Sevilla beat Málaga 6–1</a><a class="sidebar-link-card" href="results.html">Fiorentina beat Cagliari 3–1</a><a class="sidebar-link-card" href="results.html">Rangers win 2–1 at Hibernian</a><a class="sidebar-link-card" href="standings.html">Premier League table</a>`;
+    tr.innerHTML = `<a class="sidebar-link-card" href="match.html?id=elche-sevilla-dec11">Elche–Sevilla · 22:00 EET</a><a class="sidebar-link-card" href="results.html">Arsenal 2–4 Real Madrid</a><a class="sidebar-link-card" href="results.html">Liverpool 1–2 Porto</a><a class="sidebar-link-card" href="results.html">Slavia win 5–3 at Bayern</a><a class="sidebar-link-card" href="standings.html">Premier League table</a>`;
   const f = document.querySelector(".news-focus-box");
   if (f)
-    f.innerHTML = `<strong>Latest verified sports focus</strong><p>Champions League Matchday 6 opens with nine verified fixtures. Barcelona–Manchester City is the featured 22:00 EET match; two early games start at 19:45 EET.</p>`;
+    f.innerHTML = `<strong>Latest verified sports focus</strong><p>Four official top-flight fixtures headline Friday. Elche–Sevilla is the featured 22:00 EET match; verified Champions League results from 8–9 December are now in Results.</p>`;
 }
 async function loadCachedNews() {
   const f = document.getElementById("featured-story"),

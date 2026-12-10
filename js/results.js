@@ -4,6 +4,24 @@
   const statusEl = document.getElementById("results-status");
   if (!grid) return;
   const GLOBAL_RESULTS = [
+    { round: "Football · UEFA Champions League Matchday 6", status: "FINAL", homeName: "Stuttgart", awayName: "Lille", homeGoals: "0", awayGoals: "1", venue: "UEFA Champions League", date: "9 Dec", href: "match.html?id=stuttgart-lille-dec9" },
+    { round: "Football · UEFA Champions League Matchday 6", status: "FINAL", homeName: "PSV", awayName: "Atlético de Madrid", homeGoals: "1", awayGoals: "1", venue: "UEFA Champions League", date: "9 Dec", href: "match.html?id=psv-atletico-dec9" },
+    { round: "Football · UEFA Champions League Matchday 6", status: "FINAL", homeName: "Lens", awayName: "Bodø/Glimt", homeGoals: "4", awayGoals: "0", venue: "UEFA Champions League", date: "9 Dec", href: "match.html?id=lens-bodo-glimt-dec9" },
+    { round: "Football · UEFA Champions League Matchday 6", status: "FINAL", homeName: "Liverpool", awayName: "Porto", homeGoals: "1", awayGoals: "2", venue: "UEFA Champions League", date: "9 Dec", href: "match.html?id=liverpool-porto-dec9" },
+    { round: "Football · UEFA Champions League Matchday 6", status: "FINAL", homeName: "LASK", awayName: "Fenerbahçe", homeGoals: "2", awayGoals: "2", venue: "UEFA Champions League", date: "9 Dec", href: "match.html?id=lask-fenerbahce-dec9" },
+    { round: "Football · UEFA Champions League Matchday 6", status: "FINAL", homeName: "Borussia Dortmund", awayName: "Inter", homeGoals: "2", awayGoals: "1", venue: "UEFA Champions League", date: "9 Dec", href: "match.html?id=dortmund-inter-dec9" },
+    { round: "Football · UEFA Champions League Matchday 6", status: "FINAL", homeName: "Arsenal", awayName: "Real Madrid", homeGoals: "2", awayGoals: "4", venue: "UEFA Champions League", date: "9 Dec", href: "match.html?id=arsenal-real-madrid-dec9" },
+    { round: "Football · UEFA Champions League Matchday 6", status: "FINAL", homeName: "Slovan Bratislava", awayName: "Shakhtar Donetsk", homeGoals: "0", awayGoals: "3", venue: "UEFA Champions League", date: "9 Dec", href: "match.html?id=slovan-shakhtar-dec9" },
+    { round: "Football · UEFA Champions League Matchday 6", status: "FINAL", homeName: "Real Betis", awayName: "Como", homeGoals: "0", awayGoals: "0", venue: "UEFA Champions League", date: "9 Dec", href: "match.html?id=real-betis-como-dec9" },
+    { round: "Football · UEFA Champions League Matchday 6", status: "FINAL", homeName: "Napoli", awayName: "Club Brugge", homeGoals: "2", awayGoals: "1", venue: "UEFA Champions League", date: "8 Dec", href: "match.html?id=napoli-club-brugge-dec8" },
+    { round: "Football · UEFA Champions League Matchday 6", status: "FINAL", homeName: "Manchester United", awayName: "RB Leipzig", homeGoals: "1", awayGoals: "1", venue: "UEFA Champions League", date: "8 Dec", href: "match.html?id=man-united-leipzig-dec8" },
+    { round: "Football · UEFA Champions League Matchday 6", status: "FINAL", homeName: "Bayern München", awayName: "Slavia Praha", homeGoals: "3", awayGoals: "5", venue: "UEFA Champions League", date: "8 Dec", href: "match.html?id=bayern-slavia-dec8" },
+    { round: "Football · UEFA Champions League Matchday 6", status: "FINAL", homeName: "Barcelona", awayName: "Manchester City", homeGoals: "2", awayGoals: "1", venue: "UEFA Champions League", date: "8 Dec", href: "match.html?id=barcelona-man-city-dec8" },
+    { round: "Football · UEFA Champions League Matchday 6", status: "FINAL", homeName: "Aston Villa", awayName: "Paris Saint-Germain", homeGoals: "1", awayGoals: "1", venue: "UEFA Champions League", date: "8 Dec", href: "match.html?id=aston-villa-psg-dec8" },
+    { round: "Football · UEFA Champions League Matchday 6", status: "FINAL", homeName: "Roma", awayName: "Sporting CP", homeGoals: "0", awayGoals: "0", venue: "UEFA Champions League", date: "8 Dec", href: "match.html?id=roma-sporting-dec8" },
+    { round: "Football · UEFA Champions League Matchday 6", status: "FINAL", homeName: "AEK Athens", awayName: "Galatasaray", homeGoals: "3", awayGoals: "3", venue: "UEFA Champions League", date: "8 Dec", href: "match.html?id=aek-galatasaray-dec8" },
+    { round: "Football · UEFA Champions League Matchday 6", status: "FINAL", homeName: "Villarreal", awayName: "Sabah", homeGoals: "4", awayGoals: "2", venue: "UEFA Champions League", date: "8 Dec", href: "match.html?id=villarreal-sabah-dec8" },
+    { round: "Football · UEFA Champions League Matchday 6", status: "FINAL", homeName: "Viking", awayName: "Feyenoord", homeGoals: "3", awayGoals: "2", venue: "UEFA Champions League", date: "8 Dec", href: "match.html?id=viking-feyenoord-dec8" },
     { round: "Football · La Liga Matchday 15", status: "FINAL", homeName: "Sevilla", awayName: "Málaga", homeGoals: "6", awayGoals: "1", venue: "Ramón Sánchez-Pizjuán", date: "7 Dec", href: "match.html?id=sevilla-malaga-dec7" },
     { round: "Football · Serie A Matchday 14", status: "FINAL", homeName: "Venezia", awayName: "Sassuolo", homeGoals: "2", awayGoals: "1", venue: "Stadio Pier Luigi Penzo", date: "7 Dec", href: "match.html?id=venezia-sassuolo-dec7" },
     { round: "Football · FA Cup Second Round", status: "FINAL", homeName: "Guiseley", awayName: "Notts County", homeGoals: "2", awayGoals: "4", venue: "Nethermoor Park", date: "7 Dec", href: "match.html?id=guiseley-notts-county-dec7" },
@@ -409,7 +427,7 @@
   function render(items) {
     grid.className = "wc-results-grid";
     grid.innerHTML = items.map((item) => `<a class="wc-result-card" href="${esc(item.href || "news.html")}"><div class="wc-result-round"><span>${esc(item.round)}</span><strong class="wc-status-pill">${esc(item.status)}</strong></div><div class="wc-score-stack">${team(item.homeName, item.homeGoals)}${team(item.awayName, item.awayGoals)}</div><div class="wc-result-meta"><span>${esc(item.venue)}</span><span>${esc(item.date)}</span></div></a>`).join("");
-    setStatus("World sports results · checked 8 Dec 2026");
+    setStatus("World sports results · checked 11 Dec 2026");
   }
   function copy() {
     const badge = document.querySelector(".results-hero .hero-ai-badge");
@@ -419,7 +437,7 @@
     document.title = "World Sports Results | Betforecast.ai";
     if (badge) badge.textContent = "World sports results";
     if (title) title.textContent = "Latest verified results.";
-    if (intro) intro.textContent = "Five verified football results from 7 December have been added. Today’s Champions League fixtures remain in the upcoming schedule until full time.";
+    if (intro) intro.textContent = "Eighteen verified Champions League results from 8–9 December have been added. Europa League fixtures from 10 December remain marked as awaiting verified final scores.";
     if (heading) heading.textContent = "Global Sports Result Board";
   }
   function run() { copy(); render(GLOBAL_RESULTS); }
