@@ -36,31 +36,27 @@
 
   function updateHomepageCopy() {
     const lead = document.querySelector(".hero-lead");
-    if (lead) lead.textContent = "Four verified top-flight fixtures headline Friday. Elche–Sevilla is the featured match at 22:00 EET; Arsenal still lead the Premier League on 31 points.";
+    if (lead) lead.textContent = "Premier League Matchweek 15 begins with four Saturday fixtures. Manchester City–Chelsea is featured at 19:30 EET; Arsenal lead the table on 31 points.";
     const radar = document.querySelector(".hero-radar");
     if (radar) radar.innerHTML = `
-      <div><strong>Featured</strong><span>Elche–Sevilla · 11 Dec · 22:00 EET</span></div>
-      <div><strong>Latest result</strong><span>Arsenal 2-4 Real Madrid</span></div>
+      <div><strong>Featured</strong><span>Man City–Chelsea · 12 Dec · 19:30 EET</span></div>
+      <div><strong>Latest result</strong><span>Elche 0-0 Sevilla</span></div>
       <div><strong>EPL table</strong><span>Arsenal lead · 31 points</span></div>`;
     const input = document.getElementById("home-search-input");
-    if (input) input.placeholder = "Try: Elche, Sevilla, Bundesliga";
+    if (input) input.placeholder = "Try: Man City, Chelsea, Barcelona";
     const chips = document.querySelector(".search-chips");
     if (chips) chips.innerHTML = `
-      <button type="button" data-query="Elche Sevilla">Elche–Sevilla</button>
-      <button type="button" data-query="Hamburg Schalke">Hamburg–Schalke</button>
-      <button type="button" data-query="Auxerre Toulouse">Auxerre–Toulouse</button>`;
+      <button type="button" data-query="Man City Chelsea">Man City–Chelsea</button>
+      <button type="button" data-query="Liverpool Leeds">Liverpool–Leeds</button>
+      <button type="button" data-query="Malaga Barcelona">Málaga–Barcelona</button>`;
     const lines = document.querySelectorAll(".competition-line");
     const content = [
-      { href: "match.html?id=elche-sevilla-dec11", title: "Elche vs Sevilla", detail: "11 Dec · La Liga · 22:00 EET", tag: "Featured" },
-      { href: "results.html", title: "Arsenal 2-4 Real Madrid", detail: "9 Dec · Champions League · Final", tag: "Result" },
-      { href: "match.html?id=hamburg-schalke-dec11", title: "Hamburg vs Schalke 04", detail: "11 Dec · Bundesliga · 21:30 EET", tag: "Upcoming" },
-      { href: "standings.html", title: "Premier League · Matchweek 14", detail: "Complete · checked 11 Dec", tag: "Table" },
+      { href: "match.html?id=man-city-chelsea-dec12", title: "Manchester City vs Chelsea", detail: "12 Dec · Premier League · 19:30 EET", tag: "Featured" },
+      { href: "results.html", title: "Elche 0-0 Sevilla", detail: "11 Dec · La Liga · Final", tag: "Result" },
+      { href: "match.html?id=malaga-barcelona-dec12", title: "Málaga vs Barcelona", detail: "12 Dec · La Liga · 19:30 EET", tag: "Upcoming" },
+      { href: "standings.html", title: "Premier League · Matchweek 14", detail: "Complete · checked 12 Dec", tag: "Table" },
     ];
-    lines.forEach((line, index) => {
-      const item = content[index]; if (!item) return; line.href = item.href;
-      const title = line.querySelector("strong"), detail = line.querySelector("small"), tag = line.querySelector(".competition-tag");
-      if (title) title.textContent = item.title; if (detail) detail.textContent = item.detail; if (tag) tag.textContent = item.tag;
-    });
+    lines.forEach((line,index)=>{const item=content[index];if(!item)return;line.href=item.href;const title=line.querySelector("strong"),detail=line.querySelector("small"),tag=line.querySelector(".competition-tag");if(title)title.textContent=item.title;if(detail)detail.textContent=item.detail;if(tag)tag.textContent=item.tag;});
   }
   function renderFeatured(event) {
     const container = document.getElementById("featured-match");

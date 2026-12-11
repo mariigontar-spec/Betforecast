@@ -1,14 +1,14 @@
 const GLOBAL_MATCH_RADAR = [
   {
-    "id": "elche-sevilla-dec11",
-    "league": "Football · La Liga",
-    "date": "11 Dec 2026",
-    "time": "22:00 EET",
-    "stadium": "Matchday 16",
-    "home": "Elche",
-    "away": "Sevilla",
-    "homeShort": "E",
-    "awayShort": "S",
+    "id": "man-city-chelsea-dec12",
+    "league": "Football · Premier League",
+    "date": "12 Dec 2026",
+    "time": "19:30 EET",
+    "stadium": "Matchweek 15",
+    "home": "Manchester City",
+    "away": "Chelsea",
+    "homeShort": "MC",
+    "awayShort": "C",
     "homeLogo": "assets/bet-logo.png?v=2",
     "awayLogo": "assets/bet-logo.png?v=2",
     "projectedScore": "UPCOMING",
@@ -17,7 +17,319 @@ const GLOBAL_MATCH_RADAR = [
     "awayPct": 0,
     "confidence": 100,
     "confidenceLabel": "Verified schedule",
-    "summary": "Elche face Sevilla on 11 December. Kick-off is 22:00 EET in Europe/Tallinn.",
+    "summary": "Manchester City face Chelsea on 12 December. Kick-off is 19:30 EET in Europe/Tallinn.",
+    "bestTip": "No verified prediction",
+    "goalsLean": "No verified metric",
+    "btts": "No verified metric",
+    "factors": [
+      "Official Premier League fixture",
+      "19:30 EET",
+      "No invented odds"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 12 Dec"
+    ],
+    "awayStats": [
+      "Schedule verified 12 Dec"
+    ],
+    "quickInsightTitle": "Verified fixture",
+    "quickInsight": "Manchester City vs Chelsea · 12 December · 19:30 EET.",
+    "related": []
+  },
+  {
+    "id": "fulham-brentford-dec12",
+    "league": "Football · Premier League",
+    "date": "12 Dec 2026",
+    "time": "17:00 EET",
+    "stadium": "Matchweek 15",
+    "home": "Fulham",
+    "away": "Brentford",
+    "homeShort": "F",
+    "awayShort": "B",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Fulham face Brentford on 12 December. Kick-off is 17:00 EET in Europe/Tallinn.",
+    "bestTip": "No verified prediction",
+    "goalsLean": "No verified metric",
+    "btts": "No verified metric",
+    "factors": [
+      "Official Premier League fixture",
+      "17:00 EET",
+      "No invented odds"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 12 Dec"
+    ],
+    "awayStats": [
+      "Schedule verified 12 Dec"
+    ],
+    "quickInsightTitle": "Verified fixture",
+    "quickInsight": "Fulham vs Brentford · 12 December · 17:00 EET.",
+    "related": []
+  },
+  {
+    "id": "ipswich-newcastle-dec12",
+    "league": "Football · Premier League",
+    "date": "12 Dec 2026",
+    "time": "17:00 EET",
+    "stadium": "Matchweek 15",
+    "home": "Ipswich Town",
+    "away": "Newcastle",
+    "homeShort": "IT",
+    "awayShort": "N",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Ipswich Town face Newcastle on 12 December. Kick-off is 17:00 EET in Europe/Tallinn.",
+    "bestTip": "No verified prediction",
+    "goalsLean": "No verified metric",
+    "btts": "No verified metric",
+    "factors": [
+      "Official Premier League fixture",
+      "17:00 EET",
+      "No invented odds"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 12 Dec"
+    ],
+    "awayStats": [
+      "Schedule verified 12 Dec"
+    ],
+    "quickInsightTitle": "Verified fixture",
+    "quickInsight": "Ipswich Town vs Newcastle · 12 December · 17:00 EET.",
+    "related": []
+  },
+  {
+    "id": "liverpool-leeds-dec12",
+    "league": "Football · Premier League",
+    "date": "12 Dec 2026",
+    "time": "17:00 EET",
+    "stadium": "Matchweek 15",
+    "home": "Liverpool",
+    "away": "Leeds United",
+    "homeShort": "L",
+    "awayShort": "LU",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Liverpool face Leeds United on 12 December. Kick-off is 17:00 EET in Europe/Tallinn.",
+    "bestTip": "No verified prediction",
+    "goalsLean": "No verified metric",
+    "btts": "No verified metric",
+    "factors": [
+      "Official Premier League fixture",
+      "17:00 EET",
+      "No invented odds"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 12 Dec"
+    ],
+    "awayStats": [
+      "Schedule verified 12 Dec"
+    ],
+    "quickInsightTitle": "Verified fixture",
+    "quickInsight": "Liverpool vs Leeds United · 12 December · 17:00 EET.",
+    "related": []
+  },
+  {
+    "id": "malaga-barcelona-dec12",
+    "league": "Football · La Liga",
+    "date": "12 Dec 2026",
+    "time": "19:30 EET",
+    "stadium": "Matchday 16",
+    "home": "Málaga",
+    "away": "Barcelona",
+    "homeShort": "M",
+    "awayShort": "B",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Málaga face Barcelona on 12 December. Kick-off is 19:30 EET in Europe/Tallinn.",
+    "bestTip": "No verified prediction",
+    "goalsLean": "No verified metric",
+    "btts": "No verified metric",
+    "factors": [
+      "Official La Liga fixture",
+      "19:30 EET",
+      "No invented odds"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 12 Dec"
+    ],
+    "awayStats": [
+      "Schedule verified 12 Dec"
+    ],
+    "quickInsightTitle": "Verified fixture",
+    "quickInsight": "Málaga vs Barcelona · 12 December · 19:30 EET.",
+    "related": []
+  },
+  {
+    "id": "psg-paris-fc-dec12",
+    "league": "Football · Ligue 1",
+    "date": "12 Dec 2026",
+    "time": "18:15 EET",
+    "stadium": "Matchday 14",
+    "home": "Paris Saint-Germain",
+    "away": "Paris FC",
+    "homeShort": "PS",
+    "awayShort": "PF",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Paris Saint-Germain face Paris FC on 12 December. Kick-off is 18:15 EET in Europe/Tallinn.",
+    "bestTip": "No verified prediction",
+    "goalsLean": "No verified metric",
+    "btts": "No verified metric",
+    "factors": [
+      "Official Ligue 1 fixture",
+      "18:15 EET",
+      "No invented odds"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 12 Dec"
+    ],
+    "awayStats": [
+      "Schedule verified 12 Dec"
+    ],
+    "quickInsightTitle": "Verified fixture",
+    "quickInsight": "Paris Saint-Germain vs Paris FC · 12 December · 18:15 EET.",
+    "related": []
+  },
+  {
+    "id": "dortmund-augsburg-dec12",
+    "league": "Football · Bundesliga",
+    "date": "12 Dec 2026",
+    "time": "16:30 EET",
+    "stadium": "Matchday 13",
+    "home": "Borussia Dortmund",
+    "away": "Augsburg",
+    "homeShort": "BD",
+    "awayShort": "A",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Borussia Dortmund face Augsburg on 12 December. Kick-off is 16:30 EET in Europe/Tallinn.",
+    "bestTip": "No verified prediction",
+    "goalsLean": "No verified metric",
+    "btts": "No verified metric",
+    "factors": [
+      "Official Bundesliga fixture",
+      "16:30 EET",
+      "No invented odds"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 12 Dec"
+    ],
+    "awayStats": [
+      "Schedule verified 12 Dec"
+    ],
+    "quickInsightTitle": "Verified fixture",
+    "quickInsight": "Borussia Dortmund vs Augsburg · 12 December · 16:30 EET.",
+    "related": []
+  },
+  {
+    "id": "villarreal-rayo-dec12",
+    "league": "Football · La Liga",
+    "date": "12 Dec 2026",
+    "time": "17:15 EET",
+    "stadium": "Matchday 16",
+    "home": "Villarreal",
+    "away": "Rayo Vallecano",
+    "homeShort": "V",
+    "awayShort": "RV",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Villarreal face Rayo Vallecano on 12 December. Kick-off is 17:15 EET in Europe/Tallinn.",
+    "bestTip": "No verified prediction",
+    "goalsLean": "No verified metric",
+    "btts": "No verified metric",
+    "factors": [
+      "Official La Liga fixture",
+      "17:15 EET",
+      "No invented odds"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 12 Dec"
+    ],
+    "awayStats": [
+      "Schedule verified 12 Dec"
+    ],
+    "quickInsightTitle": "Verified fixture",
+    "quickInsight": "Villarreal vs Rayo Vallecano · 12 December · 17:15 EET.",
+    "related": []
+  },
+  {
+    "id": "real-betis-racing-dec12",
+    "league": "Football · La Liga",
+    "date": "12 Dec 2026",
+    "time": "22:00 EET",
+    "stadium": "Matchday 16",
+    "home": "Real Betis",
+    "away": "Racing Club",
+    "homeShort": "RB",
+    "awayShort": "RC",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Real Betis face Racing Club on 12 December. Kick-off is 22:00 EET in Europe/Tallinn.",
     "bestTip": "No verified prediction",
     "goalsLean": "No verified metric",
     "btts": "No verified metric",
@@ -29,25 +341,25 @@ const GLOBAL_MATCH_RADAR = [
     "formHome": [],
     "formAway": [],
     "homeStats": [
-      "Schedule verified 11 Dec"
+      "Schedule verified 12 Dec"
     ],
     "awayStats": [
-      "Schedule verified 11 Dec"
+      "Schedule verified 12 Dec"
     ],
     "quickInsightTitle": "Verified fixture",
-    "quickInsight": "Elche vs Sevilla · 11 December · 22:00 EET.",
+    "quickInsight": "Real Betis vs Racing Club · 12 December · 22:00 EET.",
     "related": []
   },
   {
-    "id": "auxerre-toulouse-dec11",
-    "league": "Football · Ligue 1",
-    "date": "11 Dec 2026",
+    "id": "como-bologna-dec12",
+    "league": "Football · Serie A",
+    "date": "12 Dec 2026",
     "time": "21:45 EET",
-    "stadium": "Matchday 14",
-    "home": "Auxerre",
-    "away": "Toulouse",
-    "homeShort": "A",
-    "awayShort": "T",
+    "stadium": "Matchday 15",
+    "home": "Como",
+    "away": "Bologna",
+    "homeShort": "C",
+    "awayShort": "B",
     "homeLogo": "assets/bet-logo.png?v=2",
     "awayLogo": "assets/bet-logo.png?v=2",
     "projectedScore": "UPCOMING",
@@ -56,32 +368,71 @@ const GLOBAL_MATCH_RADAR = [
     "awayPct": 0,
     "confidence": 100,
     "confidenceLabel": "Verified schedule",
-    "summary": "Auxerre face Toulouse on 11 December. Kick-off is 21:45 EET in Europe/Tallinn.",
+    "summary": "Como face Bologna on 12 December. Kick-off is 21:45 EET in Europe/Tallinn.",
     "bestTip": "No verified prediction",
     "goalsLean": "No verified metric",
     "btts": "No verified metric",
     "factors": [
-      "Official Ligue 1 fixture",
+      "Official Serie A fixture",
       "21:45 EET",
       "No invented odds"
     ],
     "formHome": [],
     "formAway": [],
     "homeStats": [
-      "Schedule verified 11 Dec"
+      "Schedule verified 12 Dec"
     ],
     "awayStats": [
-      "Schedule verified 11 Dec"
+      "Schedule verified 12 Dec"
     ],
     "quickInsightTitle": "Verified fixture",
-    "quickInsight": "Auxerre vs Toulouse · 11 December · 21:45 EET.",
+    "quickInsight": "Como vs Bologna · 12 December · 21:45 EET.",
+    "related": []
+  },
+  {
+    "id": "elche-sevilla-dec11",
+    "league": "Football · La Liga",
+    "date": "11 Dec 2026",
+    "time": "Final",
+    "stadium": "Matchday 16",
+    "home": "Elche",
+    "away": "Sevilla",
+    "homeShort": "E",
+    "awayShort": "S",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "0-0 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Elche 0-0 Sevilla. Final score verified from a reliable competition source.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 0-0",
+    "btts": "No verified metric",
+    "factors": [
+      "La Liga result",
+      "11 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Elche 0-0 Sevilla · 11 Dec.",
     "related": []
   },
   {
     "id": "hamburg-schalke-dec11",
     "league": "Football · Bundesliga",
     "date": "11 Dec 2026",
-    "time": "21:30 EET",
+    "time": "Final",
     "stadium": "Matchday 13",
     "home": "Hamburg",
     "away": "Schalke 04",
@@ -89,70 +440,772 @@ const GLOBAL_MATCH_RADAR = [
     "awayShort": "S0",
     "homeLogo": "assets/bet-logo.png?v=2",
     "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "UPCOMING",
+    "projectedScore": "1-3 FINAL",
     "homePct": 0,
     "drawPct": 0,
     "awayPct": 0,
     "confidence": 100,
-    "confidenceLabel": "Verified schedule",
-    "summary": "Hamburg face Schalke 04 on 11 December. Kick-off is 21:30 EET in Europe/Tallinn.",
-    "bestTip": "No verified prediction",
-    "goalsLean": "No verified metric",
+    "confidenceLabel": "Verified result",
+    "summary": "Hamburg 1-3 Schalke 04. Final score verified from a reliable competition source.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 1-3",
     "btts": "No verified metric",
     "factors": [
-      "Official Bundesliga fixture",
-      "21:30 EET",
-      "No invented odds"
+      "Bundesliga result",
+      "11 Dec 2026",
+      "No invented metrics"
     ],
     "formHome": [],
     "formAway": [],
     "homeStats": [
-      "Schedule verified 11 Dec"
+      "Final score verified"
     ],
     "awayStats": [
-      "Schedule verified 11 Dec"
+      "Final score verified"
     ],
-    "quickInsightTitle": "Verified fixture",
-    "quickInsight": "Hamburg vs Schalke 04 · 11 December · 21:30 EET.",
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Hamburg 1-3 Schalke 04 · 11 Dec.",
     "related": []
   },
   {
-    "id": "udinese-frosinone-dec11",
-    "league": "Football · Serie A",
+    "id": "auxerre-toulouse-dec11",
+    "league": "Football · Ligue 1",
     "date": "11 Dec 2026",
-    "time": "20:45 EET",
-    "stadium": "Matchday 15",
-    "home": "Udinese",
-    "away": "Frosinone",
-    "homeShort": "U",
-    "awayShort": "F",
+    "time": "Final",
+    "stadium": "Matchday 14",
+    "home": "Auxerre",
+    "away": "Toulouse",
+    "homeShort": "A",
+    "awayShort": "T",
     "homeLogo": "assets/bet-logo.png?v=2",
     "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "UPCOMING",
+    "projectedScore": "0-0 FINAL",
     "homePct": 0,
     "drawPct": 0,
     "awayPct": 0,
     "confidence": 100,
-    "confidenceLabel": "Verified schedule",
-    "summary": "Udinese face Frosinone on 11 December. Kick-off is 20:45 EET in Europe/Tallinn.",
-    "bestTip": "No verified prediction",
-    "goalsLean": "No verified metric",
+    "confidenceLabel": "Verified result",
+    "summary": "Auxerre 0-0 Toulouse. Final score verified from a reliable competition source.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 0-0",
     "btts": "No verified metric",
     "factors": [
-      "Official Serie A fixture",
-      "20:45 EET",
-      "No invented odds"
+      "Ligue 1 result",
+      "11 Dec 2026",
+      "No invented metrics"
     ],
     "formHome": [],
     "formAway": [],
     "homeStats": [
-      "Schedule verified 11 Dec"
+      "Final score verified"
     ],
     "awayStats": [
-      "Schedule verified 11 Dec"
+      "Final score verified"
     ],
-    "quickInsightTitle": "Verified fixture",
-    "quickInsight": "Udinese vs Frosinone · 11 December · 20:45 EET.",
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Auxerre 0-0 Toulouse · 11 Dec.",
+    "related": []
+  },
+  {
+    "id": "benfica-ofi-dec10",
+    "league": "Football · UEFA Europa League",
+    "date": "10 Dec 2026",
+    "time": "Final",
+    "stadium": "League phase · Matchday 6",
+    "home": "Benfica",
+    "away": "OFI Crete",
+    "homeShort": "B",
+    "awayShort": "OC",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "6-1 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Benfica 6-1 OFI Crete. Final score verified from a reliable competition source.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 6-1",
+    "btts": "No verified metric",
+    "factors": [
+      "UEFA Europa League result",
+      "10 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Benfica 6-1 OFI Crete · 10 Dec.",
+    "related": []
+  },
+  {
+    "id": "real-sociedad-torreense-dec10",
+    "league": "Football · UEFA Europa League",
+    "date": "10 Dec 2026",
+    "time": "Final",
+    "stadium": "League phase · Matchday 6",
+    "home": "Real Sociedad",
+    "away": "Torreense",
+    "homeShort": "RS",
+    "awayShort": "T",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "3-2 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Real Sociedad 3-2 Torreense. Final score verified from a reliable competition source.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 3-2",
+    "btts": "No verified metric",
+    "factors": [
+      "UEFA Europa League result",
+      "10 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Real Sociedad 3-2 Torreense · 10 Dec.",
+    "related": []
+  },
+  {
+    "id": "levski-lillestrom-dec10",
+    "league": "Football · UEFA Europa League",
+    "date": "10 Dec 2026",
+    "time": "Final",
+    "stadium": "League phase · Matchday 6",
+    "home": "Levski Sofia",
+    "away": "Lillestrøm",
+    "homeShort": "LS",
+    "awayShort": "L",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "3-3 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Levski Sofia 3-3 Lillestrøm. Final score verified from a reliable competition source.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 3-3",
+    "btts": "No verified metric",
+    "factors": [
+      "UEFA Europa League result",
+      "10 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Levski Sofia 3-3 Lillestrøm · 10 Dec.",
+    "related": []
+  },
+  {
+    "id": "lyon-union-sg-dec10",
+    "league": "Football · UEFA Europa League",
+    "date": "10 Dec 2026",
+    "time": "Final",
+    "stadium": "League phase · Matchday 6",
+    "home": "Lyon",
+    "away": "Union Saint-Gilloise",
+    "homeShort": "L",
+    "awayShort": "US",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "2-2 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Lyon 2-2 Union Saint-Gilloise. Final score verified from a reliable competition source.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 2-2",
+    "btts": "No verified metric",
+    "factors": [
+      "UEFA Europa League result",
+      "10 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Lyon 2-2 Union Saint-Gilloise · 10 Dec.",
+    "related": []
+  },
+  {
+    "id": "lech-ferencvaros-dec10",
+    "league": "Football · UEFA Europa League",
+    "date": "10 Dec 2026",
+    "time": "Final",
+    "stadium": "League phase · Matchday 6",
+    "home": "Lech Poznań",
+    "away": "Ferencváros",
+    "homeShort": "LP",
+    "awayShort": "F",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "2-1 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Lech Poznań 2-1 Ferencváros. Final score verified from a reliable competition source.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 2-1",
+    "btts": "No verified metric",
+    "factors": [
+      "UEFA Europa League result",
+      "10 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Lech Poznań 2-1 Ferencváros · 10 Dec.",
+    "related": []
+  },
+  {
+    "id": "salzburg-sparta-dec10",
+    "league": "Football · UEFA Europa League",
+    "date": "10 Dec 2026",
+    "time": "Final",
+    "stadium": "League phase · Matchday 6",
+    "home": "Salzburg",
+    "away": "Sparta Praha",
+    "homeShort": "S",
+    "awayShort": "SP",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "1-0 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Salzburg 1-0 Sparta Praha. Final score verified from a reliable competition source.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 1-0",
+    "btts": "No verified metric",
+    "factors": [
+      "UEFA Europa League result",
+      "10 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Salzburg 1-0 Sparta Praha · 10 Dec.",
+    "related": []
+  },
+  {
+    "id": "leverkusen-besiktas-dec10",
+    "league": "Football · UEFA Europa League",
+    "date": "10 Dec 2026",
+    "time": "Final",
+    "stadium": "League phase · Matchday 6",
+    "home": "Bayer Leverkusen",
+    "away": "Beşiktaş",
+    "homeShort": "BL",
+    "awayShort": "B",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "4-0 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Bayer Leverkusen 4-0 Beşiktaş. Final score verified from a reliable competition source.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 4-0",
+    "btts": "No verified metric",
+    "factors": [
+      "UEFA Europa League result",
+      "10 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Bayer Leverkusen 4-0 Beşiktaş · 10 Dec.",
+    "related": []
+  },
+  {
+    "id": "bournemouth-plzen-dec10",
+    "league": "Football · UEFA Europa League",
+    "date": "10 Dec 2026",
+    "time": "Final",
+    "stadium": "League phase · Matchday 6",
+    "home": "Bournemouth",
+    "away": "Viktoria Plzeň",
+    "homeShort": "B",
+    "awayShort": "VP",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "2-3 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Bournemouth 2-3 Viktoria Plzeň. Final score verified from a reliable competition source.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 2-3",
+    "btts": "No verified metric",
+    "factors": [
+      "UEFA Europa League result",
+      "10 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Bournemouth 2-3 Viktoria Plzeň · 10 Dec.",
+    "related": []
+  },
+  {
+    "id": "milan-sunderland-dec10",
+    "league": "Football · UEFA Europa League",
+    "date": "10 Dec 2026",
+    "time": "Final",
+    "stadium": "League phase · Matchday 6",
+    "home": "Milan",
+    "away": "Sunderland",
+    "homeShort": "M",
+    "awayShort": "S",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "3-0 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Milan 3-0 Sunderland. Final score verified from a reliable competition source.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 3-0",
+    "btts": "No verified metric",
+    "factors": [
+      "UEFA Europa League result",
+      "10 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Milan 3-0 Sunderland · 10 Dec.",
+    "related": []
+  },
+  {
+    "id": "celje-olympiacos-dec10",
+    "league": "Football · UEFA Europa League",
+    "date": "10 Dec 2026",
+    "time": "Final",
+    "stadium": "League phase · Matchday 6",
+    "home": "Celje",
+    "away": "Olympiacos",
+    "homeShort": "C",
+    "awayShort": "O",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "1-1 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Celje 1-1 Olympiacos. Final score verified from a reliable competition source.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 1-1",
+    "btts": "No verified metric",
+    "factors": [
+      "UEFA Europa League result",
+      "10 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Celje 1-1 Olympiacos · 10 Dec.",
+    "related": []
+  },
+  {
+    "id": "rennes-dinamo-zagreb-dec10",
+    "league": "Football · UEFA Europa League",
+    "date": "10 Dec 2026",
+    "time": "Final",
+    "stadium": "League phase · Matchday 6",
+    "home": "Rennes",
+    "away": "Dinamo Zagreb",
+    "homeShort": "R",
+    "awayShort": "DZ",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "2-1 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Rennes 2-1 Dinamo Zagreb. Final score verified from a reliable competition source.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 2-1",
+    "btts": "No verified metric",
+    "factors": [
+      "UEFA Europa League result",
+      "10 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Rennes 2-1 Dinamo Zagreb · 10 Dec.",
+    "related": []
+  },
+  {
+    "id": "anderlecht-hoffenheim-dec10",
+    "league": "Football · UEFA Europa League",
+    "date": "10 Dec 2026",
+    "time": "Final",
+    "stadium": "League phase · Matchday 6",
+    "home": "Anderlecht",
+    "away": "Hoffenheim",
+    "homeShort": "A",
+    "awayShort": "H",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "1-4 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Anderlecht 1-4 Hoffenheim. Final score verified from a reliable competition source.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 1-4",
+    "btts": "No verified metric",
+    "factors": [
+      "UEFA Europa League result",
+      "10 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Anderlecht 1-4 Hoffenheim · 10 Dec.",
+    "related": []
+  },
+  {
+    "id": "omonia-celtic-dec10",
+    "league": "Football · UEFA Europa League",
+    "date": "10 Dec 2026",
+    "time": "Final",
+    "stadium": "League phase · Matchday 6",
+    "home": "Omonia",
+    "away": "Celtic",
+    "homeShort": "O",
+    "awayShort": "C",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "2-3 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Omonia 2-3 Celtic. Final score verified from a reliable competition source.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 2-3",
+    "btts": "No verified metric",
+    "factors": [
+      "UEFA Europa League result",
+      "10 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Omonia 2-3 Celtic · 10 Dec.",
+    "related": []
+  },
+  {
+    "id": "marseille-celta-dec10",
+    "league": "Football · UEFA Europa League",
+    "date": "10 Dec 2026",
+    "time": "Final",
+    "stadium": "League phase · Matchday 6",
+    "home": "Marseille",
+    "away": "Celta",
+    "homeShort": "M",
+    "awayShort": "C",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "1-1 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Marseille 1-1 Celta. Final score verified from a reliable competition source.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 1-1",
+    "btts": "No verified metric",
+    "factors": [
+      "UEFA Europa League result",
+      "10 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Marseille 1-1 Celta · 10 Dec.",
+    "related": []
+  },
+  {
+    "id": "jagiellonia-crystal-palace-dec10",
+    "league": "Football · UEFA Europa League",
+    "date": "10 Dec 2026",
+    "time": "Final",
+    "stadium": "League phase · Matchday 6",
+    "home": "Jagiellonia",
+    "away": "Crystal Palace",
+    "homeShort": "J",
+    "awayShort": "CP",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "2-2 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Jagiellonia 2-2 Crystal Palace. Final score verified from a reliable competition source.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 2-2",
+    "btts": "No verified metric",
+    "factors": [
+      "UEFA Europa League result",
+      "10 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Jagiellonia 2-2 Crystal Palace · 10 Dec.",
+    "related": []
+  },
+  {
+    "id": "hapoel-juventus-dec10",
+    "league": "Football · UEFA Europa League",
+    "date": "10 Dec 2026",
+    "time": "Final",
+    "stadium": "League phase · Matchday 6",
+    "home": "Hapoel Be’er Sheva",
+    "away": "Juventus",
+    "homeShort": "HB",
+    "awayShort": "J",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "1-5 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Hapoel Be’er Sheva 1-5 Juventus. Final score verified from a reliable competition source.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 1-5",
+    "btts": "No verified metric",
+    "factors": [
+      "UEFA Europa League result",
+      "10 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Hapoel Be’er Sheva 1-5 Juventus · 10 Dec.",
+    "related": []
+  },
+  {
+    "id": "ararat-nec-dec10",
+    "league": "Football · UEFA Europa League",
+    "date": "10 Dec 2026",
+    "time": "Final",
+    "stadium": "League phase · Matchday 6",
+    "home": "Ararat-Armenia",
+    "away": "NEC",
+    "homeShort": "A",
+    "awayShort": "N",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "2-3 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Ararat-Armenia 2-3 NEC. Final score verified from a reliable competition source.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 2-3",
+    "btts": "No verified metric",
+    "factors": [
+      "UEFA Europa League result",
+      "10 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Ararat-Armenia 2-3 NEC · 10 Dec.",
+    "related": []
+  },
+  {
+    "id": "az-sturm-dec10",
+    "league": "Football · UEFA Europa League",
+    "date": "10 Dec 2026",
+    "time": "Final",
+    "stadium": "League phase · Matchday 6",
+    "home": "AZ Alkmaar",
+    "away": "Sturm Graz",
+    "homeShort": "AA",
+    "awayShort": "SG",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "1-0 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "AZ Alkmaar 1-0 Sturm Graz. Final score verified from a reliable competition source.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 1-0",
+    "btts": "No verified metric",
+    "factors": [
+      "UEFA Europa League result",
+      "10 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "AZ Alkmaar 1-0 Sturm Graz · 10 Dec.",
     "related": []
   },
   {
