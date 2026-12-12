@@ -114,7 +114,7 @@
       "id": "inter-torino-dec13",
       "home": "Inter",
       "away": "Torino",
-      "time": "16:00 EET",
+      "time": "15:00 EET",
       "date": "13 Dec",
       "competition": "Serie A",
       "stage": "Matchday 15",
@@ -125,7 +125,7 @@
       "title": "Inter vs Torino",
       "signals": [
         "Official Serie A fixture",
-        "Kick-off 16:00 EET (Europe/Tallinn)"
+        "Kick-off 15:00 EET (Europe/Tallinn)"
       ]
     },
     {
@@ -330,7 +330,7 @@
       "id": "napoli-milan-dec13",
       "home": "Napoli",
       "away": "AC Milan",
-      "time": "21:45 EET",
+      "time": "20:45 EET",
       "date": "13 Dec",
       "competition": "Serie A",
       "stage": "Matchday 15",
@@ -341,7 +341,7 @@
       "title": "Napoli vs AC Milan",
       "signals": [
         "Official Serie A fixture",
-        "Kick-off 21:45 EET (Europe/Tallinn)"
+        "Kick-off 20:45 EET (Europe/Tallinn)"
       ]
     },
     {

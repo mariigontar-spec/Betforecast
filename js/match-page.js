@@ -237,7 +237,7 @@ const GLOBAL_MATCH_RADAR = [
     "id": "inter-torino-dec13",
     "league": "Football · Serie A",
     "date": "13 Dec 2026",
-    "time": "16:00 EET",
+    "time": "15:00 EET",
     "stadium": "Matchday 15",
     "home": "Inter",
     "away": "Torino",
@@ -251,13 +251,13 @@ const GLOBAL_MATCH_RADAR = [
     "awayPct": 0,
     "confidence": 100,
     "confidenceLabel": "Verified schedule",
-    "summary": "Inter face Torino on 13 December. Kick-off is 16:00 EET in Europe/Tallinn.",
+    "summary": "Inter face Torino on 13 December. Kick-off is 15:00 EET in Europe/Tallinn.",
     "bestTip": "No verified prediction",
     "goalsLean": "No verified metric",
     "btts": "No verified metric",
     "factors": [
       "Official Serie A fixture",
-      "16:00 EET",
+      "15:00 EET",
       "No invented odds"
     ],
     "formHome": [],
@@ -269,7 +269,7 @@ const GLOBAL_MATCH_RADAR = [
       "Schedule verified 13 Dec"
     ],
     "quickInsightTitle": "Verified fixture",
-    "quickInsight": "Inter vs Torino · 13 December · 16:00 EET.",
+    "quickInsight": "Inter vs Torino · 13 December · 15:00 EET.",
     "related": []
   },
   {
@@ -705,7 +705,7 @@ const GLOBAL_MATCH_RADAR = [
     "id": "napoli-milan-dec13",
     "league": "Football · Serie A",
     "date": "13 Dec 2026",
-    "time": "21:45 EET",
+    "time": "20:45 EET",
     "stadium": "Matchday 15",
     "home": "Napoli",
     "away": "AC Milan",
@@ -719,13 +719,13 @@ const GLOBAL_MATCH_RADAR = [
     "awayPct": 0,
     "confidence": 100,
     "confidenceLabel": "Verified schedule",
-    "summary": "Napoli face AC Milan on 13 December. Kick-off is 21:45 EET in Europe/Tallinn.",
+    "summary": "Napoli face AC Milan on 13 December. Kick-off is 20:45 EET in Europe/Tallinn.",
     "bestTip": "No verified prediction",
     "goalsLean": "No verified metric",
     "btts": "No verified metric",
     "factors": [
       "Official Serie A fixture",
-      "21:45 EET",
+      "20:45 EET",
       "No invented odds"
     ],
     "formHome": [],
@@ -737,7 +737,7 @@ const GLOBAL_MATCH_RADAR = [
       "Schedule verified 13 Dec"
     ],
     "quickInsightTitle": "Verified fixture",
-    "quickInsight": "Napoli vs AC Milan · 13 December · 21:45 EET.",
+    "quickInsight": "Napoli vs AC Milan · 13 December · 20:45 EET.",
     "related": []
   },
   {
