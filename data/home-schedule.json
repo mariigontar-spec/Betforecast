@@ -1,185 +1,811 @@
 {
-  "updatedAt": "2026-12-12T00:01:00+02:00",
-  "featuredId": "man-city-chelsea-dec12",
+  "updatedAt": "2026-12-13T00:01:00+02:00",
+  "featuredId": "lazio-roma-dec13",
   "events": [
     {
-      "id": "man-city-chelsea-dec12",
-      "home": "Manchester City",
-      "away": "Chelsea",
-      "time": "19:30 EET",
-      "date": "12 Dec",
-      "competition": "Premier League",
-      "stage": "Matchweek 15",
+      "id": "lazio-roma-dec13",
+      "home": "Lazio",
+      "away": "Roma",
+      "time": "12:30 EET",
+      "date": "13 Dec",
+      "competition": "Serie A",
+      "stage": "Matchday 15",
       "status": "Featured",
       "featured": true,
       "type": "event",
       "sport": "Football",
-      "title": "Manchester City vs Chelsea",
+      "title": "Lazio vs Roma",
       "signals": [
-        "Official Premier League fixture",
-        "Kick-off 19:30 EET (Europe/Tallinn)"
+        "Official Serie A fixture",
+        "Kick-off 12:30 EET (Europe/Tallinn)"
       ]
     },
     {
-      "id": "fulham-brentford-dec12",
-      "home": "Fulham",
-      "away": "Brentford",
-      "time": "17:00 EET",
-      "date": "12 Dec",
-      "competition": "Premier League",
-      "stage": "Matchweek 15",
-      "status": "Upcoming",
-      "featured": false,
-      "type": "event",
-      "sport": "Football",
-      "title": "Fulham vs Brentford",
-      "signals": [
-        "Official Premier League fixture",
-        "Kick-off 17:00 EET (Europe/Tallinn)"
-      ]
-    },
-    {
-      "id": "ipswich-newcastle-dec12",
-      "home": "Ipswich Town",
-      "away": "Newcastle",
-      "time": "17:00 EET",
-      "date": "12 Dec",
-      "competition": "Premier League",
-      "stage": "Matchweek 15",
-      "status": "Upcoming",
-      "featured": false,
-      "type": "event",
-      "sport": "Football",
-      "title": "Ipswich Town vs Newcastle",
-      "signals": [
-        "Official Premier League fixture",
-        "Kick-off 17:00 EET (Europe/Tallinn)"
-      ]
-    },
-    {
-      "id": "liverpool-leeds-dec12",
-      "home": "Liverpool",
-      "away": "Leeds United",
-      "time": "17:00 EET",
-      "date": "12 Dec",
-      "competition": "Premier League",
-      "stage": "Matchweek 15",
-      "status": "Upcoming",
-      "featured": false,
-      "type": "event",
-      "sport": "Football",
-      "title": "Liverpool vs Leeds United",
-      "signals": [
-        "Official Premier League fixture",
-        "Kick-off 17:00 EET (Europe/Tallinn)"
-      ]
-    },
-    {
-      "id": "malaga-barcelona-dec12",
-      "home": "Málaga",
-      "away": "Barcelona",
-      "time": "19:30 EET",
-      "date": "12 Dec",
+      "id": "atletico-valencia-dec13",
+      "home": "Atlético Madrid",
+      "away": "Valencia",
+      "time": "14:00 EET",
+      "date": "13 Dec",
       "competition": "La Liga",
       "stage": "Matchday 16",
       "status": "Upcoming",
       "featured": false,
       "type": "event",
       "sport": "Football",
-      "title": "Málaga vs Barcelona",
+      "title": "Atlético Madrid vs Valencia",
       "signals": [
         "Official La Liga fixture",
-        "Kick-off 19:30 EET (Europe/Tallinn)"
+        "Kick-off 14:00 EET (Europe/Tallinn)"
       ]
     },
     {
-      "id": "psg-paris-fc-dec12",
-      "home": "Paris Saint-Germain",
-      "away": "Paris FC",
-      "time": "18:15 EET",
-      "date": "12 Dec",
+      "id": "arsenal-bournemouth-dec13",
+      "home": "Arsenal",
+      "away": "Bournemouth",
+      "time": "16:00 EET",
+      "date": "13 Dec",
+      "competition": "Premier League",
+      "stage": "Matchweek 15",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Arsenal vs Bournemouth",
+      "signals": [
+        "Official Premier League fixture",
+        "Kick-off 16:00 EET (Europe/Tallinn)"
+      ]
+    },
+    {
+      "id": "brighton-everton-dec13",
+      "home": "Brighton",
+      "away": "Everton",
+      "time": "16:00 EET",
+      "date": "13 Dec",
+      "competition": "Premier League",
+      "stage": "Matchweek 15",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Brighton vs Everton",
+      "signals": [
+        "Official Premier League fixture",
+        "Kick-off 16:00 EET (Europe/Tallinn)"
+      ]
+    },
+    {
+      "id": "sunderland-forest-dec13",
+      "home": "Sunderland",
+      "away": "Nottm Forest",
+      "time": "16:00 EET",
+      "date": "13 Dec",
+      "competition": "Premier League",
+      "stage": "Matchweek 15",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Sunderland vs Nottm Forest",
+      "signals": [
+        "Official Premier League fixture",
+        "Kick-off 16:00 EET (Europe/Tallinn)"
+      ]
+    },
+    {
+      "id": "lorient-lille-dec13",
+      "home": "Lorient",
+      "away": "Lille",
+      "time": "16:00 EET",
+      "date": "13 Dec",
       "competition": "Ligue 1",
       "stage": "Matchday 14",
       "status": "Upcoming",
       "featured": false,
       "type": "event",
       "sport": "Football",
-      "title": "Paris Saint-Germain vs Paris FC",
+      "title": "Lorient vs Lille",
       "signals": [
         "Official Ligue 1 fixture",
-        "Kick-off 18:15 EET (Europe/Tallinn)"
+        "Kick-off 16:00 EET (Europe/Tallinn)"
       ]
     },
     {
-      "id": "dortmund-augsburg-dec12",
-      "home": "Borussia Dortmund",
-      "away": "Augsburg",
-      "time": "16:30 EET",
-      "date": "12 Dec",
-      "competition": "Bundesliga",
-      "stage": "Matchday 13",
-      "status": "Upcoming",
-      "featured": false,
-      "type": "event",
-      "sport": "Football",
-      "title": "Borussia Dortmund vs Augsburg",
-      "signals": [
-        "Official Bundesliga fixture",
-        "Kick-off 16:30 EET (Europe/Tallinn)"
-      ]
-    },
-    {
-      "id": "villarreal-rayo-dec12",
-      "home": "Villarreal",
-      "away": "Rayo Vallecano",
-      "time": "17:15 EET",
-      "date": "12 Dec",
-      "competition": "La Liga",
-      "stage": "Matchday 16",
-      "status": "Upcoming",
-      "featured": false,
-      "type": "event",
-      "sport": "Football",
-      "title": "Villarreal vs Rayo Vallecano",
-      "signals": [
-        "Official La Liga fixture",
-        "Kick-off 17:15 EET (Europe/Tallinn)"
-      ]
-    },
-    {
-      "id": "real-betis-racing-dec12",
-      "home": "Real Betis",
-      "away": "Racing Club",
-      "time": "22:00 EET",
-      "date": "12 Dec",
-      "competition": "La Liga",
-      "stage": "Matchday 16",
-      "status": "Upcoming",
-      "featured": false,
-      "type": "event",
-      "sport": "Football",
-      "title": "Real Betis vs Racing Club",
-      "signals": [
-        "Official La Liga fixture",
-        "Kick-off 22:00 EET (Europe/Tallinn)"
-      ]
-    },
-    {
-      "id": "como-bologna-dec12",
-      "home": "Como",
-      "away": "Bologna",
-      "time": "21:45 EET",
-      "date": "12 Dec",
+      "id": "inter-torino-dec13",
+      "home": "Inter",
+      "away": "Torino",
+      "time": "16:00 EET",
+      "date": "13 Dec",
       "competition": "Serie A",
       "stage": "Matchday 15",
       "status": "Upcoming",
       "featured": false,
       "type": "event",
       "sport": "Football",
-      "title": "Como vs Bologna",
+      "title": "Inter vs Torino",
+      "signals": [
+        "Official Serie A fixture",
+        "Kick-off 16:00 EET (Europe/Tallinn)"
+      ]
+    },
+    {
+      "id": "deportivo-athletic-dec13",
+      "home": "Deportivo La Coruña",
+      "away": "Athletic Club",
+      "time": "16:15 EET",
+      "date": "13 Dec",
+      "competition": "La Liga",
+      "stage": "Matchday 16",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Deportivo La Coruña vs Athletic Club",
+      "signals": [
+        "Official La Liga fixture",
+        "Kick-off 16:15 EET (Europe/Tallinn)"
+      ]
+    },
+    {
+      "id": "mainz-freiburg-dec13",
+      "home": "Mainz 05",
+      "away": "Freiburg",
+      "time": "16:30 EET",
+      "date": "13 Dec",
+      "competition": "Bundesliga",
+      "stage": "Matchday 13",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Mainz 05 vs Freiburg",
+      "signals": [
+        "Official Bundesliga fixture",
+        "Kick-off 16:30 EET (Europe/Tallinn)"
+      ]
+    },
+    {
+      "id": "parma-fiorentina-dec13",
+      "home": "Parma",
+      "away": "Fiorentina",
+      "time": "18:00 EET",
+      "date": "13 Dec",
+      "competition": "Serie A",
+      "stage": "Matchday 15",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Parma vs Fiorentina",
+      "signals": [
+        "Official Serie A fixture",
+        "Kick-off 18:00 EET (Europe/Tallinn)"
+      ]
+    },
+    {
+      "id": "rennes-monaco-dec13",
+      "home": "Rennes",
+      "away": "Monaco",
+      "time": "18:15 EET",
+      "date": "13 Dec",
+      "competition": "Ligue 1",
+      "stage": "Matchday 14",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Rennes vs Monaco",
+      "signals": [
+        "Official Ligue 1 fixture",
+        "Kick-off 18:15 EET (Europe/Tallinn)"
+      ]
+    },
+    {
+      "id": "coventry-aston-villa-dec13",
+      "home": "Coventry City",
+      "away": "Aston Villa",
+      "time": "18:30 EET",
+      "date": "13 Dec",
+      "competition": "Premier League",
+      "stage": "Matchweek 15",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Coventry City vs Aston Villa",
+      "signals": [
+        "Official Premier League fixture",
+        "Kick-off 18:30 EET (Europe/Tallinn)"
+      ]
+    },
+    {
+      "id": "hoffenheim-bayern-dec13",
+      "home": "Hoffenheim",
+      "away": "Bayern München",
+      "time": "18:30 EET",
+      "date": "13 Dec",
+      "competition": "Bundesliga",
+      "stage": "Matchday 13",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Hoffenheim vs Bayern München",
+      "signals": [
+        "Official Bundesliga fixture",
+        "Kick-off 18:30 EET (Europe/Tallinn)"
+      ]
+    },
+    {
+      "id": "real-sociedad-getafe-dec13",
+      "home": "Real Sociedad",
+      "away": "Getafe",
+      "time": "18:30 EET",
+      "date": "13 Dec",
+      "competition": "La Liga",
+      "stage": "Matchday 16",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Real Sociedad vs Getafe",
+      "signals": [
+        "Official La Liga fixture",
+        "Kick-off 18:30 EET (Europe/Tallinn)"
+      ]
+    },
+    {
+      "id": "werder-leverkusen-dec13",
+      "home": "Werder Bremen",
+      "away": "Bayer Leverkusen",
+      "time": "20:30 EET",
+      "date": "13 Dec",
+      "competition": "Bundesliga",
+      "stage": "Matchday 13",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Werder Bremen vs Bayer Leverkusen",
+      "signals": [
+        "Official Bundesliga fixture",
+        "Kick-off 20:30 EET (Europe/Tallinn)"
+      ]
+    },
+    {
+      "id": "crystal-palace-man-utd-dec13",
+      "home": "Crystal Palace",
+      "away": "Manchester United",
+      "time": "21:00 EET",
+      "date": "13 Dec",
+      "competition": "Premier League",
+      "stage": "Matchweek 15",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Crystal Palace vs Manchester United",
+      "signals": [
+        "Official Premier League fixture",
+        "Kick-off 21:00 EET (Europe/Tallinn)"
+      ]
+    },
+    {
+      "id": "real-madrid-osasuna-dec13",
+      "home": "Real Madrid",
+      "away": "Osasuna",
+      "time": "21:00 EET",
+      "date": "13 Dec",
+      "competition": "La Liga",
+      "stage": "Matchday 16",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Real Madrid vs Osasuna",
+      "signals": [
+        "Official La Liga fixture",
+        "Kick-off 21:00 EET (Europe/Tallinn)"
+      ]
+    },
+    {
+      "id": "lyon-marseille-dec13",
+      "home": "Lyon",
+      "away": "Marseille",
+      "time": "21:45 EET",
+      "date": "13 Dec",
+      "competition": "Ligue 1",
+      "stage": "Matchday 14",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Lyon vs Marseille",
+      "signals": [
+        "Official Ligue 1 fixture",
+        "Kick-off 21:45 EET (Europe/Tallinn)"
+      ]
+    },
+    {
+      "id": "napoli-milan-dec13",
+      "home": "Napoli",
+      "away": "AC Milan",
+      "time": "21:45 EET",
+      "date": "13 Dec",
+      "competition": "Serie A",
+      "stage": "Matchday 15",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Napoli vs AC Milan",
       "signals": [
         "Official Serie A fixture",
         "Kick-off 21:45 EET (Europe/Tallinn)"
+      ]
+    },
+    {
+      "id": "man-city-chelsea-dec12",
+      "home": "Manchester City",
+      "away": "Chelsea",
+      "hs": "3",
+      "as": "3",
+      "homeScore": "3",
+      "awayScore": "3",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "12 Dec",
+      "title": "Manchester City 3-3 Chelsea",
+      "competition": "Premier League",
+      "stage": "Matchweek 15",
+      "status": "Result",
+      "signals": [
+        "Final score: 3-3",
+        "Result verified after full time"
+      ]
+    },
+    {
+      "id": "fulham-brentford-dec12",
+      "home": "Fulham",
+      "away": "Brentford",
+      "hs": "0",
+      "as": "2",
+      "homeScore": "0",
+      "awayScore": "2",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "12 Dec",
+      "title": "Fulham 0-2 Brentford",
+      "competition": "Premier League",
+      "stage": "Matchweek 15",
+      "status": "Result",
+      "signals": [
+        "Final score: 0-2",
+        "Result verified after full time"
+      ]
+    },
+    {
+      "id": "ipswich-newcastle-dec12",
+      "home": "Ipswich Town",
+      "away": "Newcastle",
+      "hs": "0",
+      "as": "3",
+      "homeScore": "0",
+      "awayScore": "3",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "12 Dec",
+      "title": "Ipswich Town 0-3 Newcastle",
+      "competition": "Premier League",
+      "stage": "Matchweek 15",
+      "status": "Result",
+      "signals": [
+        "Final score: 0-3",
+        "Result verified after full time"
+      ]
+    },
+    {
+      "id": "liverpool-leeds-dec12",
+      "home": "Liverpool",
+      "away": "Leeds United",
+      "hs": "0",
+      "as": "0",
+      "homeScore": "0",
+      "awayScore": "0",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "12 Dec",
+      "title": "Liverpool 0-0 Leeds United",
+      "competition": "Premier League",
+      "stage": "Matchweek 15",
+      "status": "Result",
+      "signals": [
+        "Final score: 0-0",
+        "Result verified after full time"
+      ]
+    },
+    {
+      "id": "levante-alaves-dec12",
+      "home": "Levante",
+      "away": "Alavés",
+      "hs": "3",
+      "as": "3",
+      "homeScore": "3",
+      "awayScore": "3",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "12 Dec",
+      "title": "Levante 3-3 Alavés",
+      "competition": "La Liga",
+      "stage": "Matchday 16",
+      "status": "Result",
+      "signals": [
+        "Final score: 3-3",
+        "Result verified after full time"
+      ]
+    },
+    {
+      "id": "villarreal-rayo-dec12",
+      "home": "Villarreal",
+      "away": "Rayo Vallecano",
+      "hs": "2",
+      "as": "0",
+      "homeScore": "2",
+      "awayScore": "0",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "12 Dec",
+      "title": "Villarreal 2-0 Rayo Vallecano",
+      "competition": "La Liga",
+      "stage": "Matchday 16",
+      "status": "Result",
+      "signals": [
+        "Final score: 2-0",
+        "Result verified after full time"
+      ]
+    },
+    {
+      "id": "malaga-barcelona-dec12",
+      "home": "Málaga",
+      "away": "Barcelona",
+      "hs": "0",
+      "as": "6",
+      "homeScore": "0",
+      "awayScore": "6",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "12 Dec",
+      "title": "Málaga 0-6 Barcelona",
+      "competition": "La Liga",
+      "stage": "Matchday 16",
+      "status": "Result",
+      "signals": [
+        "Final score: 0-6",
+        "Result verified after full time"
+      ]
+    },
+    {
+      "id": "real-betis-racing-dec12",
+      "home": "Real Betis",
+      "away": "Racing Club",
+      "hs": "0",
+      "as": "1",
+      "homeScore": "0",
+      "awayScore": "1",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "12 Dec",
+      "title": "Real Betis 0-1 Racing Club",
+      "competition": "La Liga",
+      "stage": "Matchday 16",
+      "status": "Result",
+      "signals": [
+        "Final score: 0-1",
+        "Result verified after full time"
+      ]
+    },
+    {
+      "id": "dortmund-augsburg-dec12",
+      "home": "Borussia Dortmund",
+      "away": "Augsburg",
+      "hs": "4",
+      "as": "2",
+      "homeScore": "4",
+      "awayScore": "2",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "12 Dec",
+      "title": "Borussia Dortmund 4-2 Augsburg",
+      "competition": "Bundesliga",
+      "stage": "Matchday 13",
+      "status": "Result",
+      "signals": [
+        "Final score: 4-2",
+        "Result verified after full time"
+      ]
+    },
+    {
+      "id": "stuttgart-union-dec12",
+      "home": "Stuttgart",
+      "away": "Union Berlin",
+      "hs": "2",
+      "as": "1",
+      "homeScore": "2",
+      "awayScore": "1",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "12 Dec",
+      "title": "Stuttgart 2-1 Union Berlin",
+      "competition": "Bundesliga",
+      "stage": "Matchday 13",
+      "status": "Result",
+      "signals": [
+        "Final score: 2-1",
+        "Result verified after full time"
+      ]
+    },
+    {
+      "id": "koln-leipzig-dec12",
+      "home": "Köln",
+      "away": "RB Leipzig",
+      "hs": "4",
+      "as": "1",
+      "homeScore": "4",
+      "awayScore": "1",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "12 Dec",
+      "title": "Köln 4-1 RB Leipzig",
+      "competition": "Bundesliga",
+      "stage": "Matchday 13",
+      "status": "Result",
+      "signals": [
+        "Final score: 4-1",
+        "Result verified after full time"
+      ]
+    },
+    {
+      "id": "paderborn-elversberg-dec12",
+      "home": "Paderborn",
+      "away": "Elversberg",
+      "hs": "1",
+      "as": "4",
+      "homeScore": "1",
+      "awayScore": "4",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "12 Dec",
+      "title": "Paderborn 1-4 Elversberg",
+      "competition": "Bundesliga",
+      "stage": "Matchday 13",
+      "status": "Result",
+      "signals": [
+        "Final score: 1-4",
+        "Result verified after full time"
+      ]
+    },
+    {
+      "id": "gladbach-frankfurt-dec12",
+      "home": "Borussia Mönchengladbach",
+      "away": "Eintracht Frankfurt",
+      "hs": "2",
+      "as": "2",
+      "homeScore": "2",
+      "awayScore": "2",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "12 Dec",
+      "title": "Borussia Mönchengladbach 2-2 Eintracht Frankfurt",
+      "competition": "Bundesliga",
+      "stage": "Matchday 13",
+      "status": "Result",
+      "signals": [
+        "Final score: 2-2",
+        "Result verified after full time"
+      ]
+    },
+    {
+      "id": "cagliari-venezia-dec12",
+      "home": "Cagliari",
+      "away": "Venezia",
+      "hs": "0",
+      "as": "0",
+      "homeScore": "0",
+      "awayScore": "0",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "12 Dec",
+      "title": "Cagliari 0-0 Venezia",
+      "competition": "Serie A",
+      "stage": "Matchday 15",
+      "status": "Result",
+      "signals": [
+        "Final score: 0-0",
+        "Result verified after full time"
+      ]
+    },
+    {
+      "id": "lecce-sassuolo-dec12",
+      "home": "Lecce",
+      "away": "Sassuolo",
+      "hs": "0",
+      "as": "1",
+      "homeScore": "0",
+      "awayScore": "1",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "12 Dec",
+      "title": "Lecce 0-1 Sassuolo",
+      "competition": "Serie A",
+      "stage": "Matchday 15",
+      "status": "Result",
+      "signals": [
+        "Final score: 0-1",
+        "Result verified after full time"
+      ]
+    },
+    {
+      "id": "psg-paris-fc-dec12",
+      "home": "Paris Saint-Germain",
+      "away": "Paris FC",
+      "hs": "2",
+      "as": "0",
+      "homeScore": "2",
+      "awayScore": "0",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "12 Dec",
+      "title": "Paris Saint-Germain 2-0 Paris FC",
+      "competition": "Ligue 1",
+      "stage": "Matchday 14",
+      "status": "Result",
+      "signals": [
+        "Final score: 2-0",
+        "Result verified after full time"
+      ]
+    },
+    {
+      "id": "udinese-frosinone-dec11",
+      "home": "Udinese",
+      "away": "Frosinone",
+      "hs": "2",
+      "as": "3",
+      "homeScore": "2",
+      "awayScore": "3",
+      "time": "Final",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "11 Dec",
+      "title": "Udinese 2-3 Frosinone",
+      "competition": "Serie A",
+      "stage": "Matchday 15",
+      "status": "Result",
+      "signals": [
+        "Final score: 2-3",
+        "Result verified after full time"
+      ]
+    },
+    {
+      "id": "como-bologna-dec12",
+      "home": "Como",
+      "away": "Bologna",
+      "time": "Awaiting verification",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "12 Dec",
+      "title": "Como vs Bologna",
+      "competition": "Serie A",
+      "stage": "Matchday 15",
+      "status": "Awaiting verified final score",
+      "signals": [
+        "Fixture verified by Lega Serie A",
+        "Final score awaiting an updated official source"
+      ]
+    },
+    {
+      "id": "nice-lens-dec12",
+      "home": "Nice",
+      "away": "Lens",
+      "time": "Awaiting verification",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "12 Dec",
+      "title": "Nice vs Lens",
+      "competition": "Ligue 1",
+      "stage": "Matchday 14",
+      "status": "Awaiting verified final score",
+      "signals": [
+        "Fixture verified by Ligue 1",
+        "Conflicting final scores across available sources"
+      ]
+    },
+    {
+      "id": "angers-strasbourg-dec12",
+      "home": "Angers",
+      "away": "Strasbourg",
+      "time": "Awaiting verification",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "12 Dec",
+      "title": "Angers vs Strasbourg",
+      "competition": "Ligue 1",
+      "stage": "Matchday 14",
+      "status": "Awaiting verified final score",
+      "signals": [
+        "Fixture verified by Ligue 1",
+        "Final score awaiting an updated official source"
+      ]
+    },
+    {
+      "id": "brest-troyes-dec12",
+      "home": "Brest",
+      "away": "Troyes",
+      "time": "Awaiting verification",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "12 Dec",
+      "title": "Brest vs Troyes",
+      "competition": "Ligue 1",
+      "stage": "Matchday 14",
+      "status": "Awaiting verified final score",
+      "signals": [
+        "Fixture verified by Ligue 1",
+        "Final score awaiting an updated official source"
+      ]
+    },
+    {
+      "id": "le-havre-le-mans-dec12",
+      "home": "Le Havre",
+      "away": "Le Mans",
+      "time": "Awaiting verification",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "date": "12 Dec",
+      "title": "Le Havre vs Le Mans",
+      "competition": "Ligue 1",
+      "stage": "Matchday 14",
+      "status": "Awaiting verified final score",
+      "signals": [
+        "Fixture verified by Ligue 1",
+        "Final score awaiting an updated official source"
       ]
     },
     {
@@ -246,24 +872,6 @@
       "signals": [
         "Final score: 0-0",
         "Result verified after full time"
-      ]
-    },
-    {
-      "id": "udinese-frosinone-dec11",
-      "home": "Udinese",
-      "away": "Frosinone",
-      "time": "Awaiting verification",
-      "featured": false,
-      "type": "event",
-      "sport": "Football",
-      "date": "11 Dec",
-      "title": "Udinese vs Frosinone",
-      "competition": "Serie A",
-      "stage": "Matchday 15",
-      "status": "Awaiting verified final score",
-      "signals": [
-        "Fixture verified by Lega Serie A",
-        "Final score not confirmed by an official source at last check"
       ]
     },
     {

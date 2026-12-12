@@ -1,131 +1,14 @@
 const GLOBAL_MATCH_RADAR = [
   {
-    "id": "man-city-chelsea-dec12",
-    "league": "Football · Premier League",
-    "date": "12 Dec 2026",
-    "time": "19:30 EET",
-    "stadium": "Matchweek 15",
-    "home": "Manchester City",
-    "away": "Chelsea",
-    "homeShort": "MC",
-    "awayShort": "C",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "UPCOMING",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified schedule",
-    "summary": "Manchester City face Chelsea on 12 December. Kick-off is 19:30 EET in Europe/Tallinn.",
-    "bestTip": "No verified prediction",
-    "goalsLean": "No verified metric",
-    "btts": "No verified metric",
-    "factors": [
-      "Official Premier League fixture",
-      "19:30 EET",
-      "No invented odds"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Schedule verified 12 Dec"
-    ],
-    "awayStats": [
-      "Schedule verified 12 Dec"
-    ],
-    "quickInsightTitle": "Verified fixture",
-    "quickInsight": "Manchester City vs Chelsea · 12 December · 19:30 EET.",
-    "related": []
-  },
-  {
-    "id": "fulham-brentford-dec12",
-    "league": "Football · Premier League",
-    "date": "12 Dec 2026",
-    "time": "17:00 EET",
-    "stadium": "Matchweek 15",
-    "home": "Fulham",
-    "away": "Brentford",
-    "homeShort": "F",
-    "awayShort": "B",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "UPCOMING",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified schedule",
-    "summary": "Fulham face Brentford on 12 December. Kick-off is 17:00 EET in Europe/Tallinn.",
-    "bestTip": "No verified prediction",
-    "goalsLean": "No verified metric",
-    "btts": "No verified metric",
-    "factors": [
-      "Official Premier League fixture",
-      "17:00 EET",
-      "No invented odds"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Schedule verified 12 Dec"
-    ],
-    "awayStats": [
-      "Schedule verified 12 Dec"
-    ],
-    "quickInsightTitle": "Verified fixture",
-    "quickInsight": "Fulham vs Brentford · 12 December · 17:00 EET.",
-    "related": []
-  },
-  {
-    "id": "ipswich-newcastle-dec12",
-    "league": "Football · Premier League",
-    "date": "12 Dec 2026",
-    "time": "17:00 EET",
-    "stadium": "Matchweek 15",
-    "home": "Ipswich Town",
-    "away": "Newcastle",
-    "homeShort": "IT",
-    "awayShort": "N",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "UPCOMING",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified schedule",
-    "summary": "Ipswich Town face Newcastle on 12 December. Kick-off is 17:00 EET in Europe/Tallinn.",
-    "bestTip": "No verified prediction",
-    "goalsLean": "No verified metric",
-    "btts": "No verified metric",
-    "factors": [
-      "Official Premier League fixture",
-      "17:00 EET",
-      "No invented odds"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Schedule verified 12 Dec"
-    ],
-    "awayStats": [
-      "Schedule verified 12 Dec"
-    ],
-    "quickInsightTitle": "Verified fixture",
-    "quickInsight": "Ipswich Town vs Newcastle · 12 December · 17:00 EET.",
-    "related": []
-  },
-  {
-    "id": "liverpool-leeds-dec12",
-    "league": "Football · Premier League",
-    "date": "12 Dec 2026",
-    "time": "17:00 EET",
-    "stadium": "Matchweek 15",
-    "home": "Liverpool",
-    "away": "Leeds United",
+    "id": "lazio-roma-dec13",
+    "league": "Football · Serie A",
+    "date": "13 Dec 2026",
+    "time": "12:30 EET",
+    "stadium": "Matchday 15",
+    "home": "Lazio",
+    "away": "Roma",
     "homeShort": "L",
-    "awayShort": "LU",
+    "awayShort": "R",
     "homeLogo": "assets/bet-logo.png?v=2",
     "awayLogo": "assets/bet-logo.png?v=2",
     "projectedScore": "UPCOMING",
@@ -134,37 +17,37 @@ const GLOBAL_MATCH_RADAR = [
     "awayPct": 0,
     "confidence": 100,
     "confidenceLabel": "Verified schedule",
-    "summary": "Liverpool face Leeds United on 12 December. Kick-off is 17:00 EET in Europe/Tallinn.",
+    "summary": "Lazio face Roma on 13 December. Kick-off is 12:30 EET in Europe/Tallinn.",
     "bestTip": "No verified prediction",
     "goalsLean": "No verified metric",
     "btts": "No verified metric",
     "factors": [
-      "Official Premier League fixture",
-      "17:00 EET",
+      "Official Serie A fixture",
+      "12:30 EET",
       "No invented odds"
     ],
     "formHome": [],
     "formAway": [],
     "homeStats": [
-      "Schedule verified 12 Dec"
+      "Schedule verified 13 Dec"
     ],
     "awayStats": [
-      "Schedule verified 12 Dec"
+      "Schedule verified 13 Dec"
     ],
     "quickInsightTitle": "Verified fixture",
-    "quickInsight": "Liverpool vs Leeds United · 12 December · 17:00 EET.",
+    "quickInsight": "Lazio vs Roma · 13 December · 12:30 EET.",
     "related": []
   },
   {
-    "id": "malaga-barcelona-dec12",
+    "id": "atletico-valencia-dec13",
     "league": "Football · La Liga",
-    "date": "12 Dec 2026",
-    "time": "19:30 EET",
+    "date": "13 Dec 2026",
+    "time": "14:00 EET",
     "stadium": "Matchday 16",
-    "home": "Málaga",
-    "away": "Barcelona",
-    "homeShort": "M",
-    "awayShort": "B",
+    "home": "Atlético Madrid",
+    "away": "Valencia",
+    "homeShort": "AM",
+    "awayShort": "V",
     "homeLogo": "assets/bet-logo.png?v=2",
     "awayLogo": "assets/bet-logo.png?v=2",
     "projectedScore": "UPCOMING",
@@ -173,37 +56,37 @@ const GLOBAL_MATCH_RADAR = [
     "awayPct": 0,
     "confidence": 100,
     "confidenceLabel": "Verified schedule",
-    "summary": "Málaga face Barcelona on 12 December. Kick-off is 19:30 EET in Europe/Tallinn.",
+    "summary": "Atlético Madrid face Valencia on 13 December. Kick-off is 14:00 EET in Europe/Tallinn.",
     "bestTip": "No verified prediction",
     "goalsLean": "No verified metric",
     "btts": "No verified metric",
     "factors": [
       "Official La Liga fixture",
-      "19:30 EET",
+      "14:00 EET",
       "No invented odds"
     ],
     "formHome": [],
     "formAway": [],
     "homeStats": [
-      "Schedule verified 12 Dec"
+      "Schedule verified 13 Dec"
     ],
     "awayStats": [
-      "Schedule verified 12 Dec"
+      "Schedule verified 13 Dec"
     ],
     "quickInsightTitle": "Verified fixture",
-    "quickInsight": "Málaga vs Barcelona · 12 December · 19:30 EET.",
+    "quickInsight": "Atlético Madrid vs Valencia · 13 December · 14:00 EET.",
     "related": []
   },
   {
-    "id": "psg-paris-fc-dec12",
-    "league": "Football · Ligue 1",
-    "date": "12 Dec 2026",
-    "time": "18:15 EET",
-    "stadium": "Matchday 14",
-    "home": "Paris Saint-Germain",
-    "away": "Paris FC",
-    "homeShort": "PS",
-    "awayShort": "PF",
+    "id": "arsenal-bournemouth-dec13",
+    "league": "Football · Premier League",
+    "date": "13 Dec 2026",
+    "time": "16:00 EET",
+    "stadium": "Matchweek 15",
+    "home": "Arsenal",
+    "away": "Bournemouth",
+    "homeShort": "A",
+    "awayShort": "B",
     "homeLogo": "assets/bet-logo.png?v=2",
     "awayLogo": "assets/bet-logo.png?v=2",
     "projectedScore": "UPCOMING",
@@ -212,37 +95,154 @@ const GLOBAL_MATCH_RADAR = [
     "awayPct": 0,
     "confidence": 100,
     "confidenceLabel": "Verified schedule",
-    "summary": "Paris Saint-Germain face Paris FC on 12 December. Kick-off is 18:15 EET in Europe/Tallinn.",
+    "summary": "Arsenal face Bournemouth on 13 December. Kick-off is 16:00 EET in Europe/Tallinn.",
+    "bestTip": "No verified prediction",
+    "goalsLean": "No verified metric",
+    "btts": "No verified metric",
+    "factors": [
+      "Official Premier League fixture",
+      "16:00 EET",
+      "No invented odds"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 13 Dec"
+    ],
+    "awayStats": [
+      "Schedule verified 13 Dec"
+    ],
+    "quickInsightTitle": "Verified fixture",
+    "quickInsight": "Arsenal vs Bournemouth · 13 December · 16:00 EET.",
+    "related": []
+  },
+  {
+    "id": "brighton-everton-dec13",
+    "league": "Football · Premier League",
+    "date": "13 Dec 2026",
+    "time": "16:00 EET",
+    "stadium": "Matchweek 15",
+    "home": "Brighton",
+    "away": "Everton",
+    "homeShort": "B",
+    "awayShort": "E",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Brighton face Everton on 13 December. Kick-off is 16:00 EET in Europe/Tallinn.",
+    "bestTip": "No verified prediction",
+    "goalsLean": "No verified metric",
+    "btts": "No verified metric",
+    "factors": [
+      "Official Premier League fixture",
+      "16:00 EET",
+      "No invented odds"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 13 Dec"
+    ],
+    "awayStats": [
+      "Schedule verified 13 Dec"
+    ],
+    "quickInsightTitle": "Verified fixture",
+    "quickInsight": "Brighton vs Everton · 13 December · 16:00 EET.",
+    "related": []
+  },
+  {
+    "id": "sunderland-forest-dec13",
+    "league": "Football · Premier League",
+    "date": "13 Dec 2026",
+    "time": "16:00 EET",
+    "stadium": "Matchweek 15",
+    "home": "Sunderland",
+    "away": "Nottm Forest",
+    "homeShort": "S",
+    "awayShort": "NF",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Sunderland face Nottm Forest on 13 December. Kick-off is 16:00 EET in Europe/Tallinn.",
+    "bestTip": "No verified prediction",
+    "goalsLean": "No verified metric",
+    "btts": "No verified metric",
+    "factors": [
+      "Official Premier League fixture",
+      "16:00 EET",
+      "No invented odds"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 13 Dec"
+    ],
+    "awayStats": [
+      "Schedule verified 13 Dec"
+    ],
+    "quickInsightTitle": "Verified fixture",
+    "quickInsight": "Sunderland vs Nottm Forest · 13 December · 16:00 EET.",
+    "related": []
+  },
+  {
+    "id": "lorient-lille-dec13",
+    "league": "Football · Ligue 1",
+    "date": "13 Dec 2026",
+    "time": "16:00 EET",
+    "stadium": "Matchday 14",
+    "home": "Lorient",
+    "away": "Lille",
+    "homeShort": "L",
+    "awayShort": "L",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Lorient face Lille on 13 December. Kick-off is 16:00 EET in Europe/Tallinn.",
     "bestTip": "No verified prediction",
     "goalsLean": "No verified metric",
     "btts": "No verified metric",
     "factors": [
       "Official Ligue 1 fixture",
-      "18:15 EET",
+      "16:00 EET",
       "No invented odds"
     ],
     "formHome": [],
     "formAway": [],
     "homeStats": [
-      "Schedule verified 12 Dec"
+      "Schedule verified 13 Dec"
     ],
     "awayStats": [
-      "Schedule verified 12 Dec"
+      "Schedule verified 13 Dec"
     ],
     "quickInsightTitle": "Verified fixture",
-    "quickInsight": "Paris Saint-Germain vs Paris FC · 12 December · 18:15 EET.",
+    "quickInsight": "Lorient vs Lille · 13 December · 16:00 EET.",
     "related": []
   },
   {
-    "id": "dortmund-augsburg-dec12",
-    "league": "Football · Bundesliga",
-    "date": "12 Dec 2026",
-    "time": "16:30 EET",
-    "stadium": "Matchday 13",
-    "home": "Borussia Dortmund",
-    "away": "Augsburg",
-    "homeShort": "BD",
-    "awayShort": "A",
+    "id": "inter-torino-dec13",
+    "league": "Football · Serie A",
+    "date": "13 Dec 2026",
+    "time": "16:00 EET",
+    "stadium": "Matchday 15",
+    "home": "Inter",
+    "away": "Torino",
+    "homeShort": "I",
+    "awayShort": "T",
     "homeLogo": "assets/bet-logo.png?v=2",
     "awayLogo": "assets/bet-logo.png?v=2",
     "projectedScore": "UPCOMING",
@@ -251,7 +251,85 @@ const GLOBAL_MATCH_RADAR = [
     "awayPct": 0,
     "confidence": 100,
     "confidenceLabel": "Verified schedule",
-    "summary": "Borussia Dortmund face Augsburg on 12 December. Kick-off is 16:30 EET in Europe/Tallinn.",
+    "summary": "Inter face Torino on 13 December. Kick-off is 16:00 EET in Europe/Tallinn.",
+    "bestTip": "No verified prediction",
+    "goalsLean": "No verified metric",
+    "btts": "No verified metric",
+    "factors": [
+      "Official Serie A fixture",
+      "16:00 EET",
+      "No invented odds"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 13 Dec"
+    ],
+    "awayStats": [
+      "Schedule verified 13 Dec"
+    ],
+    "quickInsightTitle": "Verified fixture",
+    "quickInsight": "Inter vs Torino · 13 December · 16:00 EET.",
+    "related": []
+  },
+  {
+    "id": "deportivo-athletic-dec13",
+    "league": "Football · La Liga",
+    "date": "13 Dec 2026",
+    "time": "16:15 EET",
+    "stadium": "Matchday 16",
+    "home": "Deportivo La Coruña",
+    "away": "Athletic Club",
+    "homeShort": "DL",
+    "awayShort": "AC",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Deportivo La Coruña face Athletic Club on 13 December. Kick-off is 16:15 EET in Europe/Tallinn.",
+    "bestTip": "No verified prediction",
+    "goalsLean": "No verified metric",
+    "btts": "No verified metric",
+    "factors": [
+      "Official La Liga fixture",
+      "16:15 EET",
+      "No invented odds"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 13 Dec"
+    ],
+    "awayStats": [
+      "Schedule verified 13 Dec"
+    ],
+    "quickInsightTitle": "Verified fixture",
+    "quickInsight": "Deportivo La Coruña vs Athletic Club · 13 December · 16:15 EET.",
+    "related": []
+  },
+  {
+    "id": "mainz-freiburg-dec13",
+    "league": "Football · Bundesliga",
+    "date": "13 Dec 2026",
+    "time": "16:30 EET",
+    "stadium": "Matchday 13",
+    "home": "Mainz 05",
+    "away": "Freiburg",
+    "homeShort": "M0",
+    "awayShort": "F",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Mainz 05 face Freiburg on 13 December. Kick-off is 16:30 EET in Europe/Tallinn.",
     "bestTip": "No verified prediction",
     "goalsLean": "No verified metric",
     "btts": "No verified metric",
@@ -263,103 +341,376 @@ const GLOBAL_MATCH_RADAR = [
     "formHome": [],
     "formAway": [],
     "homeStats": [
-      "Schedule verified 12 Dec"
+      "Schedule verified 13 Dec"
     ],
     "awayStats": [
-      "Schedule verified 12 Dec"
+      "Schedule verified 13 Dec"
     ],
     "quickInsightTitle": "Verified fixture",
-    "quickInsight": "Borussia Dortmund vs Augsburg · 12 December · 16:30 EET.",
+    "quickInsight": "Mainz 05 vs Freiburg · 13 December · 16:30 EET.",
     "related": []
   },
   {
-    "id": "villarreal-rayo-dec12",
-    "league": "Football · La Liga",
-    "date": "12 Dec 2026",
-    "time": "17:15 EET",
-    "stadium": "Matchday 16",
-    "home": "Villarreal",
-    "away": "Rayo Vallecano",
-    "homeShort": "V",
-    "awayShort": "RV",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "UPCOMING",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified schedule",
-    "summary": "Villarreal face Rayo Vallecano on 12 December. Kick-off is 17:15 EET in Europe/Tallinn.",
-    "bestTip": "No verified prediction",
-    "goalsLean": "No verified metric",
-    "btts": "No verified metric",
-    "factors": [
-      "Official La Liga fixture",
-      "17:15 EET",
-      "No invented odds"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Schedule verified 12 Dec"
-    ],
-    "awayStats": [
-      "Schedule verified 12 Dec"
-    ],
-    "quickInsightTitle": "Verified fixture",
-    "quickInsight": "Villarreal vs Rayo Vallecano · 12 December · 17:15 EET.",
-    "related": []
-  },
-  {
-    "id": "real-betis-racing-dec12",
-    "league": "Football · La Liga",
-    "date": "12 Dec 2026",
-    "time": "22:00 EET",
-    "stadium": "Matchday 16",
-    "home": "Real Betis",
-    "away": "Racing Club",
-    "homeShort": "RB",
-    "awayShort": "RC",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "UPCOMING",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified schedule",
-    "summary": "Real Betis face Racing Club on 12 December. Kick-off is 22:00 EET in Europe/Tallinn.",
-    "bestTip": "No verified prediction",
-    "goalsLean": "No verified metric",
-    "btts": "No verified metric",
-    "factors": [
-      "Official La Liga fixture",
-      "22:00 EET",
-      "No invented odds"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Schedule verified 12 Dec"
-    ],
-    "awayStats": [
-      "Schedule verified 12 Dec"
-    ],
-    "quickInsightTitle": "Verified fixture",
-    "quickInsight": "Real Betis vs Racing Club · 12 December · 22:00 EET.",
-    "related": []
-  },
-  {
-    "id": "como-bologna-dec12",
+    "id": "parma-fiorentina-dec13",
     "league": "Football · Serie A",
-    "date": "12 Dec 2026",
+    "date": "13 Dec 2026",
+    "time": "18:00 EET",
+    "stadium": "Matchday 15",
+    "home": "Parma",
+    "away": "Fiorentina",
+    "homeShort": "P",
+    "awayShort": "F",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Parma face Fiorentina on 13 December. Kick-off is 18:00 EET in Europe/Tallinn.",
+    "bestTip": "No verified prediction",
+    "goalsLean": "No verified metric",
+    "btts": "No verified metric",
+    "factors": [
+      "Official Serie A fixture",
+      "18:00 EET",
+      "No invented odds"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 13 Dec"
+    ],
+    "awayStats": [
+      "Schedule verified 13 Dec"
+    ],
+    "quickInsightTitle": "Verified fixture",
+    "quickInsight": "Parma vs Fiorentina · 13 December · 18:00 EET.",
+    "related": []
+  },
+  {
+    "id": "rennes-monaco-dec13",
+    "league": "Football · Ligue 1",
+    "date": "13 Dec 2026",
+    "time": "18:15 EET",
+    "stadium": "Matchday 14",
+    "home": "Rennes",
+    "away": "Monaco",
+    "homeShort": "R",
+    "awayShort": "M",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Rennes face Monaco on 13 December. Kick-off is 18:15 EET in Europe/Tallinn.",
+    "bestTip": "No verified prediction",
+    "goalsLean": "No verified metric",
+    "btts": "No verified metric",
+    "factors": [
+      "Official Ligue 1 fixture",
+      "18:15 EET",
+      "No invented odds"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 13 Dec"
+    ],
+    "awayStats": [
+      "Schedule verified 13 Dec"
+    ],
+    "quickInsightTitle": "Verified fixture",
+    "quickInsight": "Rennes vs Monaco · 13 December · 18:15 EET.",
+    "related": []
+  },
+  {
+    "id": "coventry-aston-villa-dec13",
+    "league": "Football · Premier League",
+    "date": "13 Dec 2026",
+    "time": "18:30 EET",
+    "stadium": "Matchweek 15",
+    "home": "Coventry City",
+    "away": "Aston Villa",
+    "homeShort": "CC",
+    "awayShort": "AV",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Coventry City face Aston Villa on 13 December. Kick-off is 18:30 EET in Europe/Tallinn.",
+    "bestTip": "No verified prediction",
+    "goalsLean": "No verified metric",
+    "btts": "No verified metric",
+    "factors": [
+      "Official Premier League fixture",
+      "18:30 EET",
+      "No invented odds"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 13 Dec"
+    ],
+    "awayStats": [
+      "Schedule verified 13 Dec"
+    ],
+    "quickInsightTitle": "Verified fixture",
+    "quickInsight": "Coventry City vs Aston Villa · 13 December · 18:30 EET.",
+    "related": []
+  },
+  {
+    "id": "hoffenheim-bayern-dec13",
+    "league": "Football · Bundesliga",
+    "date": "13 Dec 2026",
+    "time": "18:30 EET",
+    "stadium": "Matchday 13",
+    "home": "Hoffenheim",
+    "away": "Bayern München",
+    "homeShort": "H",
+    "awayShort": "BM",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Hoffenheim face Bayern München on 13 December. Kick-off is 18:30 EET in Europe/Tallinn.",
+    "bestTip": "No verified prediction",
+    "goalsLean": "No verified metric",
+    "btts": "No verified metric",
+    "factors": [
+      "Official Bundesliga fixture",
+      "18:30 EET",
+      "No invented odds"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 13 Dec"
+    ],
+    "awayStats": [
+      "Schedule verified 13 Dec"
+    ],
+    "quickInsightTitle": "Verified fixture",
+    "quickInsight": "Hoffenheim vs Bayern München · 13 December · 18:30 EET.",
+    "related": []
+  },
+  {
+    "id": "real-sociedad-getafe-dec13",
+    "league": "Football · La Liga",
+    "date": "13 Dec 2026",
+    "time": "18:30 EET",
+    "stadium": "Matchday 16",
+    "home": "Real Sociedad",
+    "away": "Getafe",
+    "homeShort": "RS",
+    "awayShort": "G",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Real Sociedad face Getafe on 13 December. Kick-off is 18:30 EET in Europe/Tallinn.",
+    "bestTip": "No verified prediction",
+    "goalsLean": "No verified metric",
+    "btts": "No verified metric",
+    "factors": [
+      "Official La Liga fixture",
+      "18:30 EET",
+      "No invented odds"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 13 Dec"
+    ],
+    "awayStats": [
+      "Schedule verified 13 Dec"
+    ],
+    "quickInsightTitle": "Verified fixture",
+    "quickInsight": "Real Sociedad vs Getafe · 13 December · 18:30 EET.",
+    "related": []
+  },
+  {
+    "id": "werder-leverkusen-dec13",
+    "league": "Football · Bundesliga",
+    "date": "13 Dec 2026",
+    "time": "20:30 EET",
+    "stadium": "Matchday 13",
+    "home": "Werder Bremen",
+    "away": "Bayer Leverkusen",
+    "homeShort": "WB",
+    "awayShort": "BL",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Werder Bremen face Bayer Leverkusen on 13 December. Kick-off is 20:30 EET in Europe/Tallinn.",
+    "bestTip": "No verified prediction",
+    "goalsLean": "No verified metric",
+    "btts": "No verified metric",
+    "factors": [
+      "Official Bundesliga fixture",
+      "20:30 EET",
+      "No invented odds"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 13 Dec"
+    ],
+    "awayStats": [
+      "Schedule verified 13 Dec"
+    ],
+    "quickInsightTitle": "Verified fixture",
+    "quickInsight": "Werder Bremen vs Bayer Leverkusen · 13 December · 20:30 EET.",
+    "related": []
+  },
+  {
+    "id": "crystal-palace-man-utd-dec13",
+    "league": "Football · Premier League",
+    "date": "13 Dec 2026",
+    "time": "21:00 EET",
+    "stadium": "Matchweek 15",
+    "home": "Crystal Palace",
+    "away": "Manchester United",
+    "homeShort": "CP",
+    "awayShort": "MU",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Crystal Palace face Manchester United on 13 December. Kick-off is 21:00 EET in Europe/Tallinn.",
+    "bestTip": "No verified prediction",
+    "goalsLean": "No verified metric",
+    "btts": "No verified metric",
+    "factors": [
+      "Official Premier League fixture",
+      "21:00 EET",
+      "No invented odds"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 13 Dec"
+    ],
+    "awayStats": [
+      "Schedule verified 13 Dec"
+    ],
+    "quickInsightTitle": "Verified fixture",
+    "quickInsight": "Crystal Palace vs Manchester United · 13 December · 21:00 EET.",
+    "related": []
+  },
+  {
+    "id": "real-madrid-osasuna-dec13",
+    "league": "Football · La Liga",
+    "date": "13 Dec 2026",
+    "time": "21:00 EET",
+    "stadium": "Matchday 16",
+    "home": "Real Madrid",
+    "away": "Osasuna",
+    "homeShort": "RM",
+    "awayShort": "O",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Real Madrid face Osasuna on 13 December. Kick-off is 21:00 EET in Europe/Tallinn.",
+    "bestTip": "No verified prediction",
+    "goalsLean": "No verified metric",
+    "btts": "No verified metric",
+    "factors": [
+      "Official La Liga fixture",
+      "21:00 EET",
+      "No invented odds"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 13 Dec"
+    ],
+    "awayStats": [
+      "Schedule verified 13 Dec"
+    ],
+    "quickInsightTitle": "Verified fixture",
+    "quickInsight": "Real Madrid vs Osasuna · 13 December · 21:00 EET.",
+    "related": []
+  },
+  {
+    "id": "lyon-marseille-dec13",
+    "league": "Football · Ligue 1",
+    "date": "13 Dec 2026",
+    "time": "21:45 EET",
+    "stadium": "Matchday 14",
+    "home": "Lyon",
+    "away": "Marseille",
+    "homeShort": "L",
+    "awayShort": "M",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "UPCOMING",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified schedule",
+    "summary": "Lyon face Marseille on 13 December. Kick-off is 21:45 EET in Europe/Tallinn.",
+    "bestTip": "No verified prediction",
+    "goalsLean": "No verified metric",
+    "btts": "No verified metric",
+    "factors": [
+      "Official Ligue 1 fixture",
+      "21:45 EET",
+      "No invented odds"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Schedule verified 13 Dec"
+    ],
+    "awayStats": [
+      "Schedule verified 13 Dec"
+    ],
+    "quickInsightTitle": "Verified fixture",
+    "quickInsight": "Lyon vs Marseille · 13 December · 21:45 EET.",
+    "related": []
+  },
+  {
+    "id": "napoli-milan-dec13",
+    "league": "Football · Serie A",
+    "date": "13 Dec 2026",
     "time": "21:45 EET",
     "stadium": "Matchday 15",
-    "home": "Como",
-    "away": "Bologna",
-    "homeShort": "C",
-    "awayShort": "B",
+    "home": "Napoli",
+    "away": "AC Milan",
+    "homeShort": "N",
+    "awayShort": "AM",
     "homeLogo": "assets/bet-logo.png?v=2",
     "awayLogo": "assets/bet-logo.png?v=2",
     "projectedScore": "UPCOMING",
@@ -368,7 +719,7 @@ const GLOBAL_MATCH_RADAR = [
     "awayPct": 0,
     "confidence": 100,
     "confidenceLabel": "Verified schedule",
-    "summary": "Como face Bologna on 12 December. Kick-off is 21:45 EET in Europe/Tallinn.",
+    "summary": "Napoli face AC Milan on 13 December. Kick-off is 21:45 EET in Europe/Tallinn.",
     "bestTip": "No verified prediction",
     "goalsLean": "No verified metric",
     "btts": "No verified metric",
@@ -380,13 +731,676 @@ const GLOBAL_MATCH_RADAR = [
     "formHome": [],
     "formAway": [],
     "homeStats": [
-      "Schedule verified 12 Dec"
+      "Schedule verified 13 Dec"
     ],
     "awayStats": [
-      "Schedule verified 12 Dec"
+      "Schedule verified 13 Dec"
     ],
     "quickInsightTitle": "Verified fixture",
-    "quickInsight": "Como vs Bologna · 12 December · 21:45 EET.",
+    "quickInsight": "Napoli vs AC Milan · 13 December · 21:45 EET.",
+    "related": []
+  },
+  {
+    "id": "man-city-chelsea-dec12",
+    "league": "Football · Premier League",
+    "date": "12 Dec 2026",
+    "time": "Final",
+    "stadium": "Matchweek 15",
+    "home": "Manchester City",
+    "away": "Chelsea",
+    "homeShort": "MC",
+    "awayShort": "C",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "3-3 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Manchester City 3-3 Chelsea. Final score verified from a reliable competition source.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 3-3",
+    "btts": "No verified metric",
+    "factors": [
+      "Premier League result",
+      "12 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Manchester City 3-3 Chelsea · 12 Dec.",
+    "related": []
+  },
+  {
+    "id": "fulham-brentford-dec12",
+    "league": "Football · Premier League",
+    "date": "12 Dec 2026",
+    "time": "Final",
+    "stadium": "Matchweek 15",
+    "home": "Fulham",
+    "away": "Brentford",
+    "homeShort": "F",
+    "awayShort": "B",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "0-2 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Fulham 0-2 Brentford. Final score verified from a reliable competition source.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 0-2",
+    "btts": "No verified metric",
+    "factors": [
+      "Premier League result",
+      "12 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Fulham 0-2 Brentford · 12 Dec.",
+    "related": []
+  },
+  {
+    "id": "ipswich-newcastle-dec12",
+    "league": "Football · Premier League",
+    "date": "12 Dec 2026",
+    "time": "Final",
+    "stadium": "Matchweek 15",
+    "home": "Ipswich Town",
+    "away": "Newcastle",
+    "homeShort": "IT",
+    "awayShort": "N",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "0-3 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Ipswich Town 0-3 Newcastle. Final score verified from a reliable competition source.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 0-3",
+    "btts": "No verified metric",
+    "factors": [
+      "Premier League result",
+      "12 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Ipswich Town 0-3 Newcastle · 12 Dec.",
+    "related": []
+  },
+  {
+    "id": "liverpool-leeds-dec12",
+    "league": "Football · Premier League",
+    "date": "12 Dec 2026",
+    "time": "Final",
+    "stadium": "Matchweek 15",
+    "home": "Liverpool",
+    "away": "Leeds United",
+    "homeShort": "L",
+    "awayShort": "LU",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "0-0 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Liverpool 0-0 Leeds United. Final score verified from a reliable competition source.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 0-0",
+    "btts": "No verified metric",
+    "factors": [
+      "Premier League result",
+      "12 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Liverpool 0-0 Leeds United · 12 Dec.",
+    "related": []
+  },
+  {
+    "id": "levante-alaves-dec12",
+    "league": "Football · La Liga",
+    "date": "12 Dec 2026",
+    "time": "Final",
+    "stadium": "Matchday 16",
+    "home": "Levante",
+    "away": "Alavés",
+    "homeShort": "L",
+    "awayShort": "A",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "3-3 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Levante 3-3 Alavés. Final score verified from a reliable competition source.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 3-3",
+    "btts": "No verified metric",
+    "factors": [
+      "La Liga result",
+      "12 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Levante 3-3 Alavés · 12 Dec.",
+    "related": []
+  },
+  {
+    "id": "villarreal-rayo-dec12",
+    "league": "Football · La Liga",
+    "date": "12 Dec 2026",
+    "time": "Final",
+    "stadium": "Matchday 16",
+    "home": "Villarreal",
+    "away": "Rayo Vallecano",
+    "homeShort": "V",
+    "awayShort": "RV",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "2-0 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Villarreal 2-0 Rayo Vallecano. Final score verified from a reliable competition source.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 2-0",
+    "btts": "No verified metric",
+    "factors": [
+      "La Liga result",
+      "12 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Villarreal 2-0 Rayo Vallecano · 12 Dec.",
+    "related": []
+  },
+  {
+    "id": "malaga-barcelona-dec12",
+    "league": "Football · La Liga",
+    "date": "12 Dec 2026",
+    "time": "Final",
+    "stadium": "Matchday 16",
+    "home": "Málaga",
+    "away": "Barcelona",
+    "homeShort": "M",
+    "awayShort": "B",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "0-6 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Málaga 0-6 Barcelona. Final score verified from a reliable competition source.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 0-6",
+    "btts": "No verified metric",
+    "factors": [
+      "La Liga result",
+      "12 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Málaga 0-6 Barcelona · 12 Dec.",
+    "related": []
+  },
+  {
+    "id": "real-betis-racing-dec12",
+    "league": "Football · La Liga",
+    "date": "12 Dec 2026",
+    "time": "Final",
+    "stadium": "Matchday 16",
+    "home": "Real Betis",
+    "away": "Racing Club",
+    "homeShort": "RB",
+    "awayShort": "RC",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "0-1 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Real Betis 0-1 Racing Club. Final score verified from a reliable competition source.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 0-1",
+    "btts": "No verified metric",
+    "factors": [
+      "La Liga result",
+      "12 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Real Betis 0-1 Racing Club · 12 Dec.",
+    "related": []
+  },
+  {
+    "id": "dortmund-augsburg-dec12",
+    "league": "Football · Bundesliga",
+    "date": "12 Dec 2026",
+    "time": "Final",
+    "stadium": "Matchday 13",
+    "home": "Borussia Dortmund",
+    "away": "Augsburg",
+    "homeShort": "BD",
+    "awayShort": "A",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "4-2 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Borussia Dortmund 4-2 Augsburg. Final score verified from a reliable competition source.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 4-2",
+    "btts": "No verified metric",
+    "factors": [
+      "Bundesliga result",
+      "12 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Borussia Dortmund 4-2 Augsburg · 12 Dec.",
+    "related": []
+  },
+  {
+    "id": "stuttgart-union-dec12",
+    "league": "Football · Bundesliga",
+    "date": "12 Dec 2026",
+    "time": "Final",
+    "stadium": "Matchday 13",
+    "home": "Stuttgart",
+    "away": "Union Berlin",
+    "homeShort": "S",
+    "awayShort": "UB",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "2-1 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Stuttgart 2-1 Union Berlin. Final score verified from a reliable competition source.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 2-1",
+    "btts": "No verified metric",
+    "factors": [
+      "Bundesliga result",
+      "12 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Stuttgart 2-1 Union Berlin · 12 Dec.",
+    "related": []
+  },
+  {
+    "id": "koln-leipzig-dec12",
+    "league": "Football · Bundesliga",
+    "date": "12 Dec 2026",
+    "time": "Final",
+    "stadium": "Matchday 13",
+    "home": "Köln",
+    "away": "RB Leipzig",
+    "homeShort": "K",
+    "awayShort": "RL",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "4-1 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Köln 4-1 RB Leipzig. Final score verified from a reliable competition source.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 4-1",
+    "btts": "No verified metric",
+    "factors": [
+      "Bundesliga result",
+      "12 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Köln 4-1 RB Leipzig · 12 Dec.",
+    "related": []
+  },
+  {
+    "id": "paderborn-elversberg-dec12",
+    "league": "Football · Bundesliga",
+    "date": "12 Dec 2026",
+    "time": "Final",
+    "stadium": "Matchday 13",
+    "home": "Paderborn",
+    "away": "Elversberg",
+    "homeShort": "P",
+    "awayShort": "E",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "1-4 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Paderborn 1-4 Elversberg. Final score verified from a reliable competition source.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 1-4",
+    "btts": "No verified metric",
+    "factors": [
+      "Bundesliga result",
+      "12 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Paderborn 1-4 Elversberg · 12 Dec.",
+    "related": []
+  },
+  {
+    "id": "gladbach-frankfurt-dec12",
+    "league": "Football · Bundesliga",
+    "date": "12 Dec 2026",
+    "time": "Final",
+    "stadium": "Matchday 13",
+    "home": "Borussia Mönchengladbach",
+    "away": "Eintracht Frankfurt",
+    "homeShort": "BM",
+    "awayShort": "EF",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "2-2 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Borussia Mönchengladbach 2-2 Eintracht Frankfurt. Final score verified from a reliable competition source.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 2-2",
+    "btts": "No verified metric",
+    "factors": [
+      "Bundesliga result",
+      "12 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Borussia Mönchengladbach 2-2 Eintracht Frankfurt · 12 Dec.",
+    "related": []
+  },
+  {
+    "id": "cagliari-venezia-dec12",
+    "league": "Football · Serie A",
+    "date": "12 Dec 2026",
+    "time": "Final",
+    "stadium": "Matchday 15",
+    "home": "Cagliari",
+    "away": "Venezia",
+    "homeShort": "C",
+    "awayShort": "V",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "0-0 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Cagliari 0-0 Venezia. Final score verified from a reliable competition source.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 0-0",
+    "btts": "No verified metric",
+    "factors": [
+      "Serie A result",
+      "12 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Cagliari 0-0 Venezia · 12 Dec.",
+    "related": []
+  },
+  {
+    "id": "lecce-sassuolo-dec12",
+    "league": "Football · Serie A",
+    "date": "12 Dec 2026",
+    "time": "Final",
+    "stadium": "Matchday 15",
+    "home": "Lecce",
+    "away": "Sassuolo",
+    "homeShort": "L",
+    "awayShort": "S",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "0-1 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Lecce 0-1 Sassuolo. Final score verified from a reliable competition source.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 0-1",
+    "btts": "No verified metric",
+    "factors": [
+      "Serie A result",
+      "12 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Lecce 0-1 Sassuolo · 12 Dec.",
+    "related": []
+  },
+  {
+    "id": "psg-paris-fc-dec12",
+    "league": "Football · Ligue 1",
+    "date": "12 Dec 2026",
+    "time": "Final",
+    "stadium": "Matchday 14",
+    "home": "Paris Saint-Germain",
+    "away": "Paris FC",
+    "homeShort": "PS",
+    "awayShort": "PF",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "2-0 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Paris Saint-Germain 2-0 Paris FC. Final score verified from a reliable competition source.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 2-0",
+    "btts": "No verified metric",
+    "factors": [
+      "Ligue 1 result",
+      "12 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Paris Saint-Germain 2-0 Paris FC · 12 Dec.",
+    "related": []
+  },
+  {
+    "id": "udinese-frosinone-dec11",
+    "league": "Football · Serie A",
+    "date": "11 Dec 2026",
+    "time": "Final",
+    "stadium": "Matchday 15",
+    "home": "Udinese",
+    "away": "Frosinone",
+    "homeShort": "U",
+    "awayShort": "F",
+    "homeLogo": "assets/bet-logo.png?v=2",
+    "awayLogo": "assets/bet-logo.png?v=2",
+    "projectedScore": "2-3 FINAL",
+    "homePct": 0,
+    "drawPct": 0,
+    "awayPct": 0,
+    "confidence": 100,
+    "confidenceLabel": "Verified result",
+    "summary": "Udinese 2-3 Frosinone. Final score verified from a reliable competition source.",
+    "bestTip": "Final score",
+    "goalsLean": "Verified 2-3",
+    "btts": "No verified metric",
+    "factors": [
+      "Serie A result",
+      "11 Dec 2026",
+      "No invented metrics"
+    ],
+    "formHome": [],
+    "formAway": [],
+    "homeStats": [
+      "Final score verified"
+    ],
+    "awayStats": [
+      "Final score verified"
+    ],
+    "quickInsightTitle": "Verified final result",
+    "quickInsight": "Udinese 2-3 Frosinone · 11 Dec.",
     "related": []
   },
   {

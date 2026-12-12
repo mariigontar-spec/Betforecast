@@ -48,10 +48,10 @@ function updateNewsPageLabels() {
     c.innerHTML = `<a class="sidebar-link-card" href="news.html#football">Football</a><a class="sidebar-link-card" href="news.html#tennis">Tennis</a><a class="sidebar-link-card" href="news.html#cycling">Cycling</a><a class="sidebar-link-card" href="news.html#f1">Formula 1</a><a class="sidebar-link-card" href="news.html#transfers">Transfers</a><a class="sidebar-link-card" href="news.html#ai-sports">AI Sports</a>`;
   const tr = document.querySelector(".trending-list");
   if (tr)
-    tr.innerHTML = `<a class="sidebar-link-card" href="match.html?id=man-city-chelsea-dec12">Man City–Chelsea · 19:30 EET</a><a class="sidebar-link-card" href="results.html">Benfica beat OFI Crete 6–1</a><a class="sidebar-link-card" href="results.html">Milan beat Sunderland 3–0</a><a class="sidebar-link-card" href="results.html">Schalke win 3–1 at Hamburg</a><a class="sidebar-link-card" href="standings.html">Premier League table</a>`;
+    tr.innerHTML = `<a class="sidebar-link-card" href="match.html?id=lazio-roma-dec13">Lazio–Roma · 12:30 EET</a><a class="sidebar-link-card" href="results.html">Man City 3–3 Chelsea</a><a class="sidebar-link-card" href="results.html">Málaga 0–6 Barcelona</a><a class="sidebar-link-card" href="results.html">Brentford win 2–0 at Fulham</a><a class="sidebar-link-card" href="standings.html">Updated Premier League table</a>`;
   const f = document.querySelector(".news-focus-box");
   if (f)
-    f.innerHTML = `<strong>Latest verified sports focus</strong><p>Premier League Matchweek 15 begins with four Saturday fixtures. Manchester City–Chelsea is featured at 19:30 EET; all 18 verified Europa League results from 10 December are now in Results.</p>`;
+    f.innerHTML = `<strong>Latest verified sports focus</strong><p>Four Premier League results from 12 December are confirmed; Sunday’s remaining fixtures and major European matches are now in focus.</p>`;
 }
 async function loadCachedNews() {
   const f = document.getElementById("featured-story"),
