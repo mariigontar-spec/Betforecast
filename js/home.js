@@ -52,9 +52,9 @@
     const lines = document.querySelectorAll(".competition-line");
     const content = [
       { href: "match.html?id=lazio-roma-dec13", title: "Lazio vs Roma", detail: "13 Dec · Serie A · 12:30 EET", tag: "Featured" },
-      { href: "results.html", title: "Manchester City 3-3 Chelsea", detail: "11 Dec · La Liga · Final", tag: "Result" },
-      { href: "match.html?id=malaga-barcelona-dec12", title: "Arsenal vs Bournemouth", detail: "13 Dec · Premier League · 16:00 EET", tag: "Upcoming" },
-      { href: "standings.html", title: "Premier League · Matchweek 14", detail: "Four results added · checked 13 Dec", tag: "Table" },
+      { href: "results.html", title: "Manchester City 3-3 Chelsea", detail: "12 Dec · Premier League · Final", tag: "Result" },
+      { href: "match.html?id=arsenal-bournemouth-dec13", title: "Arsenal vs Bournemouth", detail: "13 Dec · Premier League · 16:00 EET", tag: "Upcoming" },
+      { href: "standings.html", title: "Premier League · Matchweek 15", detail: "Four results added · checked 13 Dec", tag: "Table" },
     ];
     lines.forEach((line,index)=>{const item=content[index];if(!item)return;line.href=item.href;const title=line.querySelector("strong"),detail=line.querySelector("small"),tag=line.querySelector(".competition-tag");if(title)title.textContent=item.title;if(detail)detail.textContent=item.detail;if(tag)tag.textContent=item.tag;});
   }
