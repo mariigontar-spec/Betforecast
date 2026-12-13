@@ -36,27 +36,27 @@
 
   function updateHomepageCopy() {
     const lead = document.querySelector(".hero-lead");
-    if (lead) lead.textContent = "Sunday’s major schedule opens with Lazio–Roma at 12:30 EET and includes five Premier League fixtures. Arsenal remain top after four verified Saturday results.";
+    if (lead) lead.textContent = "Monday’s verified schedule features four major-league fixtures. Atalanta–Genoa starts at 18:30 EET; all nineteen confirmed Sunday scores are now archived.";
     const radar = document.querySelector(".hero-radar");
     if (radar) radar.innerHTML = `
-      <div><strong>Featured</strong><span>Lazio–Roma · 13 Dec · 12:30 EET</span></div>
-      <div><strong>Latest result</strong><span>Man City 3-3 Chelsea</span></div>
-      <div><strong>EPL table</strong><span>Arsenal lead · 31 points</span></div>`;
+      <div><strong>Featured</strong><span>Atalanta–Genoa · 14 Dec · 18:30 EET</span></div>
+      <div><strong>Latest results</strong><span>19 Sunday finals added</span></div>
+      <div><strong>EPL table</strong><span>Arsenal lead · 34 points</span></div>`;
     const input = document.getElementById("home-search-input");
-    if (input) input.placeholder = "Try: Lazio, Roma, Arsenal";
+    if (input) input.placeholder = "Try: Atalanta, Juventus, Arsenal";
     const chips = document.querySelector(".search-chips");
     if (chips) chips.innerHTML = `
-      <button type="button" data-query="Lazio Roma">Lazio–Roma</button>
-      <button type="button" data-query="Arsenal Bournemouth">Arsenal–Bournemouth</button>
-      <button type="button" data-query="Real Madrid Osasuna">Real Madrid–Osasuna</button>`;
+      <button type="button" data-query="Atalanta Genoa">Atalanta–Genoa</button>
+      <button type="button" data-query="Juventus Monza">Juventus–Monza</button>
+      <button type="button" data-query="Hull Tottenham">Hull–Tottenham</button>`;
     const lines = document.querySelectorAll(".competition-line");
     const content = [
-      { href: "match.html?id=lazio-roma-dec13", title: "Lazio vs Roma", detail: "13 Dec · Serie A · 12:30 EET", tag: "Featured" },
-      { href: "results.html", title: "Manchester City 3-3 Chelsea", detail: "12 Dec · Premier League · Final", tag: "Result" },
-      { href: "match.html?id=arsenal-bournemouth-dec13", title: "Arsenal vs Bournemouth", detail: "13 Dec · Premier League · 16:00 EET", tag: "Upcoming" },
-      { href: "standings.html", title: "Premier League · Matchweek 15", detail: "Four results added · checked 13 Dec", tag: "Table" },
+      { href: "match.html?id=atalanta-genoa-dec14", title: "Atalanta vs Genoa", detail: "14 Dec · Serie A · 18:30 EET", tag: "Featured" },
+      { href: "results.html", title: "Sunday finals", detail: "13 Dec · 19 verified results", tag: "Results" },
+      { href: "match.html?id=hull-tottenham-dec14", title: "Hull City vs Tottenham", detail: "14 Dec · Premier League · 22:00 EET", tag: "Upcoming" },
+      { href: "standings.html", title: "Premier League · Matchweek 15", detail: "Five Sunday results added · checked 14 Dec", tag: "Table" },
     ];
-    lines.forEach((line,index)=>{const item=content[index];if(!item)return;line.href=item.href;const title=line.querySelector("strong"),detail=line.querySelector("small"),tag=line.querySelector(".competition-tag");if(title)title.textContent=item.title;if(detail)detail.textContent=item.detail;if(tag)tag.textContent=item.tag;});
+    lines.forEach((line,index)=>{const item=content[index];if(!item)return;line.href=item.href;const strong=line.querySelector("strong"),small=line.querySelector("small"),tag=line.querySelector(".competition-tag");if(strong)strong.textContent=item.title;if(small)small.textContent=item.detail;if(tag)tag.textContent=item.tag;});
   }
   function renderFeatured(event) {
     const container = document.getElementById("featured-match");

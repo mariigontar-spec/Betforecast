@@ -1,6847 +1,9482 @@
 const GLOBAL_MATCH_RADAR = [
   {
+    "id": "atalanta-genoa-dec14",
+    "home": "Atalanta",
+    "away": "Genoa",
+    "time": "18:30 EET",
+    "date": "14 Dec",
+    "competition": "Serie A",
+    "stage": "Matchday 15",
+    "status": "Featured",
+    "featured": true,
+    "type": "event",
+    "sport": "Football",
+    "title": "Atalanta vs Genoa",
+    "signals": [
+      "Official Serie A fixture",
+      "Kick-off 18:30 EET (Europe/Tallinn)"
+    ]
+  },
+  {
+    "id": "juventus-monza-dec14",
+    "home": "Juventus",
+    "away": "Monza",
+    "time": "20:45 EET",
+    "date": "14 Dec",
+    "competition": "Serie A",
+    "stage": "Matchday 15",
+    "status": "Upcoming",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "title": "Juventus vs Monza",
+    "signals": [
+      "Official Serie A fixture",
+      "Kick-off 20:45 EET (Europe/Tallinn)"
+    ]
+  },
+  {
+    "id": "espanyol-celta-dec14",
+    "home": "Espanyol",
+    "away": "Celta Vigo",
+    "time": "22:00 EET",
+    "date": "14 Dec",
+    "competition": "La Liga",
+    "stage": "Matchday 16",
+    "status": "Upcoming",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "title": "Espanyol vs Celta Vigo",
+    "signals": [
+      "Official La Liga fixture",
+      "Kick-off 22:00 EET (Europe/Tallinn)"
+    ]
+  },
+  {
+    "id": "hull-tottenham-dec14",
+    "home": "Hull City",
+    "away": "Tottenham",
+    "time": "22:00 EET",
+    "date": "14 Dec",
+    "competition": "Premier League",
+    "stage": "Matchweek 15",
+    "status": "Upcoming",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "title": "Hull City vs Tottenham",
+    "signals": [
+      "Official Premier League fixture",
+      "Kick-off 22:00 EET (Europe/Tallinn)"
+    ]
+  },
+  {
     "id": "lazio-roma-dec13",
-    "league": "Football · Serie A",
-    "date": "13 Dec 2026",
-    "time": "12:30 EET",
-    "stadium": "Matchday 15",
     "home": "Lazio",
     "away": "Roma",
-    "homeShort": "L",
-    "awayShort": "R",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "UPCOMING",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified schedule",
-    "summary": "Lazio face Roma on 13 December. Kick-off is 12:30 EET in Europe/Tallinn.",
-    "bestTip": "No verified prediction",
-    "goalsLean": "No verified metric",
-    "btts": "No verified metric",
-    "factors": [
-      "Official Serie A fixture",
-      "12:30 EET",
-      "No invented odds"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Schedule verified 13 Dec"
-    ],
-    "awayStats": [
-      "Schedule verified 13 Dec"
-    ],
-    "quickInsightTitle": "Verified fixture",
-    "quickInsight": "Lazio vs Roma · 13 December · 12:30 EET.",
-    "related": []
-  },
-  {
-    "id": "atletico-valencia-dec13",
-    "league": "Football · La Liga",
-    "date": "13 Dec 2026",
-    "time": "14:00 EET",
-    "stadium": "Matchday 16",
-    "home": "Atlético Madrid",
-    "away": "Valencia",
-    "homeShort": "AM",
-    "awayShort": "V",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "UPCOMING",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified schedule",
-    "summary": "Atlético Madrid face Valencia on 13 December. Kick-off is 14:00 EET in Europe/Tallinn.",
-    "bestTip": "No verified prediction",
-    "goalsLean": "No verified metric",
-    "btts": "No verified metric",
-    "factors": [
-      "Official La Liga fixture",
-      "14:00 EET",
-      "No invented odds"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Schedule verified 13 Dec"
-    ],
-    "awayStats": [
-      "Schedule verified 13 Dec"
-    ],
-    "quickInsightTitle": "Verified fixture",
-    "quickInsight": "Atlético Madrid vs Valencia · 13 December · 14:00 EET.",
-    "related": []
-  },
-  {
-    "id": "arsenal-bournemouth-dec13",
-    "league": "Football · Premier League",
-    "date": "13 Dec 2026",
-    "time": "16:00 EET",
-    "stadium": "Matchweek 15",
-    "home": "Arsenal",
-    "away": "Bournemouth",
-    "homeShort": "A",
-    "awayShort": "B",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "UPCOMING",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified schedule",
-    "summary": "Arsenal face Bournemouth on 13 December. Kick-off is 16:00 EET in Europe/Tallinn.",
-    "bestTip": "No verified prediction",
-    "goalsLean": "No verified metric",
-    "btts": "No verified metric",
-    "factors": [
-      "Official Premier League fixture",
-      "16:00 EET",
-      "No invented odds"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Schedule verified 13 Dec"
-    ],
-    "awayStats": [
-      "Schedule verified 13 Dec"
-    ],
-    "quickInsightTitle": "Verified fixture",
-    "quickInsight": "Arsenal vs Bournemouth · 13 December · 16:00 EET.",
-    "related": []
-  },
-  {
-    "id": "brighton-everton-dec13",
-    "league": "Football · Premier League",
-    "date": "13 Dec 2026",
-    "time": "16:00 EET",
-    "stadium": "Matchweek 15",
-    "home": "Brighton",
-    "away": "Everton",
-    "homeShort": "B",
-    "awayShort": "E",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "UPCOMING",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified schedule",
-    "summary": "Brighton face Everton on 13 December. Kick-off is 16:00 EET in Europe/Tallinn.",
-    "bestTip": "No verified prediction",
-    "goalsLean": "No verified metric",
-    "btts": "No verified metric",
-    "factors": [
-      "Official Premier League fixture",
-      "16:00 EET",
-      "No invented odds"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Schedule verified 13 Dec"
-    ],
-    "awayStats": [
-      "Schedule verified 13 Dec"
-    ],
-    "quickInsightTitle": "Verified fixture",
-    "quickInsight": "Brighton vs Everton · 13 December · 16:00 EET.",
-    "related": []
-  },
-  {
-    "id": "sunderland-forest-dec13",
-    "league": "Football · Premier League",
-    "date": "13 Dec 2026",
-    "time": "16:00 EET",
-    "stadium": "Matchweek 15",
-    "home": "Sunderland",
-    "away": "Nottm Forest",
-    "homeShort": "S",
-    "awayShort": "NF",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "UPCOMING",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified schedule",
-    "summary": "Sunderland face Nottm Forest on 13 December. Kick-off is 16:00 EET in Europe/Tallinn.",
-    "bestTip": "No verified prediction",
-    "goalsLean": "No verified metric",
-    "btts": "No verified metric",
-    "factors": [
-      "Official Premier League fixture",
-      "16:00 EET",
-      "No invented odds"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Schedule verified 13 Dec"
-    ],
-    "awayStats": [
-      "Schedule verified 13 Dec"
-    ],
-    "quickInsightTitle": "Verified fixture",
-    "quickInsight": "Sunderland vs Nottm Forest · 13 December · 16:00 EET.",
-    "related": []
-  },
-  {
-    "id": "lorient-lille-dec13",
-    "league": "Football · Ligue 1",
-    "date": "13 Dec 2026",
-    "time": "16:00 EET",
-    "stadium": "Matchday 14",
-    "home": "Lorient",
-    "away": "Lille",
-    "homeShort": "L",
-    "awayShort": "L",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "UPCOMING",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified schedule",
-    "summary": "Lorient face Lille on 13 December. Kick-off is 16:00 EET in Europe/Tallinn.",
-    "bestTip": "No verified prediction",
-    "goalsLean": "No verified metric",
-    "btts": "No verified metric",
-    "factors": [
-      "Official Ligue 1 fixture",
-      "16:00 EET",
-      "No invented odds"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Schedule verified 13 Dec"
-    ],
-    "awayStats": [
-      "Schedule verified 13 Dec"
-    ],
-    "quickInsightTitle": "Verified fixture",
-    "quickInsight": "Lorient vs Lille · 13 December · 16:00 EET.",
-    "related": []
+    "hs": "2",
+    "as": "1",
+    "homeScore": "2",
+    "awayScore": "1",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "13 Dec",
+    "title": "Lazio 2-1 Roma",
+    "competition": "Serie A",
+    "stage": "Matchday 15",
+    "status": "Result",
+    "signals": [
+      "Final score: 2-1",
+      "Result verified after full time"
+    ]
   },
   {
     "id": "inter-torino-dec13",
-    "league": "Football · Serie A",
-    "date": "13 Dec 2026",
-    "time": "15:00 EET",
-    "stadium": "Matchday 15",
     "home": "Inter",
     "away": "Torino",
-    "homeShort": "I",
-    "awayShort": "T",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "UPCOMING",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified schedule",
-    "summary": "Inter face Torino on 13 December. Kick-off is 15:00 EET in Europe/Tallinn.",
-    "bestTip": "No verified prediction",
-    "goalsLean": "No verified metric",
-    "btts": "No verified metric",
-    "factors": [
-      "Official Serie A fixture",
-      "15:00 EET",
-      "No invented odds"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Schedule verified 13 Dec"
-    ],
-    "awayStats": [
-      "Schedule verified 13 Dec"
-    ],
-    "quickInsightTitle": "Verified fixture",
-    "quickInsight": "Inter vs Torino · 13 December · 15:00 EET.",
-    "related": []
-  },
-  {
-    "id": "deportivo-athletic-dec13",
-    "league": "Football · La Liga",
-    "date": "13 Dec 2026",
-    "time": "16:15 EET",
-    "stadium": "Matchday 16",
-    "home": "Deportivo La Coruña",
-    "away": "Athletic Club",
-    "homeShort": "DL",
-    "awayShort": "AC",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "UPCOMING",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified schedule",
-    "summary": "Deportivo La Coruña face Athletic Club on 13 December. Kick-off is 16:15 EET in Europe/Tallinn.",
-    "bestTip": "No verified prediction",
-    "goalsLean": "No verified metric",
-    "btts": "No verified metric",
-    "factors": [
-      "Official La Liga fixture",
-      "16:15 EET",
-      "No invented odds"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Schedule verified 13 Dec"
-    ],
-    "awayStats": [
-      "Schedule verified 13 Dec"
-    ],
-    "quickInsightTitle": "Verified fixture",
-    "quickInsight": "Deportivo La Coruña vs Athletic Club · 13 December · 16:15 EET.",
-    "related": []
-  },
-  {
-    "id": "mainz-freiburg-dec13",
-    "league": "Football · Bundesliga",
-    "date": "13 Dec 2026",
-    "time": "16:30 EET",
-    "stadium": "Matchday 13",
-    "home": "Mainz 05",
-    "away": "Freiburg",
-    "homeShort": "M0",
-    "awayShort": "F",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "UPCOMING",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified schedule",
-    "summary": "Mainz 05 face Freiburg on 13 December. Kick-off is 16:30 EET in Europe/Tallinn.",
-    "bestTip": "No verified prediction",
-    "goalsLean": "No verified metric",
-    "btts": "No verified metric",
-    "factors": [
-      "Official Bundesliga fixture",
-      "16:30 EET",
-      "No invented odds"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Schedule verified 13 Dec"
-    ],
-    "awayStats": [
-      "Schedule verified 13 Dec"
-    ],
-    "quickInsightTitle": "Verified fixture",
-    "quickInsight": "Mainz 05 vs Freiburg · 13 December · 16:30 EET.",
-    "related": []
+    "hs": "3",
+    "as": "3",
+    "homeScore": "3",
+    "awayScore": "3",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "13 Dec",
+    "title": "Inter 3-3 Torino",
+    "competition": "Serie A",
+    "stage": "Matchday 15",
+    "status": "Result",
+    "signals": [
+      "Final score: 3-3",
+      "Result verified after full time"
+    ]
   },
   {
     "id": "parma-fiorentina-dec13",
-    "league": "Football · Serie A",
-    "date": "13 Dec 2026",
-    "time": "18:00 EET",
-    "stadium": "Matchday 15",
     "home": "Parma",
     "away": "Fiorentina",
-    "homeShort": "P",
-    "awayShort": "F",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "UPCOMING",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified schedule",
-    "summary": "Parma face Fiorentina on 13 December. Kick-off is 18:00 EET in Europe/Tallinn.",
-    "bestTip": "No verified prediction",
-    "goalsLean": "No verified metric",
-    "btts": "No verified metric",
-    "factors": [
-      "Official Serie A fixture",
-      "18:00 EET",
-      "No invented odds"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Schedule verified 13 Dec"
-    ],
-    "awayStats": [
-      "Schedule verified 13 Dec"
-    ],
-    "quickInsightTitle": "Verified fixture",
-    "quickInsight": "Parma vs Fiorentina · 13 December · 18:00 EET.",
-    "related": []
-  },
-  {
-    "id": "rennes-monaco-dec13",
-    "league": "Football · Ligue 1",
-    "date": "13 Dec 2026",
-    "time": "18:15 EET",
-    "stadium": "Matchday 14",
-    "home": "Rennes",
-    "away": "Monaco",
-    "homeShort": "R",
-    "awayShort": "M",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "UPCOMING",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified schedule",
-    "summary": "Rennes face Monaco on 13 December. Kick-off is 18:15 EET in Europe/Tallinn.",
-    "bestTip": "No verified prediction",
-    "goalsLean": "No verified metric",
-    "btts": "No verified metric",
-    "factors": [
-      "Official Ligue 1 fixture",
-      "18:15 EET",
-      "No invented odds"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Schedule verified 13 Dec"
-    ],
-    "awayStats": [
-      "Schedule verified 13 Dec"
-    ],
-    "quickInsightTitle": "Verified fixture",
-    "quickInsight": "Rennes vs Monaco · 13 December · 18:15 EET.",
-    "related": []
-  },
-  {
-    "id": "coventry-aston-villa-dec13",
-    "league": "Football · Premier League",
-    "date": "13 Dec 2026",
-    "time": "18:30 EET",
-    "stadium": "Matchweek 15",
-    "home": "Coventry City",
-    "away": "Aston Villa",
-    "homeShort": "CC",
-    "awayShort": "AV",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "UPCOMING",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified schedule",
-    "summary": "Coventry City face Aston Villa on 13 December. Kick-off is 18:30 EET in Europe/Tallinn.",
-    "bestTip": "No verified prediction",
-    "goalsLean": "No verified metric",
-    "btts": "No verified metric",
-    "factors": [
-      "Official Premier League fixture",
-      "18:30 EET",
-      "No invented odds"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Schedule verified 13 Dec"
-    ],
-    "awayStats": [
-      "Schedule verified 13 Dec"
-    ],
-    "quickInsightTitle": "Verified fixture",
-    "quickInsight": "Coventry City vs Aston Villa · 13 December · 18:30 EET.",
-    "related": []
-  },
-  {
-    "id": "hoffenheim-bayern-dec13",
-    "league": "Football · Bundesliga",
-    "date": "13 Dec 2026",
-    "time": "18:30 EET",
-    "stadium": "Matchday 13",
-    "home": "Hoffenheim",
-    "away": "Bayern München",
-    "homeShort": "H",
-    "awayShort": "BM",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "UPCOMING",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified schedule",
-    "summary": "Hoffenheim face Bayern München on 13 December. Kick-off is 18:30 EET in Europe/Tallinn.",
-    "bestTip": "No verified prediction",
-    "goalsLean": "No verified metric",
-    "btts": "No verified metric",
-    "factors": [
-      "Official Bundesliga fixture",
-      "18:30 EET",
-      "No invented odds"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Schedule verified 13 Dec"
-    ],
-    "awayStats": [
-      "Schedule verified 13 Dec"
-    ],
-    "quickInsightTitle": "Verified fixture",
-    "quickInsight": "Hoffenheim vs Bayern München · 13 December · 18:30 EET.",
-    "related": []
-  },
-  {
-    "id": "real-sociedad-getafe-dec13",
-    "league": "Football · La Liga",
-    "date": "13 Dec 2026",
-    "time": "18:30 EET",
-    "stadium": "Matchday 16",
-    "home": "Real Sociedad",
-    "away": "Getafe",
-    "homeShort": "RS",
-    "awayShort": "G",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "UPCOMING",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified schedule",
-    "summary": "Real Sociedad face Getafe on 13 December. Kick-off is 18:30 EET in Europe/Tallinn.",
-    "bestTip": "No verified prediction",
-    "goalsLean": "No verified metric",
-    "btts": "No verified metric",
-    "factors": [
-      "Official La Liga fixture",
-      "18:30 EET",
-      "No invented odds"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Schedule verified 13 Dec"
-    ],
-    "awayStats": [
-      "Schedule verified 13 Dec"
-    ],
-    "quickInsightTitle": "Verified fixture",
-    "quickInsight": "Real Sociedad vs Getafe · 13 December · 18:30 EET.",
-    "related": []
-  },
-  {
-    "id": "werder-leverkusen-dec13",
-    "league": "Football · Bundesliga",
-    "date": "13 Dec 2026",
-    "time": "20:30 EET",
-    "stadium": "Matchday 13",
-    "home": "Werder Bremen",
-    "away": "Bayer Leverkusen",
-    "homeShort": "WB",
-    "awayShort": "BL",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "UPCOMING",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified schedule",
-    "summary": "Werder Bremen face Bayer Leverkusen on 13 December. Kick-off is 20:30 EET in Europe/Tallinn.",
-    "bestTip": "No verified prediction",
-    "goalsLean": "No verified metric",
-    "btts": "No verified metric",
-    "factors": [
-      "Official Bundesliga fixture",
-      "20:30 EET",
-      "No invented odds"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Schedule verified 13 Dec"
-    ],
-    "awayStats": [
-      "Schedule verified 13 Dec"
-    ],
-    "quickInsightTitle": "Verified fixture",
-    "quickInsight": "Werder Bremen vs Bayer Leverkusen · 13 December · 20:30 EET.",
-    "related": []
-  },
-  {
-    "id": "crystal-palace-man-utd-dec13",
-    "league": "Football · Premier League",
-    "date": "13 Dec 2026",
-    "time": "21:00 EET",
-    "stadium": "Matchweek 15",
-    "home": "Crystal Palace",
-    "away": "Manchester United",
-    "homeShort": "CP",
-    "awayShort": "MU",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "UPCOMING",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified schedule",
-    "summary": "Crystal Palace face Manchester United on 13 December. Kick-off is 21:00 EET in Europe/Tallinn.",
-    "bestTip": "No verified prediction",
-    "goalsLean": "No verified metric",
-    "btts": "No verified metric",
-    "factors": [
-      "Official Premier League fixture",
-      "21:00 EET",
-      "No invented odds"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Schedule verified 13 Dec"
-    ],
-    "awayStats": [
-      "Schedule verified 13 Dec"
-    ],
-    "quickInsightTitle": "Verified fixture",
-    "quickInsight": "Crystal Palace vs Manchester United · 13 December · 21:00 EET.",
-    "related": []
-  },
-  {
-    "id": "real-madrid-osasuna-dec13",
-    "league": "Football · La Liga",
-    "date": "13 Dec 2026",
-    "time": "21:00 EET",
-    "stadium": "Matchday 16",
-    "home": "Real Madrid",
-    "away": "Osasuna",
-    "homeShort": "RM",
-    "awayShort": "O",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "UPCOMING",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified schedule",
-    "summary": "Real Madrid face Osasuna on 13 December. Kick-off is 21:00 EET in Europe/Tallinn.",
-    "bestTip": "No verified prediction",
-    "goalsLean": "No verified metric",
-    "btts": "No verified metric",
-    "factors": [
-      "Official La Liga fixture",
-      "21:00 EET",
-      "No invented odds"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Schedule verified 13 Dec"
-    ],
-    "awayStats": [
-      "Schedule verified 13 Dec"
-    ],
-    "quickInsightTitle": "Verified fixture",
-    "quickInsight": "Real Madrid vs Osasuna · 13 December · 21:00 EET.",
-    "related": []
-  },
-  {
-    "id": "lyon-marseille-dec13",
-    "league": "Football · Ligue 1",
-    "date": "13 Dec 2026",
-    "time": "21:45 EET",
-    "stadium": "Matchday 14",
-    "home": "Lyon",
-    "away": "Marseille",
-    "homeShort": "L",
-    "awayShort": "M",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "UPCOMING",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified schedule",
-    "summary": "Lyon face Marseille on 13 December. Kick-off is 21:45 EET in Europe/Tallinn.",
-    "bestTip": "No verified prediction",
-    "goalsLean": "No verified metric",
-    "btts": "No verified metric",
-    "factors": [
-      "Official Ligue 1 fixture",
-      "21:45 EET",
-      "No invented odds"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Schedule verified 13 Dec"
-    ],
-    "awayStats": [
-      "Schedule verified 13 Dec"
-    ],
-    "quickInsightTitle": "Verified fixture",
-    "quickInsight": "Lyon vs Marseille · 13 December · 21:45 EET.",
-    "related": []
+    "hs": "1",
+    "as": "0",
+    "homeScore": "1",
+    "awayScore": "0",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "13 Dec",
+    "title": "Parma 1-0 Fiorentina",
+    "competition": "Serie A",
+    "stage": "Matchday 15",
+    "status": "Result",
+    "signals": [
+      "Final score: 1-0",
+      "Result verified after full time"
+    ]
   },
   {
     "id": "napoli-milan-dec13",
-    "league": "Football · Serie A",
-    "date": "13 Dec 2026",
-    "time": "20:45 EET",
-    "stadium": "Matchday 15",
     "home": "Napoli",
     "away": "AC Milan",
-    "homeShort": "N",
-    "awayShort": "AM",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "UPCOMING",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified schedule",
-    "summary": "Napoli face AC Milan on 13 December. Kick-off is 20:45 EET in Europe/Tallinn.",
-    "bestTip": "No verified prediction",
-    "goalsLean": "No verified metric",
-    "btts": "No verified metric",
-    "factors": [
-      "Official Serie A fixture",
-      "20:45 EET",
-      "No invented odds"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Schedule verified 13 Dec"
-    ],
-    "awayStats": [
-      "Schedule verified 13 Dec"
-    ],
-    "quickInsightTitle": "Verified fixture",
-    "quickInsight": "Napoli vs AC Milan · 13 December · 20:45 EET.",
-    "related": []
+    "hs": "1",
+    "as": "1",
+    "homeScore": "1",
+    "awayScore": "1",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "13 Dec",
+    "title": "Napoli 1-1 AC Milan",
+    "competition": "Serie A",
+    "stage": "Matchday 15",
+    "status": "Result",
+    "signals": [
+      "Final score: 1-1",
+      "Result verified after full time"
+    ]
+  },
+  {
+    "id": "atletico-valencia-dec13",
+    "home": "Atlético Madrid",
+    "away": "Valencia",
+    "hs": "2",
+    "as": "2",
+    "homeScore": "2",
+    "awayScore": "2",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "13 Dec",
+    "title": "Atlético Madrid 2-2 Valencia",
+    "competition": "La Liga",
+    "stage": "Matchday 16",
+    "status": "Result",
+    "signals": [
+      "Final score: 2-2",
+      "Result verified after full time"
+    ]
+  },
+  {
+    "id": "deportivo-athletic-dec13",
+    "home": "Deportivo La Coruña",
+    "away": "Athletic Club",
+    "hs": "1",
+    "as": "1",
+    "homeScore": "1",
+    "awayScore": "1",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "13 Dec",
+    "title": "Deportivo La Coruña 1-1 Athletic Club",
+    "competition": "La Liga",
+    "stage": "Matchday 16",
+    "status": "Result",
+    "signals": [
+      "Final score: 1-1",
+      "Result verified after full time"
+    ]
+  },
+  {
+    "id": "real-sociedad-getafe-dec13",
+    "home": "Real Sociedad",
+    "away": "Getafe",
+    "hs": "2",
+    "as": "0",
+    "homeScore": "2",
+    "awayScore": "0",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "13 Dec",
+    "title": "Real Sociedad 2-0 Getafe",
+    "competition": "La Liga",
+    "stage": "Matchday 16",
+    "status": "Result",
+    "signals": [
+      "Final score: 2-0",
+      "Result verified after full time"
+    ]
+  },
+  {
+    "id": "real-madrid-osasuna-dec13",
+    "home": "Real Madrid",
+    "away": "Osasuna",
+    "hs": "5",
+    "as": "0",
+    "homeScore": "5",
+    "awayScore": "0",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "13 Dec",
+    "title": "Real Madrid 5-0 Osasuna",
+    "competition": "La Liga",
+    "stage": "Matchday 16",
+    "status": "Result",
+    "signals": [
+      "Final score: 5-0",
+      "Result verified after full time"
+    ]
+  },
+  {
+    "id": "arsenal-bournemouth-dec13",
+    "home": "Arsenal",
+    "away": "Bournemouth",
+    "hs": "4",
+    "as": "1",
+    "homeScore": "4",
+    "awayScore": "1",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "13 Dec",
+    "title": "Arsenal 4-1 Bournemouth",
+    "competition": "Premier League",
+    "stage": "Matchweek 15",
+    "status": "Result",
+    "signals": [
+      "Final score: 4-1",
+      "Result verified after full time"
+    ]
+  },
+  {
+    "id": "brighton-everton-dec13",
+    "home": "Brighton",
+    "away": "Everton",
+    "hs": "2",
+    "as": "1",
+    "homeScore": "2",
+    "awayScore": "1",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "13 Dec",
+    "title": "Brighton 2-1 Everton",
+    "competition": "Premier League",
+    "stage": "Matchweek 15",
+    "status": "Result",
+    "signals": [
+      "Final score: 2-1",
+      "Result verified after full time"
+    ]
+  },
+  {
+    "id": "sunderland-forest-dec13",
+    "home": "Sunderland",
+    "away": "Nottm Forest",
+    "hs": "2",
+    "as": "2",
+    "homeScore": "2",
+    "awayScore": "2",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "13 Dec",
+    "title": "Sunderland 2-2 Nottm Forest",
+    "competition": "Premier League",
+    "stage": "Matchweek 15",
+    "status": "Result",
+    "signals": [
+      "Final score: 2-2",
+      "Result verified after full time"
+    ]
+  },
+  {
+    "id": "coventry-aston-villa-dec13",
+    "home": "Coventry City",
+    "away": "Aston Villa",
+    "hs": "0",
+    "as": "6",
+    "homeScore": "0",
+    "awayScore": "6",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "13 Dec",
+    "title": "Coventry City 0-6 Aston Villa",
+    "competition": "Premier League",
+    "stage": "Matchweek 15",
+    "status": "Result",
+    "signals": [
+      "Final score: 0-6",
+      "Result verified after full time"
+    ]
+  },
+  {
+    "id": "crystal-palace-man-utd-dec13",
+    "home": "Crystal Palace",
+    "away": "Manchester United",
+    "hs": "2",
+    "as": "1",
+    "homeScore": "2",
+    "awayScore": "1",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "13 Dec",
+    "title": "Crystal Palace 2-1 Manchester United",
+    "competition": "Premier League",
+    "stage": "Matchweek 15",
+    "status": "Result",
+    "signals": [
+      "Final score: 2-1",
+      "Result verified after full time"
+    ]
+  },
+  {
+    "id": "mainz-freiburg-dec13",
+    "home": "Mainz 05",
+    "away": "Freiburg",
+    "hs": "1",
+    "as": "4",
+    "homeScore": "1",
+    "awayScore": "4",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "13 Dec",
+    "title": "Mainz 05 1-4 Freiburg",
+    "competition": "Bundesliga",
+    "stage": "Matchday 13",
+    "status": "Result",
+    "signals": [
+      "Final score: 1-4",
+      "Result verified after full time"
+    ]
+  },
+  {
+    "id": "hoffenheim-bayern-dec13",
+    "home": "Hoffenheim",
+    "away": "Bayern München",
+    "hs": "3",
+    "as": "1",
+    "homeScore": "3",
+    "awayScore": "1",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "13 Dec",
+    "title": "Hoffenheim 3-1 Bayern München",
+    "competition": "Bundesliga",
+    "stage": "Matchday 13",
+    "status": "Result",
+    "signals": [
+      "Final score: 3-1",
+      "Result verified after full time"
+    ]
+  },
+  {
+    "id": "werder-leverkusen-dec13",
+    "home": "Werder Bremen",
+    "away": "Bayer Leverkusen",
+    "hs": "0",
+    "as": "3",
+    "homeScore": "0",
+    "awayScore": "3",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "13 Dec",
+    "title": "Werder Bremen 0-3 Bayer Leverkusen",
+    "competition": "Bundesliga",
+    "stage": "Matchday 13",
+    "status": "Result",
+    "signals": [
+      "Final score: 0-3",
+      "Result verified after full time"
+    ]
+  },
+  {
+    "id": "lorient-lille-dec13",
+    "home": "Lorient",
+    "away": "Lille",
+    "hs": "2",
+    "as": "0",
+    "homeScore": "2",
+    "awayScore": "0",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "13 Dec",
+    "title": "Lorient 2-0 Lille",
+    "competition": "Ligue 1",
+    "stage": "Matchday 14",
+    "status": "Result",
+    "signals": [
+      "Final score: 2-0",
+      "Result verified after full time"
+    ]
+  },
+  {
+    "id": "rennes-monaco-dec13",
+    "home": "Rennes",
+    "away": "Monaco",
+    "hs": "4",
+    "as": "2",
+    "homeScore": "4",
+    "awayScore": "2",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "13 Dec",
+    "title": "Rennes 4-2 Monaco",
+    "competition": "Ligue 1",
+    "stage": "Matchday 14",
+    "status": "Result",
+    "signals": [
+      "Final score: 4-2",
+      "Result verified after full time"
+    ]
+  },
+  {
+    "id": "lyon-marseille-dec13",
+    "home": "Lyon",
+    "away": "Marseille",
+    "hs": "1",
+    "as": "2",
+    "homeScore": "1",
+    "awayScore": "2",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "13 Dec",
+    "title": "Lyon 1-2 Marseille",
+    "competition": "Ligue 1",
+    "stage": "Matchday 14",
+    "status": "Result",
+    "signals": [
+      "Final score: 1-2",
+      "Result verified after full time"
+    ]
   },
   {
     "id": "man-city-chelsea-dec12",
-    "league": "Football · Premier League",
-    "date": "12 Dec 2026",
-    "time": "Final",
-    "stadium": "Matchweek 15",
     "home": "Manchester City",
     "away": "Chelsea",
-    "homeShort": "MC",
-    "awayShort": "C",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "3-3 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Manchester City 3-3 Chelsea. Final score verified from a reliable competition source.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 3-3",
-    "btts": "No verified metric",
-    "factors": [
-      "Premier League result",
-      "12 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Manchester City 3-3 Chelsea · 12 Dec.",
-    "related": []
+    "hs": "3",
+    "as": "3",
+    "homeScore": "3",
+    "awayScore": "3",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "12 Dec",
+    "title": "Manchester City 3-3 Chelsea",
+    "competition": "Premier League",
+    "stage": "Matchweek 15",
+    "status": "Result",
+    "signals": [
+      "Final score: 3-3",
+      "Result verified after full time"
+    ]
   },
   {
     "id": "fulham-brentford-dec12",
-    "league": "Football · Premier League",
-    "date": "12 Dec 2026",
-    "time": "Final",
-    "stadium": "Matchweek 15",
     "home": "Fulham",
     "away": "Brentford",
-    "homeShort": "F",
-    "awayShort": "B",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "0-2 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Fulham 0-2 Brentford. Final score verified from a reliable competition source.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 0-2",
-    "btts": "No verified metric",
-    "factors": [
-      "Premier League result",
-      "12 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Fulham 0-2 Brentford · 12 Dec.",
-    "related": []
+    "hs": "0",
+    "as": "2",
+    "homeScore": "0",
+    "awayScore": "2",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "12 Dec",
+    "title": "Fulham 0-2 Brentford",
+    "competition": "Premier League",
+    "stage": "Matchweek 15",
+    "status": "Result",
+    "signals": [
+      "Final score: 0-2",
+      "Result verified after full time"
+    ]
   },
   {
     "id": "ipswich-newcastle-dec12",
-    "league": "Football · Premier League",
-    "date": "12 Dec 2026",
-    "time": "Final",
-    "stadium": "Matchweek 15",
     "home": "Ipswich Town",
     "away": "Newcastle",
-    "homeShort": "IT",
-    "awayShort": "N",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "0-3 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Ipswich Town 0-3 Newcastle. Final score verified from a reliable competition source.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 0-3",
-    "btts": "No verified metric",
-    "factors": [
-      "Premier League result",
-      "12 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Ipswich Town 0-3 Newcastle · 12 Dec.",
-    "related": []
+    "hs": "0",
+    "as": "3",
+    "homeScore": "0",
+    "awayScore": "3",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "12 Dec",
+    "title": "Ipswich Town 0-3 Newcastle",
+    "competition": "Premier League",
+    "stage": "Matchweek 15",
+    "status": "Result",
+    "signals": [
+      "Final score: 0-3",
+      "Result verified after full time"
+    ]
   },
   {
     "id": "liverpool-leeds-dec12",
-    "league": "Football · Premier League",
-    "date": "12 Dec 2026",
-    "time": "Final",
-    "stadium": "Matchweek 15",
     "home": "Liverpool",
     "away": "Leeds United",
-    "homeShort": "L",
-    "awayShort": "LU",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "0-0 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Liverpool 0-0 Leeds United. Final score verified from a reliable competition source.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 0-0",
-    "btts": "No verified metric",
-    "factors": [
-      "Premier League result",
-      "12 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Liverpool 0-0 Leeds United · 12 Dec.",
-    "related": []
+    "hs": "0",
+    "as": "0",
+    "homeScore": "0",
+    "awayScore": "0",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "12 Dec",
+    "title": "Liverpool 0-0 Leeds United",
+    "competition": "Premier League",
+    "stage": "Matchweek 15",
+    "status": "Result",
+    "signals": [
+      "Final score: 0-0",
+      "Result verified after full time"
+    ]
   },
   {
     "id": "levante-alaves-dec12",
-    "league": "Football · La Liga",
-    "date": "12 Dec 2026",
-    "time": "Final",
-    "stadium": "Matchday 16",
     "home": "Levante",
     "away": "Alavés",
-    "homeShort": "L",
-    "awayShort": "A",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "3-3 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Levante 3-3 Alavés. Final score verified from a reliable competition source.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 3-3",
-    "btts": "No verified metric",
-    "factors": [
-      "La Liga result",
-      "12 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Levante 3-3 Alavés · 12 Dec.",
-    "related": []
+    "hs": "3",
+    "as": "3",
+    "homeScore": "3",
+    "awayScore": "3",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "12 Dec",
+    "title": "Levante 3-3 Alavés",
+    "competition": "La Liga",
+    "stage": "Matchday 16",
+    "status": "Result",
+    "signals": [
+      "Final score: 3-3",
+      "Result verified after full time"
+    ]
   },
   {
     "id": "villarreal-rayo-dec12",
-    "league": "Football · La Liga",
-    "date": "12 Dec 2026",
-    "time": "Final",
-    "stadium": "Matchday 16",
     "home": "Villarreal",
     "away": "Rayo Vallecano",
-    "homeShort": "V",
-    "awayShort": "RV",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2-0 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Villarreal 2-0 Rayo Vallecano. Final score verified from a reliable competition source.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 2-0",
-    "btts": "No verified metric",
-    "factors": [
-      "La Liga result",
-      "12 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Villarreal 2-0 Rayo Vallecano · 12 Dec.",
-    "related": []
+    "hs": "2",
+    "as": "0",
+    "homeScore": "2",
+    "awayScore": "0",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "12 Dec",
+    "title": "Villarreal 2-0 Rayo Vallecano",
+    "competition": "La Liga",
+    "stage": "Matchday 16",
+    "status": "Result",
+    "signals": [
+      "Final score: 2-0",
+      "Result verified after full time"
+    ]
   },
   {
     "id": "malaga-barcelona-dec12",
-    "league": "Football · La Liga",
-    "date": "12 Dec 2026",
-    "time": "Final",
-    "stadium": "Matchday 16",
     "home": "Málaga",
     "away": "Barcelona",
-    "homeShort": "M",
-    "awayShort": "B",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "0-6 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Málaga 0-6 Barcelona. Final score verified from a reliable competition source.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 0-6",
-    "btts": "No verified metric",
-    "factors": [
-      "La Liga result",
-      "12 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Málaga 0-6 Barcelona · 12 Dec.",
-    "related": []
+    "hs": "0",
+    "as": "6",
+    "homeScore": "0",
+    "awayScore": "6",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "12 Dec",
+    "title": "Málaga 0-6 Barcelona",
+    "competition": "La Liga",
+    "stage": "Matchday 16",
+    "status": "Result",
+    "signals": [
+      "Final score: 0-6",
+      "Result verified after full time"
+    ]
   },
   {
     "id": "real-betis-racing-dec12",
-    "league": "Football · La Liga",
-    "date": "12 Dec 2026",
-    "time": "Final",
-    "stadium": "Matchday 16",
     "home": "Real Betis",
     "away": "Racing Club",
-    "homeShort": "RB",
-    "awayShort": "RC",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "0-1 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Real Betis 0-1 Racing Club. Final score verified from a reliable competition source.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 0-1",
-    "btts": "No verified metric",
-    "factors": [
-      "La Liga result",
-      "12 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Real Betis 0-1 Racing Club · 12 Dec.",
-    "related": []
+    "hs": "0",
+    "as": "1",
+    "homeScore": "0",
+    "awayScore": "1",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "12 Dec",
+    "title": "Real Betis 0-1 Racing Club",
+    "competition": "La Liga",
+    "stage": "Matchday 16",
+    "status": "Result",
+    "signals": [
+      "Final score: 0-1",
+      "Result verified after full time"
+    ]
   },
   {
     "id": "dortmund-augsburg-dec12",
-    "league": "Football · Bundesliga",
-    "date": "12 Dec 2026",
-    "time": "Final",
-    "stadium": "Matchday 13",
     "home": "Borussia Dortmund",
     "away": "Augsburg",
-    "homeShort": "BD",
-    "awayShort": "A",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "4-2 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Borussia Dortmund 4-2 Augsburg. Final score verified from a reliable competition source.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 4-2",
-    "btts": "No verified metric",
-    "factors": [
-      "Bundesliga result",
-      "12 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Borussia Dortmund 4-2 Augsburg · 12 Dec.",
-    "related": []
+    "hs": "4",
+    "as": "2",
+    "homeScore": "4",
+    "awayScore": "2",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "12 Dec",
+    "title": "Borussia Dortmund 4-2 Augsburg",
+    "competition": "Bundesliga",
+    "stage": "Matchday 13",
+    "status": "Result",
+    "signals": [
+      "Final score: 4-2",
+      "Result verified after full time"
+    ]
   },
   {
     "id": "stuttgart-union-dec12",
-    "league": "Football · Bundesliga",
-    "date": "12 Dec 2026",
-    "time": "Final",
-    "stadium": "Matchday 13",
     "home": "Stuttgart",
     "away": "Union Berlin",
-    "homeShort": "S",
-    "awayShort": "UB",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2-1 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Stuttgart 2-1 Union Berlin. Final score verified from a reliable competition source.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 2-1",
-    "btts": "No verified metric",
-    "factors": [
-      "Bundesliga result",
-      "12 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Stuttgart 2-1 Union Berlin · 12 Dec.",
-    "related": []
+    "hs": "2",
+    "as": "1",
+    "homeScore": "2",
+    "awayScore": "1",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "12 Dec",
+    "title": "Stuttgart 2-1 Union Berlin",
+    "competition": "Bundesliga",
+    "stage": "Matchday 13",
+    "status": "Result",
+    "signals": [
+      "Final score: 2-1",
+      "Result verified after full time"
+    ]
   },
   {
     "id": "koln-leipzig-dec12",
-    "league": "Football · Bundesliga",
-    "date": "12 Dec 2026",
-    "time": "Final",
-    "stadium": "Matchday 13",
     "home": "Köln",
     "away": "RB Leipzig",
-    "homeShort": "K",
-    "awayShort": "RL",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "4-1 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Köln 4-1 RB Leipzig. Final score verified from a reliable competition source.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 4-1",
-    "btts": "No verified metric",
-    "factors": [
-      "Bundesliga result",
-      "12 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Köln 4-1 RB Leipzig · 12 Dec.",
-    "related": []
+    "hs": "4",
+    "as": "1",
+    "homeScore": "4",
+    "awayScore": "1",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "12 Dec",
+    "title": "Köln 4-1 RB Leipzig",
+    "competition": "Bundesliga",
+    "stage": "Matchday 13",
+    "status": "Result",
+    "signals": [
+      "Final score: 4-1",
+      "Result verified after full time"
+    ]
   },
   {
     "id": "paderborn-elversberg-dec12",
-    "league": "Football · Bundesliga",
-    "date": "12 Dec 2026",
-    "time": "Final",
-    "stadium": "Matchday 13",
     "home": "Paderborn",
     "away": "Elversberg",
-    "homeShort": "P",
-    "awayShort": "E",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "1-4 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Paderborn 1-4 Elversberg. Final score verified from a reliable competition source.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 1-4",
-    "btts": "No verified metric",
-    "factors": [
-      "Bundesliga result",
-      "12 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Paderborn 1-4 Elversberg · 12 Dec.",
-    "related": []
+    "hs": "1",
+    "as": "4",
+    "homeScore": "1",
+    "awayScore": "4",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "12 Dec",
+    "title": "Paderborn 1-4 Elversberg",
+    "competition": "Bundesliga",
+    "stage": "Matchday 13",
+    "status": "Result",
+    "signals": [
+      "Final score: 1-4",
+      "Result verified after full time"
+    ]
   },
   {
     "id": "gladbach-frankfurt-dec12",
-    "league": "Football · Bundesliga",
-    "date": "12 Dec 2026",
-    "time": "Final",
-    "stadium": "Matchday 13",
     "home": "Borussia Mönchengladbach",
     "away": "Eintracht Frankfurt",
-    "homeShort": "BM",
-    "awayShort": "EF",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2-2 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Borussia Mönchengladbach 2-2 Eintracht Frankfurt. Final score verified from a reliable competition source.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 2-2",
-    "btts": "No verified metric",
-    "factors": [
-      "Bundesliga result",
-      "12 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Borussia Mönchengladbach 2-2 Eintracht Frankfurt · 12 Dec.",
-    "related": []
+    "hs": "2",
+    "as": "2",
+    "homeScore": "2",
+    "awayScore": "2",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "12 Dec",
+    "title": "Borussia Mönchengladbach 2-2 Eintracht Frankfurt",
+    "competition": "Bundesliga",
+    "stage": "Matchday 13",
+    "status": "Result",
+    "signals": [
+      "Final score: 2-2",
+      "Result verified after full time"
+    ]
   },
   {
     "id": "cagliari-venezia-dec12",
-    "league": "Football · Serie A",
-    "date": "12 Dec 2026",
-    "time": "Final",
-    "stadium": "Matchday 15",
     "home": "Cagliari",
     "away": "Venezia",
-    "homeShort": "C",
-    "awayShort": "V",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "0-0 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Cagliari 0-0 Venezia. Final score verified from a reliable competition source.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 0-0",
-    "btts": "No verified metric",
-    "factors": [
-      "Serie A result",
-      "12 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Cagliari 0-0 Venezia · 12 Dec.",
-    "related": []
+    "hs": "0",
+    "as": "0",
+    "homeScore": "0",
+    "awayScore": "0",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "12 Dec",
+    "title": "Cagliari 0-0 Venezia",
+    "competition": "Serie A",
+    "stage": "Matchday 15",
+    "status": "Result",
+    "signals": [
+      "Final score: 0-0",
+      "Result verified after full time"
+    ]
   },
   {
     "id": "lecce-sassuolo-dec12",
-    "league": "Football · Serie A",
-    "date": "12 Dec 2026",
-    "time": "Final",
-    "stadium": "Matchday 15",
     "home": "Lecce",
     "away": "Sassuolo",
-    "homeShort": "L",
-    "awayShort": "S",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "0-1 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Lecce 0-1 Sassuolo. Final score verified from a reliable competition source.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 0-1",
-    "btts": "No verified metric",
-    "factors": [
-      "Serie A result",
-      "12 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Lecce 0-1 Sassuolo · 12 Dec.",
-    "related": []
+    "hs": "0",
+    "as": "1",
+    "homeScore": "0",
+    "awayScore": "1",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "12 Dec",
+    "title": "Lecce 0-1 Sassuolo",
+    "competition": "Serie A",
+    "stage": "Matchday 15",
+    "status": "Result",
+    "signals": [
+      "Final score: 0-1",
+      "Result verified after full time"
+    ]
   },
   {
     "id": "psg-paris-fc-dec12",
-    "league": "Football · Ligue 1",
-    "date": "12 Dec 2026",
-    "time": "Final",
-    "stadium": "Matchday 14",
     "home": "Paris Saint-Germain",
     "away": "Paris FC",
-    "homeShort": "PS",
-    "awayShort": "PF",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2-0 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Paris Saint-Germain 2-0 Paris FC. Final score verified from a reliable competition source.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 2-0",
-    "btts": "No verified metric",
-    "factors": [
-      "Ligue 1 result",
-      "12 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Paris Saint-Germain 2-0 Paris FC · 12 Dec.",
-    "related": []
+    "hs": "2",
+    "as": "0",
+    "homeScore": "2",
+    "awayScore": "0",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "12 Dec",
+    "title": "Paris Saint-Germain 2-0 Paris FC",
+    "competition": "Ligue 1",
+    "stage": "Matchday 14",
+    "status": "Result",
+    "signals": [
+      "Final score: 2-0",
+      "Result verified after full time"
+    ]
   },
   {
     "id": "udinese-frosinone-dec11",
-    "league": "Football · Serie A",
-    "date": "11 Dec 2026",
-    "time": "Final",
-    "stadium": "Matchday 15",
     "home": "Udinese",
     "away": "Frosinone",
-    "homeShort": "U",
-    "awayShort": "F",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2-3 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Udinese 2-3 Frosinone. Final score verified from a reliable competition source.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 2-3",
-    "btts": "No verified metric",
-    "factors": [
-      "Serie A result",
-      "11 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Udinese 2-3 Frosinone · 11 Dec.",
-    "related": []
+    "hs": "2",
+    "as": "3",
+    "homeScore": "2",
+    "awayScore": "3",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "11 Dec",
+    "title": "Udinese 2-3 Frosinone",
+    "competition": "Serie A",
+    "stage": "Matchday 15",
+    "status": "Result",
+    "signals": [
+      "Final score: 2-3",
+      "Result verified after full time"
+    ]
+  },
+  {
+    "id": "como-bologna-dec12",
+    "home": "Como",
+    "away": "Bologna",
+    "time": "Awaiting verification",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "12 Dec",
+    "title": "Como vs Bologna",
+    "competition": "Serie A",
+    "stage": "Matchday 15",
+    "status": "Awaiting verified final score",
+    "signals": [
+      "Fixture verified by Lega Serie A",
+      "Final score awaiting an updated official source"
+    ]
+  },
+  {
+    "id": "nice-lens-dec12",
+    "home": "Nice",
+    "away": "Lens",
+    "time": "Awaiting verification",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "12 Dec",
+    "title": "Nice vs Lens",
+    "competition": "Ligue 1",
+    "stage": "Matchday 14",
+    "status": "Awaiting verified final score",
+    "signals": [
+      "Fixture verified by Ligue 1",
+      "Conflicting final scores across available sources"
+    ]
+  },
+  {
+    "id": "angers-strasbourg-dec12",
+    "home": "Angers",
+    "away": "Strasbourg",
+    "time": "Awaiting verification",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "12 Dec",
+    "title": "Angers vs Strasbourg",
+    "competition": "Ligue 1",
+    "stage": "Matchday 14",
+    "status": "Awaiting verified final score",
+    "signals": [
+      "Fixture verified by Ligue 1",
+      "Final score awaiting an updated official source"
+    ]
+  },
+  {
+    "id": "brest-troyes-dec12",
+    "home": "Brest",
+    "away": "Troyes",
+    "time": "Awaiting verification",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "12 Dec",
+    "title": "Brest vs Troyes",
+    "competition": "Ligue 1",
+    "stage": "Matchday 14",
+    "status": "Awaiting verified final score",
+    "signals": [
+      "Fixture verified by Ligue 1",
+      "Final score awaiting an updated official source"
+    ]
+  },
+  {
+    "id": "le-havre-le-mans-dec12",
+    "home": "Le Havre",
+    "away": "Le Mans",
+    "time": "Awaiting verification",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "12 Dec",
+    "title": "Le Havre vs Le Mans",
+    "competition": "Ligue 1",
+    "stage": "Matchday 14",
+    "status": "Awaiting verified final score",
+    "signals": [
+      "Fixture verified by Ligue 1",
+      "Final score awaiting an updated official source"
+    ]
   },
   {
     "id": "elche-sevilla-dec11",
-    "league": "Football · La Liga",
-    "date": "11 Dec 2026",
-    "time": "Final",
-    "stadium": "Matchday 16",
     "home": "Elche",
     "away": "Sevilla",
-    "homeShort": "E",
-    "awayShort": "S",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "0-0 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Elche 0-0 Sevilla. Final score verified from a reliable competition source.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 0-0",
-    "btts": "No verified metric",
-    "factors": [
-      "La Liga result",
-      "11 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Elche 0-0 Sevilla · 11 Dec.",
-    "related": []
+    "hs": "0",
+    "as": "0",
+    "homeScore": "0",
+    "awayScore": "0",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "11 Dec",
+    "title": "Elche 0-0 Sevilla",
+    "competition": "La Liga",
+    "stage": "Matchday 16",
+    "status": "Result",
+    "signals": [
+      "Final score: 0-0",
+      "Result verified after full time"
+    ]
   },
   {
     "id": "hamburg-schalke-dec11",
-    "league": "Football · Bundesliga",
-    "date": "11 Dec 2026",
-    "time": "Final",
-    "stadium": "Matchday 13",
     "home": "Hamburg",
     "away": "Schalke 04",
-    "homeShort": "H",
-    "awayShort": "S0",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "1-3 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Hamburg 1-3 Schalke 04. Final score verified from a reliable competition source.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 1-3",
-    "btts": "No verified metric",
-    "factors": [
-      "Bundesliga result",
-      "11 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Hamburg 1-3 Schalke 04 · 11 Dec.",
-    "related": []
+    "hs": "1",
+    "as": "3",
+    "homeScore": "1",
+    "awayScore": "3",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "11 Dec",
+    "title": "Hamburg 1-3 Schalke 04",
+    "competition": "Bundesliga",
+    "stage": "Matchday 13",
+    "status": "Result",
+    "signals": [
+      "Final score: 1-3",
+      "Result verified after full time"
+    ]
   },
   {
     "id": "auxerre-toulouse-dec11",
-    "league": "Football · Ligue 1",
-    "date": "11 Dec 2026",
-    "time": "Final",
-    "stadium": "Matchday 14",
     "home": "Auxerre",
     "away": "Toulouse",
-    "homeShort": "A",
-    "awayShort": "T",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "0-0 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Auxerre 0-0 Toulouse. Final score verified from a reliable competition source.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 0-0",
-    "btts": "No verified metric",
-    "factors": [
-      "Ligue 1 result",
-      "11 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Auxerre 0-0 Toulouse · 11 Dec.",
-    "related": []
-  },
-  {
-    "id": "benfica-ofi-dec10",
-    "league": "Football · UEFA Europa League",
-    "date": "10 Dec 2026",
+    "hs": "0",
+    "as": "0",
+    "homeScore": "0",
+    "awayScore": "0",
     "time": "Final",
-    "stadium": "League phase · Matchday 6",
-    "home": "Benfica",
-    "away": "OFI Crete",
-    "homeShort": "B",
-    "awayShort": "OC",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "6-1 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Benfica 6-1 OFI Crete. Final score verified from a reliable competition source.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 6-1",
-    "btts": "No verified metric",
-    "factors": [
-      "UEFA Europa League result",
-      "10 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Benfica 6-1 OFI Crete · 10 Dec.",
-    "related": []
-  },
-  {
-    "id": "real-sociedad-torreense-dec10",
-    "league": "Football · UEFA Europa League",
-    "date": "10 Dec 2026",
-    "time": "Final",
-    "stadium": "League phase · Matchday 6",
-    "home": "Real Sociedad",
-    "away": "Torreense",
-    "homeShort": "RS",
-    "awayShort": "T",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "3-2 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Real Sociedad 3-2 Torreense. Final score verified from a reliable competition source.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 3-2",
-    "btts": "No verified metric",
-    "factors": [
-      "UEFA Europa League result",
-      "10 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Real Sociedad 3-2 Torreense · 10 Dec.",
-    "related": []
-  },
-  {
-    "id": "levski-lillestrom-dec10",
-    "league": "Football · UEFA Europa League",
-    "date": "10 Dec 2026",
-    "time": "Final",
-    "stadium": "League phase · Matchday 6",
-    "home": "Levski Sofia",
-    "away": "Lillestrøm",
-    "homeShort": "LS",
-    "awayShort": "L",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "3-3 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Levski Sofia 3-3 Lillestrøm. Final score verified from a reliable competition source.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 3-3",
-    "btts": "No verified metric",
-    "factors": [
-      "UEFA Europa League result",
-      "10 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Levski Sofia 3-3 Lillestrøm · 10 Dec.",
-    "related": []
-  },
-  {
-    "id": "lyon-union-sg-dec10",
-    "league": "Football · UEFA Europa League",
-    "date": "10 Dec 2026",
-    "time": "Final",
-    "stadium": "League phase · Matchday 6",
-    "home": "Lyon",
-    "away": "Union Saint-Gilloise",
-    "homeShort": "L",
-    "awayShort": "US",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2-2 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Lyon 2-2 Union Saint-Gilloise. Final score verified from a reliable competition source.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 2-2",
-    "btts": "No verified metric",
-    "factors": [
-      "UEFA Europa League result",
-      "10 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Lyon 2-2 Union Saint-Gilloise · 10 Dec.",
-    "related": []
-  },
-  {
-    "id": "lech-ferencvaros-dec10",
-    "league": "Football · UEFA Europa League",
-    "date": "10 Dec 2026",
-    "time": "Final",
-    "stadium": "League phase · Matchday 6",
-    "home": "Lech Poznań",
-    "away": "Ferencváros",
-    "homeShort": "LP",
-    "awayShort": "F",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2-1 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Lech Poznań 2-1 Ferencváros. Final score verified from a reliable competition source.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 2-1",
-    "btts": "No verified metric",
-    "factors": [
-      "UEFA Europa League result",
-      "10 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Lech Poznań 2-1 Ferencváros · 10 Dec.",
-    "related": []
-  },
-  {
-    "id": "salzburg-sparta-dec10",
-    "league": "Football · UEFA Europa League",
-    "date": "10 Dec 2026",
-    "time": "Final",
-    "stadium": "League phase · Matchday 6",
-    "home": "Salzburg",
-    "away": "Sparta Praha",
-    "homeShort": "S",
-    "awayShort": "SP",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "1-0 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Salzburg 1-0 Sparta Praha. Final score verified from a reliable competition source.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 1-0",
-    "btts": "No verified metric",
-    "factors": [
-      "UEFA Europa League result",
-      "10 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Salzburg 1-0 Sparta Praha · 10 Dec.",
-    "related": []
-  },
-  {
-    "id": "leverkusen-besiktas-dec10",
-    "league": "Football · UEFA Europa League",
-    "date": "10 Dec 2026",
-    "time": "Final",
-    "stadium": "League phase · Matchday 6",
-    "home": "Bayer Leverkusen",
-    "away": "Beşiktaş",
-    "homeShort": "BL",
-    "awayShort": "B",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "4-0 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Bayer Leverkusen 4-0 Beşiktaş. Final score verified from a reliable competition source.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 4-0",
-    "btts": "No verified metric",
-    "factors": [
-      "UEFA Europa League result",
-      "10 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Bayer Leverkusen 4-0 Beşiktaş · 10 Dec.",
-    "related": []
-  },
-  {
-    "id": "bournemouth-plzen-dec10",
-    "league": "Football · UEFA Europa League",
-    "date": "10 Dec 2026",
-    "time": "Final",
-    "stadium": "League phase · Matchday 6",
-    "home": "Bournemouth",
-    "away": "Viktoria Plzeň",
-    "homeShort": "B",
-    "awayShort": "VP",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2-3 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Bournemouth 2-3 Viktoria Plzeň. Final score verified from a reliable competition source.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 2-3",
-    "btts": "No verified metric",
-    "factors": [
-      "UEFA Europa League result",
-      "10 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Bournemouth 2-3 Viktoria Plzeň · 10 Dec.",
-    "related": []
-  },
-  {
-    "id": "milan-sunderland-dec10",
-    "league": "Football · UEFA Europa League",
-    "date": "10 Dec 2026",
-    "time": "Final",
-    "stadium": "League phase · Matchday 6",
-    "home": "Milan",
-    "away": "Sunderland",
-    "homeShort": "M",
-    "awayShort": "S",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "3-0 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Milan 3-0 Sunderland. Final score verified from a reliable competition source.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 3-0",
-    "btts": "No verified metric",
-    "factors": [
-      "UEFA Europa League result",
-      "10 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Milan 3-0 Sunderland · 10 Dec.",
-    "related": []
-  },
-  {
-    "id": "celje-olympiacos-dec10",
-    "league": "Football · UEFA Europa League",
-    "date": "10 Dec 2026",
-    "time": "Final",
-    "stadium": "League phase · Matchday 6",
-    "home": "Celje",
-    "away": "Olympiacos",
-    "homeShort": "C",
-    "awayShort": "O",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "1-1 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Celje 1-1 Olympiacos. Final score verified from a reliable competition source.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 1-1",
-    "btts": "No verified metric",
-    "factors": [
-      "UEFA Europa League result",
-      "10 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Celje 1-1 Olympiacos · 10 Dec.",
-    "related": []
-  },
-  {
-    "id": "rennes-dinamo-zagreb-dec10",
-    "league": "Football · UEFA Europa League",
-    "date": "10 Dec 2026",
-    "time": "Final",
-    "stadium": "League phase · Matchday 6",
-    "home": "Rennes",
-    "away": "Dinamo Zagreb",
-    "homeShort": "R",
-    "awayShort": "DZ",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2-1 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Rennes 2-1 Dinamo Zagreb. Final score verified from a reliable competition source.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 2-1",
-    "btts": "No verified metric",
-    "factors": [
-      "UEFA Europa League result",
-      "10 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Rennes 2-1 Dinamo Zagreb · 10 Dec.",
-    "related": []
-  },
-  {
-    "id": "anderlecht-hoffenheim-dec10",
-    "league": "Football · UEFA Europa League",
-    "date": "10 Dec 2026",
-    "time": "Final",
-    "stadium": "League phase · Matchday 6",
-    "home": "Anderlecht",
-    "away": "Hoffenheim",
-    "homeShort": "A",
-    "awayShort": "H",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "1-4 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Anderlecht 1-4 Hoffenheim. Final score verified from a reliable competition source.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 1-4",
-    "btts": "No verified metric",
-    "factors": [
-      "UEFA Europa League result",
-      "10 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Anderlecht 1-4 Hoffenheim · 10 Dec.",
-    "related": []
-  },
-  {
-    "id": "omonia-celtic-dec10",
-    "league": "Football · UEFA Europa League",
-    "date": "10 Dec 2026",
-    "time": "Final",
-    "stadium": "League phase · Matchday 6",
-    "home": "Omonia",
-    "away": "Celtic",
-    "homeShort": "O",
-    "awayShort": "C",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2-3 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Omonia 2-3 Celtic. Final score verified from a reliable competition source.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 2-3",
-    "btts": "No verified metric",
-    "factors": [
-      "UEFA Europa League result",
-      "10 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Omonia 2-3 Celtic · 10 Dec.",
-    "related": []
-  },
-  {
-    "id": "marseille-celta-dec10",
-    "league": "Football · UEFA Europa League",
-    "date": "10 Dec 2026",
-    "time": "Final",
-    "stadium": "League phase · Matchday 6",
-    "home": "Marseille",
-    "away": "Celta",
-    "homeShort": "M",
-    "awayShort": "C",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "1-1 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Marseille 1-1 Celta. Final score verified from a reliable competition source.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 1-1",
-    "btts": "No verified metric",
-    "factors": [
-      "UEFA Europa League result",
-      "10 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Marseille 1-1 Celta · 10 Dec.",
-    "related": []
-  },
-  {
-    "id": "jagiellonia-crystal-palace-dec10",
-    "league": "Football · UEFA Europa League",
-    "date": "10 Dec 2026",
-    "time": "Final",
-    "stadium": "League phase · Matchday 6",
-    "home": "Jagiellonia",
-    "away": "Crystal Palace",
-    "homeShort": "J",
-    "awayShort": "CP",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2-2 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Jagiellonia 2-2 Crystal Palace. Final score verified from a reliable competition source.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 2-2",
-    "btts": "No verified metric",
-    "factors": [
-      "UEFA Europa League result",
-      "10 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Jagiellonia 2-2 Crystal Palace · 10 Dec.",
-    "related": []
-  },
-  {
-    "id": "hapoel-juventus-dec10",
-    "league": "Football · UEFA Europa League",
-    "date": "10 Dec 2026",
-    "time": "Final",
-    "stadium": "League phase · Matchday 6",
-    "home": "Hapoel Be’er Sheva",
-    "away": "Juventus",
-    "homeShort": "HB",
-    "awayShort": "J",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "1-5 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Hapoel Be’er Sheva 1-5 Juventus. Final score verified from a reliable competition source.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 1-5",
-    "btts": "No verified metric",
-    "factors": [
-      "UEFA Europa League result",
-      "10 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Hapoel Be’er Sheva 1-5 Juventus · 10 Dec.",
-    "related": []
-  },
-  {
-    "id": "ararat-nec-dec10",
-    "league": "Football · UEFA Europa League",
-    "date": "10 Dec 2026",
-    "time": "Final",
-    "stadium": "League phase · Matchday 6",
-    "home": "Ararat-Armenia",
-    "away": "NEC",
-    "homeShort": "A",
-    "awayShort": "N",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2-3 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Ararat-Armenia 2-3 NEC. Final score verified from a reliable competition source.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 2-3",
-    "btts": "No verified metric",
-    "factors": [
-      "UEFA Europa League result",
-      "10 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Ararat-Armenia 2-3 NEC · 10 Dec.",
-    "related": []
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "11 Dec",
+    "title": "Auxerre 0-0 Toulouse",
+    "competition": "Ligue 1",
+    "stage": "Matchday 14",
+    "status": "Result",
+    "signals": [
+      "Final score: 0-0",
+      "Result verified after full time"
+    ]
   },
   {
     "id": "az-sturm-dec10",
-    "league": "Football · UEFA Europa League",
-    "date": "10 Dec 2026",
-    "time": "Final",
-    "stadium": "League phase · Matchday 6",
     "home": "AZ Alkmaar",
     "away": "Sturm Graz",
-    "homeShort": "AA",
-    "awayShort": "SG",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "1-0 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "AZ Alkmaar 1-0 Sturm Graz. Final score verified from a reliable competition source.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 1-0",
-    "btts": "No verified metric",
-    "factors": [
-      "UEFA Europa League result",
-      "10 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "AZ Alkmaar 1-0 Sturm Graz · 10 Dec.",
-    "related": []
+    "hs": "1",
+    "as": "0",
+    "homeScore": "1",
+    "awayScore": "0",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "10 Dec",
+    "title": "AZ Alkmaar 1-0 Sturm Graz",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Final score: 1-0",
+      "Result verified by UEFA"
+    ]
   },
   {
-    "id": "stuttgart-lille-dec9",
-    "league": "Football · UEFA Champions League",
-    "date": "9 Dec 2026",
+    "id": "ararat-nec-dec10",
+    "home": "Ararat-Armenia",
+    "away": "NEC",
+    "hs": "2",
+    "as": "3",
+    "homeScore": "2",
+    "awayScore": "3",
     "time": "Final",
-    "stadium": "League phase · Matchday 6",
-    "home": "Stuttgart",
-    "away": "Lille",
-    "homeShort": "S",
-    "awayShort": "L",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "0-1 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Stuttgart 0-1 Lille. Final score verified by UEFA.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 0-1",
-    "btts": "No verified metric",
-    "factors": [
-      "Official UEFA result",
-      "9 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Stuttgart 0-1 Lille · 9 Dec.",
-    "related": []
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "10 Dec",
+    "title": "Ararat-Armenia 2-3 NEC",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Final score: 2-3",
+      "Result verified by UEFA"
+    ]
   },
   {
-    "id": "psv-atletico-dec9",
-    "league": "Football · UEFA Champions League",
-    "date": "9 Dec 2026",
+    "id": "hapoel-juventus-dec10",
+    "home": "Hapoel Be’er Sheva",
+    "away": "Juventus",
+    "hs": "1",
+    "as": "5",
+    "homeScore": "1",
+    "awayScore": "5",
     "time": "Final",
-    "stadium": "League phase · Matchday 6",
-    "home": "PSV",
-    "away": "Atlético de Madrid",
-    "homeShort": "P",
-    "awayShort": "AD",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "1-1 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "PSV 1-1 Atlético de Madrid. Final score verified by UEFA.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 1-1",
-    "btts": "No verified metric",
-    "factors": [
-      "Official UEFA result",
-      "9 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "PSV 1-1 Atlético de Madrid · 9 Dec.",
-    "related": []
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "10 Dec",
+    "title": "Hapoel Be’er Sheva 1-5 Juventus",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Final score: 1-5",
+      "Result verified by UEFA"
+    ]
   },
   {
-    "id": "lens-bodo-glimt-dec9",
-    "league": "Football · UEFA Champions League",
-    "date": "9 Dec 2026",
+    "id": "jagiellonia-crystal-palace-dec10",
+    "home": "Jagiellonia",
+    "away": "Crystal Palace",
+    "hs": "2",
+    "as": "2",
+    "homeScore": "2",
+    "awayScore": "2",
     "time": "Final",
-    "stadium": "League phase · Matchday 6",
-    "home": "Lens",
-    "away": "Bodø/Glimt",
-    "homeShort": "L",
-    "awayShort": "B",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "4-0 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Lens 4-0 Bodø/Glimt. Final score verified by UEFA.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 4-0",
-    "btts": "No verified metric",
-    "factors": [
-      "Official UEFA result",
-      "9 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Lens 4-0 Bodø/Glimt · 9 Dec.",
-    "related": []
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "10 Dec",
+    "title": "Jagiellonia 2-2 Crystal Palace",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Final score: 2-2",
+      "Result verified by UEFA"
+    ]
   },
   {
-    "id": "liverpool-porto-dec9",
-    "league": "Football · UEFA Champions League",
-    "date": "9 Dec 2026",
+    "id": "marseille-celta-dec10",
+    "home": "Marseille",
+    "away": "Celta",
+    "hs": "1",
+    "as": "1",
+    "homeScore": "1",
+    "awayScore": "1",
     "time": "Final",
-    "stadium": "League phase · Matchday 6",
-    "home": "Liverpool",
-    "away": "Porto",
-    "homeShort": "L",
-    "awayShort": "P",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "1-2 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Liverpool 1-2 Porto. Final score verified by UEFA.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 1-2",
-    "btts": "No verified metric",
-    "factors": [
-      "Official UEFA result",
-      "9 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Liverpool 1-2 Porto · 9 Dec.",
-    "related": []
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "10 Dec",
+    "title": "Marseille 1-1 Celta",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Final score: 1-1",
+      "Result verified by UEFA"
+    ]
   },
   {
-    "id": "lask-fenerbahce-dec9",
-    "league": "Football · UEFA Champions League",
-    "date": "9 Dec 2026",
+    "id": "omonia-celtic-dec10",
+    "home": "Omonia",
+    "away": "Celtic",
+    "hs": "2",
+    "as": "3",
+    "homeScore": "2",
+    "awayScore": "3",
     "time": "Final",
-    "stadium": "League phase · Matchday 6",
-    "home": "LASK",
-    "away": "Fenerbahçe",
-    "homeShort": "L",
-    "awayShort": "F",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2-2 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "LASK 2-2 Fenerbahçe. Final score verified by UEFA.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 2-2",
-    "btts": "No verified metric",
-    "factors": [
-      "Official UEFA result",
-      "9 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "LASK 2-2 Fenerbahçe · 9 Dec.",
-    "related": []
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "10 Dec",
+    "title": "Omonia 2-3 Celtic",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Final score: 2-3",
+      "Result verified by UEFA"
+    ]
   },
   {
-    "id": "dortmund-inter-dec9",
-    "league": "Football · UEFA Champions League",
-    "date": "9 Dec 2026",
+    "id": "anderlecht-hoffenheim-dec10",
+    "home": "Anderlecht",
+    "away": "Hoffenheim",
+    "hs": "1",
+    "as": "4",
+    "homeScore": "1",
+    "awayScore": "4",
     "time": "Final",
-    "stadium": "League phase · Matchday 6",
-    "home": "Borussia Dortmund",
-    "away": "Inter",
-    "homeShort": "BD",
-    "awayShort": "I",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2-1 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Borussia Dortmund 2-1 Inter. Final score verified by UEFA.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 2-1",
-    "btts": "No verified metric",
-    "factors": [
-      "Official UEFA result",
-      "9 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Borussia Dortmund 2-1 Inter · 9 Dec.",
-    "related": []
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "10 Dec",
+    "title": "Anderlecht 1-4 Hoffenheim",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Final score: 1-4",
+      "Result verified by UEFA"
+    ]
   },
   {
-    "id": "arsenal-real-madrid-dec9",
-    "league": "Football · UEFA Champions League",
-    "date": "9 Dec 2026",
+    "id": "rennes-dinamo-zagreb-dec10",
+    "home": "Rennes",
+    "away": "Dinamo Zagreb",
+    "hs": "2",
+    "as": "1",
+    "homeScore": "2",
+    "awayScore": "1",
     "time": "Final",
-    "stadium": "League phase · Matchday 6",
-    "home": "Arsenal",
-    "away": "Real Madrid",
-    "homeShort": "A",
-    "awayShort": "RM",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2-4 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Arsenal 2-4 Real Madrid. Final score verified by UEFA.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 2-4",
-    "btts": "No verified metric",
-    "factors": [
-      "Official UEFA result",
-      "9 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Arsenal 2-4 Real Madrid · 9 Dec.",
-    "related": []
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "10 Dec",
+    "title": "Rennes 2-1 Dinamo Zagreb",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Final score: 2-1",
+      "Result verified by UEFA"
+    ]
   },
   {
-    "id": "slovan-shakhtar-dec9",
-    "league": "Football · UEFA Champions League",
-    "date": "9 Dec 2026",
+    "id": "celje-olympiacos-dec10",
+    "home": "Celje",
+    "away": "Olympiacos",
+    "hs": "1",
+    "as": "1",
+    "homeScore": "1",
+    "awayScore": "1",
     "time": "Final",
-    "stadium": "League phase · Matchday 6",
-    "home": "Slovan Bratislava",
-    "away": "Shakhtar Donetsk",
-    "homeShort": "SB",
-    "awayShort": "SD",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "0-3 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Slovan Bratislava 0-3 Shakhtar Donetsk. Final score verified by UEFA.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 0-3",
-    "btts": "No verified metric",
-    "factors": [
-      "Official UEFA result",
-      "9 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Slovan Bratislava 0-3 Shakhtar Donetsk · 9 Dec.",
-    "related": []
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "10 Dec",
+    "title": "Celje 1-1 Olympiacos",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Final score: 1-1",
+      "Result verified by UEFA"
+    ]
   },
   {
-    "id": "real-betis-como-dec9",
-    "league": "Football · UEFA Champions League",
-    "date": "9 Dec 2026",
+    "id": "milan-sunderland-dec10",
+    "home": "Milan",
+    "away": "Sunderland",
+    "hs": "3",
+    "as": "0",
+    "homeScore": "3",
+    "awayScore": "0",
     "time": "Final",
-    "stadium": "League phase · Matchday 6",
-    "home": "Real Betis",
-    "away": "Como",
-    "homeShort": "RB",
-    "awayShort": "C",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "0-0 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Real Betis 0-0 Como. Final score verified by UEFA.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 0-0",
-    "btts": "No verified metric",
-    "factors": [
-      "Official UEFA result",
-      "9 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Real Betis 0-0 Como · 9 Dec.",
-    "related": []
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "10 Dec",
+    "title": "Milan 3-0 Sunderland",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Final score: 3-0",
+      "Result verified by UEFA"
+    ]
   },
   {
-    "id": "napoli-club-brugge-dec8",
-    "league": "Football · UEFA Champions League",
-    "date": "8 Dec 2026",
+    "id": "bournemouth-plzen-dec10",
+    "home": "Bournemouth",
+    "away": "Viktoria Plzeň",
+    "hs": "2",
+    "as": "3",
+    "homeScore": "2",
+    "awayScore": "3",
     "time": "Final",
-    "stadium": "League phase · Matchday 6",
-    "home": "Napoli",
-    "away": "Club Brugge",
-    "homeShort": "N",
-    "awayShort": "CB",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2-1 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Napoli 2-1 Club Brugge. Final score verified by UEFA.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 2-1",
-    "btts": "No verified metric",
-    "factors": [
-      "Official UEFA result",
-      "8 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Napoli 2-1 Club Brugge · 8 Dec.",
-    "related": []
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "10 Dec",
+    "title": "Bournemouth 2-3 Viktoria Plzeň",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Final score: 2-3",
+      "Result verified by UEFA"
+    ]
   },
   {
-    "id": "man-united-leipzig-dec8",
-    "league": "Football · UEFA Champions League",
-    "date": "8 Dec 2026",
+    "id": "leverkusen-besiktas-dec10",
+    "home": "Bayer Leverkusen",
+    "away": "Beşiktaş",
+    "hs": "4",
+    "as": "0",
+    "homeScore": "4",
+    "awayScore": "0",
     "time": "Final",
-    "stadium": "League phase · Matchday 6",
-    "home": "Manchester United",
-    "away": "RB Leipzig",
-    "homeShort": "MU",
-    "awayShort": "RL",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "1-1 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Manchester United 1-1 RB Leipzig. Final score verified by UEFA.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 1-1",
-    "btts": "No verified metric",
-    "factors": [
-      "Official UEFA result",
-      "8 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Manchester United 1-1 RB Leipzig · 8 Dec.",
-    "related": []
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "10 Dec",
+    "title": "Bayer Leverkusen 4-0 Beşiktaş",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Final score: 4-0",
+      "Result verified by UEFA"
+    ]
   },
   {
-    "id": "bayern-slavia-dec8",
-    "league": "Football · UEFA Champions League",
-    "date": "8 Dec 2026",
+    "id": "salzburg-sparta-dec10",
+    "home": "Salzburg",
+    "away": "Sparta Praha",
+    "hs": "1",
+    "as": "0",
+    "homeScore": "1",
+    "awayScore": "0",
     "time": "Final",
-    "stadium": "League phase · Matchday 6",
-    "home": "Bayern München",
-    "away": "Slavia Praha",
-    "homeShort": "BM",
-    "awayShort": "SP",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "3-5 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Bayern München 3-5 Slavia Praha. Final score verified by UEFA.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 3-5",
-    "btts": "No verified metric",
-    "factors": [
-      "Official UEFA result",
-      "8 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Bayern München 3-5 Slavia Praha · 8 Dec.",
-    "related": []
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "10 Dec",
+    "title": "Salzburg 1-0 Sparta Praha",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Final score: 1-0",
+      "Result verified by UEFA"
+    ]
   },
   {
-    "id": "barcelona-man-city-dec8",
-    "league": "Football · UEFA Champions League",
-    "date": "8 Dec 2026",
+    "id": "lech-ferencvaros-dec10",
+    "home": "Lech Poznań",
+    "away": "Ferencváros",
+    "hs": "2",
+    "as": "1",
+    "homeScore": "2",
+    "awayScore": "1",
     "time": "Final",
-    "stadium": "League phase · Matchday 6",
-    "home": "Barcelona",
-    "away": "Manchester City",
-    "homeShort": "B",
-    "awayShort": "MC",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2-1 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Barcelona 2-1 Manchester City. Final score verified by UEFA.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 2-1",
-    "btts": "No verified metric",
-    "factors": [
-      "Official UEFA result",
-      "8 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Barcelona 2-1 Manchester City · 8 Dec.",
-    "related": []
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "10 Dec",
+    "title": "Lech Poznań 2-1 Ferencváros",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Final score: 2-1",
+      "Result verified by UEFA"
+    ]
   },
   {
-    "id": "aston-villa-psg-dec8",
-    "league": "Football · UEFA Champions League",
-    "date": "8 Dec 2026",
+    "id": "lyon-union-sg-dec10",
+    "home": "Lyon",
+    "away": "Union Saint-Gilloise",
+    "hs": "2",
+    "as": "2",
+    "homeScore": "2",
+    "awayScore": "2",
     "time": "Final",
-    "stadium": "League phase · Matchday 6",
-    "home": "Aston Villa",
-    "away": "Paris Saint-Germain",
-    "homeShort": "AV",
-    "awayShort": "PS",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "1-1 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Aston Villa 1-1 Paris Saint-Germain. Final score verified by UEFA.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 1-1",
-    "btts": "No verified metric",
-    "factors": [
-      "Official UEFA result",
-      "8 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Aston Villa 1-1 Paris Saint-Germain · 8 Dec.",
-    "related": []
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "10 Dec",
+    "title": "Lyon 2-2 Union Saint-Gilloise",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Final score: 2-2",
+      "Result verified by UEFA"
+    ]
   },
   {
-    "id": "roma-sporting-dec8",
-    "league": "Football · UEFA Champions League",
-    "date": "8 Dec 2026",
+    "id": "levski-lillestrom-dec10",
+    "home": "Levski Sofia",
+    "away": "Lillestrøm",
+    "hs": "3",
+    "as": "3",
+    "homeScore": "3",
+    "awayScore": "3",
     "time": "Final",
-    "stadium": "League phase · Matchday 6",
-    "home": "Roma",
-    "away": "Sporting CP",
-    "homeShort": "R",
-    "awayShort": "SC",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "0-0 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Roma 0-0 Sporting CP. Final score verified by UEFA.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 0-0",
-    "btts": "No verified metric",
-    "factors": [
-      "Official UEFA result",
-      "8 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Roma 0-0 Sporting CP · 8 Dec.",
-    "related": []
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "10 Dec",
+    "title": "Levski Sofia 3-3 Lillestrøm",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Final score: 3-3",
+      "Result verified by UEFA"
+    ]
   },
   {
-    "id": "aek-galatasaray-dec8",
-    "league": "Football · UEFA Champions League",
-    "date": "8 Dec 2026",
+    "id": "real-sociedad-torreense-dec10",
+    "home": "Real Sociedad",
+    "away": "Torreense",
+    "hs": "3",
+    "as": "2",
+    "homeScore": "3",
+    "awayScore": "2",
     "time": "Final",
-    "stadium": "League phase · Matchday 6",
-    "home": "AEK Athens",
-    "away": "Galatasaray",
-    "homeShort": "AA",
-    "awayShort": "G",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "3-3 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "AEK Athens 3-3 Galatasaray. Final score verified by UEFA.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 3-3",
-    "btts": "No verified metric",
-    "factors": [
-      "Official UEFA result",
-      "8 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "AEK Athens 3-3 Galatasaray · 8 Dec.",
-    "related": []
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "10 Dec",
+    "title": "Real Sociedad 3-2 Torreense",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Final score: 3-2",
+      "Result verified by UEFA"
+    ]
   },
   {
-    "id": "villarreal-sabah-dec8",
-    "league": "Football · UEFA Champions League",
-    "date": "8 Dec 2026",
+    "id": "benfica-ofi-dec10",
+    "home": "Benfica",
+    "away": "OFI Crete",
+    "hs": "6",
+    "as": "1",
+    "homeScore": "6",
+    "awayScore": "1",
     "time": "Final",
-    "stadium": "League phase · Matchday 6",
-    "home": "Villarreal",
-    "away": "Sabah",
-    "homeShort": "V",
-    "awayShort": "S",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "4-2 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Villarreal 4-2 Sabah. Final score verified by UEFA.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 4-2",
-    "btts": "No verified metric",
-    "factors": [
-      "Official UEFA result",
-      "8 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Villarreal 4-2 Sabah · 8 Dec.",
-    "related": []
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "10 Dec",
+    "title": "Benfica 6-1 OFI Crete",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Final score: 6-1",
+      "Result verified by UEFA"
+    ]
   },
   {
     "id": "viking-feyenoord-dec8",
-    "league": "Football · UEFA Champions League",
-    "date": "8 Dec 2026",
-    "time": "Final",
-    "stadium": "League phase · Matchday 6",
     "home": "Viking",
     "away": "Feyenoord",
-    "homeShort": "V",
-    "awayShort": "F",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "3-2 FINAL",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Viking 3-2 Feyenoord. Final score verified by UEFA.",
-    "bestTip": "Final score",
-    "goalsLean": "Verified 3-2",
-    "btts": "No verified metric",
-    "factors": [
-      "Official UEFA result",
-      "8 Dec 2026",
-      "No invented metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score verified"
-    ],
-    "awayStats": [
-      "Final score verified"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Viking 3-2 Feyenoord · 8 Dec.",
-    "related": []
+    "hs": "3",
+    "as": "2",
+    "homeScore": "3",
+    "awayScore": "2",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "8 Dec",
+    "title": "Viking 3-2 Feyenoord",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Final score: 3-2",
+      "Result verified by UEFA"
+    ]
+  },
+  {
+    "id": "villarreal-sabah-dec8",
+    "home": "Villarreal",
+    "away": "Sabah",
+    "hs": "4",
+    "as": "2",
+    "homeScore": "4",
+    "awayScore": "2",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "8 Dec",
+    "title": "Villarreal 4-2 Sabah",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Final score: 4-2",
+      "Result verified by UEFA"
+    ]
+  },
+  {
+    "id": "aek-galatasaray-dec8",
+    "home": "AEK Athens",
+    "away": "Galatasaray",
+    "hs": "3",
+    "as": "3",
+    "homeScore": "3",
+    "awayScore": "3",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "8 Dec",
+    "title": "AEK Athens 3-3 Galatasaray",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Final score: 3-3",
+      "Result verified by UEFA"
+    ]
+  },
+  {
+    "id": "roma-sporting-dec8",
+    "home": "Roma",
+    "away": "Sporting CP",
+    "hs": "0",
+    "as": "0",
+    "homeScore": "0",
+    "awayScore": "0",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "8 Dec",
+    "title": "Roma 0-0 Sporting CP",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Final score: 0-0",
+      "Result verified by UEFA"
+    ]
+  },
+  {
+    "id": "aston-villa-psg-dec8",
+    "home": "Aston Villa",
+    "away": "Paris Saint-Germain",
+    "hs": "1",
+    "as": "1",
+    "homeScore": "1",
+    "awayScore": "1",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "8 Dec",
+    "title": "Aston Villa 1-1 Paris Saint-Germain",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Final score: 1-1",
+      "Result verified by UEFA"
+    ]
+  },
+  {
+    "id": "barcelona-man-city-dec8",
+    "home": "Barcelona",
+    "away": "Manchester City",
+    "hs": "2",
+    "as": "1",
+    "homeScore": "2",
+    "awayScore": "1",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "8 Dec",
+    "title": "Barcelona 2-1 Manchester City",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Final score: 2-1",
+      "Result verified by UEFA"
+    ]
+  },
+  {
+    "id": "bayern-slavia-dec8",
+    "home": "Bayern München",
+    "away": "Slavia Praha",
+    "hs": "3",
+    "as": "5",
+    "homeScore": "3",
+    "awayScore": "5",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "8 Dec",
+    "title": "Bayern München 3-5 Slavia Praha",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Final score: 3-5",
+      "Result verified by UEFA"
+    ]
+  },
+  {
+    "id": "man-united-leipzig-dec8",
+    "home": "Manchester United",
+    "away": "RB Leipzig",
+    "hs": "1",
+    "as": "1",
+    "homeScore": "1",
+    "awayScore": "1",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "8 Dec",
+    "title": "Manchester United 1-1 RB Leipzig",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Final score: 1-1",
+      "Result verified by UEFA"
+    ]
+  },
+  {
+    "id": "napoli-club-brugge-dec8",
+    "home": "Napoli",
+    "away": "Club Brugge",
+    "hs": "2",
+    "as": "1",
+    "homeScore": "2",
+    "awayScore": "1",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "8 Dec",
+    "title": "Napoli 2-1 Club Brugge",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Final score: 2-1",
+      "Result verified by UEFA"
+    ]
+  },
+  {
+    "id": "real-betis-como-dec9",
+    "home": "Real Betis",
+    "away": "Como",
+    "hs": "0",
+    "as": "0",
+    "homeScore": "0",
+    "awayScore": "0",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "9 Dec",
+    "title": "Real Betis 0-0 Como",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Final score: 0-0",
+      "Result verified by UEFA"
+    ]
+  },
+  {
+    "id": "slovan-shakhtar-dec9",
+    "home": "Slovan Bratislava",
+    "away": "Shakhtar Donetsk",
+    "hs": "0",
+    "as": "3",
+    "homeScore": "0",
+    "awayScore": "3",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "9 Dec",
+    "title": "Slovan Bratislava 0-3 Shakhtar Donetsk",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Final score: 0-3",
+      "Result verified by UEFA"
+    ]
+  },
+  {
+    "id": "arsenal-real-madrid-dec9",
+    "home": "Arsenal",
+    "away": "Real Madrid",
+    "hs": "2",
+    "as": "4",
+    "homeScore": "2",
+    "awayScore": "4",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "9 Dec",
+    "title": "Arsenal 2-4 Real Madrid",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Final score: 2-4",
+      "Result verified by UEFA"
+    ]
+  },
+  {
+    "id": "dortmund-inter-dec9",
+    "home": "Borussia Dortmund",
+    "away": "Inter",
+    "hs": "2",
+    "as": "1",
+    "homeScore": "2",
+    "awayScore": "1",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "9 Dec",
+    "title": "Borussia Dortmund 2-1 Inter",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Final score: 2-1",
+      "Result verified by UEFA"
+    ]
+  },
+  {
+    "id": "lask-fenerbahce-dec9",
+    "home": "LASK",
+    "away": "Fenerbahçe",
+    "hs": "2",
+    "as": "2",
+    "homeScore": "2",
+    "awayScore": "2",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "9 Dec",
+    "title": "LASK 2-2 Fenerbahçe",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Final score: 2-2",
+      "Result verified by UEFA"
+    ]
+  },
+  {
+    "id": "liverpool-porto-dec9",
+    "home": "Liverpool",
+    "away": "Porto",
+    "hs": "1",
+    "as": "2",
+    "homeScore": "1",
+    "awayScore": "2",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "9 Dec",
+    "title": "Liverpool 1-2 Porto",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Final score: 1-2",
+      "Result verified by UEFA"
+    ]
+  },
+  {
+    "id": "lens-bodo-glimt-dec9",
+    "home": "Lens",
+    "away": "Bodø/Glimt",
+    "hs": "4",
+    "as": "0",
+    "homeScore": "4",
+    "awayScore": "0",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "9 Dec",
+    "title": "Lens 4-0 Bodø/Glimt",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Final score: 4-0",
+      "Result verified by UEFA"
+    ]
+  },
+  {
+    "id": "psv-atletico-dec9",
+    "home": "PSV",
+    "away": "Atlético de Madrid",
+    "hs": "1",
+    "as": "1",
+    "homeScore": "1",
+    "awayScore": "1",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "9 Dec",
+    "title": "PSV 1-1 Atlético de Madrid",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Final score: 1-1",
+      "Result verified by UEFA"
+    ]
+  },
+  {
+    "id": "stuttgart-lille-dec9",
+    "home": "Stuttgart",
+    "away": "Lille",
+    "hs": "0",
+    "as": "1",
+    "homeScore": "0",
+    "awayScore": "1",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "9 Dec",
+    "title": "Stuttgart 0-1 Lille",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Final score: 0-1",
+      "Result verified by UEFA"
+    ]
   },
   {
     "id": "villa-psg-dec8",
-    "league": "Football · UEFA Champions League",
-    "date": "8 Dec 2026",
-    "time": "22:00 EET",
-    "stadium": "League phase · Matchday 6",
     "home": "Aston Villa",
     "away": "Paris Saint-Germain",
-    "homeShort": "AV",
-    "awayShort": "PS",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "UPCOMING",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified schedule",
-    "summary": "Aston Villa face Paris Saint-Germain in Champions League Matchday 6. Kick-off is 22:00 EET in Europe/Tallinn.",
-    "bestTip": "No verified prediction",
-    "goalsLean": "No verified metric",
-    "btts": "No verified metric",
-    "factors": [
-      "Official UEFA fixture",
-      "22:00 EET",
-      "No invented odds"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Schedule verified 8 Dec"
-    ],
-    "awayStats": [
-      "Schedule verified 8 Dec"
-    ],
-    "quickInsightTitle": "Verified fixture",
-    "quickInsight": "Aston Villa vs Paris Saint-Germain · 8 December · 22:00 EET.",
-    "related": []
+    "time": "22:00 EET",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "8 Dec",
+    "title": "Aston Villa vs Paris Saint-Germain",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 6",
+    "status": "Upcoming",
+    "signals": [
+      "Official UEFA Champions League fixture",
+      "Kick-off 22:00 EET (Europe/Tallinn)"
+    ]
   },
   {
     "id": "napoli-brugge-dec8",
-    "league": "Football · UEFA Champions League",
-    "date": "8 Dec 2026",
-    "time": "22:00 EET",
-    "stadium": "League phase · Matchday 6",
     "home": "Napoli",
     "away": "Club Brugge",
-    "homeShort": "N",
-    "awayShort": "CB",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "UPCOMING",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified schedule",
-    "summary": "Napoli face Club Brugge in Champions League Matchday 6. Kick-off is 22:00 EET in Europe/Tallinn.",
-    "bestTip": "No verified prediction",
-    "goalsLean": "No verified metric",
-    "btts": "No verified metric",
-    "factors": [
-      "Official UEFA fixture",
-      "22:00 EET",
-      "No invented odds"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Schedule verified 8 Dec"
-    ],
-    "awayStats": [
-      "Schedule verified 8 Dec"
-    ],
-    "quickInsightTitle": "Verified fixture",
-    "quickInsight": "Napoli vs Club Brugge · 8 December · 22:00 EET.",
-    "related": []
+    "time": "22:00 EET",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "8 Dec",
+    "title": "Napoli vs Club Brugge",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 6",
+    "status": "Upcoming",
+    "signals": [
+      "Official UEFA Champions League fixture",
+      "Kick-off 22:00 EET (Europe/Tallinn)"
+    ]
   },
   {
     "id": "sevilla-malaga-dec7",
-    "league": "Football · La Liga",
-    "date": "7 Dec 2026",
-    "time": "Final",
-    "stadium": "La Liga · Matchday 15",
     "home": "Sevilla",
     "away": "Málaga",
-    "homeShort": "S",
-    "awayShort": "M",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "6-1",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Sevilla 6-1 Málaga. Final score verified after full time.",
-    "bestTip": "Final",
-    "goalsLean": "Final score 6-1",
-    "btts": "Yes",
-    "factors": [
-      "Verified final score",
-      "La Liga",
-      "No invented odds"
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "7 Dec",
+    "title": "Sevilla 6-1 Málaga",
+    "competition": "La Liga",
+    "stage": "Matchday 15",
+    "status": "Result",
+    "signals": [
+      "Final score: 6-1",
+      "Result verified after full time"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score: 6"
-    ],
-    "awayStats": [
-      "Final score: 1"
-    ],
-    "quickInsightTitle": "Verified result",
-    "quickInsight": "Sevilla 6-1 Málaga.",
-    "related": []
+    "hs": "6",
+    "as": "1",
+    "homeScore": "6",
+    "awayScore": "1"
   },
   {
     "id": "venezia-sassuolo-dec7",
-    "league": "Football · Serie A",
-    "date": "7 Dec 2026",
-    "time": "Final",
-    "stadium": "Serie A · Matchday 14",
     "home": "Venezia",
     "away": "Sassuolo",
-    "homeShort": "V",
-    "awayShort": "S",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2-1",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Venezia 2-1 Sassuolo. Final score verified after full time.",
-    "bestTip": "Final",
-    "goalsLean": "Final score 2-1",
-    "btts": "Yes",
-    "factors": [
-      "Verified final score",
-      "Serie A",
-      "No invented odds"
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "7 Dec",
+    "title": "Venezia 2-1 Sassuolo",
+    "competition": "Serie A",
+    "stage": "Matchday 14",
+    "status": "Result",
+    "signals": [
+      "Final score: 2-1",
+      "Result verified after full time"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score: 2"
-    ],
-    "awayStats": [
-      "Final score: 1"
-    ],
-    "quickInsightTitle": "Verified result",
-    "quickInsight": "Venezia 2-1 Sassuolo.",
-    "related": []
+    "hs": "2",
+    "as": "1",
+    "homeScore": "2",
+    "awayScore": "1"
   },
   {
     "id": "guiseley-notts-county-dec7",
-    "league": "Football · FA Cup",
-    "date": "7 Dec 2026",
-    "time": "Final",
-    "stadium": "FA Cup · Second Round",
     "home": "Guiseley",
     "away": "Notts County",
-    "homeShort": "G",
-    "awayShort": "NC",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2-4",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Guiseley 2-4 Notts County. Final score verified after full time.",
-    "bestTip": "Final",
-    "goalsLean": "Final score 2-4",
-    "btts": "Yes",
-    "factors": [
-      "Verified final score",
-      "FA Cup",
-      "No invented odds"
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "7 Dec",
+    "title": "Guiseley 2-4 Notts County",
+    "competition": "FA Cup",
+    "stage": "Second Round",
+    "status": "Result",
+    "signals": [
+      "Final score: 2-4",
+      "Result verified after full time"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score: 2"
-    ],
-    "awayStats": [
-      "Final score: 4"
-    ],
-    "quickInsightTitle": "Verified result",
-    "quickInsight": "Guiseley 2-4 Notts County.",
-    "related": []
+    "hs": "2",
+    "as": "4",
+    "homeScore": "2",
+    "awayScore": "4"
   },
   {
     "id": "fiorentina-cagliari-dec7",
-    "league": "Football · Serie A",
-    "date": "7 Dec 2026",
-    "time": "Final",
-    "stadium": "Serie A · Matchday 14",
     "home": "Fiorentina",
     "away": "Cagliari",
-    "homeShort": "F",
-    "awayShort": "C",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "3-1",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Fiorentina 3-1 Cagliari. Final score verified after full time.",
-    "bestTip": "Final",
-    "goalsLean": "Final score 3-1",
-    "btts": "Yes",
-    "factors": [
-      "Verified final score",
-      "Serie A",
-      "No invented odds"
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "7 Dec",
+    "title": "Fiorentina 3-1 Cagliari",
+    "competition": "Serie A",
+    "stage": "Matchday 14",
+    "status": "Result",
+    "signals": [
+      "Final score: 3-1",
+      "Result verified after full time"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score: 3"
-    ],
-    "awayStats": [
-      "Final score: 1"
-    ],
-    "quickInsightTitle": "Verified result",
-    "quickInsight": "Fiorentina 3-1 Cagliari.",
-    "related": []
+    "hs": "3",
+    "as": "1",
+    "homeScore": "3",
+    "awayScore": "1"
   },
   {
     "id": "hibernian-rangers-dec7",
-    "league": "Football · Scottish Premiership",
-    "date": "7 Dec 2026",
-    "time": "Final",
-    "stadium": "Scottish Premiership · League fixture",
     "home": "Hibernian",
     "away": "Rangers",
-    "homeShort": "H",
-    "awayShort": "R",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "1-2",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Hibernian 1-2 Rangers. Final score verified after full time.",
-    "bestTip": "Final",
-    "goalsLean": "Final score 1-2",
-    "btts": "Yes",
-    "factors": [
-      "Verified final score",
-      "Scottish Premiership",
-      "No invented odds"
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "7 Dec",
+    "title": "Hibernian 1-2 Rangers",
+    "competition": "Scottish Premiership",
+    "stage": "League fixture",
+    "status": "Result",
+    "signals": [
+      "Final score: 1-2",
+      "Result verified after full time"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score: 1"
-    ],
-    "awayStats": [
-      "Final score: 2"
-    ],
-    "quickInsightTitle": "Verified result",
-    "quickInsight": "Hibernian 1-2 Rangers.",
-    "related": []
+    "hs": "1",
+    "as": "2",
+    "homeScore": "1",
+    "awayScore": "2"
   },
   {
     "id": "tottenham-arsenal-dec6",
-    "league": "Football · Premier League",
-    "date": "6 Dec 2026",
-    "time": "Final",
-    "stadium": "Tottenham Hotspur Stadium · Premier League Matchweek 14",
     "home": "Tottenham",
     "away": "Arsenal",
-    "homeShort": "TO",
-    "awayShort": "AR",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "1-1",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Tottenham and Arsenal drew 1-1. Final score verified after full time.",
-    "bestTip": "Final",
-    "goalsLean": "Final score 1-1",
-    "btts": "Yes",
-    "factors": [
-      "Verified final score",
-      "Premier League Matchweek 14",
-      "No invented odds"
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "6 Dec",
+    "title": "Tottenham 1-1 Arsenal",
+    "competition": "Premier League",
+    "stage": "Matchweek 14",
+    "status": "Result",
+    "signals": [
+      "Final score: 1-1",
+      "Result verified after full time"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score: 1"
+    "hs": "1",
+    "as": "1",
+    "homeScore": "1",
+    "awayScore": "1"
+  },
+  {
+    "id": "genoa-torino-dec6",
+    "home": "Genoa",
+    "away": "Torino",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "6 Dec",
+    "title": "Genoa 2-2 Torino",
+    "competition": "Serie A",
+    "stage": "Matchday 14",
+    "status": "Result",
+    "signals": [
+      "Final score: 2-2",
+      "Result verified after full time"
     ],
-    "awayStats": [
-      "Final score: 1"
+    "hs": "2",
+    "as": "2",
+    "homeScore": "2",
+    "awayScore": "2"
+  },
+  {
+    "id": "everton-fulham-dec6",
+    "home": "Everton",
+    "away": "Fulham",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "6 Dec",
+    "title": "Everton 2-2 Fulham",
+    "competition": "Premier League",
+    "stage": "Matchweek 14",
+    "status": "Result",
+    "signals": [
+      "Final score: 2-2",
+      "Result verified after full time"
     ],
-    "quickInsightTitle": "Verified result",
-    "quickInsight": "Tottenham 1-1 Arsenal.",
-    "related": []
+    "hs": "2",
+    "as": "2",
+    "homeScore": "2",
+    "awayScore": "2"
+  },
+  {
+    "id": "lazio-atalanta-dec6",
+    "home": "Lazio",
+    "away": "Atalanta",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "6 Dec",
+    "title": "Lazio 2-2 Atalanta",
+    "competition": "Serie A",
+    "stage": "Matchday 14",
+    "status": "Result",
+    "signals": [
+      "Final score: 2-2",
+      "Result verified after full time"
+    ],
+    "hs": "2",
+    "as": "2",
+    "homeScore": "2",
+    "awayScore": "2"
+  },
+  {
+    "id": "newcastle-sunderland-dec6",
+    "home": "Newcastle",
+    "away": "Sunderland",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "6 Dec",
+    "title": "Newcastle 0-1 Sunderland",
+    "competition": "Premier League",
+    "stage": "Matchweek 14",
+    "status": "Result",
+    "signals": [
+      "Final score: 0-1",
+      "Result verified after full time"
+    ],
+    "hs": "0",
+    "as": "1",
+    "homeScore": "0",
+    "awayScore": "1"
+  },
+  {
+    "id": "schalke-dortmund-dec6",
+    "home": "Schalke 04",
+    "away": "Borussia Dortmund",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "6 Dec",
+    "title": "Schalke 04 0-1 Borussia Dortmund",
+    "competition": "Bundesliga",
+    "stage": "Matchday 12",
+    "status": "Result",
+    "signals": [
+      "Final score: 0-1",
+      "Result verified after full time"
+    ],
+    "hs": "0",
+    "as": "1",
+    "homeScore": "0",
+    "awayScore": "1"
+  },
+  {
+    "id": "elversberg-stuttgart-dec6",
+    "home": "Elversberg",
+    "away": "Stuttgart",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "6 Dec",
+    "title": "Elversberg 5-2 Stuttgart",
+    "competition": "Bundesliga",
+    "stage": "Matchday 12",
+    "status": "Result",
+    "signals": [
+      "Final score: 5-2",
+      "Result verified after full time"
+    ],
+    "hs": "5",
+    "as": "2",
+    "homeScore": "5",
+    "awayScore": "2"
+  },
+  {
+    "id": "juventus-udinese-dec6",
+    "home": "Juventus",
+    "away": "Udinese",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "6 Dec",
+    "title": "Juventus 4-0 Udinese",
+    "competition": "Serie A",
+    "stage": "Matchday 14",
+    "status": "Result",
+    "signals": [
+      "Final score: 4-0",
+      "Result verified after full time"
+    ],
+    "hs": "4",
+    "as": "0",
+    "homeScore": "4",
+    "awayScore": "0"
+  },
+  {
+    "id": "milan-parma-dec6",
+    "home": "AC Milan",
+    "away": "Parma",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "6 Dec",
+    "title": "AC Milan 0-0 Parma",
+    "competition": "Serie A",
+    "stage": "Matchday 14",
+    "status": "Result",
+    "signals": [
+      "Final score: 0-0",
+      "Result verified after full time"
+    ],
+    "hs": "0",
+    "as": "0",
+    "homeScore": "0",
+    "awayScore": "0"
   },
   {
     "id": "chelsea-liverpool-dec5",
-    "league": "Football · Premier League",
-    "date": "5 Dec 2026",
-    "time": "Final",
-    "stadium": "Stamford Bridge · Premier League Matchweek 14",
     "home": "Chelsea",
     "away": "Liverpool",
-    "homeShort": "CH",
-    "awayShort": "LI",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "3-0",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified result",
-    "summary": "Chelsea beat Liverpool 3-0. Final score verified after full time.",
-    "bestTip": "Final",
-    "goalsLean": "Final score 3-0",
-    "btts": "No",
-    "factors": [
-      "Verified final score",
-      "Premier League Matchweek 14",
-      "No invented odds"
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "5 Dec",
+    "title": "Chelsea 3-0 Liverpool",
+    "competition": "Premier League",
+    "stage": "Matchweek 14",
+    "status": "Result",
+    "signals": [
+      "Final score: 3-0",
+      "Result verified after full time"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final score: 3"
+    "hs": "3",
+    "as": "0",
+    "homeScore": "3",
+    "awayScore": "0"
+  },
+  {
+    "id": "monza-como-dec5",
+    "home": "Monza",
+    "away": "Como",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "5 Dec",
+    "title": "Monza 2-0 Como",
+    "competition": "Serie A",
+    "stage": "Matchday 14",
+    "status": "Result",
+    "signals": [
+      "Final score: 2-0",
+      "Result verified after full time"
     ],
-    "awayStats": [
-      "Final score: 0"
+    "hs": "2",
+    "as": "0",
+    "homeScore": "2",
+    "awayScore": "0"
+  },
+  {
+    "id": "leipzig-mainz-dec5",
+    "home": "RB Leipzig",
+    "away": "Mainz 05",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "5 Dec",
+    "title": "RB Leipzig 1-3 Mainz 05",
+    "competition": "Bundesliga",
+    "stage": "Matchday 12",
+    "status": "Result",
+    "signals": [
+      "Final score: 1-3",
+      "Result verified after full time"
     ],
-    "quickInsightTitle": "Verified result",
-    "quickInsight": "Chelsea 3-0 Liverpool.",
-    "related": []
+    "hs": "1",
+    "as": "3",
+    "homeScore": "1",
+    "awayScore": "3"
+  },
+  {
+    "id": "leverkusen-gladbach-dec5",
+    "home": "Bayer Leverkusen",
+    "away": "Borussia Mönchengladbach",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "5 Dec",
+    "title": "Bayer Leverkusen 3-1 Borussia Mönchengladbach",
+    "competition": "Bundesliga",
+    "stage": "Matchday 12",
+    "status": "Result",
+    "signals": [
+      "Final score: 3-1",
+      "Result verified after full time"
+    ],
+    "hs": "3",
+    "as": "1",
+    "homeScore": "3",
+    "awayScore": "1"
+  },
+  {
+    "id": "villa-palace-dec5",
+    "home": "Aston Villa",
+    "away": "Crystal Palace",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "5 Dec",
+    "title": "Aston Villa 3-3 Crystal Palace",
+    "competition": "Premier League",
+    "stage": "Matchweek 14",
+    "status": "Result",
+    "signals": [
+      "Final score: 3-3",
+      "Result verified after full time"
+    ],
+    "hs": "3",
+    "as": "3",
+    "homeScore": "3",
+    "awayScore": "3"
+  },
+  {
+    "id": "bournemouth-hull-dec5",
+    "home": "Bournemouth",
+    "away": "Hull City",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "5 Dec",
+    "title": "Bournemouth 0-2 Hull City",
+    "competition": "Premier League",
+    "stage": "Matchweek 14",
+    "status": "Result",
+    "signals": [
+      "Final score: 0-2",
+      "Result verified after full time"
+    ],
+    "hs": "0",
+    "as": "2",
+    "homeScore": "0",
+    "awayScore": "2"
+  },
+  {
+    "id": "man-united-coventry-dec5",
+    "home": "Man United",
+    "away": "Coventry City",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "5 Dec",
+    "title": "Man United 3-1 Coventry City",
+    "competition": "Premier League",
+    "stage": "Matchweek 14",
+    "status": "Result",
+    "signals": [
+      "Final score: 3-1",
+      "Result verified after full time"
+    ],
+    "hs": "3",
+    "as": "1",
+    "homeScore": "3",
+    "awayScore": "1"
+  },
+  {
+    "id": "leeds-ipswich-dec5",
+    "home": "Leeds United",
+    "away": "Ipswich Town",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "5 Dec",
+    "title": "Leeds United 2-1 Ipswich Town",
+    "competition": "Premier League",
+    "stage": "Matchweek 14",
+    "status": "Result",
+    "signals": [
+      "Final score: 2-1",
+      "Result verified after full time"
+    ],
+    "hs": "2",
+    "as": "1",
+    "homeScore": "2",
+    "awayScore": "1"
+  },
+  {
+    "id": "frosinone-inter-dec5",
+    "home": "Frosinone",
+    "away": "Inter",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "5 Dec",
+    "title": "Frosinone 4-4 Inter",
+    "competition": "Serie A",
+    "stage": "Matchday 14",
+    "status": "Result",
+    "signals": [
+      "Final score: 4-4",
+      "Result verified after full time"
+    ],
+    "hs": "4",
+    "as": "4",
+    "homeScore": "4",
+    "awayScore": "4"
+  },
+  {
+    "id": "forest-brighton-dec5",
+    "home": "Nottm Forest",
+    "away": "Brighton",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "5 Dec",
+    "title": "Nottm Forest 0-0 Brighton",
+    "competition": "Premier League",
+    "stage": "Matchweek 14",
+    "status": "Result",
+    "signals": [
+      "Final score: 0-0",
+      "Result verified after full time"
+    ],
+    "hs": "0",
+    "as": "0",
+    "homeScore": "0",
+    "awayScore": "0"
+  },
+  {
+    "id": "frankfurt-werder-dec5",
+    "home": "Eintracht Frankfurt",
+    "away": "Werder Bremen",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "5 Dec",
+    "title": "Eintracht Frankfurt 2-1 Werder Bremen",
+    "competition": "Bundesliga",
+    "stage": "Matchday 12",
+    "status": "Result",
+    "signals": [
+      "Final score: 2-1",
+      "Result verified after full time"
+    ],
+    "hs": "2",
+    "as": "1",
+    "homeScore": "2",
+    "awayScore": "1"
+  },
+  {
+    "id": "napoli-lecce-dec5",
+    "home": "Napoli",
+    "away": "Lecce",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "5 Dec",
+    "title": "Napoli 0-1 Lecce",
+    "competition": "Serie A",
+    "stage": "Matchday 14",
+    "status": "Result",
+    "signals": [
+      "Final score: 0-1",
+      "Result verified after full time"
+    ],
+    "hs": "0",
+    "as": "1",
+    "homeScore": "0",
+    "awayScore": "1"
+  },
+  {
+    "id": "brentford-man-city-dec5",
+    "home": "Brentford",
+    "away": "Man City",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "5 Dec",
+    "title": "Brentford 1-1 Man City",
+    "competition": "Premier League",
+    "stage": "Matchweek 14",
+    "status": "Result",
+    "signals": [
+      "Final score: 1-1",
+      "Result verified after full time"
+    ],
+    "hs": "1",
+    "as": "1",
+    "homeScore": "1",
+    "awayScore": "1"
   },
   {
     "id": "bayern-paderborn-dec4",
-    "league": "Football · Bundesliga",
-    "date": "4 Dec 2026",
-    "time": "Final",
-    "stadium": "Allianz Arena · Bundesliga Matchday 12",
     "home": "Bayern München",
     "away": "SC Paderborn 07",
-    "homeShort": "BM",
-    "awayShort": "SP",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "1-0",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score",
-    "summary": "Bayern München 1-0 SC Paderborn 07. Final score verified.",
-    "bestTip": "Final",
-    "goalsLean": "Final",
-    "btts": "Final",
-    "factors": [
-      "Bundesliga",
-      "Matchday 12",
-      "Final score verified"
+    "hs": "1",
+    "as": "0",
+    "competition": "Bundesliga",
+    "stage": "Matchday 12",
+    "title": "Bayern München 1-0 SC Paderborn 07",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "4 Dec",
+    "status": "Result",
+    "signals": [
+      "Final score: 1-0",
+      "Result verified after full time"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [],
-    "awayStats": [],
-    "quickInsightTitle": "Final result",
-    "quickInsight": "Bayern München 1-0 SC Paderborn 07.",
-    "related": []
+    "homeScore": "1",
+    "awayScore": "0"
   },
   {
     "id": "bologna-roma-dec4",
-    "league": "Football · Serie A",
-    "date": "4 Dec 2026",
-    "time": "Final",
-    "stadium": "Stadio Renato Dall'Ara · Serie A Matchday 14",
     "home": "Bologna",
     "away": "Roma",
-    "homeShort": "B",
-    "awayShort": "R",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "1-0",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score",
-    "summary": "Bologna 1-0 Roma. Final score verified.",
-    "bestTip": "Final",
-    "goalsLean": "Final",
-    "btts": "Final",
-    "factors": [
-      "Serie A",
-      "Matchday 14",
-      "Final score verified"
+    "hs": "1",
+    "as": "0",
+    "competition": "Serie A",
+    "stage": "Matchday 14",
+    "title": "Bologna 1-0 Roma",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "4 Dec",
+    "status": "Result",
+    "signals": [
+      "Final score: 1-0",
+      "Result verified after full time"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [],
-    "awayStats": [],
-    "quickInsightTitle": "Final result",
-    "quickInsight": "Bologna 1-0 Roma.",
-    "related": []
+    "homeScore": "1",
+    "awayScore": "0"
   },
   {
     "id": "toulouse-psg-dec4",
-    "league": "Football · Ligue 1",
-    "date": "4 Dec 2026",
-    "time": "Final",
-    "stadium": "Stadium de Toulouse · Ligue 1 Matchday 13",
     "home": "Toulouse",
     "away": "Paris Saint-Germain",
-    "homeShort": "T",
-    "awayShort": "PSG",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "0-2",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score",
-    "summary": "Toulouse 0-2 Paris Saint-Germain. Final score verified.",
-    "bestTip": "Final",
-    "goalsLean": "Final",
-    "btts": "Final",
-    "factors": [
-      "Ligue 1",
-      "Matchday 13",
-      "Final score verified"
+    "hs": "0",
+    "as": "2",
+    "competition": "Ligue 1",
+    "stage": "Matchday 13",
+    "title": "Toulouse 0-2 Paris Saint-Germain",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "4 Dec",
+    "status": "Result",
+    "signals": [
+      "Final score: 0-2",
+      "Result verified after full time"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [],
-    "awayStats": [],
-    "quickInsightTitle": "Final result",
-    "quickInsight": "Toulouse 0-2 Paris Saint-Germain.",
-    "related": []
+    "homeScore": "0",
+    "awayScore": "2"
   },
   {
     "id": "alaves-espanyol-dec4",
-    "league": "Football · La Liga",
-    "date": "4 Dec 2026",
-    "time": "Final",
-    "stadium": "Mendizorroza · La Liga Matchday 15",
     "home": "Alavés",
     "away": "Espanyol",
-    "homeShort": "A",
-    "awayShort": "E",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2-2",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score",
-    "summary": "Alavés 2-2 Espanyol. Final score verified.",
-    "bestTip": "Final",
-    "goalsLean": "Final",
-    "btts": "Final",
-    "factors": [
-      "La Liga",
-      "Matchday 15",
-      "Final score verified"
+    "hs": "2",
+    "as": "2",
+    "competition": "La Liga",
+    "stage": "Matchday 15",
+    "title": "Alavés 2-2 Espanyol",
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "4 Dec",
+    "status": "Result",
+    "signals": [
+      "Final score: 2-2",
+      "Result verified after full time"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [],
-    "awayStats": [],
-    "quickInsightTitle": "Final result",
-    "quickInsight": "Alavés 2-2 Espanyol.",
-    "related": []
+    "homeScore": "2",
+    "awayScore": "2"
   },
   {
     "id": "tottenham-fulham-dec3",
-    "league": "Football · Premier League",
-    "date": "3 Dec 2026",
-    "time": "Final",
-    "stadium": "Tottenham Hotspur Stadium · Premier League Matchweek 13",
     "home": "Tottenham",
     "away": "Fulham",
-    "homeShort": "T",
-    "awayShort": "F",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "1-1",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified final",
-    "summary": "Tottenham 1-1 Fulham. Final score verified.",
-    "bestTip": "Final result",
-    "goalsLean": "Final score 1-1",
-    "btts": "Verified final",
-    "factors": [
-      "Verified final score",
-      "Premier League Matchweek 13"
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "3 Dec",
+    "title": "Tottenham 1-1 Fulham",
+    "competition": "Premier League",
+    "stage": "Matchweek 13",
+    "status": "Result",
+    "signals": [
+      "Final score: 1-1",
+      "Result verified after full time"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Result verified 3 Dec"
-    ],
-    "awayStats": [
-      "Result verified 3 Dec"
-    ],
-    "quickInsightTitle": "Verified result",
-    "quickInsight": "Tottenham 1-1 Fulham.",
-    "related": []
+    "homeScore": "1",
+    "awayScore": "1"
   },
   {
     "id": "chelsea-palace-dec2",
-    "league": "Football · Premier League",
-    "date": "2 Dec 2026",
-    "time": "Final",
-    "stadium": "Stamford Bridge · Premier League Matchweek 13",
     "home": "Chelsea",
     "away": "Crystal Palace",
-    "homeShort": "C",
-    "awayShort": "CP",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2-1",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified final",
-    "summary": "Chelsea 2-1 Crystal Palace. Final score verified.",
-    "bestTip": "Final result",
-    "goalsLean": "Final score 2-1",
-    "btts": "Verified final",
-    "factors": [
-      "Verified final score",
-      "Premier League Matchweek 13"
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "2 Dec",
+    "title": "Chelsea 2-1 Crystal Palace",
+    "competition": "Premier League",
+    "stage": "Matchweek 13",
+    "status": "Result",
+    "signals": [
+      "Final score: 2-1",
+      "Result verified after full time"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Schedule verified 1 Dec"
-    ],
-    "awayStats": [
-      "Schedule verified 1 Dec"
-    ],
-    "quickInsightTitle": "Verified result",
-    "quickInsight": "Chelsea 2-1 Crystal Palace.",
-    "related": []
+    "homeScore": "2",
+    "awayScore": "1"
   },
   {
     "id": "hull-forest-dec2",
-    "league": "Football · Premier League",
-    "date": "2 Dec 2026",
-    "time": "Final",
-    "stadium": "MKM Stadium · Premier League Matchweek 13",
     "home": "Hull City",
     "away": "Nottm Forest",
-    "homeShort": "HC",
-    "awayShort": "NF",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "1-1",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified final",
-    "summary": "Hull City 1-1 Nottm Forest. Final score verified.",
-    "bestTip": "Final result",
-    "goalsLean": "Final score 1-1",
-    "btts": "Verified final",
-    "factors": [
-      "Verified final score",
-      "Premier League Matchweek 13"
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "2 Dec",
+    "title": "Hull City 1-1 Nottm Forest",
+    "competition": "Premier League",
+    "stage": "Matchweek 13",
+    "status": "Result",
+    "signals": [
+      "Final score: 1-1",
+      "Result verified after full time"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Schedule verified 30 Nov"
-    ],
-    "awayStats": [
-      "Schedule verified 30 Nov"
-    ],
-    "quickInsightTitle": "Verified result",
-    "quickInsight": "Hull City 1-1 Nottm Forest.",
-    "related": []
+    "homeScore": "1",
+    "awayScore": "1"
   },
   {
     "id": "liverpool-sunderland-dec2",
-    "league": "Football · Premier League",
-    "date": "2 Dec 2026",
-    "time": "Final",
-    "stadium": "Anfield · Premier League Matchweek 13",
     "home": "Liverpool",
     "away": "Sunderland",
-    "homeShort": "L",
-    "awayShort": "S",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2-1",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified final",
-    "summary": "Liverpool 2-1 Sunderland. Final score verified.",
-    "bestTip": "Final result",
-    "goalsLean": "Final score 2-1",
-    "btts": "Verified final",
-    "factors": [
-      "Verified final score",
-      "Premier League Matchweek 13"
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "2 Dec",
+    "title": "Liverpool 2-1 Sunderland",
+    "competition": "Premier League",
+    "stage": "Matchweek 13",
+    "status": "Result",
+    "signals": [
+      "Final score: 2-1",
+      "Result verified after full time"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Schedule verified 30 Nov"
-    ],
-    "awayStats": [
-      "Schedule verified 30 Nov"
-    ],
-    "quickInsightTitle": "Verified result",
-    "quickInsight": "Liverpool 2-1 Sunderland.",
-    "related": []
+    "homeScore": "2",
+    "awayScore": "1"
   },
   {
     "id": "man-city-leeds-dec2",
-    "league": "Football · Premier League",
-    "date": "2 Dec 2026",
-    "time": "Final",
-    "stadium": "Etihad Stadium · Premier League Matchweek 13",
     "home": "Man City",
     "away": "Leeds United",
-    "homeShort": "MC",
-    "awayShort": "LU",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2-0",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified final",
-    "summary": "Man City 2-0 Leeds United. Final score verified.",
-    "bestTip": "Final result",
-    "goalsLean": "Final score 2-0",
-    "btts": "Verified final",
-    "factors": [
-      "Verified final score",
-      "Premier League Matchweek 13"
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "2 Dec",
+    "title": "Man City 2-0 Leeds United",
+    "competition": "Premier League",
+    "stage": "Matchweek 13",
+    "status": "Result",
+    "signals": [
+      "Final score: 2-0",
+      "Result verified after full time"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Schedule verified 30 Nov"
-    ],
-    "awayStats": [
-      "Schedule verified 30 Nov"
-    ],
-    "quickInsightTitle": "Verified result",
-    "quickInsight": "Man City 2-0 Leeds United.",
-    "related": []
+    "homeScore": "2",
+    "awayScore": "0"
   },
   {
     "id": "bournemouth-brighton-dec2",
-    "league": "Football · Premier League",
-    "date": "2 Dec 2026",
-    "time": "Final",
-    "stadium": "Vitality Stadium · Premier League Matchweek 13",
     "home": "Bournemouth",
     "away": "Brighton",
-    "homeShort": "B",
-    "awayShort": "B",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "0-0",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified final",
-    "summary": "Bournemouth 0-0 Brighton. Final score verified.",
-    "bestTip": "Final result",
-    "goalsLean": "Final score 0-0",
-    "btts": "Verified final",
-    "factors": [
-      "Verified final score",
-      "Premier League Matchweek 13"
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "2 Dec",
+    "title": "Bournemouth 0-0 Brighton",
+    "competition": "Premier League",
+    "stage": "Matchweek 13",
+    "status": "Result",
+    "signals": [
+      "Final score: 0-0",
+      "Result verified after full time"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Schedule verified 30 Nov"
-    ],
-    "awayStats": [
-      "Schedule verified 30 Nov"
-    ],
-    "quickInsightTitle": "Verified result",
-    "quickInsight": "Bournemouth 0-0 Brighton.",
-    "related": []
+    "homeScore": "0",
+    "awayScore": "0"
   },
   {
     "id": "villa-everton-dec2",
-    "league": "Football · Premier League",
-    "date": "2 Dec 2026",
-    "time": "Final",
-    "stadium": "Villa Park · Premier League Matchweek 13",
     "home": "Aston Villa",
     "away": "Everton",
-    "homeShort": "AV",
-    "awayShort": "E",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2-1",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified final",
-    "summary": "Aston Villa 2-1 Everton. Final score verified.",
-    "bestTip": "Final result",
-    "goalsLean": "Final score 2-1",
-    "btts": "Verified final",
-    "factors": [
-      "Verified final score",
-      "Premier League Matchweek 13"
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "2 Dec",
+    "title": "Aston Villa 2-1 Everton",
+    "competition": "Premier League",
+    "stage": "Matchweek 13",
+    "status": "Result",
+    "signals": [
+      "Final score: 2-1",
+      "Result verified after full time"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Schedule verified 30 Nov"
-    ],
-    "awayStats": [
-      "Schedule verified 30 Nov"
-    ],
-    "quickInsightTitle": "Verified result",
-    "quickInsight": "Aston Villa 2-1 Everton.",
-    "related": []
+    "homeScore": "2",
+    "awayScore": "1"
   },
   {
     "id": "brentford-arsenal-dec2",
-    "league": "Football · Premier League",
-    "date": "2 Dec 2026",
-    "time": "Final",
-    "stadium": "Gtech Community Stadium · Premier League Matchweek 13",
     "home": "Brentford",
     "away": "Arsenal",
-    "homeShort": "B",
-    "awayShort": "A",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "1-1",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified final",
-    "summary": "Brentford 1-1 Arsenal. Final score verified.",
-    "bestTip": "Final result",
-    "goalsLean": "Final score 1-1",
-    "btts": "Verified final",
-    "factors": [
-      "Verified final score",
-      "Premier League Matchweek 13"
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "2 Dec",
+    "title": "Brentford 1-1 Arsenal",
+    "competition": "Premier League",
+    "stage": "Matchweek 13",
+    "status": "Result",
+    "signals": [
+      "Final score: 1-1",
+      "Result verified after full time"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Schedule verified 30 Nov"
-    ],
-    "awayStats": [
-      "Schedule verified 30 Nov"
-    ],
-    "quickInsightTitle": "Verified result",
-    "quickInsight": "Brentford 1-1 Arsenal.",
-    "related": []
+    "homeScore": "1",
+    "awayScore": "1"
   },
   {
     "id": "newcastle-man-united-dec2",
-    "league": "Football · Premier League",
-    "date": "2 Dec 2026",
-    "time": "Final",
-    "stadium": "St James' Park · Premier League Matchweek 13",
     "home": "Newcastle",
     "away": "Man United",
-    "homeShort": "N",
-    "awayShort": "MU",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2-1",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified final",
-    "summary": "Newcastle 2-1 Man United. Final score verified.",
-    "bestTip": "Final result",
-    "goalsLean": "Final score 2-1",
-    "btts": "Verified final",
-    "factors": [
-      "Verified final score",
-      "Premier League Matchweek 13"
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "2 Dec",
+    "title": "Newcastle 2-1 Man United",
+    "competition": "Premier League",
+    "stage": "Matchweek 13",
+    "status": "Result",
+    "signals": [
+      "Final score: 2-1",
+      "Result verified after full time"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Schedule verified 30 Nov"
-    ],
-    "awayStats": [
-      "Schedule verified 30 Nov"
-    ],
-    "quickInsightTitle": "Verified result",
-    "quickInsight": "Newcastle 2-1 Man United.",
-    "related": []
+    "homeScore": "2",
+    "awayScore": "1"
   },
   {
     "id": "coventry-ipswich-dec1",
-    "league": "Football · Premier League",
-    "date": "1 Dec 2026",
-    "time": "Final",
-    "stadium": "Coventry Building Society Arena · Premier League Matchweek 13",
     "home": "Coventry City",
     "away": "Ipswich Town",
-    "homeShort": "CC",
-    "awayShort": "IT",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2-0",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified final",
-    "summary": "Coventry City beat Ipswich Town 2-0 in Premier League Matchweek 13.",
-    "bestTip": "Final score",
-    "goalsLean": "No forecast",
-    "btts": "Finished",
-    "factors": [
-      "Verified final score",
-      "Premier League Matchweek 13",
-      "No inferred metrics"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final · 2"
-    ],
-    "awayStats": [
-      "Final · 0"
-    ],
-    "quickInsightTitle": "Verified final score",
-    "quickInsight": "Coventry City 2-0 Ipswich Town.",
-    "related": []
+    "time": "Final",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "date": "1 Dec",
+    "title": "Coventry City 2-0 Ipswich Town",
+    "competition": "Premier League",
+    "stage": "Matchweek 13",
+    "status": "Result",
+    "signals": [
+      "Final score: 2-0",
+      "Result verified after full time"
+    ]
   },
   {
     "id": "cagliari-milan-nov30",
-    "league": "Football · Serie A",
-    "date": "30 Nov 2026",
+    "type": "result",
+    "sport": "Football",
+    "date": "30 Nov",
     "time": "Final",
-    "stadium": "Unipol Domus · Matchday 13",
+    "title": "Cagliari 0-1 AC Milan",
     "home": "Cagliari",
     "away": "AC Milan",
-    "homeShort": "C",
-    "awayShort": "AM",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "0-1",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified final",
-    "summary": "Cagliari 0-1 AC Milan. Final score verified.",
-    "bestTip": "Final score",
-    "goalsLean": "No forecast",
-    "btts": "Finished",
-    "factors": [
+    "competition": "Serie A",
+    "stage": "Matchday 13",
+    "status": "Result",
+    "signals": [
       "Verified final score",
-      "Serie A Matchday 13",
-      "No inferred metrics"
+      "Serie A Matchday 13"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final · 0"
-    ],
-    "awayStats": [
-      "Final · 1"
-    ],
-    "quickInsightTitle": "Verified final score",
-    "quickInsight": "Cagliari 0-1 AC Milan.",
-    "related": []
+    "homeScore": "0",
+    "awayScore": "1"
   },
   {
     "id": "lecce-atalanta-nov30",
-    "league": "Football · Serie A",
-    "date": "30 Nov 2026",
+    "type": "result",
+    "sport": "Football",
+    "date": "30 Nov",
     "time": "Final",
-    "stadium": "Stadio Via del Mare · Matchday 13",
+    "title": "Lecce 1-2 Atalanta",
     "home": "Lecce",
     "away": "Atalanta",
-    "homeShort": "L",
-    "awayShort": "A",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "1-2",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified final",
-    "summary": "Lecce 1-2 Atalanta. Final score verified.",
-    "bestTip": "Final score",
-    "goalsLean": "No forecast",
-    "btts": "Finished",
-    "factors": [
+    "competition": "Serie A",
+    "stage": "Matchday 13",
+    "status": "Result",
+    "signals": [
       "Verified final score",
-      "Serie A Matchday 13",
-      "No inferred metrics"
+      "Serie A Matchday 13"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final · 1"
-    ],
-    "awayStats": [
-      "Final · 2"
-    ],
-    "quickInsightTitle": "Verified final score",
-    "quickInsight": "Lecce 1-2 Atalanta.",
-    "related": []
+    "homeScore": "1",
+    "awayScore": "2"
   },
   {
     "id": "espanyol-getafe-nov30",
-    "league": "Football · La Liga",
-    "date": "30 Nov 2026",
+    "type": "result",
+    "sport": "Football",
+    "date": "30 Nov",
     "time": "Final",
-    "stadium": "RCDE Stadium · Matchday 14",
+    "title": "Espanyol 0-0 Getafe",
     "home": "Espanyol",
     "away": "Getafe",
-    "homeShort": "E",
-    "awayShort": "G",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "0-0",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified final",
-    "summary": "Espanyol 0-0 Getafe. Final score verified.",
-    "bestTip": "Final score",
-    "goalsLean": "No forecast",
-    "btts": "Finished",
-    "factors": [
+    "competition": "La Liga",
+    "stage": "Matchday 14",
+    "status": "Result",
+    "signals": [
       "Verified final score",
-      "La Liga Matchday 14",
-      "No inferred metrics"
+      "La Liga Matchday 14"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final · 0"
-    ],
-    "awayStats": [
-      "Final · 0"
-    ],
-    "quickInsightTitle": "Verified final score",
-    "quickInsight": "Espanyol 0-0 Getafe.",
-    "related": []
+    "homeScore": "0",
+    "awayScore": "0"
   },
   {
     "id": "everton-liverpool-nov29",
-    "league": "Football · Premier League",
-    "date": "29 Nov 2026",
+    "type": "result",
+    "sport": "Football",
+    "date": "29 Nov",
     "time": "Final",
-    "stadium": "Hill Dickinson Stadium · Matchweek 12",
+    "title": "Everton 1-1 Liverpool",
     "home": "Everton",
     "away": "Liverpool",
-    "homeShort": "E",
-    "awayShort": "L",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "1-1",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified final",
-    "summary": "Everton 1-1 Liverpool. Final score verified.",
-    "bestTip": "Final score",
-    "goalsLean": "No forecast",
-    "btts": "Finished",
-    "factors": [
+    "competition": "Premier League",
+    "stage": "Matchweek 12",
+    "status": "Result",
+    "signals": [
       "Verified final score",
-      "Premier League Matchweek 12",
-      "No inferred metrics"
+      "Premier League Matchweek 12"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final · 1"
-    ],
-    "awayStats": [
-      "Final · 1"
-    ],
-    "quickInsightTitle": "Verified final score",
-    "quickInsight": "Everton 1-1 Liverpool.",
-    "related": []
+    "homeScore": "1",
+    "awayScore": "1"
   },
   {
     "id": "brighton-newcastle-nov29",
-    "league": "Football · Premier League",
-    "date": "29 Nov 2026",
+    "type": "result",
+    "sport": "Football",
+    "date": "29 Nov",
     "time": "Final",
-    "stadium": "Amex Stadium · Matchweek 12",
+    "title": "Brighton 0-1 Newcastle",
     "home": "Brighton",
     "away": "Newcastle",
-    "homeShort": "B",
-    "awayShort": "N",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "0-1",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified final",
-    "summary": "Brighton 0-1 Newcastle. Final score verified.",
-    "bestTip": "Final score",
-    "goalsLean": "No forecast",
-    "btts": "Finished",
-    "factors": [
+    "competition": "Premier League",
+    "stage": "Matchweek 12",
+    "status": "Result",
+    "signals": [
       "Verified final score",
-      "Premier League Matchweek 12",
-      "No inferred metrics"
+      "Premier League Matchweek 12"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final · 0"
-    ],
-    "awayStats": [
-      "Final · 1"
-    ],
-    "quickInsightTitle": "Verified final score",
-    "quickInsight": "Brighton 0-1 Newcastle.",
-    "related": []
+    "homeScore": "0",
+    "awayScore": "1"
   },
   {
     "id": "palace-hull-nov29",
-    "league": "Football · Premier League",
-    "date": "29 Nov 2026",
+    "type": "result",
+    "sport": "Football",
+    "date": "29 Nov",
     "time": "Final",
-    "stadium": "Selhurst Park · Matchweek 12",
+    "title": "Crystal Palace 2-3 Hull City",
     "home": "Crystal Palace",
     "away": "Hull City",
-    "homeShort": "CP",
-    "awayShort": "HC",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2-3",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified final",
-    "summary": "Crystal Palace 2-3 Hull City. Final score verified.",
-    "bestTip": "Final score",
-    "goalsLean": "No forecast",
-    "btts": "Finished",
-    "factors": [
+    "competition": "Premier League",
+    "stage": "Matchweek 12",
+    "status": "Result",
+    "signals": [
       "Verified final score",
-      "Premier League Matchweek 12",
-      "No inferred metrics"
+      "Premier League Matchweek 12"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final · 2"
-    ],
-    "awayStats": [
-      "Final · 3"
-    ],
-    "quickInsightTitle": "Verified final score",
-    "quickInsight": "Crystal Palace 2-3 Hull City.",
-    "related": []
+    "homeScore": "2",
+    "awayScore": "3"
   },
   {
     "id": "fulham-bournemouth-nov29",
-    "league": "Football · Premier League",
-    "date": "29 Nov 2026",
+    "type": "result",
+    "sport": "Football",
+    "date": "29 Nov",
     "time": "Final",
-    "stadium": "Craven Cottage · Matchweek 12",
+    "title": "Fulham 1-2 Bournemouth",
     "home": "Fulham",
     "away": "Bournemouth",
-    "homeShort": "F",
-    "awayShort": "B",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "1-2",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified final",
-    "summary": "Fulham 1-2 Bournemouth. Final score verified.",
-    "bestTip": "Final score",
-    "goalsLean": "No forecast",
-    "btts": "Finished",
-    "factors": [
+    "competition": "Premier League",
+    "stage": "Matchweek 12",
+    "status": "Result",
+    "signals": [
       "Verified final score",
-      "Premier League Matchweek 12",
-      "No inferred metrics"
+      "Premier League Matchweek 12"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final · 1"
-    ],
-    "awayStats": [
-      "Final · 2"
-    ],
-    "quickInsightTitle": "Verified final score",
-    "quickInsight": "Fulham 1-2 Bournemouth.",
-    "related": []
+    "homeScore": "1",
+    "awayScore": "2"
   },
   {
     "id": "sunderland-tottenham-nov29",
-    "league": "Football · Premier League",
-    "date": "29 Nov 2026",
+    "type": "result",
+    "sport": "Football",
+    "date": "29 Nov",
     "time": "Final",
-    "stadium": "Stadium of Light · Matchweek 12",
+    "title": "Sunderland 0-2 Tottenham",
     "home": "Sunderland",
     "away": "Tottenham",
-    "homeShort": "S",
-    "awayShort": "T",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "0-2",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified final",
-    "summary": "Sunderland 0-2 Tottenham. Final score verified.",
-    "bestTip": "Final score",
-    "goalsLean": "No forecast",
-    "btts": "Finished",
-    "factors": [
+    "competition": "Premier League",
+    "stage": "Matchweek 12",
+    "status": "Result",
+    "signals": [
       "Verified final score",
-      "Premier League Matchweek 12",
-      "No inferred metrics"
+      "Premier League Matchweek 12"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final · 0"
-    ],
-    "awayStats": [
-      "Final · 2"
-    ],
-    "quickInsightTitle": "Verified final score",
-    "quickInsight": "Sunderland 0-2 Tottenham.",
-    "related": []
+    "homeScore": "0",
+    "awayScore": "2"
   },
   {
     "id": "arsenal-man-city-nov29",
-    "league": "Football · Premier League",
-    "date": "29 Nov 2026",
+    "type": "result",
+    "sport": "Football",
+    "date": "29 Nov",
     "time": "Final",
-    "stadium": "Emirates Stadium · Matchweek 12",
+    "title": "Arsenal 2-2 Man City",
     "home": "Arsenal",
     "away": "Man City",
-    "homeShort": "A",
-    "awayShort": "MC",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2-2",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Verified final",
-    "summary": "Arsenal 2-2 Man City. Final score verified.",
-    "bestTip": "Final score",
-    "goalsLean": "No forecast",
-    "btts": "Finished",
-    "factors": [
+    "competition": "Premier League",
+    "stage": "Matchweek 12",
+    "status": "Result",
+    "signals": [
       "Verified final score",
-      "Premier League Matchweek 12",
-      "No inferred metrics"
+      "Premier League Matchweek 12"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Final · 2"
-    ],
-    "awayStats": [
-      "Final · 2"
-    ],
-    "quickInsightTitle": "Verified final score",
-    "quickInsight": "Arsenal 2-2 Man City.",
-    "related": []
+    "homeScore": "2",
+    "awayScore": "2"
   },
   {
     "id": "man-united-brentford-nov28",
-    "league": "Football · Premier League",
-    "date": "28 Nov 2026",
+    "type": "result",
+    "sport": "Football",
+    "date": "28 Nov",
     "time": "Final",
-    "stadium": "Final · Premier League",
+    "title": "Man United 0-4 Brentford",
     "home": "Man United",
     "away": "Brentford",
-    "homeShort": "MU",
-    "awayShort": "B",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "0 - 4",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "Man United 0-4 Brentford. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Verified result",
-    "btts": "Final · 28 November",
-    "factors": [
-      "Final score verified",
-      "Premier League",
-      "No forecast"
+    "competition": "Premier League",
+    "stage": "Matchweek 12",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Premier League Matchweek 12"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Result verified 28 Nov"
-    ],
-    "awayStats": [
-      "Result verified 28 Nov"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Man United 0-4 Brentford.",
-    "related": []
+    "homeScore": "0",
+    "awayScore": "4"
   },
   {
     "id": "leeds-coventry-nov28",
-    "league": "Football · Premier League",
-    "date": "28 Nov 2026",
+    "type": "result",
+    "sport": "Football",
+    "date": "28 Nov",
     "time": "Final",
-    "stadium": "Final · Premier League",
+    "title": "Leeds United 3-0 Coventry City",
     "home": "Leeds United",
     "away": "Coventry City",
-    "homeShort": "LU",
-    "awayShort": "CC",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "3 - 0",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "Leeds United 3-0 Coventry City. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Verified result",
-    "btts": "Final · 28 November",
-    "factors": [
-      "Final score verified",
-      "Premier League",
-      "No forecast"
+    "competition": "Premier League",
+    "stage": "Matchweek 12",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Premier League Matchweek 12"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Result verified 28 Nov"
-    ],
-    "awayStats": [
-      "Result verified 28 Nov"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Leeds United 3-0 Coventry City.",
-    "related": []
+    "homeScore": "3",
+    "awayScore": "0"
   },
   {
     "id": "ipswich-villa-nov28",
-    "league": "Football · Premier League",
-    "date": "28 Nov 2026",
+    "type": "result",
+    "sport": "Football",
+    "date": "28 Nov",
     "time": "Final",
-    "stadium": "Final · Premier League",
+    "title": "Ipswich Town 2-2 Aston Villa",
     "home": "Ipswich Town",
     "away": "Aston Villa",
-    "homeShort": "IT",
-    "awayShort": "AV",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2 - 2",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "Ipswich Town 2-2 Aston Villa. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Verified result",
-    "btts": "Final · 28 November",
-    "factors": [
-      "Final score verified",
-      "Premier League",
-      "No forecast"
+    "competition": "Premier League",
+    "stage": "Matchweek 12",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Premier League Matchweek 12"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Result verified 28 Nov"
-    ],
-    "awayStats": [
-      "Result verified 28 Nov"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Ipswich Town 2-2 Aston Villa.",
-    "related": []
+    "homeScore": "2",
+    "awayScore": "2"
   },
   {
     "id": "forest-chelsea-nov27",
-    "league": "Football · Premier League",
-    "date": "27 Nov 2026",
+    "type": "result",
+    "sport": "Football",
+    "date": "27 Nov",
     "time": "Final",
-    "stadium": "Final · Premier League",
+    "title": "Nottingham Forest 3-2 Chelsea",
     "home": "Nottm Forest",
     "away": "Chelsea",
-    "homeShort": "NF",
-    "awayShort": "C",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "3 - 2",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "Nottm Forest 3-2 Chelsea. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Verified result",
-    "btts": "Final · 27 November",
-    "factors": [
-      "Final score verified",
-      "Premier League",
-      "No forecast"
+    "competition": "Premier League",
+    "stage": "Matchweek 12",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Premier League Matchweek 12"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Result verified 28 Nov"
-    ],
-    "awayStats": [
-      "Result verified 28 Nov"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Nottm Forest 3-2 Chelsea.",
-    "related": []
+    "homeScore": "3",
+    "awayScore": "2"
   },
   {
     "id": "nordsjaelland-panathinaikos-nov26",
-    "league": "Football · UEFA Conference League",
-    "date": "26 Nov 2026",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Nov",
     "time": "Final",
-    "stadium": "Final · UEFA Conference League",
+    "title": "Nordsjælland 3-2 Panathinaikos",
     "home": "Nordsjælland",
     "away": "Panathinaikos",
-    "homeShort": "N",
-    "awayShort": "P",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "3 - 2",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "Nordsjælland 3-2 Panathinaikos. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Verified result",
-    "btts": "Final · 26 November",
-    "factors": [
-      "Final score verified",
-      "UEFA Conference League",
-      "No forecast"
+    "competition": "UEFA Conference League",
+    "stage": "League phase · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Official UEFA Conference League result"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Result verified 28 Nov"
-    ],
-    "awayStats": [
-      "Result verified 28 Nov"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Nordsjælland 3-2 Panathinaikos.",
-    "related": []
+    "homeScore": "3",
+    "awayScore": "2"
   },
   {
     "id": "borac-atalanta-nov26",
-    "league": "Football · UEFA Conference League",
-    "date": "26 Nov 2026",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Nov",
     "time": "Final",
-    "stadium": "Final · UEFA Conference League",
+    "title": "Borac 2-3 Atalanta",
     "home": "Borac",
     "away": "Atalanta",
-    "homeShort": "B",
-    "awayShort": "A",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2 - 3",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "Borac 2-3 Atalanta. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Verified result",
-    "btts": "Final · 26 November",
-    "factors": [
-      "Final score verified",
-      "UEFA Conference League",
-      "No forecast"
+    "competition": "UEFA Conference League",
+    "stage": "League phase · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Official UEFA Conference League result"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Result verified 28 Nov"
-    ],
-    "awayStats": [
-      "Result verified 28 Nov"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Borac 2-3 Atalanta.",
-    "related": []
+    "homeScore": "2",
+    "awayScore": "3"
   },
   {
     "id": "hajduk-sint-truiden-nov26",
-    "league": "Football · UEFA Conference League",
-    "date": "26 Nov 2026",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Nov",
     "time": "Final",
-    "stadium": "Final · UEFA Conference League",
+    "title": "Hajduk Split 0-2 Sint-Truidense",
     "home": "Hajduk Split",
     "away": "Sint-Truidense",
-    "homeShort": "HS",
-    "awayShort": "S",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "0 - 2",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "Hajduk Split 0-2 Sint-Truidense. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Verified result",
-    "btts": "Final · 26 November",
-    "factors": [
-      "Final score verified",
-      "UEFA Conference League",
-      "No forecast"
+    "competition": "UEFA Conference League",
+    "stage": "League phase · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Official UEFA Conference League result"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Result verified 28 Nov"
-    ],
-    "awayStats": [
-      "Result verified 28 Nov"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Hajduk Split 0-2 Sint-Truidense.",
-    "related": []
+    "homeScore": "0",
+    "awayScore": "2"
   },
   {
     "id": "inter-escaldes-copenhagen-nov26",
-    "league": "Football · UEFA Conference League",
-    "date": "26 Nov 2026",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Nov",
     "time": "Final",
-    "stadium": "Final · UEFA Conference League",
+    "title": "Inter Escaldes 2-0 Copenhagen",
     "home": "Inter Escaldes",
     "away": "Copenhagen",
-    "homeShort": "IE",
-    "awayShort": "C",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2 - 0",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "Inter Escaldes 2-0 Copenhagen. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Verified result",
-    "btts": "Final · 26 November",
-    "factors": [
-      "Final score verified",
-      "UEFA Conference League",
-      "No forecast"
+    "competition": "UEFA Conference League",
+    "stage": "League phase · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Official UEFA Conference League result"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Result verified 28 Nov"
-    ],
-    "awayStats": [
-      "Result verified 28 Nov"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Inter Escaldes 2-0 Copenhagen.",
-    "related": []
+    "homeScore": "2",
+    "awayScore": "0"
   },
   {
     "id": "gent-zvezda-nov26",
-    "league": "Football · UEFA Conference League",
-    "date": "26 Nov 2026",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Nov",
     "time": "Final",
-    "stadium": "Final · UEFA Conference League",
+    "title": "Gent 1-1 Crvena Zvezda",
     "home": "Gent",
     "away": "Crvena Zvezda",
-    "homeShort": "G",
-    "awayShort": "CZ",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "1 - 1",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "Gent 1-1 Crvena Zvezda. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Verified result",
-    "btts": "Final · 26 November",
-    "factors": [
-      "Final score verified",
-      "UEFA Conference League",
-      "No forecast"
+    "competition": "UEFA Conference League",
+    "stage": "League phase · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Official UEFA Conference League result"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Result verified 28 Nov"
-    ],
-    "awayStats": [
-      "Result verified 28 Nov"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Gent 1-1 Crvena Zvezda.",
-    "related": []
+    "homeScore": "1",
+    "awayScore": "1"
   },
   {
     "id": "cska-trabzonspor-nov26",
-    "league": "Football · UEFA Conference League",
-    "date": "26 Nov 2026",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Nov",
     "time": "Final",
-    "stadium": "Final · UEFA Conference League",
+    "title": "CSKA Sofia 1-2 Trabzonspor",
     "home": "CSKA Sofia",
     "away": "Trabzonspor",
-    "homeShort": "CS",
-    "awayShort": "T",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "1 - 2",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "CSKA Sofia 1-2 Trabzonspor. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Verified result",
-    "btts": "Final · 26 November",
-    "factors": [
-      "Final score verified",
-      "UEFA Conference League",
-      "No forecast"
+    "competition": "UEFA Conference League",
+    "stage": "League phase · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Official UEFA Conference League result"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Result verified 28 Nov"
-    ],
-    "awayStats": [
-      "Result verified 28 Nov"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "CSKA Sofia 1-2 Trabzonspor.",
-    "related": []
+    "homeScore": "1",
+    "awayScore": "2"
   },
   {
     "id": "braga-kups-nov26",
-    "league": "Football · UEFA Conference League",
-    "date": "26 Nov 2026",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Nov",
     "time": "Final",
-    "stadium": "Final · UEFA Conference League",
+    "title": "Braga 4-0 KuPS Kuopio",
     "home": "Braga",
     "away": "KuPS Kuopio",
-    "homeShort": "B",
-    "awayShort": "KK",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "4 - 0",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "Braga 4-0 KuPS Kuopio. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Verified result",
-    "btts": "Final · 26 November",
-    "factors": [
-      "Final score verified",
-      "UEFA Conference League",
-      "No forecast"
+    "competition": "UEFA Conference League",
+    "stage": "League phase · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Official UEFA Conference League result"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Result verified 28 Nov"
-    ],
-    "awayStats": [
-      "Result verified 28 Nov"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Braga 4-0 KuPS Kuopio.",
-    "related": []
+    "homeScore": "4",
+    "awayScore": "0"
   },
   {
     "id": "freiburg-twente-nov26",
-    "league": "Football · UEFA Conference League",
-    "date": "26 Nov 2026",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Nov",
     "time": "Final",
-    "stadium": "Final · UEFA Conference League",
+    "title": "Freiburg 2-1 Twente",
     "home": "Freiburg",
     "away": "Twente",
-    "homeShort": "F",
-    "awayShort": "T",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2 - 1",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "Freiburg 2-1 Twente. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Verified result",
-    "btts": "Final · 26 November",
-    "factors": [
-      "Final score verified",
-      "UEFA Conference League",
-      "No forecast"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Result verified 28 Nov"
-    ],
-    "awayStats": [
-      "Result verified 28 Nov"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Freiburg 2-1 Twente.",
-    "related": []
-  },
-  {
-    "id": "celta-bournemouth-nov26",
-    "league": "Football · UEFA Europa League",
-    "date": "26 Nov 2026",
-    "time": "Final",
-    "stadium": "Final · UEFA Europa League",
-    "home": "Celta",
-    "away": "Bournemouth",
-    "homeShort": "C",
-    "awayShort": "B",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "1 - 2",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "Celta 1-2 Bournemouth. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Verified result",
-    "btts": "Final · 26 November",
-    "factors": [
-      "Final score verified",
-      "UEFA Europa League",
-      "No forecast"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Result verified 27 Nov"
-    ],
-    "awayStats": [
-      "Result verified 27 Nov"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Celta 1-2 Bournemouth.",
-    "related": []
-  },
-  {
-    "id": "besiktas-hapoel-nov26",
-    "league": "Football · UEFA Europa League",
-    "date": "26 Nov 2026",
-    "time": "Final",
-    "stadium": "Final · UEFA Europa League",
-    "home": "Beşiktaş",
-    "away": "Hapoel Beer-Sheva",
-    "homeShort": "B",
-    "awayShort": "HB",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2 - 1",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "Beşiktaş 2-1 Hapoel Beer-Sheva. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Verified result",
-    "btts": "Final · 26 November",
-    "factors": [
-      "Final score verified",
-      "UEFA Europa League",
-      "No forecast"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Result verified 27 Nov"
-    ],
-    "awayStats": [
-      "Result verified 27 Nov"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Beşiktaş 2-1 Hapoel Beer-Sheva.",
-    "related": []
-  },
-  {
-    "id": "salzburg-ararat-nov26",
-    "league": "Football · UEFA Europa League",
-    "date": "26 Nov 2026",
-    "time": "Final",
-    "stadium": "Final · UEFA Europa League",
-    "home": "Salzburg",
-    "away": "Ararat-Armenia",
-    "homeShort": "S",
-    "awayShort": "A",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2 - 0",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "Salzburg 2-0 Ararat-Armenia. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Verified result",
-    "btts": "Final · 26 November",
-    "factors": [
-      "Final score verified",
-      "UEFA Europa League",
-      "No forecast"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Result verified 27 Nov"
-    ],
-    "awayStats": [
-      "Result verified 27 Nov"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Salzburg 2-0 Ararat-Armenia.",
-    "related": []
-  },
-  {
-    "id": "plzen-benfica-nov26",
-    "league": "Football · UEFA Europa League",
-    "date": "26 Nov 2026",
-    "time": "Final",
-    "stadium": "Final · UEFA Europa League",
-    "home": "Viktoria Plzeň",
-    "away": "Benfica",
-    "homeShort": "VP",
-    "awayShort": "B",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "4 - 0",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "Viktoria Plzeň 4-0 Benfica. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Verified result",
-    "btts": "Final · 26 November",
-    "factors": [
-      "Final score verified",
-      "UEFA Europa League",
-      "No forecast"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Result verified 27 Nov"
-    ],
-    "awayStats": [
-      "Result verified 27 Nov"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Viktoria Plzeň 4-0 Benfica.",
-    "related": []
-  },
-  {
-    "id": "dinamo-leverkusen-nov26",
-    "league": "Football · UEFA Europa League",
-    "date": "26 Nov 2026",
-    "time": "Final",
-    "stadium": "Final · UEFA Europa League",
-    "home": "GNK Dinamo",
-    "away": "Leverkusen",
-    "homeShort": "GD",
-    "awayShort": "L",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "0 - 2",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "GNK Dinamo 0-2 Leverkusen. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Verified result",
-    "btts": "Final · 26 November",
-    "factors": [
-      "Final score verified",
-      "UEFA Europa League",
-      "No forecast"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Result verified 27 Nov"
-    ],
-    "awayStats": [
-      "Result verified 27 Nov"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "GNK Dinamo 0-2 Leverkusen.",
-    "related": []
-  },
-  {
-    "id": "olympiacos-milan-nov26",
-    "league": "Football · UEFA Europa League",
-    "date": "26 Nov 2026",
-    "time": "Final",
-    "stadium": "Final · UEFA Europa League",
-    "home": "Olympiacos",
-    "away": "Milan",
-    "homeShort": "O",
-    "awayShort": "M",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2 - 4",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "Olympiacos 2-4 Milan. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Verified result",
-    "btts": "Final · 26 November",
-    "factors": [
-      "Final score verified",
-      "UEFA Europa League",
-      "No forecast"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Result verified 27 Nov"
-    ],
-    "awayStats": [
-      "Result verified 27 Nov"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Olympiacos 2-4 Milan.",
-    "related": []
-  },
-  {
-    "id": "marseille-levski-nov26",
-    "league": "Football · UEFA Europa League",
-    "date": "26 Nov 2026",
-    "time": "Final",
-    "stadium": "Final · UEFA Europa League",
-    "home": "Marseille",
-    "away": "Levski Sofia",
-    "homeShort": "M",
-    "awayShort": "LS",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "1 - 0",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "Marseille 1-0 Levski Sofia. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Verified result",
-    "btts": "Final · 26 November",
-    "factors": [
-      "Final score verified",
-      "UEFA Europa League",
-      "No forecast"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Result verified 27 Nov"
-    ],
-    "awayStats": [
-      "Result verified 27 Nov"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Marseille 1-0 Levski Sofia.",
-    "related": []
-  },
-  {
-    "id": "union-lech-nov26",
-    "league": "Football · UEFA Europa League",
-    "date": "26 Nov 2026",
-    "time": "Final",
-    "stadium": "Final · UEFA Europa League",
-    "home": "Union SG",
-    "away": "Lech Poznań",
-    "homeShort": "US",
-    "awayShort": "LP",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2 - 2",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "Union SG 2-2 Lech Poznań. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Verified result",
-    "btts": "Final · 26 November",
-    "factors": [
-      "Final score verified",
-      "UEFA Europa League",
-      "No forecast"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Result verified 27 Nov"
-    ],
-    "awayStats": [
-      "Result verified 27 Nov"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Union SG 2-2 Lech Poznań.",
-    "related": []
-  },
-  {
-    "id": "sparta-az-nov26",
-    "league": "Football · UEFA Europa League",
-    "date": "26 Nov 2026",
-    "time": "Final",
-    "stadium": "Final · UEFA Europa League",
-    "home": "Sparta Praha",
-    "away": "AZ Alkmaar",
-    "homeShort": "SP",
-    "awayShort": "AA",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2 - 4",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "Sparta Praha 2-4 AZ Alkmaar. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Verified result",
-    "btts": "Final · 26 November",
-    "factors": [
-      "Final score verified",
-      "UEFA Europa League",
-      "No forecast"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Result verified 27 Nov"
-    ],
-    "awayStats": [
-      "Result verified 27 Nov"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Sparta Praha 2-4 AZ Alkmaar.",
-    "related": []
-  },
-  {
-    "id": "palace-sociedad-nov26",
-    "league": "Football · UEFA Europa League",
-    "date": "26 Nov 2026",
-    "time": "Final",
-    "stadium": "Final · UEFA Europa League",
-    "home": "Crystal Palace",
-    "away": "Real Sociedad",
-    "homeShort": "CP",
-    "awayShort": "RS",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2 - 1",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "Crystal Palace 2-1 Real Sociedad. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Verified result",
-    "btts": "Final · 26 November",
-    "factors": [
-      "Final score verified",
-      "UEFA Europa League",
-      "No forecast"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Result verified 27 Nov"
-    ],
-    "awayStats": [
-      "Result verified 27 Nov"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Crystal Palace 2-1 Real Sociedad.",
-    "related": []
-  },
-  {
-    "id": "ferencvaros-celje-nov26",
-    "league": "Football · UEFA Europa League",
-    "date": "26 Nov 2026",
-    "time": "Final",
-    "stadium": "Final · UEFA Europa League",
-    "home": "Ferencváros",
-    "away": "Celje",
-    "homeShort": "F",
-    "awayShort": "C",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "0 - 0",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "Ferencváros 0-0 Celje. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Verified result",
-    "btts": "Final · 26 November",
-    "factors": [
-      "Final score verified",
-      "UEFA Europa League",
-      "No forecast"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Result verified 27 Nov"
-    ],
-    "awayStats": [
-      "Result verified 27 Nov"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Ferencváros 0-0 Celje.",
-    "related": []
-  },
-  {
-    "id": "juventus-omonia-nov26",
-    "league": "Football · UEFA Europa League",
-    "date": "26 Nov 2026",
-    "time": "Final",
-    "stadium": "Final · UEFA Europa League",
-    "home": "Juventus",
-    "away": "Omonia",
-    "homeShort": "J",
-    "awayShort": "O",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "4 - 1",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "Juventus 4-1 Omonia. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Verified result",
-    "btts": "Final · 26 November",
-    "factors": [
-      "Final score verified",
-      "UEFA Europa League",
-      "No forecast"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Result verified 27 Nov"
-    ],
-    "awayStats": [
-      "Result verified 27 Nov"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Juventus 4-1 Omonia.",
-    "related": []
-  },
-  {
-    "id": "nec-rennes-nov26",
-    "league": "Football · UEFA Europa League",
-    "date": "26 Nov 2026",
-    "time": "Final",
-    "stadium": "Final · UEFA Europa League",
-    "home": "N.E.C. Nijmegen",
-    "away": "Rennes",
-    "homeShort": "NN",
-    "awayShort": "R",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "3 - 1",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "N.E.C. Nijmegen 3-1 Rennes. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Verified result",
-    "btts": "Final · 26 November",
-    "factors": [
-      "Final score verified",
-      "UEFA Europa League",
-      "No forecast"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Result verified 27 Nov"
-    ],
-    "awayStats": [
-      "Result verified 27 Nov"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "N.E.C. Nijmegen 3-1 Rennes.",
-    "related": []
-  },
-  {
-    "id": "ofi-anderlecht-nov26",
-    "league": "Football · UEFA Europa League",
-    "date": "26 Nov 2026",
-    "time": "Final",
-    "stadium": "Final · UEFA Europa League",
-    "home": "OFI Crete",
-    "away": "Anderlecht",
-    "homeShort": "OC",
-    "awayShort": "A",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "1 - 3",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "OFI Crete 1-3 Anderlecht. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Verified result",
-    "btts": "Final · 26 November",
-    "factors": [
-      "Final score verified",
-      "UEFA Europa League",
-      "No forecast"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Result verified 27 Nov"
-    ],
-    "awayStats": [
-      "Result verified 27 Nov"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "OFI Crete 1-3 Anderlecht.",
-    "related": []
-  },
-  {
-    "id": "lyon-lillestrom-nov26",
-    "league": "Football · UEFA Europa League",
-    "date": "26 Nov 2026",
-    "time": "Final",
-    "stadium": "Final · UEFA Europa League",
-    "home": "Lyon",
-    "away": "Lillestrøm",
-    "homeShort": "L",
-    "awayShort": "L",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "0 - 0",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "Lyon 0-0 Lillestrøm. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Verified result",
-    "btts": "Final · 26 November",
-    "factors": [
-      "Final score verified",
-      "UEFA Europa League",
-      "No forecast"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Result verified 27 Nov"
-    ],
-    "awayStats": [
-      "Result verified 27 Nov"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Lyon 0-0 Lillestrøm.",
-    "related": []
-  },
-  {
-    "id": "torreense-celtic-nov26",
-    "league": "Football · UEFA Europa League",
-    "date": "26 Nov 2026",
-    "time": "Final",
-    "stadium": "Final · UEFA Europa League",
-    "home": "Torreense",
-    "away": "Celtic",
-    "homeShort": "T",
-    "awayShort": "C",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "1 - 2",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "Torreense 1-2 Celtic. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Verified result",
-    "btts": "Final · 26 November",
-    "factors": [
-      "Final score verified",
-      "UEFA Europa League",
-      "No forecast"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Result verified 27 Nov"
-    ],
-    "awayStats": [
-      "Result verified 27 Nov"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Torreense 1-2 Celtic.",
-    "related": []
-  },
-  {
-    "id": "sunderland-jagiellonia-nov26",
-    "league": "Football · UEFA Europa League",
-    "date": "26 Nov 2026",
-    "time": "Final",
-    "stadium": "Final · UEFA Europa League",
-    "home": "Sunderland",
-    "away": "Jagiellonia",
-    "homeShort": "S",
-    "awayShort": "J",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "1 - 1",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "Sunderland 1-1 Jagiellonia. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Verified result",
-    "btts": "Final · 26 November",
-    "factors": [
-      "Final score verified",
-      "UEFA Europa League",
-      "No forecast"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Result verified 27 Nov"
-    ],
-    "awayStats": [
-      "Result verified 27 Nov"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Sunderland 1-1 Jagiellonia.",
-    "related": []
-  },
-  {
-    "id": "hoffenheim-sturm-nov26",
-    "league": "Football · UEFA Europa League",
-    "date": "26 Nov 2026",
-    "time": "Final",
-    "stadium": "Final · UEFA Europa League",
-    "home": "Hoffenheim",
-    "away": "Sturm Graz",
-    "homeShort": "H",
-    "awayShort": "SG",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "3 - 1",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "Hoffenheim 3-1 Sturm Graz. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Verified result",
-    "btts": "Final · 26 November",
-    "factors": [
-      "Final score verified",
-      "UEFA Europa League",
-      "No forecast"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Result verified 27 Nov"
-    ],
-    "awayStats": [
-      "Result verified 27 Nov"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Hoffenheim 3-1 Sturm Graz.",
-    "related": []
-  },
-  {
-    "id": "kairat-mjallby-nov26",
-    "league": "Football · UEFA Conference League",
-    "date": "26 Nov 2026",
-    "time": "Final",
-    "stadium": "Final · UEFA Conference League",
-    "home": "Kairat Almaty",
-    "away": "Mjällby",
-    "homeShort": "KA",
-    "awayShort": "M",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "1 - 0",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "Kairat Almaty 1-0 Mjällby. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Verified result",
-    "btts": "Final · 26 November",
-    "factors": [
-      "Final score verified",
-      "UEFA Conference League",
-      "No forecast"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Result verified 27 Nov"
-    ],
-    "awayStats": [
-      "Result verified 27 Nov"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Kairat Almaty 1-0 Mjällby.",
-    "related": []
-  },
-  {
-    "id": "ajax-thun-nov26",
-    "league": "Football · UEFA Conference League",
-    "date": "26 Nov 2026",
-    "time": "Final",
-    "stadium": "Final · UEFA Conference League",
-    "home": "Ajax",
-    "away": "Thun",
-    "homeShort": "A",
-    "awayShort": "T",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "4 - 0",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "Ajax 4-0 Thun. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Verified result",
-    "btts": "Final · 26 November",
-    "factors": [
-      "Final score verified",
-      "UEFA Conference League",
-      "No forecast"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Result verified 27 Nov"
-    ],
-    "awayStats": [
-      "Result verified 27 Nov"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Ajax 4-0 Thun.",
-    "related": []
-  },
-  {
-    "id": "brighton-craiova-nov26",
-    "league": "Football · UEFA Conference League",
-    "date": "26 Nov 2026",
-    "time": "Final",
-    "stadium": "Final · UEFA Conference League",
-    "home": "Brighton",
-    "away": "Universitatea Craiova",
-    "homeShort": "B",
-    "awayShort": "UC",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "4 - 0",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "Brighton 4-0 Universitatea Craiova. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Verified result",
-    "btts": "Final · 26 November",
-    "factors": [
-      "Final score verified",
-      "UEFA Conference League",
-      "No forecast"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Result verified 27 Nov"
-    ],
-    "awayStats": [
-      "Result verified 27 Nov"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Brighton 4-0 Universitatea Craiova.",
-    "related": []
-  },
-  {
-    "id": "iberia-getafe-nov26",
-    "league": "Football · UEFA Conference League",
-    "date": "26 Nov 2026",
-    "time": "Final",
-    "stadium": "Final · UEFA Conference League",
-    "home": "Iberia Tbilisi",
-    "away": "Getafe",
-    "homeShort": "IT",
-    "awayShort": "G",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "1 - 0",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "Iberia Tbilisi 1-0 Getafe. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Verified result",
-    "btts": "Final · 26 November",
-    "factors": [
-      "Final score verified",
-      "UEFA Conference League",
-      "No forecast"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Result verified 27 Nov"
-    ],
-    "awayStats": [
-      "Result verified 27 Nov"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Iberia Tbilisi 1-0 Getafe.",
-    "related": []
-  },
-  {
-    "id": "jablonec-lugano-nov26",
-    "league": "Football · UEFA Conference League",
-    "date": "26 Nov 2026",
-    "time": "Final",
-    "stadium": "Final · UEFA Conference League",
-    "home": "Jablonec",
-    "away": "Lugano",
-    "homeShort": "J",
-    "awayShort": "L",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2 - 0",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "Jablonec 2-0 Lugano. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Verified result",
-    "btts": "Final · 26 November",
-    "factors": [
-      "Final score verified",
-      "UEFA Conference League",
-      "No forecast"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Result verified 27 Nov"
-    ],
-    "awayStats": [
-      "Result verified 27 Nov"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Jablonec 2-0 Lugano.",
-    "related": []
-  },
-  {
-    "id": "kauno-riga-nov26",
-    "league": "Football · UEFA Conference League",
-    "date": "26 Nov 2026",
-    "time": "Final",
-    "stadium": "Final · UEFA Conference League",
-    "home": "Kauno Žalgiris",
-    "away": "Riga",
-    "homeShort": "KŽ",
-    "awayShort": "R",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2 - 0",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "Kauno Žalgiris 2-0 Riga. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Verified result",
-    "btts": "Final · 26 November",
-    "factors": [
-      "Final score verified",
-      "UEFA Conference League",
-      "No forecast"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Result verified 27 Nov"
-    ],
-    "awayStats": [
-      "Result verified 27 Nov"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Kauno Žalgiris 2-0 Riga.",
-    "related": []
-  },
-  {
-    "id": "hearts-monaco-nov26",
-    "league": "Football · UEFA Conference League",
-    "date": "26 Nov 2026",
-    "time": "Final",
-    "stadium": "Final · UEFA Conference League",
-    "home": "Hearts",
-    "away": "Monaco",
-    "homeShort": "H",
-    "awayShort": "M",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2 - 3",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "Hearts 2-3 Monaco. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Verified result",
-    "btts": "Final · 26 November",
-    "factors": [
-      "Final score verified",
-      "UEFA Conference League",
-      "No forecast"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Result verified 27 Nov"
-    ],
-    "awayStats": [
-      "Result verified 27 Nov"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Hearts 2-3 Monaco.",
-    "related": []
-  },
-  {
-    "id": "egnatia-lincoln-nov26",
-    "league": "Football · UEFA Conference League",
-    "date": "26 Nov 2026",
-    "time": "Final",
-    "stadium": "Final · UEFA Conference League",
-    "home": "Egnatia",
-    "away": "Lincoln Red Imps",
-    "homeShort": "E",
-    "awayShort": "LRI",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2 - 1",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "Egnatia 2-1 Lincoln Red Imps. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Verified result",
-    "btts": "Final · 26 November",
-    "factors": [
-      "Final score verified",
-      "UEFA Conference League",
-      "No forecast"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Result verified 27 Nov"
-    ],
-    "awayStats": [
-      "Result verified 27 Nov"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Egnatia 2-1 Lincoln Red Imps.",
-    "related": []
-  },
-  {
-    "id": "pafos-midtjylland-nov26",
-    "league": "Football · UEFA Conference League",
-    "date": "26 Nov 2026",
-    "time": "Final",
-    "stadium": "Final · UEFA Conference League",
-    "home": "Pafos",
-    "away": "Midtjylland",
-    "homeShort": "P",
-    "awayShort": "M",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "0 - 2",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "Pafos 0-2 Midtjylland. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Verified result",
-    "btts": "Final · 26 November",
-    "factors": [
-      "Final score verified",
-      "UEFA Conference League",
-      "No forecast"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Result verified 27 Nov"
-    ],
-    "awayStats": [
-      "Result verified 27 Nov"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Pafos 0-2 Midtjylland.",
-    "related": []
-  },
-  {
-    "id": "brann-aarhus-nov26",
-    "league": "Football · UEFA Conference League",
-    "date": "26 Nov 2026",
-    "time": "Final",
-    "stadium": "Final · UEFA Conference League",
-    "home": "Brann",
-    "away": "Aarhus",
-    "homeShort": "B",
-    "awayShort": "A",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "1 - 4",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "Brann 1-4 Aarhus. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Verified result",
-    "btts": "Final · 26 November",
-    "factors": [
-      "Final score verified",
-      "UEFA Conference League",
-      "No forecast"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Result verified 27 Nov"
-    ],
-    "awayStats": [
-      "Result verified 27 Nov"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Brann 1-4 Aarhus.",
-    "related": []
+    "competition": "UEFA Conference League",
+    "stage": "League phase · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Official UEFA Conference League result"
+    ],
+    "homeScore": "2",
+    "awayScore": "1"
   },
   {
     "id": "sabah-barcelona-nov25",
-    "league": "Football · UEFA Champions League",
-    "date": "25 Nov 2026",
+    "type": "result",
+    "sport": "Football",
+    "date": "25 Nov",
     "time": "Final",
-    "stadium": "Final · UEFA Champions League Matchday 5",
+    "title": "Sabah 1-4 Barcelona",
     "home": "Sabah",
     "away": "Barcelona",
-    "homeShort": "S",
-    "awayShort": "B",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "1 - 4",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "Sabah 1-4 Barcelona. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Matchday 5 result",
-    "btts": "Final · 25 November",
-    "factors": [
-      "Final score verified",
-      "UEFA Champions League",
-      "No forecast"
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Champions League Matchday 5"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Matchday 5"
-    ],
-    "awayStats": [
-      "Matchday 5"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Sabah 1-4 Barcelona.",
-    "related": []
+    "homeScore": "1",
+    "awayScore": "4"
   },
   {
     "id": "slavia-villarreal-nov25",
-    "league": "Football · UEFA Champions League",
-    "date": "25 Nov 2026",
+    "type": "result",
+    "sport": "Football",
+    "date": "25 Nov",
     "time": "Final",
-    "stadium": "Final · UEFA Champions League Matchday 5",
+    "title": "Slavia Praha 0-1 Villarreal",
     "home": "Slavia Praha",
     "away": "Villarreal",
-    "homeShort": "SP",
-    "awayShort": "V",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "0 - 1",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "Slavia Praha 0-1 Villarreal. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Matchday 5 result",
-    "btts": "Final · 25 November",
-    "factors": [
-      "Final score verified",
-      "UEFA Champions League",
-      "No forecast"
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Champions League Matchday 5"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Matchday 5"
-    ],
-    "awayStats": [
-      "Matchday 5"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Slavia Praha 0-1 Villarreal.",
-    "related": []
+    "homeScore": "0",
+    "awayScore": "1"
   },
   {
     "id": "atletico-viking-nov25",
-    "league": "Football · UEFA Champions League",
-    "date": "25 Nov 2026",
+    "type": "result",
+    "sport": "Football",
+    "date": "25 Nov",
     "time": "Final",
-    "stadium": "Final · UEFA Champions League Matchday 5",
+    "title": "Atlético de Madrid 2-0 Viking",
     "home": "Atlético de Madrid",
     "away": "Viking",
-    "homeShort": "ADM",
-    "awayShort": "V",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2 - 0",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "Atlético de Madrid 2-0 Viking. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Matchday 5 result",
-    "btts": "Final · 25 November",
-    "factors": [
-      "Final score verified",
-      "UEFA Champions League",
-      "No forecast"
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Champions League Matchday 5"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Matchday 5"
-    ],
-    "awayStats": [
-      "Matchday 5"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Atlético de Madrid 2-0 Viking.",
-    "related": []
+    "homeScore": "2",
+    "awayScore": "0"
   },
   {
     "id": "brugge-liverpool-nov25",
-    "league": "Football · UEFA Champions League",
-    "date": "25 Nov 2026",
+    "type": "result",
+    "sport": "Football",
+    "date": "25 Nov",
     "time": "Final",
-    "stadium": "Final · UEFA Champions League Matchday 5",
+    "title": "Club Brugge 0-3 Liverpool",
     "home": "Club Brugge",
     "away": "Liverpool",
-    "homeShort": "CB",
-    "awayShort": "L",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "0 - 3",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "Club Brugge 0-3 Liverpool. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Matchday 5 result",
-    "btts": "Final · 25 November",
-    "factors": [
-      "Final score verified",
-      "UEFA Champions League",
-      "No forecast"
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Champions League Matchday 5"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Matchday 5"
-    ],
-    "awayStats": [
-      "Matchday 5"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Club Brugge 0-3 Liverpool.",
-    "related": []
+    "homeScore": "0",
+    "awayScore": "3"
   },
   {
     "id": "inter-stuttgart-nov25",
-    "league": "Football · UEFA Champions League",
-    "date": "25 Nov 2026",
+    "type": "result",
+    "sport": "Football",
+    "date": "25 Nov",
     "time": "Final",
-    "stadium": "Final · UEFA Champions League Matchday 5",
+    "title": "Inter 2-0 Stuttgart",
     "home": "Inter",
     "away": "Stuttgart",
-    "homeShort": "I",
-    "awayShort": "S",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2 - 0",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "Inter 2-0 Stuttgart. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Matchday 5 result",
-    "btts": "Final · 25 November",
-    "factors": [
-      "Final score verified",
-      "UEFA Champions League",
-      "No forecast"
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Champions League Matchday 5"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Matchday 5"
-    ],
-    "awayStats": [
-      "Matchday 5"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Inter 2-0 Stuttgart.",
-    "related": []
+    "homeScore": "2",
+    "awayScore": "0"
   },
   {
     "id": "shakhtar-fenerbahce-nov25",
-    "league": "Football · UEFA Champions League",
-    "date": "25 Nov 2026",
+    "type": "result",
+    "sport": "Football",
+    "date": "25 Nov",
     "time": "Final",
-    "stadium": "Final · UEFA Champions League Matchday 5",
+    "title": "Shakhtar Donetsk 0-1 Fenerbahçe",
     "home": "Shakhtar Donetsk",
     "away": "Fenerbahçe",
-    "homeShort": "SD",
-    "awayShort": "F",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "0 - 1",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "Shakhtar Donetsk 0-1 Fenerbahçe. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Matchday 5 result",
-    "btts": "Final · 25 November",
-    "factors": [
-      "Final score verified",
-      "UEFA Champions League",
-      "No forecast"
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Champions League Matchday 5"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Matchday 5"
-    ],
-    "awayStats": [
-      "Matchday 5"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Shakhtar Donetsk 0-1 Fenerbahçe.",
-    "related": []
+    "homeScore": "0",
+    "awayScore": "1"
   },
   {
     "id": "lille-bayern-nov25",
-    "league": "Football · UEFA Champions League",
-    "date": "25 Nov 2026",
+    "type": "result",
+    "sport": "Football",
+    "date": "25 Nov",
     "time": "Final",
-    "stadium": "Final · UEFA Champions League Matchday 5",
+    "title": "Lille 2-1 Bayern München",
     "home": "Lille",
     "away": "Bayern München",
-    "homeShort": "L",
-    "awayShort": "BM",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2 - 1",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "Lille 2-1 Bayern München. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Matchday 5 result",
-    "btts": "Final · 25 November",
-    "factors": [
-      "Final score verified",
-      "UEFA Champions League",
-      "No forecast"
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Champions League Matchday 5"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Matchday 5"
-    ],
-    "awayStats": [
-      "Matchday 5"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Lille 2-1 Bayern München.",
-    "related": []
+    "homeScore": "2",
+    "awayScore": "1"
   },
   {
     "id": "psg-roma-nov25",
-    "league": "Football · UEFA Champions League",
-    "date": "25 Nov 2026",
+    "type": "result",
+    "sport": "Football",
+    "date": "25 Nov",
     "time": "Final",
-    "stadium": "Final · UEFA Champions League Matchday 5",
+    "title": "Paris Saint-Germain 2-2 Roma",
     "home": "Paris Saint-Germain",
     "away": "Roma",
-    "homeShort": "PS",
-    "awayShort": "R",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2 - 2",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "Paris Saint-Germain 2-2 Roma. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Matchday 5 result",
-    "btts": "Final · 25 November",
-    "factors": [
-      "Final score verified",
-      "UEFA Champions League",
-      "No forecast"
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Champions League Matchday 5"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Matchday 5"
-    ],
-    "awayStats": [
-      "Matchday 5"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Paris Saint-Germain 2-2 Roma.",
-    "related": []
+    "homeScore": "2",
+    "awayScore": "2"
   },
   {
     "id": "sporting-man-united-nov25",
-    "league": "Football · UEFA Champions League",
-    "date": "25 Nov 2026",
+    "type": "result",
+    "sport": "Football",
+    "date": "25 Nov",
     "time": "Final",
-    "stadium": "Final · UEFA Champions League Matchday 5",
+    "title": "Sporting CP 2-2 Man United",
     "home": "Sporting CP",
     "away": "Man United",
-    "homeShort": "SC",
-    "awayShort": "MU",
-    "homeLogo": "assets/bet-logo.png?v=2",
-    "awayLogo": "assets/bet-logo.png?v=2",
-    "projectedScore": "2 - 2",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "confidenceLabel": "Final score verified",
-    "summary": "Sporting CP 2-2 Man United. Final score verified.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Matchday 5 result",
-    "btts": "Final · 25 November",
-    "factors": [
-      "Final score verified",
-      "UEFA Champions League",
-      "No forecast"
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Champions League Matchday 5"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Matchday 5"
-    ],
-    "awayStats": [
-      "Matchday 5"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Sporting CP 2-2 Man United.",
-    "related": []
+    "homeScore": "2",
+    "awayScore": "2"
   },
   {
-    "id": "everton-chelsea-oct17",
-    "league": "Football · Premier League",
-    "date": "17 Oct 2026",
-    "time": "12:30 BST",
-    "stadium": "Confirmed Premier League fixture",
-    "home": "Everton",
-    "away": "Chelsea",
-    "homeShort": "E",
-    "awayShort": "C",
-    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t11.png",
-    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t8.png",
-    "projectedScore": "UPCOMING",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "summary": "Everton face Chelsea in Premier League Matchweek 7.",
-    "bestTip": "Confirmed league fixture",
-    "goalsLean": "Matchweek 7",
-    "btts": "Kickoff · 12:30 BST",
-    "factors": [
-      "Official Premier League fixture",
-      "Matchweek 7",
-      "No unverified score prediction"
+    "id": "besiktas-hapoel-nov26",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Nov",
+    "time": "Final",
+    "title": "Beşiktaş 2-1 Hapoel Beer-Sheva",
+    "home": "Beşiktaş",
+    "away": "Hapoel Beer-Sheva",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Europa League League phase · Matchday 5"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Matchweek 7"
-    ],
-    "awayStats": [
-      "Matchweek 7"
-    ],
-    "quickInsightTitle": "Confirmed league fixture",
-    "quickInsight": "Everton face Chelsea in a confirmed Premier League fixture.",
-    "related": []
+    "homeScore": "2",
+    "awayScore": "1"
   },
   {
-    "id": "brentford-liverpool-oct17",
-    "league": "Football · Premier League",
-    "date": "17 Oct 2026",
-    "time": "15:00 BST",
-    "stadium": "Confirmed Premier League fixture",
-    "home": "Brentford",
-    "away": "Liverpool",
-    "homeShort": "B",
-    "awayShort": "L",
-    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t94.png",
-    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t14.png",
-    "projectedScore": "UPCOMING",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "summary": "Brentford face Liverpool in Premier League Matchweek 7.",
-    "bestTip": "Confirmed league fixture",
-    "goalsLean": "Matchweek 7",
-    "btts": "Kickoff · 15:00 BST",
-    "factors": [
-      "Official Premier League fixture",
-      "Matchweek 7",
-      "No unverified score prediction"
+    "id": "salzburg-ararat-nov26",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Nov",
+    "time": "Final",
+    "title": "Salzburg 2-0 Ararat-Armenia",
+    "home": "Salzburg",
+    "away": "Ararat-Armenia",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Europa League League phase · Matchday 5"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Matchweek 7"
-    ],
-    "awayStats": [
-      "Matchweek 7"
-    ],
-    "quickInsightTitle": "Confirmed league fixture",
-    "quickInsight": "Brentford face Liverpool in a confirmed Premier League fixture.",
-    "related": []
+    "homeScore": "2",
+    "awayScore": "0"
   },
   {
-    "id": "fulham-hull-oct17",
-    "league": "Football · Premier League",
-    "date": "17 Oct 2026",
-    "time": "15:00 BST",
-    "stadium": "Confirmed Premier League fixture",
-    "home": "Fulham",
-    "away": "Hull City",
-    "homeShort": "F",
-    "awayShort": "HC",
-    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t54.png",
-    "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8667.png",
-    "projectedScore": "UPCOMING",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "summary": "Fulham face Hull City in Premier League Matchweek 7.",
-    "bestTip": "Confirmed league fixture",
-    "goalsLean": "Matchweek 7",
-    "btts": "Kickoff · 15:00 BST",
-    "factors": [
-      "Official Premier League fixture",
-      "Matchweek 7",
-      "No unverified score prediction"
+    "id": "plzen-benfica-nov26",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Nov",
+    "time": "Final",
+    "title": "Viktoria Plzeň 4-0 Benfica",
+    "home": "Viktoria Plzeň",
+    "away": "Benfica",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Europa League League phase · Matchday 5"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Matchweek 7"
-    ],
-    "awayStats": [
-      "Matchweek 7"
-    ],
-    "quickInsightTitle": "Confirmed league fixture",
-    "quickInsight": "Fulham face Hull City in a confirmed Premier League fixture.",
-    "related": []
+    "homeScore": "4",
+    "awayScore": "0"
   },
   {
-    "id": "man-city-ipswich-oct17",
-    "league": "Football · Premier League",
-    "date": "17 Oct 2026",
-    "time": "15:00 BST",
-    "stadium": "Confirmed Premier League fixture",
-    "home": "Man City",
-    "away": "Ipswich Town",
-    "homeShort": "MC",
-    "awayShort": "IT",
-    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t43.png",
-    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t40.png",
-    "projectedScore": "UPCOMING",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "summary": "Man City face Ipswich Town in Premier League Matchweek 7.",
-    "bestTip": "Confirmed league fixture",
-    "goalsLean": "Matchweek 7",
-    "btts": "Kickoff · 15:00 BST",
-    "factors": [
-      "Official Premier League fixture",
-      "Matchweek 7",
-      "No unverified score prediction"
+    "id": "dinamo-leverkusen-nov26",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Nov",
+    "time": "Final",
+    "title": "GNK Dinamo 0-2 Leverkusen",
+    "home": "GNK Dinamo",
+    "away": "Leverkusen",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Europa League League phase · Matchday 5"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Matchweek 7"
-    ],
-    "awayStats": [
-      "Matchweek 7"
-    ],
-    "quickInsightTitle": "Confirmed league fixture",
-    "quickInsight": "Man City face Ipswich Town in a confirmed Premier League fixture.",
-    "related": []
+    "homeScore": "0",
+    "awayScore": "2"
   },
   {
-    "id": "newcastle-aston-villa-oct17",
-    "league": "Football · Premier League",
-    "date": "17 Oct 2026",
-    "time": "17:30 BST",
-    "stadium": "Confirmed Premier League fixture",
-    "home": "Newcastle",
-    "away": "Aston Villa",
-    "homeShort": "N",
-    "awayShort": "AV",
-    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t4.png",
-    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t7.png",
-    "projectedScore": "UPCOMING",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "summary": "Newcastle face Aston Villa in Premier League Matchweek 7.",
-    "bestTip": "Confirmed league fixture",
-    "goalsLean": "Matchweek 7",
-    "btts": "Kickoff · 17:30 BST",
-    "factors": [
-      "Official Premier League fixture",
-      "Matchweek 7",
-      "No unverified score prediction"
+    "id": "olympiacos-milan-nov26",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Nov",
+    "time": "Final",
+    "title": "Olympiacos 2-4 Milan",
+    "home": "Olympiacos",
+    "away": "Milan",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Europa League League phase · Matchday 5"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Matchweek 7"
-    ],
-    "awayStats": [
-      "Matchweek 7"
-    ],
-    "quickInsightTitle": "Confirmed league fixture",
-    "quickInsight": "Newcastle face Aston Villa in a confirmed Premier League fixture.",
-    "related": []
+    "homeScore": "2",
+    "awayScore": "4"
   },
   {
-    "id": "bournemouth-sunderland-oct18",
-    "league": "Football · Premier League",
-    "date": "18 Oct 2026",
-    "time": "14:00 BST",
-    "stadium": "Confirmed Premier League fixture",
-    "home": "Bournemouth",
-    "away": "Sunderland",
-    "homeShort": "B",
-    "awayShort": "S",
-    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t91.png",
-    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t56.png",
-    "projectedScore": "UPCOMING",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "summary": "Bournemouth face Sunderland in Premier League Matchweek 7.",
-    "bestTip": "Confirmed league fixture",
-    "goalsLean": "Matchweek 7",
-    "btts": "Kickoff · 14:00 BST",
-    "factors": [
-      "Official Premier League fixture",
-      "Matchweek 7",
-      "No unverified score prediction"
+    "id": "marseille-levski-nov26",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Nov",
+    "time": "Final",
+    "title": "Marseille 1-0 Levski Sofia",
+    "home": "Marseille",
+    "away": "Levski Sofia",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Europa League League phase · Matchday 5"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Matchweek 7"
-    ],
-    "awayStats": [
-      "Matchweek 7"
-    ],
-    "quickInsightTitle": "Confirmed league fixture",
-    "quickInsight": "Bournemouth face Sunderland in a confirmed Premier League fixture.",
-    "related": []
+    "homeScore": "1",
+    "awayScore": "0"
   },
   {
-    "id": "brighton-crystal-palace-oct18",
-    "league": "Football · Premier League",
-    "date": "18 Oct 2026",
-    "time": "14:00 BST",
-    "stadium": "Confirmed Premier League fixture",
+    "id": "union-lech-nov26",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Nov",
+    "time": "Final",
+    "title": "Union SG 2-2 Lech Poznań",
+    "home": "Union SG",
+    "away": "Lech Poznań",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Europa League League phase · Matchday 5"
+    ],
+    "homeScore": "2",
+    "awayScore": "2"
+  },
+  {
+    "id": "celta-bournemouth-nov26",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Nov",
+    "time": "Final",
+    "title": "Celta 1-2 Bournemouth",
+    "home": "Celta",
+    "away": "Bournemouth",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Europa League League phase · Matchday 5"
+    ],
+    "homeScore": "1",
+    "awayScore": "2"
+  },
+  {
+    "id": "sparta-az-nov26",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Nov",
+    "time": "Final",
+    "title": "Sparta Praha 2-4 AZ Alkmaar",
+    "home": "Sparta Praha",
+    "away": "AZ Alkmaar",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Europa League League phase · Matchday 5"
+    ],
+    "homeScore": "2",
+    "awayScore": "4"
+  },
+  {
+    "id": "palace-sociedad-nov26",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Nov",
+    "time": "Final",
+    "title": "Crystal Palace 2-1 Real Sociedad",
+    "home": "Crystal Palace",
+    "away": "Real Sociedad",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Europa League League phase · Matchday 5"
+    ],
+    "homeScore": "2",
+    "awayScore": "1"
+  },
+  {
+    "id": "ferencvaros-celje-nov26",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Nov",
+    "time": "Final",
+    "title": "Ferencváros 0-0 Celje",
+    "home": "Ferencváros",
+    "away": "Celje",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Europa League League phase · Matchday 5"
+    ],
+    "homeScore": "0",
+    "awayScore": "0"
+  },
+  {
+    "id": "juventus-omonia-nov26",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Nov",
+    "time": "Final",
+    "title": "Juventus 4-1 Omonia",
+    "home": "Juventus",
+    "away": "Omonia",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Europa League League phase · Matchday 5"
+    ],
+    "homeScore": "4",
+    "awayScore": "1"
+  },
+  {
+    "id": "nec-rennes-nov26",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Nov",
+    "time": "Final",
+    "title": "N.E.C. Nijmegen 3-1 Rennes",
+    "home": "N.E.C. Nijmegen",
+    "away": "Rennes",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Europa League League phase · Matchday 5"
+    ],
+    "homeScore": "3",
+    "awayScore": "1"
+  },
+  {
+    "id": "ofi-anderlecht-nov26",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Nov",
+    "time": "Final",
+    "title": "OFI Crete 1-3 Anderlecht",
+    "home": "OFI Crete",
+    "away": "Anderlecht",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Europa League League phase · Matchday 5"
+    ],
+    "homeScore": "1",
+    "awayScore": "3"
+  },
+  {
+    "id": "lyon-lillestrom-nov26",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Nov",
+    "time": "Final",
+    "title": "Lyon 0-0 Lillestrøm",
+    "home": "Lyon",
+    "away": "Lillestrøm",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Europa League League phase · Matchday 5"
+    ],
+    "homeScore": "0",
+    "awayScore": "0"
+  },
+  {
+    "id": "torreense-celtic-nov26",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Nov",
+    "time": "Final",
+    "title": "Torreense 1-2 Celtic",
+    "home": "Torreense",
+    "away": "Celtic",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Europa League League phase · Matchday 5"
+    ],
+    "homeScore": "1",
+    "awayScore": "2"
+  },
+  {
+    "id": "sunderland-jagiellonia-nov26",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Nov",
+    "time": "Final",
+    "title": "Sunderland 1-1 Jagiellonia",
+    "home": "Sunderland",
+    "away": "Jagiellonia",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Europa League League phase · Matchday 5"
+    ],
+    "homeScore": "1",
+    "awayScore": "1"
+  },
+  {
+    "id": "hoffenheim-sturm-nov26",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Nov",
+    "time": "Final",
+    "title": "Hoffenheim 3-1 Sturm Graz",
+    "home": "Hoffenheim",
+    "away": "Sturm Graz",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Europa League League phase · Matchday 5"
+    ],
+    "homeScore": "3",
+    "awayScore": "1"
+  },
+  {
+    "id": "kairat-mjallby-nov26",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Nov",
+    "time": "Final",
+    "title": "Kairat Almaty 1-0 Mjällby",
+    "home": "Kairat Almaty",
+    "away": "Mjällby",
+    "competition": "UEFA Conference League",
+    "stage": "League phase · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Conference League League phase · Matchday 4"
+    ],
+    "homeScore": "1",
+    "awayScore": "0"
+  },
+  {
+    "id": "ajax-thun-nov26",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Nov",
+    "time": "Final",
+    "title": "Ajax 4-0 Thun",
+    "home": "Ajax",
+    "away": "Thun",
+    "competition": "UEFA Conference League",
+    "stage": "League phase · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Conference League League phase · Matchday 4"
+    ],
+    "homeScore": "4",
+    "awayScore": "0"
+  },
+  {
+    "id": "brighton-craiova-nov26",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Nov",
+    "time": "Final",
+    "title": "Brighton 4-0 Universitatea Craiova",
     "home": "Brighton",
-    "away": "Crystal Palace",
-    "homeShort": "B",
-    "awayShort": "CP",
-    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t36.png",
-    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t31.png",
-    "projectedScore": "UPCOMING",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "summary": "Brighton face Crystal Palace in Premier League Matchweek 7.",
-    "bestTip": "Confirmed league fixture",
-    "goalsLean": "Matchweek 7",
-    "btts": "Kickoff · 14:00 BST",
-    "factors": [
-      "Official Premier League fixture",
-      "Matchweek 7",
-      "No unverified score prediction"
+    "away": "Universitatea Craiova",
+    "competition": "UEFA Conference League",
+    "stage": "League phase · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Conference League League phase · Matchday 4"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Matchweek 7"
-    ],
-    "awayStats": [
-      "Matchweek 7"
-    ],
-    "quickInsightTitle": "Confirmed league fixture",
-    "quickInsight": "Brighton face Crystal Palace in a confirmed Premier League fixture.",
-    "related": []
+    "homeScore": "4",
+    "awayScore": "0"
   },
   {
-    "id": "leeds-man-united-oct18",
-    "league": "Football · Premier League",
-    "date": "18 Oct 2026",
-    "time": "14:00 BST",
-    "stadium": "Confirmed Premier League fixture",
-    "home": "Leeds United",
-    "away": "Man United",
-    "homeShort": "LU",
-    "awayShort": "MU",
-    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t2.png",
-    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t1.png",
-    "projectedScore": "UPCOMING",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "summary": "Leeds United face Man United in Premier League Matchweek 7.",
-    "bestTip": "Confirmed league fixture",
-    "goalsLean": "Matchweek 7",
-    "btts": "Kickoff · 14:00 BST",
-    "factors": [
-      "Official Premier League fixture",
-      "Matchweek 7",
-      "No unverified score prediction"
+    "id": "iberia-getafe-nov26",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Nov",
+    "time": "Final",
+    "title": "Iberia Tbilisi 1-0 Getafe",
+    "home": "Iberia Tbilisi",
+    "away": "Getafe",
+    "competition": "UEFA Conference League",
+    "stage": "League phase · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Conference League League phase · Matchday 4"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Matchweek 7"
-    ],
-    "awayStats": [
-      "Matchweek 7"
-    ],
-    "quickInsightTitle": "Confirmed league fixture",
-    "quickInsight": "Leeds United face Man United in a confirmed Premier League fixture.",
-    "related": []
+    "homeScore": "1",
+    "awayScore": "0"
   },
   {
-    "id": "nottingham-forest-arsenal-oct18",
-    "league": "Football · Premier League",
-    "date": "18 Oct 2026",
-    "time": "16:30 BST",
-    "stadium": "Confirmed Premier League fixture",
-    "home": "Nottm Forest",
+    "id": "jablonec-lugano-nov26",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Nov",
+    "time": "Final",
+    "title": "Jablonec 2-0 Lugano",
+    "home": "Jablonec",
+    "away": "Lugano",
+    "competition": "UEFA Conference League",
+    "stage": "League phase · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Conference League League phase · Matchday 4"
+    ],
+    "homeScore": "2",
+    "awayScore": "0"
+  },
+  {
+    "id": "kauno-riga-nov26",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Nov",
+    "time": "Final",
+    "title": "Kauno Žalgiris 2-0 Riga",
+    "home": "Kauno Žalgiris",
+    "away": "Riga",
+    "competition": "UEFA Conference League",
+    "stage": "League phase · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Conference League League phase · Matchday 4"
+    ],
+    "homeScore": "2",
+    "awayScore": "0"
+  },
+  {
+    "id": "hearts-monaco-nov26",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Nov",
+    "time": "Final",
+    "title": "Hearts 2-3 Monaco",
+    "home": "Hearts",
+    "away": "Monaco",
+    "competition": "UEFA Conference League",
+    "stage": "League phase · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Conference League League phase · Matchday 4"
+    ],
+    "homeScore": "2",
+    "awayScore": "3"
+  },
+  {
+    "id": "egnatia-lincoln-nov26",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Nov",
+    "time": "Final",
+    "title": "Egnatia 2-1 Lincoln Red Imps",
+    "home": "Egnatia",
+    "away": "Lincoln Red Imps",
+    "competition": "UEFA Conference League",
+    "stage": "League phase · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Conference League League phase · Matchday 4"
+    ],
+    "homeScore": "2",
+    "awayScore": "1"
+  },
+  {
+    "id": "pafos-midtjylland-nov26",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Nov",
+    "time": "Final",
+    "title": "Pafos 0-2 Midtjylland",
+    "home": "Pafos",
+    "away": "Midtjylland",
+    "competition": "UEFA Conference League",
+    "stage": "League phase · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Conference League League phase · Matchday 4"
+    ],
+    "homeScore": "0",
+    "awayScore": "2"
+  },
+  {
+    "id": "brann-aarhus-nov26",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Nov",
+    "time": "Final",
+    "title": "Brann 1-4 Aarhus",
+    "home": "Brann",
+    "away": "Aarhus",
+    "competition": "UEFA Conference League",
+    "stage": "League phase · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Conference League League phase · Matchday 4"
+    ],
+    "homeScore": "1",
+    "awayScore": "4"
+  },
+  {
+    "id": "bodo-lask-nov24",
+    "type": "result",
+    "sport": "Football",
+    "date": "24 Nov",
+    "time": "Final",
+    "title": "Bodø/Glimt 1-0 LASK",
+    "home": "Bodø/Glimt",
+    "away": "LASK",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Champions League Matchday 5"
+    ],
+    "homeScore": "1",
+    "awayScore": "0"
+  },
+  {
+    "id": "galatasaray-villa-nov24",
+    "type": "result",
+    "sport": "Football",
+    "date": "24 Nov",
+    "time": "Final",
+    "title": "Galatasaray 1-0 Aston Villa",
+    "home": "Galatasaray",
+    "away": "Aston Villa",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Champions League Matchday 5"
+    ],
+    "homeScore": "1",
+    "awayScore": "0"
+  },
+  {
+    "id": "arsenal-dortmund-nov24",
+    "type": "result",
+    "sport": "Football",
+    "date": "24 Nov",
+    "time": "Final",
+    "title": "Arsenal 1-1 Borussia Dortmund",
+    "home": "Arsenal",
+    "away": "Borussia Dortmund",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Champions League Matchday 5"
+    ],
+    "homeScore": "1",
+    "awayScore": "1"
+  },
+  {
+    "id": "como-aek-nov24",
+    "type": "result",
+    "sport": "Football",
+    "date": "24 Nov",
+    "time": "Final",
+    "title": "Como 1-0 AEK Athens",
+    "home": "Como",
+    "away": "AEK Athens",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Champions League Matchday 5"
+    ],
+    "homeScore": "1",
+    "awayScore": "0"
+  },
+  {
+    "id": "feyenoord-porto-nov24",
+    "type": "result",
+    "sport": "Football",
+    "date": "24 Nov",
+    "time": "Final",
+    "title": "Feyenoord 0-1 Porto",
+    "home": "Feyenoord",
+    "away": "Porto",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Champions League Matchday 5"
+    ],
+    "homeScore": "0",
+    "awayScore": "1"
+  },
+  {
+    "id": "man-city-napoli-nov24",
+    "type": "result",
+    "sport": "Football",
+    "date": "24 Nov",
+    "time": "Final",
+    "title": "Man City 2-2 Napoli",
+    "home": "Man City",
+    "away": "Napoli",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Champions League Matchday 5"
+    ],
+    "homeScore": "2",
+    "awayScore": "2"
+  },
+  {
+    "id": "leipzig-lens-nov24",
+    "type": "result",
+    "sport": "Football",
+    "date": "24 Nov",
+    "time": "Final",
+    "title": "Leipzig 3-1 Lens",
+    "home": "Leipzig",
+    "away": "Lens",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Champions League Matchday 5"
+    ],
+    "homeScore": "3",
+    "awayScore": "1"
+  },
+  {
+    "id": "real-madrid-psv-nov24",
+    "type": "result",
+    "sport": "Football",
+    "date": "24 Nov",
+    "time": "Final",
+    "title": "Real Madrid 5-1 PSV Eindhoven",
+    "home": "Real Madrid",
+    "away": "PSV Eindhoven",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Champions League Matchday 5"
+    ],
+    "homeScore": "5",
+    "awayScore": "1"
+  },
+  {
+    "id": "slovan-betis-nov24",
+    "type": "result",
+    "sport": "Football",
+    "date": "24 Nov",
+    "time": "Final",
+    "title": "Slovan Bratislava 0-2 Real Betis",
+    "home": "Slovan Bratislava",
+    "away": "Real Betis",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Champions League Matchday 5"
+    ],
+    "homeScore": "0",
+    "awayScore": "2"
+  },
+  {
+    "id": "newcastle-arsenal-nov21",
+    "type": "result",
+    "sport": "Football",
+    "date": "21 Nov",
+    "time": "Final",
+    "title": "Newcastle 2-2 Arsenal",
+    "home": "Newcastle",
     "away": "Arsenal",
-    "homeShort": "NF",
-    "awayShort": "A",
-    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t17.png",
+    "competition": "Premier League",
+    "stage": "Matchweek 11",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Premier League Matchweek 11"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t4.png",
     "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t3.png",
-    "projectedScore": "UPCOMING",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "summary": "Nottm Forest face Arsenal in Premier League Matchweek 7.",
-    "bestTip": "Confirmed league fixture",
-    "goalsLean": "Matchweek 7",
-    "btts": "Kickoff · 16:30 BST",
-    "factors": [
-      "Official Premier League fixture",
-      "Matchweek 7",
-      "No unverified score prediction"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Matchweek 7"
-    ],
-    "awayStats": [
-      "Matchweek 7"
-    ],
-    "quickInsightTitle": "Confirmed league fixture",
-    "quickInsight": "Nottm Forest face Arsenal in a confirmed Premier League fixture.",
-    "related": []
+    "homeScore": "2",
+    "awayScore": "2"
   },
   {
-    "id": "tottenham-coventry-oct19",
-    "league": "Football · Premier League",
-    "date": "19 Oct 2026",
-    "time": "20:00 BST",
-    "stadium": "Confirmed Premier League fixture",
+    "id": "man-city-fulham-nov21",
+    "type": "result",
+    "sport": "Football",
+    "date": "21 Nov",
+    "time": "Final",
+    "title": "Man City 1-1 Fulham",
+    "home": "Man City",
+    "away": "Fulham",
+    "competition": "Premier League",
+    "stage": "Matchweek 11",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Premier League Matchweek 11"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t43.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t54.png",
+    "homeScore": "1",
+    "awayScore": "1"
+  },
+  {
+    "id": "bournemouth-forest-nov21",
+    "type": "result",
+    "sport": "Football",
+    "date": "21 Nov",
+    "time": "Final",
+    "title": "Bournemouth 2-0 Nottm Forest",
+    "home": "Bournemouth",
+    "away": "Nottm Forest",
+    "competition": "Premier League",
+    "stage": "Matchweek 11",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Premier League Matchweek 11"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t91.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t17.png",
+    "homeScore": "2",
+    "awayScore": "0"
+  },
+  {
+    "id": "aston-villa-sunderland-nov21",
+    "type": "result",
+    "sport": "Football",
+    "date": "21 Nov",
+    "time": "Final",
+    "title": "Aston Villa 0-0 Sunderland",
+    "home": "Aston Villa",
+    "away": "Sunderland",
+    "competition": "Premier League",
+    "stage": "Matchweek 11",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Premier League Matchweek 11"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t7.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t56.png",
+    "homeScore": "0",
+    "awayScore": "0"
+  },
+  {
+    "id": "chelsea-leeds-nov21",
+    "type": "result",
+    "sport": "Football",
+    "date": "21 Nov",
+    "time": "Final",
+    "title": "Chelsea 1-4 Leeds United",
+    "home": "Chelsea",
+    "away": "Leeds United",
+    "competition": "Premier League",
+    "stage": "Matchweek 11",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Premier League Matchweek 11"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t8.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t2.png",
+    "homeScore": "1",
+    "awayScore": "4"
+  },
+  {
+    "id": "coventry-palace-nov21",
+    "type": "result",
+    "sport": "Football",
+    "date": "21 Nov",
+    "time": "Final",
+    "title": "Coventry City 3-2 Crystal Palace",
+    "home": "Coventry City",
+    "away": "Crystal Palace",
+    "competition": "Premier League",
+    "stage": "Matchweek 11",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Premier League Matchweek 11"
+    ],
+    "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8669.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t31.png",
+    "homeScore": "3",
+    "awayScore": "2"
+  },
+  {
+    "id": "tottenham-ipswich-nov21",
+    "type": "result",
+    "sport": "Football",
+    "date": "21 Nov",
+    "time": "Final",
+    "title": "Tottenham 2-0 Ipswich Town",
+    "home": "Tottenham",
+    "away": "Ipswich Town",
+    "competition": "Premier League",
+    "stage": "Matchweek 11",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Premier League Matchweek 11"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t6.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t40.png",
+    "homeScore": "2",
+    "awayScore": "0"
+  },
+  {
+    "id": "hull-brighton-nov22",
+    "type": "result",
+    "sport": "Football",
+    "date": "22 Nov",
+    "time": "Final",
+    "title": "Hull City 2-0 Brighton",
+    "home": "Hull City",
+    "away": "Brighton",
+    "competition": "Premier League",
+    "stage": "Matchweek 11",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "McBurnie scored twice in stoppage time",
+      "Premier League Matchweek 11"
+    ],
+    "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8667.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t36.png",
+    "homeScore": "2",
+    "awayScore": "0"
+  },
+  {
+    "id": "liverpool-man-united-nov22",
+    "type": "result",
+    "sport": "Football",
+    "date": "22 Nov",
+    "time": "Final",
+    "title": "Liverpool 4-0 Man United",
+    "home": "Liverpool",
+    "away": "Man United",
+    "competition": "Premier League",
+    "stage": "Matchweek 11",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Liverpool scored four after an early red card",
+      "Premier League Matchweek 11"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t14.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t1.png",
+    "homeScore": "4",
+    "awayScore": "0"
+  },
+  {
+    "id": "brentford-everton-nov23",
+    "type": "result",
+    "sport": "Football",
+    "date": "23 Nov",
+    "time": "Final",
+    "title": "Brentford 4-0 Everton",
+    "home": "Brentford",
+    "away": "Everton",
+    "competition": "Premier League",
+    "stage": "Matchweek 11",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Lewis-Potter scored twice",
+      "Janelt added the third",
+      "Carvalho scored in stoppage time",
+      "Premier League Matchweek 11"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t94.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t11.png",
+    "homeScore": "4",
+    "awayScore": "0"
+  },
+  {
+    "id": "ipswich-aston-villa-nov28",
+    "type": "event",
+    "sport": "Football",
+    "date": "28 Nov",
+    "time": "17:30 GMT",
+    "title": "Ipswich Town vs Aston Villa",
+    "home": "Ipswich Town",
+    "away": "Aston Villa",
+    "competition": "Premier League",
+    "stage": "Matchweek 12",
+    "status": "Upcoming",
+    "signals": [
+      "Premier League Matchweek 12"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t40.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t7.png"
+  },
+  {
+    "id": "denmark-norway-nov17",
+    "type": "result",
+    "sport": "Football",
+    "date": "17 Nov",
+    "time": "Final",
+    "title": "Denmark 2-3 Norway",
+    "home": "Denmark",
+    "away": "Norway",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 6"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/dk.png",
+    "awayLogo": "https://flagcdn.com/w320/no.png",
+    "homeScore": "2",
+    "awayScore": "3"
+  },
+  {
+    "id": "wales-portugal-nov17",
+    "type": "result",
+    "sport": "Football",
+    "date": "17 Nov",
+    "time": "Final",
+    "title": "Wales 2-3 Portugal",
+    "home": "Wales",
+    "away": "Portugal",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 6"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/gb-wls.png",
+    "awayLogo": "https://flagcdn.com/w320/pt.png",
+    "homeScore": "2",
+    "awayScore": "3"
+  },
+  {
+    "id": "hungary-northern-ireland-nov17",
+    "type": "result",
+    "sport": "Football",
+    "date": "17 Nov",
+    "time": "Final",
+    "title": "Hungary 1-1 Northern Ireland",
+    "home": "Hungary",
+    "away": "Northern Ireland",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 6"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/hu.png",
+    "awayLogo": "https://flagcdn.com/w320/gb-nir.png",
+    "homeScore": "1",
+    "awayScore": "1"
+  },
+  {
+    "id": "ukraine-georgia-nov17",
+    "type": "result",
+    "sport": "Football",
+    "date": "17 Nov",
+    "time": "Final",
+    "title": "Ukraine 1-0 Georgia",
+    "home": "Ukraine",
+    "away": "Georgia",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 6"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/ua.png",
+    "awayLogo": "https://flagcdn.com/w320/ge.png",
+    "homeScore": "1",
+    "awayScore": "0"
+  },
+  {
+    "id": "israel-austria-nov17",
+    "type": "result",
+    "sport": "Football",
+    "date": "17 Nov",
+    "time": "Final",
+    "title": "Israel 1-1 Austria",
+    "home": "Israel",
+    "away": "Austria",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 6"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/il.png",
+    "awayLogo": "https://flagcdn.com/w320/at.png",
+    "homeScore": "1",
+    "awayScore": "1"
+  },
+  {
+    "id": "ireland-kosovo-nov17",
+    "type": "result",
+    "sport": "Football",
+    "date": "17 Nov",
+    "time": "Final",
+    "title": "Republic of Ireland 3-0 Kosovo",
+    "home": "Republic of Ireland",
+    "away": "Kosovo",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 6"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/ie.png",
+    "awayLogo": "https://flagcdn.com/w320/xk.png",
+    "homeScore": "3",
+    "awayScore": "0"
+  },
+  {
+    "id": "bosnia-romania-nov17",
+    "type": "result",
+    "sport": "Football",
+    "date": "17 Nov",
+    "time": "Final",
+    "title": "Bosnia and Herzegovina 2-1 Romania",
+    "home": "Bosnia and Herzegovina",
+    "away": "Romania",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 6"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/ba.png",
+    "awayLogo": "https://flagcdn.com/w320/ro.png",
+    "homeScore": "2",
+    "awayScore": "1"
+  },
+  {
+    "id": "poland-sweden-nov17",
+    "type": "result",
+    "sport": "Football",
+    "date": "17 Nov",
+    "time": "Final",
+    "title": "Poland 1-1 Sweden",
+    "home": "Poland",
+    "away": "Sweden",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 6"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/pl.png",
+    "awayLogo": "https://flagcdn.com/w320/se.png",
+    "homeScore": "1",
+    "awayScore": "1"
+  },
+  {
+    "id": "germany-netherlands-nov16",
+    "type": "result",
+    "sport": "Football",
+    "date": "16 Nov",
+    "time": "Final",
+    "title": "Germany 5-0 Netherlands",
+    "home": "Germany",
+    "away": "Netherlands",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 6"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/de.png",
+    "awayLogo": "https://flagcdn.com/w320/nl.png",
+    "homeScore": "5",
+    "awayScore": "0"
+  },
+  {
+    "id": "estonia-bulgaria-nov16",
+    "type": "result",
+    "sport": "Football",
+    "date": "16 Nov",
+    "time": "Final",
+    "title": "Estonia 2-1 Bulgaria",
+    "home": "Estonia",
+    "away": "Bulgaria",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 6"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/ee.png",
+    "awayLogo": "https://flagcdn.com/w320/bg.png",
+    "homeScore": "2",
+    "awayScore": "1"
+  },
+  {
+    "id": "switzerland-scotland-nov16",
+    "type": "result",
+    "sport": "Football",
+    "date": "16 Nov",
+    "time": "Final",
+    "title": "Switzerland 4-0 Scotland",
+    "home": "Switzerland",
+    "away": "Scotland",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 6"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/ch.png",
+    "awayLogo": "https://flagcdn.com/w320/gb-sct.png",
+    "homeScore": "4",
+    "awayScore": "0"
+  },
+  {
+    "id": "greece-serbia-nov16",
+    "type": "result",
+    "sport": "Football",
+    "date": "16 Nov",
+    "time": "Final",
+    "title": "Greece 1-0 Serbia",
+    "home": "Greece",
+    "away": "Serbia",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 6"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/gr.png",
+    "awayLogo": "https://flagcdn.com/w320/rs.png",
+    "homeScore": "1",
+    "awayScore": "0"
+  },
+  {
+    "id": "north-macedonia-slovenia-nov16",
+    "type": "result",
+    "sport": "Football",
+    "date": "16 Nov",
+    "time": "Final",
+    "title": "North Macedonia 0-3 Slovenia",
+    "home": "North Macedonia",
+    "away": "Slovenia",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 6"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/mk.png",
+    "awayLogo": "https://flagcdn.com/w320/si.png",
+    "homeScore": "0",
+    "awayScore": "3"
+  },
+  {
+    "id": "iceland-luxembourg-nov16",
+    "type": "result",
+    "sport": "Football",
+    "date": "16 Nov",
+    "time": "Final",
+    "title": "Iceland 3-0 Luxembourg",
+    "home": "Iceland",
+    "away": "Luxembourg",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 6"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/is.png",
+    "awayLogo": "https://flagcdn.com/w320/lu.png",
+    "homeScore": "3",
+    "awayScore": "0"
+  },
+  {
+    "id": "lithuania-liechtenstein-nov16",
+    "type": "result",
+    "sport": "Football",
+    "date": "16 Nov",
+    "time": "Final",
+    "title": "Lithuania 2-1 Liechtenstein",
+    "home": "Lithuania",
+    "away": "Liechtenstein",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 6"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/lt.png",
+    "awayLogo": "https://flagcdn.com/w320/li.png",
+    "homeScore": "2",
+    "awayScore": "1"
+  },
+  {
+    "id": "gibraltar-malta-nov16",
+    "type": "result",
+    "sport": "Football",
+    "date": "16 Nov",
+    "time": "Final",
+    "title": "Gibraltar 1-1 Malta",
+    "home": "Gibraltar",
+    "away": "Malta",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 6"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/gi.png",
+    "awayLogo": "https://flagcdn.com/w320/mt.png",
+    "homeScore": "1",
+    "awayScore": "1"
+  },
+  {
+    "id": "faroe-islands-moldova-nov16",
+    "type": "result",
+    "sport": "Football",
+    "date": "16 Nov",
+    "time": "Final",
+    "title": "Faroe Islands 1-0 Moldova",
+    "home": "Faroe Islands",
+    "away": "Moldova",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 6"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/fo.png",
+    "awayLogo": "https://flagcdn.com/w320/md.png",
+    "homeScore": "1",
+    "awayScore": "0"
+  },
+  {
+    "id": "kazakhstan-slovakia-nov16",
+    "type": "result",
+    "sport": "Football",
+    "date": "16 Nov",
+    "time": "Final",
+    "title": "Kazakhstan 2-2 Slovakia",
+    "home": "Kazakhstan",
+    "away": "Slovakia",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 6"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/kz.png",
+    "awayLogo": "https://flagcdn.com/w320/sk.png",
+    "homeScore": "2",
+    "awayScore": "2"
+  },
+  {
+    "id": "spain-england-nov15",
+    "type": "result",
+    "sport": "Football",
+    "date": "15 Nov",
+    "time": "Final",
+    "title": "Spain 2-3 England",
+    "home": "Spain",
+    "away": "England",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 6"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/es.png",
+    "awayLogo": "https://flagcdn.com/w320/gb-eng.png",
+    "homeScore": "2",
+    "awayScore": "3"
+  },
+  {
+    "id": "belgium-italy-nov15",
+    "type": "result",
+    "sport": "Football",
+    "date": "15 Nov",
+    "time": "Final",
+    "title": "Belgium 4-1 Italy",
+    "home": "Belgium",
+    "away": "Italy",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 6"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/be.png",
+    "awayLogo": "https://flagcdn.com/w320/it.png",
+    "homeScore": "4",
+    "awayScore": "1"
+  },
+  {
+    "id": "france-turkiye-nov15",
+    "type": "result",
+    "sport": "Football",
+    "date": "15 Nov",
+    "time": "Final",
+    "title": "France 2-1 Türkiye",
+    "home": "France",
+    "away": "Türkiye",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 6"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/fr.png",
+    "awayLogo": "https://flagcdn.com/w320/tr.png",
+    "homeScore": "2",
+    "awayScore": "1"
+  },
+  {
+    "id": "croatia-czechia-nov15",
+    "type": "result",
+    "sport": "Football",
+    "date": "15 Nov",
+    "time": "Final",
+    "title": "Croatia 2-1 Czechia",
+    "home": "Croatia",
+    "away": "Czechia",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 6"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/hr.png",
+    "awayLogo": "https://flagcdn.com/w320/cz.png",
+    "homeScore": "2",
+    "awayScore": "1"
+  },
+  {
+    "id": "belarus-albania-nov15",
+    "type": "result",
+    "sport": "Football",
+    "date": "15 Nov",
+    "time": "Final",
+    "title": "Belarus 0-2 Albania",
+    "home": "Belarus",
+    "away": "Albania",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 6"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/by.png",
+    "awayLogo": "https://flagcdn.com/w320/al.png",
+    "homeScore": "0",
+    "awayScore": "2"
+  },
+  {
+    "id": "finland-san-marino-nov15",
+    "type": "result",
+    "sport": "Football",
+    "date": "15 Nov",
+    "time": "Final",
+    "title": "Finland 7-2 San Marino",
+    "home": "Finland",
+    "away": "San Marino",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 6"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/fi.png",
+    "awayLogo": "https://flagcdn.com/w320/sm.png",
+    "homeScore": "7",
+    "awayScore": "2"
+  },
+  {
+    "id": "cyprus-montenegro-nov15",
+    "type": "result",
+    "sport": "Football",
+    "date": "15 Nov",
+    "time": "Final",
+    "title": "Cyprus 1-4 Montenegro",
+    "home": "Cyprus",
+    "away": "Montenegro",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 6"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/cy.png",
+    "awayLogo": "https://flagcdn.com/w320/me.png",
+    "homeScore": "1",
+    "awayScore": "4"
+  },
+  {
+    "id": "latvia-armenia-nov15",
+    "type": "result",
+    "sport": "Football",
+    "date": "15 Nov",
+    "time": "Final",
+    "title": "Latvia 0-0 Armenia",
+    "home": "Latvia",
+    "away": "Armenia",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 6",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 6"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/lv.png",
+    "awayLogo": "https://flagcdn.com/w320/am.png",
+    "homeScore": "0",
+    "awayScore": "0"
+  },
+  {
+    "id": "romania-poland-nov14",
+    "type": "result",
+    "sport": "Football",
+    "date": "14 Nov",
+    "time": "Final",
+    "title": "Romania 2-1 Poland",
+    "home": "Romania",
+    "away": "Poland",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 5"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/ro.png",
+    "awayLogo": "https://flagcdn.com/w320/pl.png",
+    "homeScore": "2",
+    "awayScore": "1"
+  },
+  {
+    "id": "sweden-bosnia-nov14",
+    "type": "result",
+    "sport": "Football",
+    "date": "14 Nov",
+    "time": "Final",
+    "title": "Sweden 3-2 Bosnia and Herzegovina",
+    "home": "Sweden",
+    "away": "Bosnia and Herzegovina",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 5"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/se.png",
+    "awayLogo": "https://flagcdn.com/w320/ba.png",
+    "homeScore": "3",
+    "awayScore": "2"
+  },
+  {
+    "id": "norway-wales-nov14",
+    "type": "result",
+    "sport": "Football",
+    "date": "14 Nov",
+    "time": "Final",
+    "title": "Norway 3-1 Wales",
+    "home": "Norway",
+    "away": "Wales",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 5"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/no.png",
+    "awayLogo": "https://flagcdn.com/w320/gb-wls.png",
+    "homeScore": "3",
+    "awayScore": "1"
+  },
+  {
+    "id": "portugal-denmark-nov14",
+    "type": "result",
+    "sport": "Football",
+    "date": "14 Nov",
+    "time": "Final",
+    "title": "Portugal 1-4 Denmark",
+    "home": "Portugal",
+    "away": "Denmark",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 5"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/pt.png",
+    "awayLogo": "https://flagcdn.com/w320/dk.png",
+    "homeScore": "1",
+    "awayScore": "4"
+  },
+  {
+    "id": "northern-ireland-ukraine-nov14",
+    "type": "result",
+    "sport": "Football",
+    "date": "14 Nov",
+    "time": "Final",
+    "title": "Northern Ireland 1-0 Ukraine",
+    "home": "Northern Ireland",
+    "away": "Ukraine",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 5"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/gb-nir.png",
+    "awayLogo": "https://flagcdn.com/w320/ua.png",
+    "homeScore": "1",
+    "awayScore": "0"
+  },
+  {
+    "id": "austria-ireland-nov14",
+    "type": "result",
+    "sport": "Football",
+    "date": "14 Nov",
+    "time": "Final",
+    "title": "Austria 1-0 Republic of Ireland",
+    "home": "Austria",
+    "away": "Republic of Ireland",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 5"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/at.png",
+    "awayLogo": "https://flagcdn.com/w320/ie.png",
+    "homeScore": "1",
+    "awayScore": "0"
+  },
+  {
+    "id": "kosovo-israel-nov14",
+    "type": "result",
+    "sport": "Football",
+    "date": "14 Nov",
+    "time": "Final",
+    "title": "Kosovo 0-0 Israel",
+    "home": "Kosovo",
+    "away": "Israel",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 5"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/xk.png",
+    "awayLogo": "https://flagcdn.com/w320/il.png",
+    "homeScore": "0",
+    "awayScore": "0"
+  },
+  {
+    "id": "georgia-hungary-nov14",
+    "type": "result",
+    "sport": "Football",
+    "date": "14 Nov",
+    "time": "Final",
+    "title": "Georgia 0-2 Hungary",
+    "home": "Georgia",
+    "away": "Hungary",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 5"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/ge.png",
+    "awayLogo": "https://flagcdn.com/w320/hu.png",
+    "homeScore": "0",
+    "awayScore": "2"
+  },
+  {
+    "id": "moldova-kazakhstan-nov13",
+    "type": "result",
+    "sport": "Football",
+    "date": "13 Nov",
+    "time": "Final",
+    "title": "Moldova 2-1 Kazakhstan",
+    "home": "Moldova",
+    "away": "Kazakhstan",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 5"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/md.png",
+    "awayLogo": "https://flagcdn.com/w320/kz.png",
+    "homeScore": "2",
+    "awayScore": "1"
+  },
+  {
+    "id": "slovakia-faroe-islands-nov13",
+    "type": "result",
+    "sport": "Football",
+    "date": "13 Nov",
+    "time": "Final",
+    "title": "Slovakia 2-2 Faroe Islands",
+    "home": "Slovakia",
+    "away": "Faroe Islands",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 5"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/sk.png",
+    "awayLogo": "https://flagcdn.com/w320/fo.png",
+    "homeScore": "2",
+    "awayScore": "2"
+  },
+  {
+    "id": "bulgaria-iceland-nov13",
+    "type": "result",
+    "sport": "Football",
+    "date": "13 Nov",
+    "time": "Final",
+    "title": "Bulgaria 0-5 Iceland",
+    "home": "Bulgaria",
+    "away": "Iceland",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 5"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/bg.png",
+    "awayLogo": "https://flagcdn.com/w320/is.png",
+    "homeScore": "0",
+    "awayScore": "5"
+  },
+  {
+    "id": "luxembourg-estonia-nov13",
+    "type": "result",
+    "sport": "Football",
+    "date": "13 Nov",
+    "time": "Final",
+    "title": "Luxembourg 0-1 Estonia",
+    "home": "Luxembourg",
+    "away": "Estonia",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 5"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/lu.png",
+    "awayLogo": "https://flagcdn.com/w320/ee.png",
+    "homeScore": "0",
+    "awayScore": "1"
+  },
+  {
+    "id": "andorra-gibraltar-nov13",
+    "type": "result",
+    "sport": "Football",
+    "date": "13 Nov",
+    "time": "Final",
+    "title": "Andorra 2-0 Gibraltar",
+    "home": "Andorra",
+    "away": "Gibraltar",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 5"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/ad.png",
+    "awayLogo": "https://flagcdn.com/w320/gi.png",
+    "homeScore": "2",
+    "awayScore": "0"
+  },
+  {
+    "id": "liechtenstein-azerbaijan-nov13",
+    "type": "result",
+    "sport": "Football",
+    "date": "13 Nov",
+    "time": "Final",
+    "title": "Liechtenstein 0-1 Azerbaijan",
+    "home": "Liechtenstein",
+    "away": "Azerbaijan",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 5"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/li.png",
+    "awayLogo": "https://flagcdn.com/w320/az.png",
+    "homeScore": "0",
+    "awayScore": "1"
+  },
+  {
+    "id": "netherlands-greece-nov13",
+    "type": "result",
+    "sport": "Football",
+    "date": "13 Nov",
+    "time": "Final",
+    "title": "Netherlands 7-0 Greece",
+    "home": "Netherlands",
+    "away": "Greece",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 5"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/nl.png",
+    "awayLogo": "https://flagcdn.com/w320/gr.png",
+    "homeScore": "7",
+    "awayScore": "0"
+  },
+  {
+    "id": "serbia-germany-nov13",
+    "type": "result",
+    "sport": "Football",
+    "date": "13 Nov",
+    "time": "Final",
+    "title": "Serbia 1-3 Germany",
+    "home": "Serbia",
+    "away": "Germany",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 5"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/rs.png",
+    "awayLogo": "https://flagcdn.com/w320/de.png",
+    "homeScore": "1",
+    "awayScore": "3"
+  },
+  {
+    "id": "scotland-north-macedonia-nov13",
+    "type": "result",
+    "sport": "Football",
+    "date": "13 Nov",
+    "time": "Final",
+    "title": "Scotland 2-1 North Macedonia",
+    "home": "Scotland",
+    "away": "North Macedonia",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 5"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/gb-sct.png",
+    "awayLogo": "https://flagcdn.com/w320/mk.png",
+    "homeScore": "2",
+    "awayScore": "1"
+  },
+  {
+    "id": "slovenia-switzerland-nov13",
+    "type": "result",
+    "sport": "Football",
+    "date": "13 Nov",
+    "time": "Final",
+    "title": "Slovenia 0-0 Switzerland",
+    "home": "Slovenia",
+    "away": "Switzerland",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 5"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/si.png",
+    "awayLogo": "https://flagcdn.com/w320/ch.png",
+    "homeScore": "0",
+    "awayScore": "0"
+  },
+  {
+    "id": "armenia-cyprus-nov12",
+    "type": "result",
+    "sport": "Football",
+    "date": "12 Nov",
+    "time": "Final",
+    "title": "Armenia 1-1 Cyprus",
+    "home": "Armenia",
+    "away": "Cyprus",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 5"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/am.png",
+    "awayLogo": "https://flagcdn.com/w320/cy.png",
+    "homeScore": "1",
+    "awayScore": "1"
+  },
+  {
+    "id": "albania-finland-nov12",
+    "type": "result",
+    "sport": "Football",
+    "date": "12 Nov",
+    "time": "Final",
+    "title": "Albania 2-0 Finland",
+    "home": "Albania",
+    "away": "Finland",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 5"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/al.png",
+    "awayLogo": "https://flagcdn.com/w320/fi.png",
+    "homeScore": "2",
+    "awayScore": "0"
+  },
+  {
+    "id": "san-marino-belarus-nov12",
+    "type": "result",
+    "sport": "Football",
+    "date": "12 Nov",
+    "time": "Final",
+    "title": "San Marino 0-2 Belarus",
+    "home": "San Marino",
+    "away": "Belarus",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 5"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/sm.png",
+    "awayLogo": "https://flagcdn.com/w320/by.png",
+    "homeScore": "0",
+    "awayScore": "2"
+  },
+  {
+    "id": "montenegro-latvia-nov12",
+    "type": "result",
+    "sport": "Football",
+    "date": "12 Nov",
+    "time": "Final",
+    "title": "Montenegro 2-1 Latvia",
+    "home": "Montenegro",
+    "away": "Latvia",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 5"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/me.png",
+    "awayLogo": "https://flagcdn.com/w320/lv.png",
+    "homeScore": "2",
+    "awayScore": "1"
+  },
+  {
+    "id": "england-croatia-nov12",
+    "type": "result",
+    "sport": "Football",
+    "date": "12 Nov",
+    "time": "Final",
+    "title": "England 2-1 Croatia",
+    "home": "England",
+    "away": "Croatia",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 5"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/gb-eng.png",
+    "awayLogo": "https://flagcdn.com/w320/hr.png",
+    "homeScore": "2",
+    "awayScore": "1"
+  },
+  {
+    "id": "italy-france-nov12",
+    "type": "result",
+    "sport": "Football",
+    "date": "12 Nov",
+    "time": "Final",
+    "title": "Italy 3-1 France",
+    "home": "Italy",
+    "away": "France",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 5"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/it.png",
+    "awayLogo": "https://flagcdn.com/w320/fr.png",
+    "homeScore": "3",
+    "awayScore": "1"
+  },
+  {
+    "id": "czechia-spain-nov12",
+    "type": "result",
+    "sport": "Football",
+    "date": "12 Nov",
+    "time": "Final",
+    "title": "Czechia 0-2 Spain",
+    "home": "Czechia",
+    "away": "Spain",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 5"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/cz.png",
+    "awayLogo": "https://flagcdn.com/w320/es.png",
+    "homeScore": "0",
+    "awayScore": "2"
+  },
+  {
+    "id": "turkiye-belgium-nov12",
+    "type": "result",
+    "sport": "Football",
+    "date": "12 Nov",
+    "time": "Final",
+    "title": "Türkiye 1-2 Belgium",
+    "home": "Türkiye",
+    "away": "Belgium",
+    "competition": "UEFA Nations League",
+    "stage": "League phase · Matchday 5",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Nations League Matchday 5"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/tr.png",
+    "awayLogo": "https://flagcdn.com/w320/be.png",
+    "homeScore": "1",
+    "awayScore": "2"
+  },
+  {
+    "id": "palace-liverpool-nov8",
+    "type": "result",
+    "sport": "Football",
+    "date": "8 Nov",
+    "time": "Final",
+    "title": "Crystal Palace 1-3 Liverpool",
+    "home": "Crystal Palace",
+    "away": "Liverpool",
+    "competition": "Premier League",
+    "stage": "Matchweek 10",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Premier League Matchweek 10"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t31.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t14.png",
+    "homeScore": "1",
+    "awayScore": "3"
+  },
+  {
+    "id": "brighton-brentford-nov8",
+    "type": "result",
+    "sport": "Football",
+    "date": "8 Nov",
+    "time": "Final",
+    "title": "Brighton 2-0 Brentford",
+    "home": "Brighton",
+    "away": "Brentford",
+    "competition": "Premier League",
+    "stage": "Matchweek 10",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Premier League Matchweek 10"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t36.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t94.png",
+    "homeScore": "2",
+    "awayScore": "0"
+  },
+  {
+    "id": "ipswich-bournemouth-nov8",
+    "type": "result",
+    "sport": "Football",
+    "date": "8 Nov",
+    "time": "Final",
+    "title": "Ipswich Town 1-2 Bournemouth",
+    "home": "Ipswich Town",
+    "away": "Bournemouth",
+    "competition": "Premier League",
+    "stage": "Matchweek 10",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Premier League Matchweek 10"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t40.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t91.png",
+    "homeScore": "1",
+    "awayScore": "2"
+  },
+  {
+    "id": "sunderland-chelsea-nov8",
+    "type": "result",
+    "sport": "Football",
+    "date": "8 Nov",
+    "time": "Final",
+    "title": "Sunderland 1-0 Chelsea",
+    "home": "Sunderland",
+    "away": "Chelsea",
+    "competition": "Premier League",
+    "stage": "Matchweek 10",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Premier League Matchweek 10"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t56.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t8.png",
+    "homeScore": "1",
+    "awayScore": "0"
+  },
+  {
+    "id": "man-united-aston-villa-nov8",
+    "type": "result",
+    "sport": "Football",
+    "date": "8 Nov",
+    "time": "Final",
+    "title": "Man United 4-4 Aston Villa",
+    "home": "Man United",
+    "away": "Aston Villa",
+    "competition": "Premier League",
+    "stage": "Matchweek 10",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Premier League Matchweek 10"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t1.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t7.png",
+    "homeScore": "4",
+    "awayScore": "4"
+  },
+  {
+    "id": "forest-man-city-nov7",
+    "type": "result",
+    "sport": "Football",
+    "date": "7 Nov",
+    "time": "Final",
+    "title": "Nottm Forest 3-1 Man City",
+    "home": "Nottm Forest",
+    "away": "Man City",
+    "competition": "Premier League",
+    "stage": "Matchweek 10",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Premier League Matchweek 10"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t17.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t43.png",
+    "homeScore": "3",
+    "awayScore": "1"
+  },
+  {
+    "id": "arsenal-hull-nov7",
+    "type": "result",
+    "sport": "Football",
+    "date": "7 Nov",
+    "time": "Final",
+    "title": "Arsenal 1-0 Hull City",
+    "home": "Arsenal",
+    "away": "Hull City",
+    "competition": "Premier League",
+    "stage": "Matchweek 10",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Premier League Matchweek 10"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t3.png",
+    "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8667.png",
+    "homeScore": "1",
+    "awayScore": "0"
+  },
+  {
+    "id": "fulham-newcastle-nov7",
+    "type": "result",
+    "sport": "Football",
+    "date": "7 Nov",
+    "time": "Final",
+    "title": "Fulham 1-1 Newcastle",
+    "home": "Fulham",
+    "away": "Newcastle",
+    "competition": "Premier League",
+    "stage": "Matchweek 10",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Premier League Matchweek 10"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t54.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t4.png",
+    "homeScore": "1",
+    "awayScore": "1"
+  },
+  {
+    "id": "leeds-tottenham-nov7",
+    "type": "result",
+    "sport": "Football",
+    "date": "7 Nov",
+    "time": "Final",
+    "title": "Leeds United 1-0 Tottenham",
+    "home": "Leeds United",
+    "away": "Tottenham",
+    "competition": "Premier League",
+    "stage": "Matchweek 10",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Premier League Matchweek 10"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t2.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t6.png",
+    "homeScore": "1",
+    "awayScore": "0"
+  },
+  {
+    "id": "everton-coventry-nov6",
+    "type": "result",
+    "sport": "Football",
+    "date": "6 Nov",
+    "time": "Final",
+    "title": "Everton 3-1 Coventry City",
+    "home": "Everton",
+    "away": "Coventry City",
+    "competition": "Premier League",
+    "stage": "Matchweek 10",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Thierno Barry scored twice"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t11.png",
+    "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8669.png",
+    "homeScore": "3",
+    "awayScore": "1"
+  },
+  {
+    "id": "milan-ferencvaros-nov5",
+    "type": "result",
+    "sport": "Football",
+    "date": "5 Nov",
+    "time": "Final",
+    "title": "Milan 0-2 Ferencvaros",
+    "home": "Milan",
+    "away": "Ferencvaros",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Europa League Matchday 4"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/it.png",
+    "awayLogo": "https://flagcdn.com/w320/hu.png",
+    "homeScore": "0",
+    "awayScore": "2"
+  },
+  {
+    "id": "sparta-bournemouth-nov5",
+    "type": "result",
+    "sport": "Football",
+    "date": "5 Nov",
+    "time": "Final",
+    "title": "Sparta Praha 1-3 Bournemouth",
+    "home": "Sparta Praha",
+    "away": "Bournemouth",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Europa League Matchday 4"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/cz.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t91.png",
+    "homeScore": "1",
+    "awayScore": "3"
+  },
+  {
+    "id": "crystal-palace-hoffenheim-nov5",
+    "type": "result",
+    "sport": "Football",
+    "date": "5 Nov",
+    "time": "Final",
+    "title": "Crystal Palace 1-1 Hoffenheim",
+    "home": "Crystal Palace",
+    "away": "Hoffenheim",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Europa League Matchday 4"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t31.png",
+    "awayLogo": "https://flagcdn.com/w320/de.png",
+    "homeScore": "1",
+    "awayScore": "1"
+  },
+  {
+    "id": "lillestrom-viktoria-plzen-nov5",
+    "type": "result",
+    "sport": "Football",
+    "date": "5 Nov",
+    "time": "Final",
+    "title": "Lillestrom 0-1 Viktoria Plzen",
+    "home": "Lillestrom",
+    "away": "Viktoria Plzen",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Europa League Matchday 4"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/no.png",
+    "awayLogo": "https://flagcdn.com/w320/cz.png",
+    "homeScore": "0",
+    "awayScore": "1"
+  },
+  {
+    "id": "nec-omonia-nov5",
+    "type": "result",
+    "sport": "Football",
+    "date": "5 Nov",
+    "time": "Final",
+    "title": "NEC Nijmegen 3-1 Omonia",
+    "home": "NEC Nijmegen",
+    "away": "Omonia",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Europa League Matchday 4"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/nl.png",
+    "awayLogo": "https://flagcdn.com/w320/cy.png",
+    "homeScore": "3",
+    "awayScore": "1"
+  },
+  {
+    "id": "levski-jagiellonia-nov5",
+    "type": "result",
+    "sport": "Football",
+    "date": "5 Nov",
+    "time": "Final",
+    "title": "Levski Sofia 1-0 Jagiellonia",
+    "home": "Levski Sofia",
+    "away": "Jagiellonia",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Europa League Matchday 4"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/bg.png",
+    "awayLogo": "https://flagcdn.com/w320/pl.png",
+    "homeScore": "1",
+    "awayScore": "0"
+  },
+  {
+    "id": "real-sociedad-lyon-nov5",
+    "type": "result",
+    "sport": "Football",
+    "date": "5 Nov",
+    "time": "Final",
+    "title": "Real Sociedad 1-1 Lyon",
+    "home": "Real Sociedad",
+    "away": "Lyon",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Europa League Matchday 4"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/es.png",
+    "awayLogo": "https://flagcdn.com/w320/fr.png",
+    "homeScore": "1",
+    "awayScore": "1"
+  },
+  {
+    "id": "anderlecht-salzburg-nov5",
+    "type": "result",
+    "sport": "Football",
+    "date": "5 Nov",
+    "time": "Final",
+    "title": "Anderlecht 2-0 Salzburg",
+    "home": "Anderlecht",
+    "away": "Salzburg",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Europa League Matchday 4"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/be.png",
+    "awayLogo": "https://flagcdn.com/w320/at.png",
+    "homeScore": "2",
+    "awayScore": "0"
+  },
+  {
+    "id": "az-juventus-nov5",
+    "type": "result",
+    "sport": "Football",
+    "date": "5 Nov",
+    "time": "Final",
+    "title": "AZ Alkmaar 1-2 Juventus",
+    "home": "AZ Alkmaar",
+    "away": "Juventus",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Europa League Matchday 4"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/nl.png",
+    "awayLogo": "https://flagcdn.com/w320/it.png",
+    "homeScore": "1",
+    "awayScore": "2"
+  },
+  {
+    "id": "leverkusen-marseille-nov5",
+    "type": "result",
+    "sport": "Football",
+    "date": "5 Nov",
+    "time": "Final",
+    "title": "Bayer Leverkusen 0-1 Marseille",
+    "home": "Bayer Leverkusen",
+    "away": "Marseille",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Europa League Matchday 4"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/de.png",
+    "awayLogo": "https://flagcdn.com/w320/fr.png",
+    "homeScore": "0",
+    "awayScore": "1"
+  },
+  {
+    "id": "celtic-besiktas-nov5",
+    "type": "result",
+    "sport": "Football",
+    "date": "5 Nov",
+    "time": "Final",
+    "title": "Celtic 3-2 Besiktas",
+    "home": "Celtic",
+    "away": "Besiktas",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Europa League Matchday 4"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/gb-sct.png",
+    "awayLogo": "https://flagcdn.com/w320/tr.png",
+    "homeScore": "3",
+    "awayScore": "2"
+  },
+  {
+    "id": "hapoel-ofi-nov5",
+    "type": "result",
+    "sport": "Football",
+    "date": "5 Nov",
+    "time": "Final",
+    "title": "Hapoel Beer-Sheva 0-0 OFI Crete",
+    "home": "Hapoel Beer-Sheva",
+    "away": "OFI Crete",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Europa League Matchday 4"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/il.png",
+    "awayLogo": "https://flagcdn.com/w320/gr.png",
+    "homeScore": "0",
+    "awayScore": "0"
+  },
+  {
+    "id": "benfica-lech-nov5",
+    "type": "result",
+    "sport": "Football",
+    "date": "5 Nov",
+    "time": "Final",
+    "title": "Benfica 3-1 Lech Poznan",
+    "home": "Benfica",
+    "away": "Lech Poznan",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Europa League Matchday 4"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/pt.png",
+    "awayLogo": "https://flagcdn.com/w320/pl.png",
+    "homeScore": "3",
+    "awayScore": "1"
+  },
+  {
+    "id": "sunderland-dinamo-nov5",
+    "type": "result",
+    "sport": "Football",
+    "date": "5 Nov",
+    "time": "Final",
+    "title": "Sunderland 0-2 GNK Dinamo",
+    "home": "Sunderland",
+    "away": "GNK Dinamo",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Europa League Matchday 4"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t56.png",
+    "awayLogo": "https://flagcdn.com/w320/hr.png",
+    "homeScore": "0",
+    "awayScore": "2"
+  },
+  {
+    "id": "rennes-olympiacos-nov4",
+    "type": "result",
+    "sport": "Football",
+    "date": "4 Nov",
+    "time": "Final",
+    "title": "Rennes 0-0 Olympiacos",
+    "home": "Rennes",
+    "away": "Olympiacos",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Official UEFA result",
+      "Europa League Matchday 4"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/fr.png",
+    "awayLogo": "https://flagcdn.com/w320/gr.png",
+    "homeScore": "0",
+    "awayScore": "0"
+  },
+  {
+    "id": "fenerbahce-liverpool-nov4",
+    "home": "Fenerbahce",
+    "away": "Liverpool",
+    "date": "4 Nov",
+    "time": "Final",
+    "homeLogo": "https://flagcdn.com/w320/tr.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t14.png",
+    "type": "result",
+    "sport": "Football",
+    "title": "Fenerbahce 3-2 Liverpool",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Champions League Matchday 4"
+    ],
+    "homeScore": "3",
+    "awayScore": "2"
+  },
+  {
+    "id": "aek-real-madrid-nov4",
+    "home": "AEK Athens",
+    "away": "Real Madrid",
+    "date": "4 Nov",
+    "time": "Final",
+    "homeLogo": "https://flagcdn.com/w320/gr.png",
+    "awayLogo": "https://flagcdn.com/w320/es.png",
+    "type": "result",
+    "sport": "Football",
+    "title": "AEK Athens 2-3 Real Madrid",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Champions League Matchday 4"
+    ],
+    "homeScore": "2",
+    "awayScore": "3"
+  },
+  {
+    "id": "dortmund-real-betis-nov4",
+    "home": "Borussia Dortmund",
+    "away": "Real Betis",
+    "date": "4 Nov",
+    "time": "Final",
+    "homeLogo": "https://flagcdn.com/w320/de.png",
+    "awayLogo": "https://flagcdn.com/w320/es.png",
+    "type": "result",
+    "sport": "Football",
+    "title": "Borussia Dortmund 2-1 Real Betis",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Champions League Matchday 4"
+    ],
+    "homeScore": "2",
+    "awayScore": "1"
+  },
+  {
+    "id": "porto-napoli-nov4",
+    "home": "Porto",
+    "away": "Napoli",
+    "date": "4 Nov",
+    "time": "Final",
+    "homeLogo": "https://flagcdn.com/w320/pt.png",
+    "awayLogo": "https://flagcdn.com/w320/it.png",
+    "type": "result",
+    "sport": "Football",
+    "title": "Porto 4-1 Napoli",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Champions League Matchday 4"
+    ],
+    "homeScore": "4",
+    "awayScore": "1"
+  },
+  {
+    "id": "psv-club-brugge-nov4",
+    "home": "PSV Eindhoven",
+    "away": "Club Brugge",
+    "date": "4 Nov",
+    "time": "Final",
+    "homeLogo": "https://flagcdn.com/w320/nl.png",
+    "awayLogo": "https://flagcdn.com/w320/be.png",
+    "type": "result",
+    "sport": "Football",
+    "title": "PSV Eindhoven 1-2 Club Brugge",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Champions League Matchday 4"
+    ],
+    "homeScore": "1",
+    "awayScore": "2"
+  },
+  {
+    "id": "leipzig-man-city-nov4",
+    "home": "Leipzig",
+    "away": "Man City",
+    "date": "4 Nov",
+    "time": "Final",
+    "homeLogo": "https://flagcdn.com/w320/de.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t43.png",
+    "type": "result",
+    "sport": "Football",
+    "title": "Leipzig 2-3 Man City",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Champions League Matchday 4"
+    ],
+    "homeScore": "2",
+    "awayScore": "3"
+  },
+  {
+    "id": "lens-como-nov4",
+    "home": "Lens",
+    "away": "Como",
+    "date": "4 Nov",
+    "time": "Final",
+    "homeLogo": "https://flagcdn.com/w320/fr.png",
+    "awayLogo": "https://flagcdn.com/w320/it.png",
+    "type": "result",
+    "sport": "Football",
+    "title": "Lens 1-8 Como",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Champions League Matchday 4"
+    ],
+    "homeScore": "1",
+    "awayScore": "8"
+  },
+  {
+    "id": "slavia-arsenal-nov4",
+    "home": "Slavia Praha",
+    "away": "Arsenal",
+    "date": "4 Nov",
+    "time": "Final",
+    "homeLogo": "https://flagcdn.com/w320/cz.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t3.png",
+    "type": "result",
+    "sport": "Football",
+    "title": "Slavia Praha 1-2 Arsenal",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Champions League Matchday 4"
+    ],
+    "homeScore": "1",
+    "awayScore": "2"
+  },
+  {
+    "id": "viking-sabah-nov4",
+    "home": "Viking",
+    "away": "Sabah",
+    "date": "4 Nov",
+    "time": "Final",
+    "homeLogo": "https://flagcdn.com/w320/no.png",
+    "awayLogo": "https://flagcdn.com/w320/az.png",
+    "type": "result",
+    "sport": "Football",
+    "title": "Viking 3-1 Sabah",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "UEFA Champions League Matchday 4"
+    ],
+    "homeScore": "3",
+    "awayScore": "1"
+  },
+  {
+    "id": "newcastle-everton-nov2",
+    "type": "result",
+    "sport": "Football",
+    "date": "2 Nov",
+    "time": "Final",
+    "title": "Newcastle 0-1 Everton",
+    "home": "Newcastle",
+    "away": "Everton",
+    "competition": "Premier League",
+    "stage": "Matchweek 9",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Thierno Barry scored the winner"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t4.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t11.png",
+    "homeScore": "0",
+    "awayScore": "1"
+  },
+  {
+    "id": "mexico-gp-race-nov1",
+    "type": "result",
+    "sport": "Formula 1",
+    "date": "1 Nov",
+    "time": "Final",
+    "title": "Max Verstappen wins Mexico City Grand Prix",
+    "home": "Max Verstappen",
+    "away": "Lewis Hamilton",
+    "competition": "Formula 1",
+    "stage": "Round 19",
+    "status": "Result",
+    "signals": [
+      "Official Formula 1 race classification",
+      "Kimi Antonelli finished third and became 2026 World Champion"
+    ],
+    "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/3/33/F1.svg",
+    "awayLogo": "https://flagcdn.com/w320/mx.png",
+    "homeScore": "P1",
+    "awayScore": "P2"
+  },
+  {
+    "id": "liverpool-arsenal-nov1",
+    "type": "result",
+    "sport": "Football",
+    "date": "1 Nov",
+    "time": "Final",
+    "title": "Liverpool 0-1 Arsenal",
+    "home": "Liverpool",
+    "away": "Arsenal",
+    "competition": "Premier League",
+    "stage": "Matchweek 9",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Kai Havertz scored the winner; Arsenal moved top"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t14.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t3.png",
+    "homeScore": "0",
+    "awayScore": "1"
+  },
+  {
+    "id": "malaysia-motogp-race-nov1",
+    "type": "result",
+    "sport": "MotoGP",
+    "date": "1 Nov",
+    "time": "Final",
+    "title": "Marc Marquez wins Malaysian MotoGP Grand Prix",
+    "home": "Marc Marquez",
+    "away": "Pedro Acosta",
+    "competition": "MotoGP",
+    "stage": "Malaysian Grand Prix",
+    "status": "Result",
+    "signals": [
+      "Official MotoGP race classification",
+      "Marc Marquez won by 4.172 seconds"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/my.png",
+    "awayLogo": "https://flagcdn.com/w320/my.png",
+    "homeScore": "P1",
+    "awayScore": "P2"
+  },
+  {
+    "id": "mexico-gp-qualifying-oct31",
+    "type": "result",
+    "sport": "Formula 1",
+    "date": "31 Oct",
+    "time": "Final",
+    "title": "Lewis Hamilton takes Mexico City Grand Prix pole",
+    "home": "Lewis Hamilton",
+    "away": "Ferrari",
+    "competition": "Formula 1",
+    "stage": "Mexico City Grand Prix",
+    "status": "Result",
+    "signals": [
+      "Official qualifying result",
+      "Hamilton's first Grand Prix pole since 2023"
+    ],
+    "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/3/33/F1.svg",
+    "awayLogo": "https://flagcdn.com/w320/mx.png",
+    "homeScore": "P1",
+    "awayScore": "Pole"
+  },
+  {
+    "id": "chelsea-man-united-oct31",
+    "type": "result",
+    "sport": "Football",
+    "date": "31 Oct",
+    "time": "Final",
+    "title": "Chelsea 2-0 Man United",
+    "home": "Chelsea",
+    "away": "Man United",
+    "competition": "Premier League",
+    "stage": "Matchweek 9",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Premier League Matchweek 9"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t8.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t1.png",
+    "homeScore": "2",
+    "awayScore": "0"
+  },
+  {
+    "id": "malaysia-motogp-sprint-oct31",
+    "type": "result",
+    "sport": "MotoGP",
+    "date": "31 Oct",
+    "time": "Final",
+    "title": "Pedro Acosta wins Malaysian MotoGP Sprint",
+    "home": "Pedro Acosta",
+    "away": "Marc Marquez",
+    "competition": "MotoGP",
+    "stage": "Malaysian Grand Prix",
+    "status": "Result",
+    "signals": [
+      "Verified sprint result",
+      "Acosta won ahead of Marc Marquez"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/my.png",
+    "awayLogo": "https://flagcdn.com/w320/my.png",
+    "homeScore": "P1",
+    "awayScore": "P2"
+  },
+  {
+    "id": "everton-newcastle-oct29",
+    "type": "result",
+    "sport": "Football",
+    "date": "29 Oct",
+    "time": "Final",
+    "title": "Everton 3-1 Newcastle",
+    "home": "Everton",
+    "away": "Newcastle",
+    "competition": "Carabao Cup",
+    "stage": "Fourth Round",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Everton reached the Carabao Cup quarter-finals"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t11.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t4.png",
+    "homeScore": "3",
+    "awayScore": "1"
+  },
+  {
+    "id": "liverpool-chelsea-oct28",
+    "type": "result",
+    "sport": "Football",
+    "date": "28 Oct",
+    "time": "Final · 6-5 pens",
+    "title": "Liverpool 1-1 Chelsea",
+    "home": "Liverpool",
+    "away": "Chelsea",
+    "competition": "Carabao Cup",
+    "stage": "Fourth Round",
+    "status": "Result",
+    "signals": [
+      "Liverpool won 6-5 on penalties",
+      "Verified by EFL"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t14.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t8.png",
+    "homeScore": "1",
+    "awayScore": "1"
+  },
+  {
+    "id": "man-city-brighton-oct28",
+    "type": "result",
+    "sport": "Football",
+    "date": "28 Oct",
+    "time": "Final · 4-3 pens",
+    "title": "Man City 2-2 Brighton",
+    "home": "Man City",
+    "away": "Brighton",
+    "competition": "Carabao Cup",
+    "stage": "Fourth Round",
+    "status": "Result",
+    "signals": [
+      "Man City won 4-3 on penalties",
+      "Verified by EFL"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t43.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t36.png",
+    "homeScore": "2",
+    "awayScore": "2"
+  },
+  {
+    "id": "bournemouth-aston-villa-oct28",
+    "type": "result",
+    "sport": "Football",
+    "date": "28 Oct",
+    "time": "Final",
+    "title": "Bournemouth 3-0 Aston Villa",
+    "home": "Bournemouth",
+    "away": "Aston Villa",
+    "competition": "Carabao Cup",
+    "stage": "Fourth Round",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Carabao Cup Fourth Round"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t91.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t7.png",
+    "homeScore": "3",
+    "awayScore": "0"
+  },
+  {
+    "id": "sunderland-brentford-oct28",
+    "type": "result",
+    "sport": "Football",
+    "date": "28 Oct",
+    "time": "Final",
+    "title": "Sunderland 3-2 Brentford",
+    "home": "Sunderland",
+    "away": "Brentford",
+    "competition": "Carabao Cup",
+    "stage": "Fourth Round",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Carabao Cup Fourth Round"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t56.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t94.png",
+    "homeScore": "3",
+    "awayScore": "2"
+  },
+  {
+    "id": "fulham-crystal-palace-oct28",
+    "type": "result",
+    "sport": "Football",
+    "date": "28 Oct",
+    "time": "Final",
+    "title": "Fulham 0-1 Crystal Palace",
+    "home": "Fulham",
+    "away": "Crystal Palace",
+    "competition": "Carabao Cup",
+    "stage": "Fourth Round",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Carabao Cup Fourth Round"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t54.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t31.png",
+    "homeScore": "0",
+    "awayScore": "1"
+  },
+  {
+    "id": "fleetwood-arsenal-oct27",
+    "type": "result",
+    "sport": "Football",
+    "date": "27 Oct",
+    "time": "Final · 5-3 pens",
+    "title": "Fleetwood Town 1-1 Arsenal",
+    "home": "Fleetwood Town",
+    "away": "Arsenal",
+    "competition": "Carabao Cup",
+    "stage": "Fourth Round",
+    "status": "Result",
+    "signals": [
+      "Fleetwood won 5-3 on penalties",
+      "Verified by EFL and Reuters"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/gb-eng.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t3.png",
+    "homeScore": "1",
+    "awayScore": "1"
+  },
+  {
+    "id": "bradford-peterborough-oct27",
+    "type": "result",
+    "sport": "Football",
+    "date": "27 Oct",
+    "time": "Final",
+    "title": "Bradford City 2-0 Peterborough",
+    "home": "Bradford City",
+    "away": "Peterborough",
+    "competition": "Carabao Cup",
+    "stage": "Fourth Round",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Carabao Cup Fourth Round"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/gb-eng.png",
+    "awayLogo": "https://flagcdn.com/w320/gb-eng.png",
+    "homeScore": "2",
+    "awayScore": "0"
+  },
+  {
+    "id": "bournemouth-leeds-oct31",
+    "type": "result",
+    "sport": "Football",
+    "date": "31 Oct",
+    "time": "Final",
+    "title": "Bournemouth 2-0 Leeds United",
+    "home": "Bournemouth",
+    "away": "Leeds United",
+    "competition": "Premier League",
+    "stage": "Matchweek 9",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Premier League Matchweek 9"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t91.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t2.png",
+    "homeScore": "2",
+    "awayScore": "0"
+  },
+  {
+    "id": "brentford-nottingham-forest-oct31",
+    "type": "result",
+    "sport": "Football",
+    "date": "31 Oct",
+    "time": "Final",
+    "title": "Brentford 2-0 Nottm Forest",
+    "home": "Brentford",
+    "away": "Nottm Forest",
+    "competition": "Premier League",
+    "stage": "Matchweek 9",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Premier League Matchweek 9"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t94.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t17.png",
+    "homeScore": "2",
+    "awayScore": "0"
+  },
+  {
+    "id": "coventry-sunderland-oct31",
+    "type": "result",
+    "sport": "Football",
+    "date": "31 Oct",
+    "time": "Final",
+    "title": "Coventry City 3-1 Sunderland",
+    "home": "Coventry City",
+    "away": "Sunderland",
+    "competition": "Premier League",
+    "stage": "Matchweek 9",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Premier League Matchweek 9"
+    ],
+    "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8669.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t56.png",
+    "homeScore": "3",
+    "awayScore": "1"
+  },
+  {
+    "id": "hull-ipswich-oct31",
+    "type": "result",
+    "sport": "Football",
+    "date": "31 Oct",
+    "time": "Final",
+    "title": "Hull City 2-2 Ipswich Town",
+    "home": "Hull City",
+    "away": "Ipswich Town",
+    "competition": "Premier League",
+    "stage": "Matchweek 9",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Premier League Matchweek 9"
+    ],
+    "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8667.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t40.png",
+    "homeScore": "2",
+    "awayScore": "2"
+  },
+  {
+    "id": "man-city-brighton-oct31",
+    "type": "result",
+    "sport": "Football",
+    "date": "31 Oct",
+    "time": "Final",
+    "title": "Man City 0-1 Brighton",
+    "home": "Man City",
+    "away": "Brighton",
+    "competition": "Premier League",
+    "stage": "Matchweek 9",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Premier League Matchweek 9"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t43.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t36.png",
+    "homeScore": "0",
+    "awayScore": "1"
+  },
+  {
+    "id": "tottenham-crystal-palace-oct31",
+    "type": "result",
+    "sport": "Football",
+    "date": "31 Oct",
+    "time": "Final",
+    "title": "Tottenham 2-0 Crystal Palace",
+    "home": "Tottenham",
+    "away": "Crystal Palace",
+    "competition": "Premier League",
+    "stage": "Matchweek 9",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Premier League Matchweek 9"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t6.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t31.png",
+    "homeScore": "2",
+    "awayScore": "0"
+  },
+  {
+    "id": "aston-villa-fulham-oct31",
+    "type": "result",
+    "sport": "Football",
+    "date": "31 Oct",
+    "time": "Final",
+    "title": "Aston Villa 1-1 Fulham",
+    "home": "Aston Villa",
+    "away": "Fulham",
+    "competition": "Premier League",
+    "stage": "Matchweek 9",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Premier League Matchweek 9"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t7.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t54.png",
+    "homeScore": "1",
+    "awayScore": "1"
+  },
+  {
+    "id": "liverpool-brighton-oct25",
+    "type": "result",
+    "sport": "Football",
+    "date": "25 Oct",
+    "time": "Final",
+    "title": "Liverpool 2-0 Brighton",
+    "home": "Liverpool",
+    "away": "Brighton",
+    "competition": "Premier League",
+    "stage": "Matchweek 8",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Premier League Matchweek 8"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t14.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t36.png",
+    "homeScore": "2",
+    "awayScore": "0"
+  },
+  {
+    "id": "crystal-palace-newcastle-oct25",
+    "type": "result",
+    "sport": "Football",
+    "date": "25 Oct",
+    "time": "Final",
+    "title": "Crystal Palace 0-2 Newcastle",
+    "home": "Crystal Palace",
+    "away": "Newcastle",
+    "competition": "Premier League",
+    "stage": "Matchweek 8",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Premier League Matchweek 8"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t31.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t4.png",
+    "homeScore": "0",
+    "awayScore": "2"
+  },
+  {
+    "id": "hull-brentford-oct25",
+    "type": "result",
+    "sport": "Football",
+    "date": "25 Oct",
+    "time": "Final",
+    "title": "Hull City 1-1 Brentford",
+    "home": "Hull City",
+    "away": "Brentford",
+    "competition": "Premier League",
+    "stage": "Matchweek 8",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Premier League Matchweek 8"
+    ],
+    "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8667.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t94.png",
+    "homeScore": "1",
+    "awayScore": "1"
+  },
+  {
+    "id": "man-united-bournemouth-oct25",
+    "type": "result",
+    "sport": "Football",
+    "date": "25 Oct",
+    "time": "Final",
+    "title": "Man United 0-3 Bournemouth",
+    "home": "Man United",
+    "away": "Bournemouth",
+    "competition": "Premier League",
+    "stage": "Matchweek 8",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Premier League Matchweek 8"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t1.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t91.png",
+    "homeScore": "0",
+    "awayScore": "3"
+  },
+  {
+    "id": "sunderland-leeds-oct25",
+    "type": "result",
+    "sport": "Football",
+    "date": "25 Oct",
+    "time": "Final",
+    "title": "Sunderland 0-0 Leeds United",
+    "home": "Sunderland",
+    "away": "Leeds United",
+    "competition": "Premier League",
+    "stage": "Matchweek 8",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Premier League Matchweek 8"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t56.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t2.png",
+    "homeScore": "0",
+    "awayScore": "0"
+  },
+  {
+    "id": "us-gp-antonelli-oct25",
+    "type": "result",
+    "sport": "Formula 1",
+    "date": "25 Oct",
+    "time": "Final",
+    "title": "Kimi Antonelli wins United States Grand Prix",
+    "home": "Kimi Antonelli",
+    "away": "Mercedes",
+    "competition": "Formula 1",
+    "stage": "United States Grand Prix",
+    "status": "Result",
+    "signals": [
+      "Verified race winner",
+      "Ninth victory of the season"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/it.png",
+    "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/2/21/Mercedes-Benz_in_Formula_One_logo.svg",
+    "homeScore": "P1",
+    "awayScore": "+13s"
+  },
+  {
+    "id": "kane-ballon-dor-2026",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Oct",
+    "time": "Awarded",
+    "title": "Harry Kane wins 2026 Ballon d'Or",
+    "home": "Harry Kane",
+    "away": "Kylian Mbappe",
+    "competition": "Ballon d'Or",
+    "stage": "Men's award",
+    "status": "Result",
+    "signals": [
+      "Verified winner",
+      "First English men's winner since 2001"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/gb-eng.png",
+    "awayLogo": "https://flagcdn.com/w320/fr.png",
+    "homeScore": "1st",
+    "awayScore": "2nd"
+  },
+  {
+    "id": "putellas-ballon-dor-2026",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Oct",
+    "time": "Awarded",
+    "title": "Alexia Putellas wins 2026 Ballon d'Or Feminin",
+    "home": "Alexia Putellas",
+    "away": "Women's award",
+    "competition": "Ballon d'Or",
+    "stage": "Women's award",
+    "status": "Result",
+    "signals": [
+      "Verified winner",
+      "Third Ballon d'Or Feminin"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/es.png",
+    "awayLogo": "https://flagcdn.com/w320/es.png",
+    "homeScore": "1st",
+    "awayScore": "Winner"
+  },
+  {
+    "id": "aston-villa-man-city-oct24",
+    "type": "result",
+    "sport": "Football",
+    "date": "24 Oct",
+    "time": "Final",
+    "title": "Aston Villa 2-1 Man City",
+    "home": "Aston Villa",
+    "away": "Man City",
+    "competition": "Premier League",
+    "stage": "Matchweek 8",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Premier League Matchweek 8"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t7.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t43.png",
+    "homeScore": "2",
+    "awayScore": "1"
+  },
+  {
+    "id": "arsenal-everton-oct24",
+    "type": "result",
+    "sport": "Football",
+    "date": "24 Oct",
+    "time": "Final",
+    "title": "Arsenal 2-0 Everton",
+    "home": "Arsenal",
+    "away": "Everton",
+    "competition": "Premier League",
+    "stage": "Matchweek 8",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Premier League Matchweek 8"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t3.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t11.png",
+    "homeScore": "2",
+    "awayScore": "0"
+  },
+  {
+    "id": "coventry-fulham-oct24",
+    "type": "result",
+    "sport": "Football",
+    "date": "24 Oct",
+    "time": "Final",
+    "title": "Coventry City 0-1 Fulham",
+    "home": "Coventry City",
+    "away": "Fulham",
+    "competition": "Premier League",
+    "stage": "Matchweek 8",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Premier League Matchweek 8"
+    ],
+    "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8669.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t54.png",
+    "homeScore": "0",
+    "awayScore": "1"
+  },
+  {
+    "id": "chelsea-tottenham-oct24",
+    "type": "result",
+    "sport": "Football",
+    "date": "24 Oct",
+    "time": "Final",
+    "title": "Chelsea 0-2 Tottenham",
+    "home": "Chelsea",
+    "away": "Tottenham",
+    "competition": "Premier League",
+    "stage": "Matchweek 8",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Premier League Matchweek 8"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t8.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t6.png",
+    "homeScore": "0",
+    "awayScore": "2"
+  },
+  {
+    "id": "ipswich-nottingham-forest-oct23",
+    "type": "result",
+    "sport": "Football",
+    "date": "23 Oct",
+    "time": "Final",
+    "title": "Ipswich Town 1-1 Nottm Forest",
+    "home": "Ipswich Town",
+    "away": "Nottm Forest",
+    "competition": "Premier League",
+    "stage": "Matchweek 8",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Premier League Matchweek 8"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t40.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t17.png",
+    "homeScore": "1",
+    "awayScore": "1"
+  },
+  {
+    "id": "bournemouth-milan-oct22",
+    "type": "result",
+    "sport": "Football",
+    "date": "22 Oct",
+    "time": "Final",
+    "title": "Bournemouth 3-0 AC Milan",
+    "home": "Bournemouth",
+    "away": "AC Milan",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Europa League Matchday 3"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t91.png",
+    "awayLogo": "https://flagcdn.com/w320/it.png",
+    "homeScore": "3",
+    "awayScore": "0"
+  },
+  {
+    "id": "besiktas-crystal-palace-oct22",
+    "type": "result",
+    "sport": "Football",
+    "date": "22 Oct",
+    "time": "Final",
+    "title": "Besiktas 2-2 Crystal Palace",
+    "home": "Besiktas",
+    "away": "Crystal Palace",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Europa League Matchday 3"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/tr.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t31.png",
+    "homeScore": "2",
+    "awayScore": "2"
+  },
+  {
+    "id": "juventus-rennes-oct22",
+    "type": "result",
+    "sport": "Football",
+    "date": "22 Oct",
+    "time": "Final",
+    "title": "Juventus 2-2 Rennes",
+    "home": "Juventus",
+    "away": "Rennes",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Europa League Matchday 3"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/it.png",
+    "awayLogo": "https://flagcdn.com/w320/fr.png",
+    "homeScore": "2",
+    "awayScore": "2"
+  },
+  {
+    "id": "lech-sunderland-oct22",
+    "type": "result",
+    "sport": "Football",
+    "date": "22 Oct",
+    "time": "Final",
+    "title": "Lech Poznan 1-1 Sunderland",
+    "home": "Lech Poznan",
+    "away": "Sunderland",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Europa League Matchday 3"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/pl.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t56.png",
+    "homeScore": "1",
+    "awayScore": "1"
+  },
+  {
+    "id": "celtic-celta-oct22",
+    "type": "result",
+    "sport": "Football",
+    "date": "22 Oct",
+    "time": "Final",
+    "title": "Celtic 1-2 Celta Vigo",
+    "home": "Celtic",
+    "away": "Celta Vigo",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Europa League Matchday 3"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/gb-sct.png",
+    "awayLogo": "https://flagcdn.com/w320/es.png",
+    "homeScore": "1",
+    "awayScore": "2"
+  },
+  {
+    "id": "lillestrom-real-sociedad-oct22",
+    "type": "result",
+    "sport": "Football",
+    "date": "22 Oct",
+    "time": "Final",
+    "title": "Lillestrom 0-6 Real Sociedad",
+    "home": "Lillestrom",
+    "away": "Real Sociedad",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Europa League Matchday 3"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/no.png",
+    "awayLogo": "https://flagcdn.com/w320/es.png",
+    "homeScore": "0",
+    "awayScore": "6"
+  },
+  {
+    "id": "hoffenheim-lyon-oct22",
+    "type": "result",
+    "sport": "Football",
+    "date": "22 Oct",
+    "time": "Final",
+    "title": "Hoffenheim 3-0 Lyon",
+    "home": "Hoffenheim",
+    "away": "Lyon",
+    "competition": "UEFA Europa League",
+    "stage": "League phase · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Europa League Matchday 3"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/de.png",
+    "awayLogo": "https://flagcdn.com/w320/fr.png",
+    "homeScore": "3",
+    "awayScore": "0"
+  },
+  {
+    "id": "como-man-united-oct21-result",
+    "type": "result",
+    "sport": "Football",
+    "date": "21 Oct",
+    "time": "Final",
+    "title": "Como 4-1 Man United",
+    "home": "Como",
+    "away": "Man United",
+    "homeScore": "4",
+    "awayScore": "1",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Champions League Matchday 3"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/it.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t1.png"
+  },
+  {
+    "id": "lille-galatasaray-oct21-result",
+    "type": "result",
+    "sport": "Football",
+    "date": "21 Oct",
+    "time": "Final",
+    "title": "Lille 2-4 Galatasaray",
+    "home": "Lille",
+    "away": "Galatasaray",
+    "homeScore": "2",
+    "awayScore": "4",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Champions League Matchday 3"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/fr.png",
+    "awayLogo": "https://flagcdn.com/w320/tr.png"
+  },
+  {
+    "id": "aston-villa-viking-oct21-result",
+    "type": "result",
+    "sport": "Football",
+    "date": "21 Oct",
+    "time": "Final",
+    "title": "Aston Villa 3-1 Viking FK",
+    "home": "Aston Villa",
+    "away": "Viking FK",
+    "homeScore": "3",
+    "awayScore": "1",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Champions League Matchday 3"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t7.png",
+    "awayLogo": "https://flagcdn.com/w320/no.png"
+  },
+  {
+    "id": "club-brugge-lens-oct21-result",
+    "type": "result",
+    "sport": "Football",
+    "date": "21 Oct",
+    "time": "Final",
+    "title": "Club Brugge 3-0 Lens",
+    "home": "Club Brugge",
+    "away": "Lens",
+    "homeScore": "3",
+    "awayScore": "0",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Champions League Matchday 3"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/be.png",
+    "awayLogo": "https://flagcdn.com/w320/fr.png"
+  },
+  {
+    "id": "bayern-arsenal-oct21-result",
+    "type": "result",
+    "sport": "Football",
+    "date": "21 Oct",
+    "time": "Final",
+    "title": "Bayern Munich 2-2 Arsenal",
+    "home": "Bayern Munich",
+    "away": "Arsenal",
+    "homeScore": "2",
+    "awayScore": "2",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Champions League Matchday 3"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/de.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t3.png"
+  },
+  {
+    "id": "inter-shakhtar-oct21-result",
+    "type": "result",
+    "sport": "Football",
+    "date": "21 Oct",
+    "time": "Final",
+    "title": "Inter 1-0 Shakhtar Donetsk",
+    "home": "Inter",
+    "away": "Shakhtar Donetsk",
+    "homeScore": "1",
+    "awayScore": "0",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Champions League Matchday 3"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/it.png",
+    "awayLogo": "https://flagcdn.com/w320/ua.png"
+  },
+  {
+    "id": "real-madrid-leipzig-oct21-result",
+    "type": "result",
+    "sport": "Football",
+    "date": "21 Oct",
+    "time": "Final",
+    "title": "Real Madrid 4-1 RB Leipzig",
+    "home": "Real Madrid",
+    "away": "RB Leipzig",
+    "homeScore": "4",
+    "awayScore": "1",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Champions League Matchday 3"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/es.png",
+    "awayLogo": "https://flagcdn.com/w320/de.png"
+  },
+  {
+    "id": "real-betis-feyenoord-oct21-result",
+    "type": "result",
+    "sport": "Football",
+    "date": "21 Oct",
+    "time": "Final",
+    "title": "Real Betis 1-0 Feyenoord",
+    "home": "Real Betis",
+    "away": "Feyenoord",
+    "homeScore": "1",
+    "awayScore": "0",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Champions League Matchday 3"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/es.png",
+    "awayLogo": "https://flagcdn.com/w320/nl.png"
+  },
+  {
+    "id": "sporting-lask-oct21-result",
+    "type": "result",
+    "sport": "Football",
+    "date": "21 Oct",
+    "time": "Final",
+    "title": "Sporting CP 2-3 LASK",
+    "home": "Sporting CP",
+    "away": "LASK",
+    "homeScore": "2",
+    "awayScore": "3",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Champions League Matchday 3"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/pt.png",
+    "awayLogo": "https://flagcdn.com/w320/at.png"
+  },
+  {
+    "id": "liverpool-villarreal-oct20-result",
+    "type": "result",
+    "sport": "Football",
+    "date": "20 Oct",
+    "time": "Final",
+    "title": "Liverpool 4-3 Villarreal",
+    "home": "Liverpool",
+    "away": "Villarreal",
+    "homeScore": "4",
+    "awayScore": "3",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Champions League Matchday 3"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t14.png",
+    "awayLogo": "https://flagcdn.com/w320/es.png"
+  },
+  {
+    "id": "man-city-aek-oct20-result",
+    "type": "result",
+    "sport": "Football",
+    "date": "20 Oct",
+    "time": "Final",
+    "title": "Man City 5-1 AEK Athens",
+    "home": "Man City",
+    "away": "AEK Athens",
+    "homeScore": "5",
+    "awayScore": "1",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Champions League Matchday 3"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t43.png",
+    "awayLogo": "https://flagcdn.com/w320/gr.png"
+  },
+  {
+    "id": "psg-barcelona-oct20-result",
+    "type": "result",
+    "sport": "Football",
+    "date": "20 Oct",
+    "time": "Final",
+    "title": "Paris Saint-Germain 4-2 Barcelona",
+    "home": "Paris Saint-Germain",
+    "away": "Barcelona",
+    "homeScore": "4",
+    "awayScore": "2",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Champions League Matchday 3"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/fr.png",
+    "awayLogo": "https://flagcdn.com/w320/es.png"
+  },
+  {
+    "id": "napoli-bodo-oct20-result",
+    "type": "result",
+    "sport": "Football",
+    "date": "20 Oct",
+    "time": "Final",
+    "title": "Napoli 4-3 Bodo/Glimt",
+    "home": "Napoli",
+    "away": "Bodo/Glimt",
+    "homeScore": "4",
+    "awayScore": "3",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Champions League Matchday 3"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/it.png",
+    "awayLogo": "https://flagcdn.com/w320/no.png"
+  },
+  {
+    "id": "roma-slovan-oct20-result",
+    "type": "result",
+    "sport": "Football",
+    "date": "20 Oct",
+    "time": "Final",
+    "title": "Roma 4-0 Slovan Bratislava",
+    "home": "Roma",
+    "away": "Slovan Bratislava",
+    "homeScore": "4",
+    "awayScore": "0",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Champions League Matchday 3"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/it.png",
+    "awayLogo": "https://flagcdn.com/w320/sk.png"
+  },
+  {
+    "id": "porto-psv-oct20-result",
+    "type": "result",
+    "sport": "Football",
+    "date": "20 Oct",
+    "time": "Final",
+    "title": "Porto 0-1 PSV Eindhoven",
+    "home": "Porto",
+    "away": "PSV Eindhoven",
+    "homeScore": "0",
+    "awayScore": "1",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Champions League Matchday 3"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/pt.png",
+    "awayLogo": "https://flagcdn.com/w320/nl.png"
+  },
+  {
+    "id": "stuttgart-atletico-oct20-result",
+    "type": "result",
+    "sport": "Football",
+    "date": "20 Oct",
+    "time": "Final",
+    "title": "Stuttgart 1-1 Atletico Madrid",
+    "home": "Stuttgart",
+    "away": "Atletico Madrid",
+    "homeScore": "1",
+    "awayScore": "1",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Champions League Matchday 3"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/de.png",
+    "awayLogo": "https://flagcdn.com/w320/es.png"
+  },
+  {
+    "id": "fenerbahce-slavia-oct20-result",
+    "type": "result",
+    "sport": "Football",
+    "date": "20 Oct",
+    "time": "Final",
+    "title": "Fenerbahce 2-2 Slavia Prague",
+    "home": "Fenerbahce",
+    "away": "Slavia Prague",
+    "homeScore": "2",
+    "awayScore": "2",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Champions League Matchday 3"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/tr.png",
+    "awayLogo": "https://flagcdn.com/w320/cz.png"
+  },
+  {
+    "id": "sabah-dortmund-oct20-result",
+    "type": "result",
+    "sport": "Football",
+    "date": "20 Oct",
+    "time": "Final",
+    "title": "Sabah 1-2 Borussia Dortmund",
+    "home": "Sabah",
+    "away": "Borussia Dortmund",
+    "homeScore": "1",
+    "awayScore": "2",
+    "competition": "UEFA Champions League",
+    "stage": "League phase · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Champions League Matchday 3"
+    ],
+    "homeLogo": "https://flagcdn.com/w320/az.png",
+    "awayLogo": "https://flagcdn.com/w320/de.png"
+  },
+  {
+    "id": "tottenham-coventry-oct19-result",
+    "type": "result",
+    "sport": "Football",
+    "date": "19 Oct",
+    "time": "Final",
+    "title": "Tottenham 3-1 Coventry City",
     "home": "Tottenham",
     "away": "Coventry City",
-    "homeShort": "T",
-    "awayShort": "CC",
+    "homeScore": "3",
+    "awayScore": "1",
+    "competition": "Premier League",
+    "stage": "Matchweek 7",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Maddison, Marmoush and Davies scored for Tottenham"
+    ],
     "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t6.png",
-    "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8669.png",
-    "projectedScore": "UPCOMING",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "summary": "Tottenham face Coventry City in Premier League Matchweek 7.",
-    "bestTip": "Confirmed league fixture",
-    "goalsLean": "Matchweek 7",
-    "btts": "Kickoff · 20:00 BST",
-    "factors": [
-      "Official Premier League fixture",
-      "Matchweek 7",
-      "No unverified score prediction"
+    "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8669.png"
+  },
+  {
+    "id": "bournemouth-sunderland-oct18-result",
+    "type": "result",
+    "sport": "Football",
+    "date": "18 Oct",
+    "time": "Final",
+    "title": "Bournemouth 2-0 Sunderland",
+    "home": "Bournemouth",
+    "away": "Sunderland",
+    "competition": "Premier League",
+    "stage": "Matchweek 7",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Bournemouth recorded their first league win"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Matchweek 7"
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t91.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t56.png",
+    "homeScore": "2",
+    "awayScore": "0"
+  },
+  {
+    "id": "brighton-crystal-palace-oct18-result",
+    "type": "result",
+    "sport": "Football",
+    "date": "18 Oct",
+    "time": "Final",
+    "title": "Brighton 5-0 Crystal Palace",
+    "home": "Brighton",
+    "away": "Crystal Palace",
+    "competition": "Premier League",
+    "stage": "Matchweek 7",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Diego Gomez scored from the halfway line"
     ],
-    "awayStats": [
-      "Matchweek 7"
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t36.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t31.png",
+    "homeScore": "5",
+    "awayScore": "0"
+  },
+  {
+    "id": "leeds-man-united-oct18-result",
+    "type": "result",
+    "sport": "Football",
+    "date": "18 Oct",
+    "time": "Final",
+    "title": "Leeds United 1-1 Man United",
+    "home": "Leeds United",
+    "away": "Man United",
+    "competition": "Premier League",
+    "stage": "Matchweek 7",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Dominic Calvert-Lewin cancelled out Bryan Mbeumo's opener"
     ],
-    "quickInsightTitle": "Confirmed league fixture",
-    "quickInsight": "Tottenham face Coventry City in a confirmed Premier League fixture.",
-    "related": []
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t2.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t1.png",
+    "homeScore": "1",
+    "awayScore": "1"
+  },
+  {
+    "id": "nottingham-forest-arsenal-oct18-result",
+    "type": "result",
+    "sport": "Football",
+    "date": "18 Oct",
+    "time": "Final",
+    "title": "Nottm Forest 0-1 Arsenal",
+    "home": "Nottm Forest",
+    "away": "Arsenal",
+    "competition": "Premier League",
+    "stage": "Matchweek 7",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Noni Madueke scored the late winner"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t17.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t3.png",
+    "homeScore": "0",
+    "awayScore": "1"
+  },
+  {
+    "id": "everton-chelsea-oct17-result",
+    "type": "result",
+    "sport": "Football",
+    "date": "17 Oct",
+    "time": "Final",
+    "title": "Everton 0-2 Chelsea",
+    "home": "Everton",
+    "away": "Chelsea",
+    "homeScore": "0",
+    "awayScore": "2",
+    "competition": "Premier League",
+    "stage": "Matchweek 7",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Pedro Neto scored twice for Chelsea"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t11.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t8.png"
+  },
+  {
+    "id": "brentford-liverpool-oct17-result",
+    "type": "result",
+    "sport": "Football",
+    "date": "17 Oct",
+    "time": "Final",
+    "title": "Brentford 1-2 Liverpool",
+    "home": "Brentford",
+    "away": "Liverpool",
+    "homeScore": "1",
+    "awayScore": "2",
+    "competition": "Premier League",
+    "stage": "Matchweek 7",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Liverpool completed a comeback victory"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t94.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t14.png"
+  },
+  {
+    "id": "fulham-hull-oct17-result",
+    "type": "result",
+    "sport": "Football",
+    "date": "17 Oct",
+    "time": "Final",
+    "title": "Fulham 1-0 Hull City",
+    "home": "Fulham",
+    "away": "Hull City",
+    "homeScore": "1",
+    "awayScore": "0",
+    "competition": "Premier League",
+    "stage": "Matchweek 7",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Fulham recorded their first league win"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t54.png",
+    "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8667.png"
+  },
+  {
+    "id": "man-city-ipswich-oct17-result",
+    "type": "result",
+    "sport": "Football",
+    "date": "17 Oct",
+    "time": "Final",
+    "title": "Man City 3-2 Ipswich Town",
+    "home": "Man City",
+    "away": "Ipswich Town",
+    "homeScore": "3",
+    "awayScore": "2",
+    "competition": "Premier League",
+    "stage": "Matchweek 7",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Erling Haaland scored twice"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t43.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t40.png"
+  },
+  {
+    "id": "newcastle-aston-villa-oct17-result",
+    "type": "result",
+    "sport": "Football",
+    "date": "17 Oct",
+    "time": "Final",
+    "title": "Newcastle 0-1 Aston Villa",
+    "home": "Newcastle",
+    "away": "Aston Villa",
+    "homeScore": "0",
+    "awayScore": "1",
+    "competition": "Premier League",
+    "stage": "Matchweek 7",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Johan Manzambi scored the winner"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t4.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t7.png"
+  },
+  {
+    "id": "coventry-newcastle-oct12-result",
+    "type": "result",
+    "sport": "Football",
+    "date": "12 Oct",
+    "time": "Final",
+    "title": "Coventry City 4-1 Newcastle",
+    "home": "Coventry City",
+    "away": "Newcastle",
+    "homeScore": "4",
+    "awayScore": "1",
+    "competition": "Premier League",
+    "stage": "Matchweek 6",
+    "status": "Result",
+    "signals": [
+      "Verified final score",
+      "Coventry complete back-to-back league wins"
+    ],
+    "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8669.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t4.png"
   },
   {
     "id": "liverpool-man-city-oct11",
-    "league": "Football · Premier League",
-    "date": "11 Oct 2026",
-    "time": "16:30 BST",
-    "stadium": "Final · Premier League",
+    "type": "result",
+    "sport": "Football",
+    "date": "11 Oct",
+    "time": "Final",
+    "title": "Liverpool 0-3 Man City",
     "home": "Liverpool",
     "away": "Man City",
-    "homeShort": "L",
-    "awayShort": "MC",
-    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t14.png",
-    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t43.png",
-    "projectedScore": "0 - 3",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "summary": "Manchester City beat Liverpool 3-0 at Anfield.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Matchweek 6",
-    "btts": "Result · 11 October",
-    "factors": [
+    "competition": "Premier League",
+    "stage": "Matchweek 6",
+    "status": "Result",
+    "signals": [
       "Final score verified",
-      "Premier League · Matchweek 6",
-      "Updated 12 October"
+      "Haaland · Doku · Cherki"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Matchweek 6"
-    ],
-    "awayStats": [
-      "Matchweek 6"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Manchester City beat Liverpool 3-0 at Anfield.",
-    "related": [
-      {
-        "id": "coventry-newcastle-oct12",
-        "home": "Coventry City",
-        "away": "Newcastle",
-        "league": "Premier League"
-      }
-    ]
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t14.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t43.png"
   },
   {
     "id": "crystal-palace-nottingham-forest-oct11",
-    "league": "Football · Premier League",
-    "date": "11 Oct 2026",
-    "time": "14:00 BST",
-    "stadium": "Final · Premier League",
+    "type": "result",
+    "sport": "Football",
+    "date": "11 Oct",
+    "time": "Final",
+    "title": "Crystal Palace 3-1 Nottm Forest",
     "home": "Crystal Palace",
     "away": "Nottm Forest",
-    "homeShort": "CP",
-    "awayShort": "NF",
-    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t31.png",
-    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t17.png",
-    "projectedScore": "3 - 1",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "summary": "Crystal Palace beat Nottm Forest 3-1.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Matchweek 6",
-    "btts": "Result · 11 October",
-    "factors": [
+    "competition": "Premier League",
+    "stage": "Matchweek 6",
+    "status": "Result",
+    "signals": [
       "Final score verified",
-      "Premier League · Matchweek 6",
-      "Updated 12 October"
+      "Premier League · Matchweek 6"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Matchweek 6"
-    ],
-    "awayStats": [
-      "Matchweek 6"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Crystal Palace beat Nottm Forest 3-1.",
-    "related": [
-      {
-        "id": "hull-everton-oct11",
-        "home": "Hull City",
-        "away": "Everton",
-        "league": "Premier League"
-      }
-    ]
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t31.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t17.png"
   },
   {
     "id": "hull-everton-oct11",
-    "league": "Football · Premier League",
-    "date": "11 Oct 2026",
-    "time": "14:00 BST",
-    "stadium": "Final · Premier League",
+    "type": "result",
+    "sport": "Football",
+    "date": "11 Oct",
+    "time": "Final",
+    "title": "Hull City 2-2 Everton",
     "home": "Hull City",
     "away": "Everton",
-    "homeShort": "HC",
-    "awayShort": "E",
+    "competition": "Premier League",
+    "stage": "Matchweek 6",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Premier League · Matchweek 6"
+    ],
     "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8667.png",
-    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t11.png",
-    "projectedScore": "2 - 2",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "summary": "Hull City and Everton drew 2-2.",
-    "bestTip": "Final score verified",
-    "goalsLean": "Matchweek 6",
-    "btts": "Result · 11 October",
-    "factors": [
-      "Final score verified",
-      "Premier League · Matchweek 6",
-      "Updated 12 October"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "Matchweek 6"
-    ],
-    "awayStats": [
-      "Matchweek 6"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Hull City and Everton drew 2-2.",
-    "related": [
-      {
-        "id": "liverpool-man-city-oct11",
-        "home": "Liverpool",
-        "away": "Man City",
-        "league": "Premier League"
-      }
-    ]
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t11.png"
   },
   {
-    "id": "arsenal-leeds-oct10",
-    "league": "Football · Premier League",
-    "date": "10 Oct 2026",
-    "time": "12:30 BST",
-    "stadium": "Final · Premier League",
-    "home": "Arsenal",
-    "away": "Leeds United",
-    "homeShort": "A",
-    "awayShort": "LU",
-    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t3.png",
-    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t2.png",
-    "projectedScore": "2–1",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "summary": "Final: Arsenal 2-1 Leeds United.",
-    "bestTip": "Verified final result",
-    "goalsLean": "3 total goals",
-    "btts": "Both teams scored",
-    "factors": [
-      "Final score verified",
-      "Premier League · Matchweek 6",
-      "Updated 10 October"
+    "id": "singapore-gp-oct11",
+    "type": "result",
+    "sport": "Formula 1",
+    "date": "11 Oct",
+    "time": "Final",
+    "title": "Max Verstappen wins Singapore Grand Prix",
+    "competition": "Formula 1",
+    "stage": "Marina Bay · Round 17",
+    "status": "Result",
+    "signals": [
+      "Official race result",
+      "Verstappen P1 · Leclerc P2 · Antonelli P3"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "2 goals"
-    ],
-    "awayStats": [
-      "1 goals"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Final: Arsenal 2-1 Leeds United.",
-    "related": [
-      {
-        "id": "aston-villa-brentford-oct10",
-        "home": "Aston Villa",
-        "away": "Brentford",
-        "league": "Premier League"
-      }
-    ]
-  },
-  {
-    "id": "aston-villa-brentford-oct10",
-    "league": "Football · Premier League",
-    "date": "10 Oct 2026",
-    "time": "15:00 BST",
-    "stadium": "Final · Premier League",
-    "home": "Aston Villa",
-    "away": "Brentford",
-    "homeShort": "AV",
-    "awayShort": "B",
-    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t7.png",
-    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t94.png",
-    "projectedScore": "2–2",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "summary": "Final: Aston Villa 2-2 Brentford.",
-    "bestTip": "Verified final result",
-    "goalsLean": "4 total goals",
-    "btts": "Both teams scored",
-    "factors": [
-      "Final score verified",
-      "Premier League · Matchweek 6",
-      "Updated 10 October"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "2 goals"
-    ],
-    "awayStats": [
-      "2 goals"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Final: Aston Villa 2-2 Brentford.",
-    "related": [
-      {
-        "id": "chelsea-bournemouth-oct10",
-        "home": "Chelsea",
-        "away": "Bournemouth",
-        "league": "Premier League"
-      }
-    ]
-  },
-  {
-    "id": "chelsea-bournemouth-oct10",
-    "league": "Football · Premier League",
-    "date": "10 Oct 2026",
-    "time": "15:00 BST",
-    "stadium": "Final · Premier League",
-    "home": "Chelsea",
-    "away": "Bournemouth",
-    "homeShort": "C",
-    "awayShort": "B",
-    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t8.png",
-    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t91.png",
-    "projectedScore": "5–1",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "summary": "Final: Chelsea 5-1 Bournemouth.",
-    "bestTip": "Verified final result",
-    "goalsLean": "6 total goals",
-    "btts": "Both teams scored",
-    "factors": [
-      "Final score verified",
-      "Premier League · Matchweek 6",
-      "Updated 10 October"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "5 goals"
-    ],
-    "awayStats": [
-      "1 goals"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Final: Chelsea 5-1 Bournemouth.",
-    "related": [
-      {
-        "id": "ipswich-fulham-oct10",
-        "home": "Ipswich Town",
-        "away": "Fulham",
-        "league": "Premier League"
-      }
-    ]
-  },
-  {
-    "id": "ipswich-fulham-oct10",
-    "league": "Football · Premier League",
-    "date": "10 Oct 2026",
-    "time": "15:00 BST",
-    "stadium": "Final · Premier League",
-    "home": "Ipswich Town",
-    "away": "Fulham",
-    "homeShort": "IT",
-    "awayShort": "F",
-    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t40.png",
-    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t54.png",
-    "projectedScore": "2–1",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "summary": "Final: Ipswich Town 2-1 Fulham.",
-    "bestTip": "Verified final result",
-    "goalsLean": "3 total goals",
-    "btts": "Both teams scored",
-    "factors": [
-      "Final score verified",
-      "Premier League · Matchweek 6",
-      "Updated 10 October"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "2 goals"
-    ],
-    "awayStats": [
-      "1 goals"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Final: Ipswich Town 2-1 Fulham.",
-    "related": [
-      {
-        "id": "sunderland-brighton-oct10",
-        "home": "Sunderland",
-        "away": "Brighton",
-        "league": "Premier League"
-      }
-    ]
-  },
-  {
-    "id": "sunderland-brighton-oct10",
-    "league": "Football · Premier League",
-    "date": "10 Oct 2026",
-    "time": "15:00 BST",
-    "stadium": "Final · Premier League",
-    "home": "Sunderland",
-    "away": "Brighton",
-    "homeShort": "S",
-    "awayShort": "B",
-    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t56.png",
-    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t36.png",
-    "projectedScore": "0–2",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "summary": "Final: Sunderland 0-2 Brighton.",
-    "bestTip": "Verified final result",
-    "goalsLean": "2 total goals",
-    "btts": "Clean sheet",
-    "factors": [
-      "Final score verified",
-      "Premier League · Matchweek 6",
-      "Updated 10 October"
-    ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "0 goals"
-    ],
-    "awayStats": [
-      "2 goals"
-    ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Final: Sunderland 0-2 Brighton.",
-    "related": [
-      {
-        "id": "man-utd-tottenham-oct10",
-        "home": "Man United",
-        "away": "Tottenham",
-        "league": "Premier League"
-      }
-    ]
+    "home": "Max Verstappen",
+    "away": "Charles Leclerc"
   },
   {
     "id": "man-utd-tottenham-oct10",
-    "league": "Football · Premier League",
-    "date": "10 Oct 2026",
-    "time": "17:30 BST",
-    "stadium": "Final · Premier League",
+    "type": "result",
+    "sport": "Football",
+    "date": "10 Oct",
+    "time": "Final",
+    "title": "Man United 1-1 Tottenham",
     "home": "Man United",
     "away": "Tottenham",
-    "homeShort": "MU",
-    "awayShort": "T",
-    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t1.png",
-    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t6.png",
-    "projectedScore": "1–1",
-    "homePct": 0,
-    "drawPct": 0,
-    "awayPct": 0,
-    "confidence": 100,
-    "summary": "Final: Man United 1-1 Tottenham.",
-    "bestTip": "Verified final result",
-    "goalsLean": "2 total goals",
-    "btts": "Both teams scored",
-    "factors": [
+    "competition": "Premier League",
+    "stage": "Matchweek 6",
+    "status": "Result",
+    "signals": [
       "Final score verified",
-      "Premier League · Matchweek 6",
-      "Updated 10 October"
+      "Premier League · Matchweek 6"
     ],
-    "formHome": [],
-    "formAway": [],
-    "homeStats": [
-      "1 goals"
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t1.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t6.png"
+  },
+  {
+    "id": "sunderland-brighton-oct10",
+    "type": "result",
+    "sport": "Football",
+    "date": "10 Oct",
+    "time": "Final",
+    "title": "Sunderland 0-2 Brighton",
+    "home": "Sunderland",
+    "away": "Brighton",
+    "competition": "Premier League",
+    "stage": "Matchweek 6",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Premier League · Matchweek 6"
     ],
-    "awayStats": [
-      "1 goals"
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t56.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t36.png"
+  },
+  {
+    "id": "ipswich-fulham-oct10",
+    "type": "result",
+    "sport": "Football",
+    "date": "10 Oct",
+    "time": "Final",
+    "title": "Ipswich Town 2-1 Fulham",
+    "home": "Ipswich Town",
+    "away": "Fulham",
+    "competition": "Premier League",
+    "stage": "Matchweek 6",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Premier League · Matchweek 6"
     ],
-    "quickInsightTitle": "Verified final result",
-    "quickInsight": "Final: Man United 1-1 Tottenham.",
-    "related": [
-      {
-        "id": "crystal-palace-nottingham-forest-oct11",
-        "home": "Crystal Palace",
-        "away": "Nottm Forest",
-        "league": "Premier League"
-      }
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t40.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t54.png"
+  },
+  {
+    "id": "chelsea-bournemouth-oct10",
+    "type": "result",
+    "sport": "Football",
+    "date": "10 Oct",
+    "time": "Final",
+    "title": "Chelsea 5-1 Bournemouth",
+    "home": "Chelsea",
+    "away": "Bournemouth",
+    "competition": "Premier League",
+    "stage": "Matchweek 6",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Premier League · Matchweek 6"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t8.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t91.png"
+  },
+  {
+    "id": "aston-villa-brentford-oct10",
+    "type": "result",
+    "sport": "Football",
+    "date": "10 Oct",
+    "time": "Final",
+    "title": "Aston Villa 2-2 Brentford",
+    "home": "Aston Villa",
+    "away": "Brentford",
+    "competition": "Premier League",
+    "stage": "Matchweek 6",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Premier League · Matchweek 6"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t7.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t94.png"
+  },
+  {
+    "id": "arsenal-leeds-oct10",
+    "type": "result",
+    "sport": "Football",
+    "date": "10 Oct",
+    "time": "Final",
+    "title": "Arsenal 2-1 Leeds United",
+    "home": "Arsenal",
+    "away": "Leeds United",
+    "competition": "Premier League",
+    "stage": "Matchweek 6",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Premier League · Matchweek 6"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t3.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t2.png"
+  },
+  {
+    "id": "singapore-sprint-result-oct10",
+    "type": "result",
+    "sport": "Formula 1",
+    "date": "10 Oct",
+    "time": "Final",
+    "title": "Max Verstappen wins Singapore Sprint",
+    "home": "Max Verstappen",
+    "away": "Lewis Hamilton",
+    "competition": "Formula 1",
+    "stage": "Singapore Grand Prix · Sprint",
+    "status": "Result",
+    "signals": [
+      "Official result",
+      "Verstappen P1 · Hamilton P2"
     ]
+  },
+  {
+    "id": "singapore-qualifying-result-oct10",
+    "type": "result",
+    "sport": "Formula 1",
+    "date": "10 Oct",
+    "time": "Final",
+    "title": "Max Verstappen takes Singapore Grand Prix pole",
+    "home": "Max Verstappen",
+    "away": "Charles Leclerc",
+    "competition": "Formula 1",
+    "stage": "Singapore Grand Prix · Qualifying",
+    "status": "Result",
+    "signals": [
+      "Official result",
+      "Pole 1:31.373 · Leclerc P2"
+    ]
+  },
+  {
+    "id": "singapore-practice-result-oct9",
+    "type": "result",
+    "sport": "Formula 1",
+    "date": "9 Oct",
+    "time": "Final",
+    "title": "George Russell fastest in Singapore practice",
+    "home": "George Russell",
+    "away": "Fastest lap",
+    "competition": "Formula 1",
+    "stage": "Singapore Grand Prix · Practice",
+    "status": "Result",
+    "signals": [
+      "P1 verified",
+      "1:32.274"
+    ]
+  },
+  {
+    "id": "singapore-sprint-qualifying-result-oct9",
+    "type": "result",
+    "sport": "Formula 1",
+    "date": "9 Oct",
+    "time": "Final",
+    "title": "Max Verstappen takes Singapore Sprint pole",
+    "home": "Max Verstappen",
+    "away": "Pole time",
+    "competition": "Formula 1",
+    "stage": "Singapore Grand Prix · Sprint Qualifying",
+    "status": "Result",
+    "signals": [
+      "Sprint pole verified",
+      "1:31.156"
+    ]
+  },
+  {
+    "id": "kazakhstan-faroe-islands-result-oct6",
+    "type": "result",
+    "sport": "Football",
+    "date": "6 Oct",
+    "time": "Final",
+    "title": "Kazakhstan 2-2 Faroe Islands",
+    "home": "Kazakhstan",
+    "away": "Faroe Islands",
+    "competition": "UEFA Nations League",
+    "stage": "League C · Group C3 · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 4"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/kz.png",
+    "awayLogo": "https://flagcdn.com/w160/fo.png"
+  },
+  {
+    "id": "croatia-spain-result-oct6",
+    "type": "result",
+    "sport": "Football",
+    "date": "6 Oct",
+    "time": "Final",
+    "title": "Croatia 1-2 Spain",
+    "home": "Croatia",
+    "away": "Spain",
+    "competition": "UEFA Nations League",
+    "stage": "League A · Group A3 · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 4"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/hr.png",
+    "awayLogo": "https://flagcdn.com/w160/es.png"
+  },
+  {
+    "id": "england-czechia-result-oct6",
+    "type": "result",
+    "sport": "Football",
+    "date": "6 Oct",
+    "time": "Final",
+    "title": "England 3-0 Czechia",
+    "home": "England",
+    "away": "Czechia",
+    "competition": "UEFA Nations League",
+    "stage": "League A · Group A3 · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 4"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/gb-eng.png",
+    "awayLogo": "https://flagcdn.com/w160/cz.png"
+  },
+  {
+    "id": "scotland-slovenia-result-oct6",
+    "type": "result",
+    "sport": "Football",
+    "date": "6 Oct",
+    "time": "Final",
+    "title": "Scotland 1-2 Slovenia",
+    "home": "Scotland",
+    "away": "Slovenia",
+    "competition": "UEFA Nations League",
+    "stage": "League B · Group B1 · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 4"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/gb-sct.png",
+    "awayLogo": "https://flagcdn.com/w160/si.png"
+  },
+  {
+    "id": "switzerland-north-macedonia-result-oct6",
+    "type": "result",
+    "sport": "Football",
+    "date": "6 Oct",
+    "time": "Final",
+    "title": "Switzerland 3-0 North Macedonia",
+    "home": "Switzerland",
+    "away": "North Macedonia",
+    "competition": "UEFA Nations League",
+    "stage": "League B · Group B1 · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 4"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/ch.png",
+    "awayLogo": "https://flagcdn.com/w160/mk.png"
+  },
+  {
+    "id": "albania-san-marino-result-oct6",
+    "type": "result",
+    "sport": "Football",
+    "date": "6 Oct",
+    "time": "Final",
+    "title": "Albania 2-1 San Marino",
+    "home": "Albania",
+    "away": "San Marino",
+    "competition": "UEFA Nations League",
+    "stage": "League C · Group C1 · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 4"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/al.png",
+    "awayLogo": "https://flagcdn.com/w160/sm.png"
+  },
+  {
+    "id": "belarus-finland-result-oct6",
+    "type": "result",
+    "sport": "Football",
+    "date": "6 Oct",
+    "time": "Final",
+    "title": "Belarus 1-0 Finland",
+    "home": "Belarus",
+    "away": "Finland",
+    "competition": "UEFA Nations League",
+    "stage": "League C · Group C1 · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 4"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/by.png",
+    "awayLogo": "https://flagcdn.com/w160/fi.png"
+  },
+  {
+    "id": "moldova-slovakia-result-oct6",
+    "type": "result",
+    "sport": "Football",
+    "date": "6 Oct",
+    "time": "Final",
+    "title": "Moldova 0-4 Slovakia",
+    "home": "Moldova",
+    "away": "Slovakia",
+    "competition": "UEFA Nations League",
+    "stage": "League C · Group C3 · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 4"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/md.png",
+    "awayLogo": "https://flagcdn.com/w160/sk.png"
+  },
+  {
+    "id": "luxembourg-bulgaria-result-oct6",
+    "type": "result",
+    "sport": "Football",
+    "date": "6 Oct",
+    "time": "Final",
+    "title": "Luxembourg 0-2 Bulgaria",
+    "home": "Luxembourg",
+    "away": "Bulgaria",
+    "competition": "UEFA Nations League",
+    "stage": "League C · Group C4 · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 4"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/lu.png",
+    "awayLogo": "https://flagcdn.com/w160/bg.png"
+  },
+  {
+    "id": "france-belgium-result-oct5",
+    "type": "result",
+    "sport": "Football",
+    "date": "5 Oct",
+    "time": "Final",
+    "title": "France 4-1 Belgium",
+    "home": "France",
+    "away": "Belgium",
+    "competition": "UEFA Nations League",
+    "stage": "League A · Group A1 · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 4"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/fr.png",
+    "awayLogo": "https://flagcdn.com/w160/be.png"
+  },
+  {
+    "id": "italy-turkiye-result-oct5",
+    "type": "result",
+    "sport": "Football",
+    "date": "5 Oct",
+    "time": "Final",
+    "title": "Italy 3-1 Türkiye",
+    "home": "Italy",
+    "away": "Türkiye",
+    "competition": "UEFA Nations League",
+    "stage": "League A · Group A1 · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 4"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/it.png",
+    "awayLogo": "https://flagcdn.com/w160/tr.png"
+  },
+  {
+    "id": "northern-ireland-georgia-result-oct5",
+    "type": "result",
+    "sport": "Football",
+    "date": "5 Oct",
+    "time": "Final",
+    "title": "Northern Ireland 0-0 Georgia",
+    "home": "Northern Ireland",
+    "away": "Georgia",
+    "competition": "UEFA Nations League",
+    "stage": "League B · Group B2 · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 4"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/gb-nir.png",
+    "awayLogo": "https://flagcdn.com/w160/ge.png"
+  },
+  {
+    "id": "ukraine-hungary-result-oct5",
+    "type": "result",
+    "sport": "Football",
+    "date": "5 Oct",
+    "time": "Final",
+    "title": "Ukraine 0-1 Hungary",
+    "home": "Ukraine",
+    "away": "Hungary",
+    "competition": "UEFA Nations League",
+    "stage": "League B · Group B2 · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 4"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/ua.png",
+    "awayLogo": "https://flagcdn.com/w160/hu.png"
+  },
+  {
+    "id": "cyprus-latvia-result-oct5",
+    "type": "result",
+    "sport": "Football",
+    "date": "5 Oct",
+    "time": "Final",
+    "title": "Cyprus 2-1 Latvia",
+    "home": "Cyprus",
+    "away": "Latvia",
+    "competition": "UEFA Nations League",
+    "stage": "League C · Group C2 · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 4"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/cy.png",
+    "awayLogo": "https://flagcdn.com/w160/lv.png"
+  },
+  {
+    "id": "azerbaijan-lithuania-result-oct4",
+    "type": "result",
+    "sport": "Football",
+    "date": "4 Oct",
+    "time": "Final",
+    "title": "Azerbaijan 1-0 Lithuania",
+    "home": "Azerbaijan",
+    "away": "Lithuania",
+    "competition": "UEFA Nations League",
+    "stage": "League D · Group D2 · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 4"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/az.png",
+    "awayLogo": "https://flagcdn.com/w160/lt.png"
+  },
+  {
+    "id": "kosovo-austria-result-oct4",
+    "type": "result",
+    "sport": "Football",
+    "date": "4 Oct",
+    "time": "Final",
+    "title": "Kosovo 1-1 Austria",
+    "home": "Kosovo",
+    "away": "Austria",
+    "competition": "UEFA Nations League",
+    "stage": "League B · Group B3 · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 4"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/xk.png",
+    "awayLogo": "https://flagcdn.com/w160/at.png"
+  },
+  {
+    "id": "malta-andorra-result-oct4",
+    "type": "result",
+    "sport": "Football",
+    "date": "4 Oct",
+    "time": "Final",
+    "title": "Malta 1-0 Andorra",
+    "home": "Malta",
+    "away": "Andorra",
+    "competition": "UEFA Nations League",
+    "stage": "League D · Group D1 · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 4"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/mt.png",
+    "awayLogo": "https://flagcdn.com/w160/ad.png"
+  },
+  {
+    "id": "greece-germany-result-oct4",
+    "type": "result",
+    "sport": "Football",
+    "date": "4 Oct",
+    "time": "Final",
+    "title": "Greece 0-0 Germany",
+    "home": "Greece",
+    "away": "Germany",
+    "competition": "UEFA Nations League",
+    "stage": "League A · Group A2 · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 4"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/gr.png",
+    "awayLogo": "https://flagcdn.com/w160/de.png"
+  },
+  {
+    "id": "netherlands-serbia-result-oct4",
+    "type": "result",
+    "sport": "Football",
+    "date": "4 Oct",
+    "time": "Final",
+    "title": "Netherlands 2-1 Serbia",
+    "home": "Netherlands",
+    "away": "Serbia",
+    "competition": "UEFA Nations League",
+    "stage": "League A · Group A2 · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 4"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/nl.png",
+    "awayLogo": "https://flagcdn.com/w160/rs.png"
+  },
+  {
+    "id": "portugal-norway-result-oct4",
+    "type": "result",
+    "sport": "Football",
+    "date": "4 Oct",
+    "time": "Final",
+    "title": "Portugal 2-1 Norway",
+    "home": "Portugal",
+    "away": "Norway",
+    "competition": "UEFA Nations League",
+    "stage": "League A · Group A4 · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 4"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/pt.png",
+    "awayLogo": "https://flagcdn.com/w160/no.png"
+  },
+  {
+    "id": "wales-denmark-result-oct4",
+    "type": "result",
+    "sport": "Football",
+    "date": "4 Oct",
+    "time": "Final",
+    "title": "Wales 0-1 Denmark",
+    "home": "Wales",
+    "away": "Denmark",
+    "competition": "UEFA Nations League",
+    "stage": "League A · Group A4 · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 4"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/gb-wls.png",
+    "awayLogo": "https://flagcdn.com/w160/dk.png"
+  },
+  {
+    "id": "ireland-israel-result-oct4",
+    "type": "result",
+    "sport": "Football",
+    "date": "4 Oct",
+    "time": "Final",
+    "title": "Republic of Ireland 1-1 Israel",
+    "home": "Republic of Ireland",
+    "away": "Israel",
+    "competition": "UEFA Nations League",
+    "stage": "League B · Group B3 · Matchday 4",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 4"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/ie.png",
+    "awayLogo": "https://flagcdn.com/w160/il.png"
+  },
+  {
+    "id": "finland-albania-result-oct3",
+    "type": "result",
+    "sport": "Football",
+    "date": "3 Oct",
+    "time": "Final",
+    "title": "Finland 2-1 Albania",
+    "home": "Finland",
+    "away": "Albania",
+    "competition": "UEFA Nations League",
+    "stage": "League C · Group C1 · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 3"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/fi.png",
+    "awayLogo": "https://flagcdn.com/w160/al.png"
+  },
+  {
+    "id": "croatia-england-result-oct3",
+    "type": "result",
+    "sport": "Football",
+    "date": "3 Oct",
+    "time": "Final",
+    "title": "Croatia 0-7 England",
+    "home": "Croatia",
+    "away": "England",
+    "competition": "UEFA Nations League",
+    "stage": "League A · Group A3 · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 3"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/hr.png",
+    "awayLogo": "https://flagcdn.com/w160/gb-eng.png"
+  },
+  {
+    "id": "belarus-san-marino-result-oct3",
+    "type": "result",
+    "sport": "Football",
+    "date": "3 Oct",
+    "time": "Final",
+    "title": "Belarus 4-0 San Marino",
+    "home": "Belarus",
+    "away": "San Marino",
+    "competition": "UEFA Nations League",
+    "stage": "League C · Group C1 · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 3"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/by.png",
+    "awayLogo": "https://flagcdn.com/w160/sm.png"
+  },
+  {
+    "id": "estonia-luxembourg-result-oct3",
+    "type": "result",
+    "sport": "Football",
+    "date": "3 Oct",
+    "time": "Final",
+    "title": "Estonia 1-0 Luxembourg",
+    "home": "Estonia",
+    "away": "Luxembourg",
+    "competition": "UEFA Nations League",
+    "stage": "League C · Group C4 · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 3"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/ee.png",
+    "awayLogo": "https://flagcdn.com/w160/lu.png"
+  },
+  {
+    "id": "iceland-bulgaria-result-oct3",
+    "type": "result",
+    "sport": "Football",
+    "date": "3 Oct",
+    "time": "Final",
+    "title": "Iceland 3-0 Bulgaria",
+    "home": "Iceland",
+    "away": "Bulgaria",
+    "competition": "UEFA Nations League",
+    "stage": "League C · Group C4 · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 3"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/is.png",
+    "awayLogo": "https://flagcdn.com/w160/bg.png"
+  },
+  {
+    "id": "spain-czechia-result-oct3",
+    "type": "result",
+    "sport": "Football",
+    "date": "3 Oct",
+    "time": "Final",
+    "title": "Spain 3-1 Czechia",
+    "home": "Spain",
+    "away": "Czechia",
+    "competition": "UEFA Nations League",
+    "stage": "League A · Group A3 · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 3"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/es.png",
+    "awayLogo": "https://flagcdn.com/w160/cz.png"
+  },
+  {
+    "id": "north-macedonia-scotland-result-oct3",
+    "type": "result",
+    "sport": "Football",
+    "date": "3 Oct",
+    "time": "Final",
+    "title": "North Macedonia 0-2 Scotland",
+    "home": "North Macedonia",
+    "away": "Scotland",
+    "competition": "UEFA Nations League",
+    "stage": "League B · Group B1 · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 3"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/mk.png",
+    "awayLogo": "https://flagcdn.com/w160/gb-sct.png"
+  },
+  {
+    "id": "switzerland-slovenia-result-oct3",
+    "type": "result",
+    "sport": "Football",
+    "date": "3 Oct",
+    "time": "Final",
+    "title": "Switzerland 2-1 Slovenia",
+    "home": "Switzerland",
+    "away": "Slovenia",
+    "competition": "UEFA Nations League",
+    "stage": "League B · Group B1 · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 3"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/ch.png",
+    "awayLogo": "https://flagcdn.com/w160/si.png"
+  },
+  {
+    "id": "kazakhstan-moldova-result-oct2",
+    "type": "result",
+    "sport": "Football",
+    "date": "2 Oct",
+    "time": "Final",
+    "title": "Kazakhstan 1-2 Moldova",
+    "home": "Kazakhstan",
+    "away": "Moldova",
+    "competition": "UEFA Nations League",
+    "stage": "League C · Group C3 · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 3"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/kz.png",
+    "awayLogo": "https://flagcdn.com/w160/md.png"
+  },
+  {
+    "id": "cyprus-armenia-result-oct2",
+    "type": "result",
+    "sport": "Football",
+    "date": "2 Oct",
+    "time": "Final",
+    "title": "Cyprus 2-0 Armenia",
+    "home": "Cyprus",
+    "away": "Armenia",
+    "competition": "UEFA Nations League",
+    "stage": "League C · Group C2 · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 3"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/cy.png",
+    "awayLogo": "https://flagcdn.com/w160/am.png"
+  },
+  {
+    "id": "belgium-turkiye-result-oct2",
+    "type": "result",
+    "sport": "Football",
+    "date": "2 Oct",
+    "time": "Final",
+    "title": "Belgium 3-0 Türkiye",
+    "home": "Belgium",
+    "away": "Türkiye",
+    "competition": "UEFA Nations League",
+    "stage": "League A · Group A1 · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 3"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/be.png",
+    "awayLogo": "https://flagcdn.com/w160/tr.png"
+  },
+  {
+    "id": "france-italy-result-oct2",
+    "type": "result",
+    "sport": "Football",
+    "date": "2 Oct",
+    "time": "Final",
+    "title": "France 1-1 Italy",
+    "home": "France",
+    "away": "Italy",
+    "competition": "UEFA Nations League",
+    "stage": "League A · Group A1 · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 3"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/fr.png",
+    "awayLogo": "https://flagcdn.com/w160/it.png"
+  },
+  {
+    "id": "hungary-georgia-result-oct2",
+    "type": "result",
+    "sport": "Football",
+    "date": "2 Oct",
+    "time": "Final",
+    "title": "Hungary 1-0 Georgia",
+    "home": "Hungary",
+    "away": "Georgia",
+    "competition": "UEFA Nations League",
+    "stage": "League B · Group B2 · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 3"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/hu.png",
+    "awayLogo": "https://flagcdn.com/w160/ge.png"
+  },
+  {
+    "id": "ukraine-northern-ireland-result-oct2",
+    "type": "result",
+    "sport": "Football",
+    "date": "2 Oct",
+    "time": "Final",
+    "title": "Ukraine 0-3 Northern Ireland",
+    "home": "Ukraine",
+    "away": "Northern Ireland",
+    "competition": "UEFA Nations League",
+    "stage": "League B · Group B2 · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 3"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/ua.png",
+    "awayLogo": "https://flagcdn.com/w160/gb-nir.png"
+  },
+  {
+    "id": "bosnia-sweden-result-oct2",
+    "type": "result",
+    "sport": "Football",
+    "date": "2 Oct",
+    "time": "Final",
+    "title": "Bosnia and Herzegovina 1-1 Sweden",
+    "home": "Bosnia and Herzegovina",
+    "away": "Sweden",
+    "competition": "UEFA Nations League",
+    "stage": "League B · Group B4 · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 3"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/ba.png",
+    "awayLogo": "https://flagcdn.com/w160/se.png"
+  },
+  {
+    "id": "poland-romania-result-oct2",
+    "type": "result",
+    "sport": "Football",
+    "date": "2 Oct",
+    "time": "Final",
+    "title": "Poland 6-0 Romania",
+    "home": "Poland",
+    "away": "Romania",
+    "competition": "UEFA Nations League",
+    "stage": "League B · Group B4 · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 3"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/pl.png",
+    "awayLogo": "https://flagcdn.com/w160/ro.png"
+  },
+  {
+    "id": "latvia-montenegro-result-oct2",
+    "type": "result",
+    "sport": "Football",
+    "date": "2 Oct",
+    "time": "Final",
+    "title": "Latvia 1-2 Montenegro",
+    "home": "Latvia",
+    "away": "Montenegro",
+    "competition": "UEFA Nations League",
+    "stage": "League C · Group C2 · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 3"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/lv.png",
+    "awayLogo": "https://flagcdn.com/w160/me.png"
+  },
+  {
+    "id": "faroe-slovakia-result-oct2",
+    "type": "result",
+    "sport": "Football",
+    "date": "2 Oct",
+    "time": "Final",
+    "title": "Faroe Islands 1-1 Slovakia",
+    "home": "Faroe Islands",
+    "away": "Slovakia",
+    "competition": "UEFA Nations League",
+    "stage": "League C · Group C3 · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 3"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/fo.png",
+    "awayLogo": "https://flagcdn.com/w160/sk.png"
+  },
+  {
+    "id": "azerbaijan-liechtenstein-result-oct1",
+    "type": "result",
+    "sport": "Football",
+    "date": "1 Oct",
+    "time": "Final",
+    "title": "Azerbaijan 0-0 Liechtenstein",
+    "home": "Azerbaijan",
+    "away": "Liechtenstein",
+    "competition": "UEFA Nations League",
+    "stage": "League D · Group D2 · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 3"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/az.png",
+    "awayLogo": "https://flagcdn.com/w160/li.png"
+  },
+  {
+    "id": "germany-serbia-result-oct1",
+    "type": "result",
+    "sport": "Football",
+    "date": "1 Oct",
+    "time": "Final",
+    "title": "Germany 2-0 Serbia",
+    "home": "Germany",
+    "away": "Serbia",
+    "competition": "UEFA Nations League",
+    "stage": "League A · Group A2 · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 3"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/de.png",
+    "awayLogo": "https://flagcdn.com/w160/rs.png"
+  },
+  {
+    "id": "greece-netherlands-result-oct1",
+    "type": "result",
+    "sport": "Football",
+    "date": "1 Oct",
+    "time": "Final",
+    "title": "Greece 2-2 Netherlands",
+    "home": "Greece",
+    "away": "Netherlands",
+    "competition": "UEFA Nations League",
+    "stage": "League A · Group A2 · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 3"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/gr.png",
+    "awayLogo": "https://flagcdn.com/w160/nl.png"
+  },
+  {
+    "id": "denmark-portugal-result-oct1",
+    "type": "result",
+    "sport": "Football",
+    "date": "1 Oct",
+    "time": "Final",
+    "title": "Denmark 2-4 Portugal",
+    "home": "Denmark",
+    "away": "Portugal",
+    "competition": "UEFA Nations League",
+    "stage": "League A · Group A4 · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 3"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/dk.png",
+    "awayLogo": "https://flagcdn.com/w160/pt.png"
+  },
+  {
+    "id": "wales-norway-result-oct1",
+    "type": "result",
+    "sport": "Football",
+    "date": "1 Oct",
+    "time": "Final",
+    "title": "Wales 2-1 Norway",
+    "home": "Wales",
+    "away": "Norway",
+    "competition": "UEFA Nations League",
+    "stage": "League A · Group A4 · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 3"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/gb-wls.png",
+    "awayLogo": "https://flagcdn.com/w160/no.png"
+  },
+  {
+    "id": "israel-kosovo-result-oct1",
+    "type": "result",
+    "sport": "Football",
+    "date": "1 Oct",
+    "time": "Final",
+    "title": "Israel 0-0 Kosovo",
+    "home": "Israel",
+    "away": "Kosovo",
+    "competition": "UEFA Nations League",
+    "stage": "League B · Group B3 · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 3"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/il.png",
+    "awayLogo": "https://flagcdn.com/w160/xk.png"
+  },
+  {
+    "id": "ireland-austria-result-oct1",
+    "type": "result",
+    "sport": "Football",
+    "date": "1 Oct",
+    "time": "Final",
+    "title": "Republic of Ireland 2-2 Austria",
+    "home": "Republic of Ireland",
+    "away": "Austria",
+    "competition": "UEFA Nations League",
+    "stage": "League B · Group B3 · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 3"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/ie.png",
+    "awayLogo": "https://flagcdn.com/w160/at.png"
+  },
+  {
+    "id": "malta-gibraltar-result-oct1",
+    "type": "result",
+    "sport": "Football",
+    "date": "1 Oct",
+    "time": "Final",
+    "title": "Malta 1-1 Gibraltar",
+    "home": "Malta",
+    "away": "Gibraltar",
+    "competition": "UEFA Nations League",
+    "stage": "League D · Group D1 · Matchday 3",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 3"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/mt.png",
+    "awayLogo": "https://flagcdn.com/w160/gi.png"
+  },
+  {
+    "id": "georgia-ukraine-result-sep28",
+    "type": "result",
+    "sport": "Football",
+    "date": "28 Sep",
+    "time": "Final",
+    "title": "Georgia 0-0 Ukraine",
+    "home": "Georgia",
+    "away": "Ukraine",
+    "competition": "UEFA Nations League",
+    "stage": "League B · Group B2 · Matchday 2",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 2"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/ge.png",
+    "awayLogo": "https://flagcdn.com/w160/ua.png"
+  },
+  {
+    "id": "armenia-montenegro-result-sep28",
+    "type": "result",
+    "sport": "Football",
+    "date": "28 Sep",
+    "time": "Final",
+    "title": "Armenia 2-3 Montenegro",
+    "home": "Armenia",
+    "away": "Montenegro",
+    "competition": "UEFA Nations League",
+    "stage": "League C · Group C2 · Matchday 2",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 2"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/am.png",
+    "awayLogo": "https://flagcdn.com/w160/me.png"
+  },
+  {
+    "id": "latvia-cyprus-result-sep28",
+    "type": "result",
+    "sport": "Football",
+    "date": "28 Sep",
+    "time": "Final",
+    "title": "Latvia 0-0 Cyprus",
+    "home": "Latvia",
+    "away": "Cyprus",
+    "competition": "UEFA Nations League",
+    "stage": "League C · Group C2 · Matchday 2",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 2"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/lv.png",
+    "awayLogo": "https://flagcdn.com/w160/cy.png"
+  },
+  {
+    "id": "belgium-france-result-sep28",
+    "type": "result",
+    "sport": "Football",
+    "date": "28 Sep",
+    "time": "Final",
+    "title": "Belgium 0-1 France",
+    "home": "Belgium",
+    "away": "France",
+    "competition": "UEFA Nations League",
+    "stage": "League A · Group A1 · Matchday 2",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 2"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/be.png",
+    "awayLogo": "https://flagcdn.com/w160/fr.png"
+  },
+  {
+    "id": "turkiye-italy-result-sep28",
+    "type": "result",
+    "sport": "Football",
+    "date": "28 Sep",
+    "time": "Final",
+    "title": "Türkiye 1-4 Italy",
+    "home": "Türkiye",
+    "away": "Italy",
+    "competition": "UEFA Nations League",
+    "stage": "League A · Group A1 · Matchday 2",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 2"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/tr.png",
+    "awayLogo": "https://flagcdn.com/w160/it.png"
+  },
+  {
+    "id": "northern-ireland-hungary-result-sep28",
+    "type": "result",
+    "sport": "Football",
+    "date": "28 Sep",
+    "time": "Final",
+    "title": "Northern Ireland 0-0 Hungary",
+    "home": "Northern Ireland",
+    "away": "Hungary",
+    "competition": "UEFA Nations League",
+    "stage": "League B · Group B2 · Matchday 2",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 2"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/gb-nir.png",
+    "awayLogo": "https://flagcdn.com/w160/hu.png"
+  },
+  {
+    "id": "romania-bosnia-result-sep28",
+    "type": "result",
+    "sport": "Football",
+    "date": "28 Sep",
+    "time": "Final",
+    "title": "Romania 2-4 Bosnia and Herzegovina",
+    "home": "Romania",
+    "away": "Bosnia and Herzegovina",
+    "competition": "UEFA Nations League",
+    "stage": "League B · Group B4 · Matchday 2",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 2"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/ro.png",
+    "awayLogo": "https://flagcdn.com/w160/ba.png"
+  },
+  {
+    "id": "sweden-poland-result-sep28",
+    "type": "result",
+    "sport": "Football",
+    "date": "28 Sep",
+    "time": "Final",
+    "title": "Sweden 3-1 Poland",
+    "home": "Sweden",
+    "away": "Poland",
+    "competition": "UEFA Nations League",
+    "stage": "League B · Group B4 · Matchday 2",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 2"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/se.png",
+    "awayLogo": "https://flagcdn.com/w160/pl.png"
+  },
+  {
+    "id": "finland-belarus-result-sep29",
+    "type": "result",
+    "sport": "Football",
+    "date": "29 Sep",
+    "time": "Final",
+    "title": "Finland 0-0 Belarus",
+    "home": "Finland",
+    "away": "Belarus",
+    "competition": "UEFA Nations League",
+    "stage": "League C · Group C1 · Matchday 2",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 2"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/fi.png",
+    "awayLogo": "https://flagcdn.com/w160/by.png"
+  },
+  {
+    "id": "moldova-faroe-result-sep29",
+    "type": "result",
+    "sport": "Football",
+    "date": "29 Sep",
+    "time": "Final",
+    "title": "Moldova 1-1 Faroe Islands",
+    "home": "Moldova",
+    "away": "Faroe Islands",
+    "competition": "UEFA Nations League",
+    "stage": "League C · Group C3 · Matchday 2",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 2"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/md.png",
+    "awayLogo": "https://flagcdn.com/w160/fo.png"
+  },
+  {
+    "id": "czechia-england-result-sep29",
+    "type": "result",
+    "sport": "Football",
+    "date": "29 Sep",
+    "time": "Final",
+    "title": "Czechia 0-2 England",
+    "home": "Czechia",
+    "away": "England",
+    "competition": "UEFA Nations League",
+    "stage": "League A · Group A3 · Matchday 2",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 2"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/cz.png",
+    "awayLogo": "https://flagcdn.com/w160/gb-eng.png"
+  },
+  {
+    "id": "spain-croatia-result-sep29",
+    "type": "result",
+    "sport": "Football",
+    "date": "29 Sep",
+    "time": "Final",
+    "title": "Spain 4-1 Croatia",
+    "home": "Spain",
+    "away": "Croatia",
+    "competition": "UEFA Nations League",
+    "stage": "League A · Group A3 · Matchday 2",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 2"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/es.png",
+    "awayLogo": "https://flagcdn.com/w160/hr.png"
+  },
+  {
+    "id": "scotland-switzerland-result-sep29",
+    "type": "result",
+    "sport": "Football",
+    "date": "29 Sep",
+    "time": "Final",
+    "title": "Scotland 0-3 Switzerland",
+    "home": "Scotland",
+    "away": "Switzerland",
+    "competition": "UEFA Nations League",
+    "stage": "League B · Group B1 · Matchday 2",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 2"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/gb-sct.png",
+    "awayLogo": "https://flagcdn.com/w160/ch.png"
+  },
+  {
+    "id": "slovenia-north-macedonia-result-sep29",
+    "type": "result",
+    "sport": "Football",
+    "date": "29 Sep",
+    "time": "Final",
+    "title": "Slovenia 2-0 North Macedonia",
+    "home": "Slovenia",
+    "away": "North Macedonia",
+    "competition": "UEFA Nations League",
+    "stage": "League B · Group B1 · Matchday 2",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 2"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/si.png",
+    "awayLogo": "https://flagcdn.com/w160/mk.png"
+  },
+  {
+    "id": "san-marino-albania-result-sep29",
+    "type": "result",
+    "sport": "Football",
+    "date": "29 Sep",
+    "time": "Final",
+    "title": "San Marino 0-3 Albania",
+    "home": "San Marino",
+    "away": "Albania",
+    "competition": "UEFA Nations League",
+    "stage": "League C · Group C1 · Matchday 2",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 2"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/sm.png",
+    "awayLogo": "https://flagcdn.com/w160/al.png"
+  },
+  {
+    "id": "slovakia-kazakhstan-result-sep29",
+    "type": "result",
+    "sport": "Football",
+    "date": "29 Sep",
+    "time": "Final",
+    "title": "Slovakia 2-1 Kazakhstan",
+    "home": "Slovakia",
+    "away": "Kazakhstan",
+    "competition": "UEFA Nations League",
+    "stage": "League C · Group C3 · Matchday 2",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 2"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/sk.png",
+    "awayLogo": "https://flagcdn.com/w160/kz.png"
+  },
+  {
+    "id": "bulgaria-estonia-result-sep29",
+    "type": "result",
+    "sport": "Football",
+    "date": "29 Sep",
+    "time": "Final",
+    "title": "Bulgaria 0-0 Estonia",
+    "home": "Bulgaria",
+    "away": "Estonia",
+    "competition": "UEFA Nations League",
+    "stage": "League C · Group C4 · Matchday 2",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 2"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/bg.png",
+    "awayLogo": "https://flagcdn.com/w160/ee.png"
+  },
+  {
+    "id": "luxembourg-iceland-result-sep29",
+    "type": "result",
+    "sport": "Football",
+    "date": "29 Sep",
+    "time": "Final",
+    "title": "Luxembourg 0-3 Iceland",
+    "home": "Luxembourg",
+    "away": "Iceland",
+    "competition": "UEFA Nations League",
+    "stage": "League C · Group C4 · Matchday 2",
+    "status": "Result",
+    "signals": [
+      "Final score verified",
+      "Matchday 2"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/lu.png",
+    "awayLogo": "https://flagcdn.com/w160/is.png"
+  },
+  {
+    "id": "lithuania-azerbaijan-result-sep27",
+    "type": "result",
+    "sport": "Football",
+    "date": "27 Sep",
+    "time": "Final",
+    "title": "Lithuania 1-1 Azerbaijan",
+    "home": "Lithuania",
+    "away": "Azerbaijan",
+    "competition": "UEFA Nations League",
+    "stage": "League D · Group D2 · Matchday 2",
+    "status": "Result",
+    "signals": [
+      "Final score confirmed by UEFA",
+      "Matchday 2"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/lt.png",
+    "awayLogo": "https://flagcdn.com/w160/az.png"
+  },
+  {
+    "id": "serbia-netherlands-result-sep27",
+    "type": "result",
+    "sport": "Football",
+    "date": "27 Sep",
+    "time": "Final",
+    "title": "Serbia 1-2 Netherlands",
+    "home": "Serbia",
+    "away": "Netherlands",
+    "competition": "UEFA Nations League",
+    "stage": "League A · Group A2 · Matchday 2",
+    "status": "Result",
+    "signals": [
+      "Final score confirmed by UEFA",
+      "Matchday 2"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/rs.png",
+    "awayLogo": "https://flagcdn.com/w160/nl.png"
+  },
+  {
+    "id": "denmark-wales-result-sep27",
+    "type": "result",
+    "sport": "Football",
+    "date": "27 Sep",
+    "time": "Final",
+    "title": "Denmark 2-0 Wales",
+    "home": "Denmark",
+    "away": "Wales",
+    "competition": "UEFA Nations League",
+    "stage": "League A · Group A4 · Matchday 2",
+    "status": "Result",
+    "signals": [
+      "Final score confirmed by UEFA",
+      "Matchday 2"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/dk.png",
+    "awayLogo": "https://flagcdn.com/w160/gb-wls.png"
+  },
+  {
+    "id": "austria-kosovo-result-sep27",
+    "type": "result",
+    "sport": "Football",
+    "date": "27 Sep",
+    "time": "Final",
+    "title": "Austria 3-1 Kosovo",
+    "home": "Austria",
+    "away": "Kosovo",
+    "competition": "UEFA Nations League",
+    "stage": "League B · Group B3 · Matchday 2",
+    "status": "Result",
+    "signals": [
+      "Final score confirmed by UEFA",
+      "Matchday 2"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/at.png",
+    "awayLogo": "https://flagcdn.com/w160/xk.png"
+  },
+  {
+    "id": "gibraltar-andorra-result-sep27",
+    "type": "result",
+    "sport": "Football",
+    "date": "27 Sep",
+    "time": "Final",
+    "title": "Gibraltar 0-0 Andorra",
+    "home": "Gibraltar",
+    "away": "Andorra",
+    "competition": "UEFA Nations League",
+    "stage": "League D · Group D1 · Matchday 2",
+    "status": "Result",
+    "signals": [
+      "Final score confirmed by UEFA",
+      "Matchday 2"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/gi.png",
+    "awayLogo": "https://flagcdn.com/w160/ad.png"
+  },
+  {
+    "id": "germany-greece-result-sep27",
+    "type": "result",
+    "sport": "Football",
+    "date": "27 Sep",
+    "time": "Final",
+    "title": "Germany 0-1 Greece",
+    "home": "Germany",
+    "away": "Greece",
+    "competition": "UEFA Nations League",
+    "stage": "League A · Group A2 · Matchday 2",
+    "status": "Result",
+    "signals": [
+      "Final score confirmed by UEFA",
+      "Matchday 2"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/de.png",
+    "awayLogo": "https://flagcdn.com/w160/gr.png"
+  },
+  {
+    "id": "norway-portugal-result-sep27",
+    "type": "result",
+    "sport": "Football",
+    "date": "27 Sep",
+    "time": "Final",
+    "title": "Norway 1-2 Portugal",
+    "home": "Norway",
+    "away": "Portugal",
+    "competition": "UEFA Nations League",
+    "stage": "League A · Group A4 · Matchday 2",
+    "status": "Result",
+    "signals": [
+      "Final score confirmed by UEFA",
+      "Matchday 2"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/no.png",
+    "awayLogo": "https://flagcdn.com/w160/pt.png"
+  },
+  {
+    "id": "israel-ireland-result-sep27",
+    "type": "result",
+    "sport": "Football",
+    "date": "27 Sep",
+    "time": "Final",
+    "title": "Israel 0-3 Republic of Ireland",
+    "home": "Israel",
+    "away": "Republic of Ireland",
+    "competition": "UEFA Nations League",
+    "stage": "League B · Group B3 · Matchday 2",
+    "status": "Result",
+    "signals": [
+      "Final score confirmed by UEFA",
+      "Matchday 2"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/il.png",
+    "awayLogo": "https://flagcdn.com/w160/ie.png"
+  },
+  {
+    "id": "norway-denmark-result-sep24",
+    "type": "result",
+    "sport": "Football",
+    "date": "24 Sep",
+    "time": "Final",
+    "title": "Norway 3-2 Denmark",
+    "home": "Norway",
+    "away": "Denmark",
+    "competition": "UEFA Nations League",
+    "stage": "League A · Group A4 · Matchday 1",
+    "status": "Result",
+    "signals": [
+      "Final score confirmed by UEFA",
+      "Matchday 1"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/no.png",
+    "awayLogo": "https://flagcdn.com/w160/dk.png"
+  },
+  {
+    "id": "england-spain-result-sep26",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Sep",
+    "time": "Final",
+    "title": "England 2-3 Spain",
+    "home": "England",
+    "away": "Spain",
+    "competition": "UEFA Nations League",
+    "stage": "League A · Group A3 · Matchday 1",
+    "status": "Result",
+    "signals": [
+      "Final score confirmed by UEFA",
+      "Matchday 1"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/gb-eng.png",
+    "awayLogo": "https://flagcdn.com/w160/es.png"
+  },
+  {
+    "id": "czechia-croatia-result-sep26",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Sep",
+    "time": "Final",
+    "title": "Czechia 1-2 Croatia",
+    "home": "Czechia",
+    "away": "Croatia",
+    "competition": "UEFA Nations League",
+    "stage": "League A · Group A3 · Matchday 1",
+    "status": "Result",
+    "signals": [
+      "Final score confirmed by UEFA",
+      "Matchday 1"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/cz.png",
+    "awayLogo": "https://flagcdn.com/w160/hr.png"
+  },
+  {
+    "id": "slovenia-scotland-result-sep26",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Sep",
+    "time": "Final",
+    "title": "Slovenia 0-0 Scotland",
+    "home": "Slovenia",
+    "away": "Scotland",
+    "competition": "UEFA Nations League",
+    "stage": "League B · Group B1 · Matchday 1",
+    "status": "Result",
+    "signals": [
+      "Final score confirmed by UEFA",
+      "Matchday 1"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/si.png",
+    "awayLogo": "https://flagcdn.com/w160/gb-sct.png"
+  },
+  {
+    "id": "north-macedonia-switzerland-result-sep26",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Sep",
+    "time": "Final",
+    "title": "North Macedonia 0-3 Switzerland",
+    "home": "North Macedonia",
+    "away": "Switzerland",
+    "competition": "UEFA Nations League",
+    "stage": "League B · Group B1 · Matchday 1",
+    "status": "Result",
+    "signals": [
+      "Final score confirmed by UEFA",
+      "Matchday 1"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/mk.png",
+    "awayLogo": "https://flagcdn.com/w160/ch.png"
+  },
+  {
+    "id": "san-marino-finland-result-sep26",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Sep",
+    "time": "Final",
+    "title": "San Marino 0-7 Finland",
+    "home": "San Marino",
+    "away": "Finland",
+    "competition": "UEFA Nations League",
+    "stage": "League C · Group C1 · Matchday 1",
+    "status": "Result",
+    "signals": [
+      "Final score confirmed by UEFA",
+      "Matchday 1"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/sm.png",
+    "awayLogo": "https://flagcdn.com/w160/fi.png"
+  },
+  {
+    "id": "albania-belarus-result-sep26",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Sep",
+    "time": "Final",
+    "title": "Albania 2-0 Belarus",
+    "home": "Albania",
+    "away": "Belarus",
+    "competition": "UEFA Nations League",
+    "stage": "League C · Group C1 · Matchday 1",
+    "status": "Result",
+    "signals": [
+      "Final score confirmed by UEFA",
+      "Matchday 1"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/al.png",
+    "awayLogo": "https://flagcdn.com/w160/by.png"
+  },
+  {
+    "id": "faroe-kazakhstan-result-sep26",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Sep",
+    "time": "Final",
+    "title": "Faroe Islands 1-1 Kazakhstan",
+    "home": "Faroe Islands",
+    "away": "Kazakhstan",
+    "competition": "UEFA Nations League",
+    "stage": "League C · Group C3 · Matchday 1",
+    "status": "Result",
+    "signals": [
+      "Final score confirmed by UEFA",
+      "Matchday 1"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/fo.png",
+    "awayLogo": "https://flagcdn.com/w160/kz.png"
+  },
+  {
+    "id": "slovakia-moldova-result-sep26",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Sep",
+    "time": "Final",
+    "title": "Slovakia 2-0 Moldova",
+    "home": "Slovakia",
+    "away": "Moldova",
+    "competition": "UEFA Nations League",
+    "stage": "League C · Group C3 · Matchday 1",
+    "status": "Result",
+    "signals": [
+      "Final score confirmed by UEFA",
+      "Matchday 1"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/sk.png",
+    "awayLogo": "https://flagcdn.com/w160/md.png"
+  },
+  {
+    "id": "bulgaria-luxembourg-result-sep26",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Sep",
+    "time": "Final",
+    "title": "Bulgaria 1-2 Luxembourg",
+    "home": "Bulgaria",
+    "away": "Luxembourg",
+    "competition": "UEFA Nations League",
+    "stage": "League C · Group C4 · Matchday 1",
+    "status": "Result",
+    "signals": [
+      "Final score confirmed by UEFA",
+      "Matchday 1"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/bg.png",
+    "awayLogo": "https://flagcdn.com/w160/lu.png"
+  },
+  {
+    "id": "iceland-estonia-result-sep26",
+    "type": "result",
+    "sport": "Football",
+    "date": "26 Sep",
+    "time": "Final",
+    "title": "Iceland 1-1 Estonia",
+    "home": "Iceland",
+    "away": "Estonia",
+    "competition": "UEFA Nations League",
+    "stage": "League C · Group C4 · Matchday 1",
+    "status": "Result",
+    "signals": [
+      "Final score confirmed by UEFA",
+      "Matchday 1"
+    ],
+    "homeLogo": "https://flagcdn.com/w160/is.png",
+    "awayLogo": "https://flagcdn.com/w160/ee.png"
+  },
+  {
+    "id": "man-city-sunderland-result-sep20",
+    "type": "result",
+    "sport": "Football",
+    "date": "20 Sep",
+    "time": "Final",
+    "title": "Manchester City 5-3 Sunderland",
+    "home": "Manchester City",
+    "away": "Sunderland",
+    "competition": "Premier League",
+    "stage": "Matchweek 5",
+    "status": "Result",
+    "signals": [
+      "Manchester City maintained a perfect league start",
+      "Semenyo scored twice; Haaland sealed the win",
+      "Brobbey scored a hat-trick for Sunderland"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t43.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t56.png"
+  },
+  {
+    "id": "bournemouth-liverpool-result-sep20",
+    "type": "result",
+    "sport": "Football",
+    "date": "20 Sep",
+    "time": "Final",
+    "title": "Bournemouth 0-1 Liverpool",
+    "home": "Bournemouth",
+    "away": "Liverpool",
+    "competition": "Premier League",
+    "stage": "Matchweek 5",
+    "status": "Result",
+    "signals": [
+      "Alexander Isak scored the winner",
+      "Liverpool remain unbeaten"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t91.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t14.png"
+  },
+  {
+    "id": "leeds-palace-result-sep20",
+    "type": "result",
+    "sport": "Football",
+    "date": "20 Sep",
+    "time": "Final",
+    "title": "Leeds United 0-0 Crystal Palace",
+    "home": "Leeds United",
+    "away": "Crystal Palace",
+    "competition": "Premier League",
+    "stage": "Matchweek 5",
+    "status": "Result",
+    "signals": [
+      "Leeds remain unbeaten",
+      "Crystal Palace kept their first clean sheet"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t2.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t31.png"
+  },
+  {
+    "id": "fulham-man-united-result-sep20",
+    "type": "result",
+    "sport": "Football",
+    "date": "20 Sep",
+    "time": "Final",
+    "title": "Fulham 1-1 Manchester United",
+    "home": "Fulham",
+    "away": "Manchester United",
+    "competition": "Premier League",
+    "stage": "Matchweek 5",
+    "status": "Result",
+    "signals": [
+      "Matheus Cunha equalised late",
+      "Fulham remain winless"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t54.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t1.png"
   }
 ];
 function normalizeAlias(value){return String(value||"").toLowerCase().replace(/&/g,"and").replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"")}

@@ -37,7 +37,7 @@ function updateNewsPageLabels() {
   document.title = "World Sports News | Betforecast.ai";
   const k = document.querySelector(".news-title-strip span"),
     t = document.querySelector(".news-title-strip h1");
-  if (k) k.textContent = "World Sports News · 12 Dec 2026";
+  if (k) k.textContent = "World Sports News · 13 Dec 2026";
   if (t) t.textContent = "World sports · latest verified updates";
   const heads = document.querySelectorAll(".news-sidebar-v2 .panel-head h2");
   if (heads[0]) heads[0].textContent = "Top Categories";
@@ -48,10 +48,10 @@ function updateNewsPageLabels() {
     c.innerHTML = `<a class="sidebar-link-card" href="news.html#football">Football</a><a class="sidebar-link-card" href="news.html#tennis">Tennis</a><a class="sidebar-link-card" href="news.html#cycling">Cycling</a><a class="sidebar-link-card" href="news.html#f1">Formula 1</a><a class="sidebar-link-card" href="news.html#transfers">Transfers</a><a class="sidebar-link-card" href="news.html#ai-sports">AI Sports</a>`;
   const tr = document.querySelector(".trending-list");
   if (tr)
-    tr.innerHTML = `<a class="sidebar-link-card" href="match.html?id=lazio-roma-dec13">Lazio–Roma · 12:30 EET</a><a class="sidebar-link-card" href="results.html">Man City 3–3 Chelsea</a><a class="sidebar-link-card" href="results.html">Málaga 0–6 Barcelona</a><a class="sidebar-link-card" href="results.html">Brentford win 2–0 at Fulham</a><a class="sidebar-link-card" href="standings.html">Updated Premier League table</a>`;
+    tr.innerHTML = `<a class="sidebar-link-card" href="match.html?id=atalanta-genoa-dec14">Atalanta–Genoa · 18:30 EET</a><a class="sidebar-link-card" href="results.html">Aston Villa win 6–0</a><a class="sidebar-link-card" href="results.html">Real Madrid 5–0 Osasuna</a><a class="sidebar-link-card" href="results.html">Hoffenheim beat Bayern 3–1</a><a class="sidebar-link-card" href="standings.html">Updated Premier League table</a>`;
   const f = document.querySelector(".news-focus-box");
   if (f)
-    f.innerHTML = `<strong>Latest verified sports focus</strong><p>Four Premier League results from 12 December are confirmed; Sunday’s remaining fixtures and major European matches are now in focus.</p>`;
+    f.innerHTML = `<strong>Latest verified sports focus</strong><p>Nineteen final scores from 13 December are confirmed; Monday’s four major-league fixtures are now in focus.</p>`;
 }
 async function loadCachedNews() {
   const f = document.getElementById("featured-story"),

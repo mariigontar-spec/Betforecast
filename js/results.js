@@ -5,6 +5,215 @@
   if (!grid) return;
   const GLOBAL_RESULTS = [
   {
+    "round": "Football · Serie A Matchday 15",
+    "status": "FINAL",
+    "homeName": "Lazio",
+    "awayName": "Roma",
+    "homeGoals": "2",
+    "awayGoals": "1",
+    "venue": "Serie A",
+    "date": "13 Dec",
+    "href": "match.html?id=lazio-roma-dec13"
+  },
+  {
+    "round": "Football · Serie A Matchday 15",
+    "status": "FINAL",
+    "homeName": "Inter",
+    "awayName": "Torino",
+    "homeGoals": "3",
+    "awayGoals": "3",
+    "venue": "Serie A",
+    "date": "13 Dec",
+    "href": "match.html?id=inter-torino-dec13"
+  },
+  {
+    "round": "Football · Serie A Matchday 15",
+    "status": "FINAL",
+    "homeName": "Parma",
+    "awayName": "Fiorentina",
+    "homeGoals": "1",
+    "awayGoals": "0",
+    "venue": "Serie A",
+    "date": "13 Dec",
+    "href": "match.html?id=parma-fiorentina-dec13"
+  },
+  {
+    "round": "Football · Serie A Matchday 15",
+    "status": "FINAL",
+    "homeName": "Napoli",
+    "awayName": "AC Milan",
+    "homeGoals": "1",
+    "awayGoals": "1",
+    "venue": "Serie A",
+    "date": "13 Dec",
+    "href": "match.html?id=napoli-milan-dec13"
+  },
+  {
+    "round": "Football · La Liga Matchday 16",
+    "status": "FINAL",
+    "homeName": "Atlético Madrid",
+    "awayName": "Valencia",
+    "homeGoals": "2",
+    "awayGoals": "2",
+    "venue": "La Liga",
+    "date": "13 Dec",
+    "href": "match.html?id=atletico-valencia-dec13"
+  },
+  {
+    "round": "Football · La Liga Matchday 16",
+    "status": "FINAL",
+    "homeName": "Deportivo La Coruña",
+    "awayName": "Athletic Club",
+    "homeGoals": "1",
+    "awayGoals": "1",
+    "venue": "La Liga",
+    "date": "13 Dec",
+    "href": "match.html?id=deportivo-athletic-dec13"
+  },
+  {
+    "round": "Football · La Liga Matchday 16",
+    "status": "FINAL",
+    "homeName": "Real Sociedad",
+    "awayName": "Getafe",
+    "homeGoals": "2",
+    "awayGoals": "0",
+    "venue": "La Liga",
+    "date": "13 Dec",
+    "href": "match.html?id=real-sociedad-getafe-dec13"
+  },
+  {
+    "round": "Football · La Liga Matchday 16",
+    "status": "FINAL",
+    "homeName": "Real Madrid",
+    "awayName": "Osasuna",
+    "homeGoals": "5",
+    "awayGoals": "0",
+    "venue": "La Liga",
+    "date": "13 Dec",
+    "href": "match.html?id=real-madrid-osasuna-dec13"
+  },
+  {
+    "round": "Football · Premier League Matchweek 15",
+    "status": "FINAL",
+    "homeName": "Arsenal",
+    "awayName": "Bournemouth",
+    "homeGoals": "4",
+    "awayGoals": "1",
+    "venue": "Premier League",
+    "date": "13 Dec",
+    "href": "match.html?id=arsenal-bournemouth-dec13"
+  },
+  {
+    "round": "Football · Premier League Matchweek 15",
+    "status": "FINAL",
+    "homeName": "Brighton",
+    "awayName": "Everton",
+    "homeGoals": "2",
+    "awayGoals": "1",
+    "venue": "Premier League",
+    "date": "13 Dec",
+    "href": "match.html?id=brighton-everton-dec13"
+  },
+  {
+    "round": "Football · Premier League Matchweek 15",
+    "status": "FINAL",
+    "homeName": "Sunderland",
+    "awayName": "Nottm Forest",
+    "homeGoals": "2",
+    "awayGoals": "2",
+    "venue": "Premier League",
+    "date": "13 Dec",
+    "href": "match.html?id=sunderland-forest-dec13"
+  },
+  {
+    "round": "Football · Premier League Matchweek 15",
+    "status": "FINAL",
+    "homeName": "Coventry City",
+    "awayName": "Aston Villa",
+    "homeGoals": "0",
+    "awayGoals": "6",
+    "venue": "Premier League",
+    "date": "13 Dec",
+    "href": "match.html?id=coventry-aston-villa-dec13"
+  },
+  {
+    "round": "Football · Premier League Matchweek 15",
+    "status": "FINAL",
+    "homeName": "Crystal Palace",
+    "awayName": "Manchester United",
+    "homeGoals": "2",
+    "awayGoals": "1",
+    "venue": "Premier League",
+    "date": "13 Dec",
+    "href": "match.html?id=crystal-palace-man-utd-dec13"
+  },
+  {
+    "round": "Football · Bundesliga Matchday 13",
+    "status": "FINAL",
+    "homeName": "Mainz 05",
+    "awayName": "Freiburg",
+    "homeGoals": "1",
+    "awayGoals": "4",
+    "venue": "Bundesliga",
+    "date": "13 Dec",
+    "href": "match.html?id=mainz-freiburg-dec13"
+  },
+  {
+    "round": "Football · Bundesliga Matchday 13",
+    "status": "FINAL",
+    "homeName": "Hoffenheim",
+    "awayName": "Bayern München",
+    "homeGoals": "3",
+    "awayGoals": "1",
+    "venue": "Bundesliga",
+    "date": "13 Dec",
+    "href": "match.html?id=hoffenheim-bayern-dec13"
+  },
+  {
+    "round": "Football · Bundesliga Matchday 13",
+    "status": "FINAL",
+    "homeName": "Werder Bremen",
+    "awayName": "Bayer Leverkusen",
+    "homeGoals": "0",
+    "awayGoals": "3",
+    "venue": "Bundesliga",
+    "date": "13 Dec",
+    "href": "match.html?id=werder-leverkusen-dec13"
+  },
+  {
+    "round": "Football · Ligue 1 Matchday 14",
+    "status": "FINAL",
+    "homeName": "Lorient",
+    "awayName": "Lille",
+    "homeGoals": "2",
+    "awayGoals": "0",
+    "venue": "Ligue 1",
+    "date": "13 Dec",
+    "href": "match.html?id=lorient-lille-dec13"
+  },
+  {
+    "round": "Football · Ligue 1 Matchday 14",
+    "status": "FINAL",
+    "homeName": "Rennes",
+    "awayName": "Monaco",
+    "homeGoals": "4",
+    "awayGoals": "2",
+    "venue": "Ligue 1",
+    "date": "13 Dec",
+    "href": "match.html?id=rennes-monaco-dec13"
+  },
+  {
+    "round": "Football · Ligue 1 Matchday 14",
+    "status": "FINAL",
+    "homeName": "Lyon",
+    "awayName": "Marseille",
+    "homeGoals": "1",
+    "awayGoals": "2",
+    "venue": "Ligue 1",
+    "date": "13 Dec",
+    "href": "match.html?id=lyon-marseille-dec13"
+  },
+  {
     "round": "Football · Premier League Matchweek 15",
     "status": "FINAL",
     "homeName": "Manchester City",
@@ -4995,7 +5204,7 @@
   function render(items) {
     grid.className = "wc-results-grid";
     grid.innerHTML = items.map((item) => `<a class="wc-result-card" href="${esc(item.href || "news.html")}"><div class="wc-result-round"><span>${esc(item.round)}</span><strong class="wc-status-pill">${esc(item.status)}</strong></div><div class="wc-score-stack">${team(item.homeName, item.homeGoals)}${team(item.awayName, item.awayGoals)}</div><div class="wc-result-meta"><span>${esc(item.venue)}</span><span>${esc(item.date)}</span></div></a>`).join("");
-    setStatus("World sports results · checked 12 Dec 2026");
+    setStatus("World sports results · checked 14 Dec 2026");
   }
   function copy() {
     const badge = document.querySelector(".results-hero .hero-ai-badge");
@@ -5005,7 +5214,7 @@
     document.title = "World Sports Results | Betforecast.ai";
     if (badge) badge.textContent = "World sports results";
     if (title) title.textContent = "Latest verified results.";
-    if (intro) intro.textContent = "Verified Saturday results from the Premier League, La Liga, Bundesliga, Serie A and Ligue 1 have been added. Unconfirmed late scores remain pending.";
+    if (intro) intro.textContent = "Nineteen verified Sunday results from the Premier League, La Liga, Bundesliga, Serie A and Ligue 1 have been added. Older scores remain available in the archive.";
     if (heading) heading.textContent = "Global Sports Result Board";
   }
   function run() { copy(); render(GLOBAL_RESULTS); }
