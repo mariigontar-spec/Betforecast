@@ -37,7 +37,7 @@ function updateNewsPageLabels() {
   document.title = "World Sports News | Betforecast.ai";
   const k = document.querySelector(".news-title-strip span"),
     t = document.querySelector(".news-title-strip h1");
-  if (k) k.textContent = "World Sports News · 13 Dec 2026";
+  if (k) k.textContent = "World Sports News · 15 Dec 2026";
   if (t) t.textContent = "World sports · latest verified updates";
   const heads = document.querySelectorAll(".news-sidebar-v2 .panel-head h2");
   if (heads[0]) heads[0].textContent = "Top Categories";
@@ -51,7 +51,7 @@ function updateNewsPageLabels() {
     tr.innerHTML = `<a class="sidebar-link-card" href="match.html?id=atalanta-genoa-dec14">Atalanta–Genoa · 18:30 EET</a><a class="sidebar-link-card" href="results.html">Aston Villa win 6–0</a><a class="sidebar-link-card" href="results.html">Real Madrid 5–0 Osasuna</a><a class="sidebar-link-card" href="results.html">Hoffenheim beat Bayern 3–1</a><a class="sidebar-link-card" href="standings.html">Updated Premier League table</a>`;
   const f = document.querySelector(".news-focus-box");
   if (f)
-    f.innerHTML = `<strong>Latest verified sports focus</strong><p>Nineteen final scores from 13 December are confirmed; Monday’s four major-league fixtures are now in focus.</p>`;
+    f.innerHTML = `<strong>Latest verified sports focus</strong><p>Manchester City–Bradford team news leads today’s match-impacting coverage; four verified 14 December finals are archived and reflected in the tables.</p>`;
 }
 async function loadCachedNews() {
   const f = document.getElementById("featured-story"),

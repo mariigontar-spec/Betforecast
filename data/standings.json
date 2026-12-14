@@ -6,8 +6,8 @@
       "country": "England",
       "name": "Premier League",
       "season": "2026/27 season",
-      "insightTitle": "Matchweek 15 · Sunday results added · checked 14 Dec",
-      "insightText": "All five Sunday results are reflected in the table: Arsenal lead on 34 points, Manchester City have 28 and Brighton rise to third on 27. Hull City–Tottenham completes Matchweek 15 on 14 December.",
+      "insightTitle": "Matchweek 15 complete · checked 15 Dec",
+      "insightText": "Hull City’s verified 2-0 win over Tottenham completes Matchweek 15. Arsenal lead on 34 points; Hull rise to sixth on 24 points, ahead of Leeds on goals scored.",
       "table": [
         {
           "pos": 1,
@@ -113,6 +113,27 @@
         },
         {
           "pos": 6,
+          "team": "Hull City",
+          "played": 15,
+          "wins": 6,
+          "draws": 6,
+          "losses": 3,
+          "gf": 21,
+          "ga": 14,
+          "points": 24,
+          "form": [
+            "W",
+            "W",
+            "D",
+            "L",
+            "W"
+          ],
+          "zone": "safe",
+          "gd": 7,
+          "r": "W"
+        },
+        {
+          "pos": 7,
           "team": "Leeds United",
           "played": 15,
           "wins": 6,
@@ -132,7 +153,7 @@
           "gd": 7
         },
         {
-          "pos": 7,
+          "pos": 8,
           "team": "Chelsea",
           "played": 15,
           "wins": 7,
@@ -152,7 +173,7 @@
           "gd": 3
         },
         {
-          "pos": 8,
+          "pos": 9,
           "team": "Aston Villa",
           "played": 15,
           "wins": 5,
@@ -173,7 +194,7 @@
           "r": "W"
         },
         {
-          "pos": 9,
+          "pos": 10,
           "team": "Newcastle",
           "played": 15,
           "wins": 6,
@@ -193,7 +214,7 @@
           "gd": 1
         },
         {
-          "pos": 10,
+          "pos": 11,
           "team": "Bournemouth",
           "played": 15,
           "wins": 6,
@@ -214,44 +235,25 @@
           "r": "L"
         },
         {
-          "pos": 11,
-          "team": "Hull City",
-          "played": 14,
-          "wins": 5,
-          "draws": 6,
-          "losses": 3,
-          "gf": 19,
-          "ga": 14,
-          "points": 21,
-          "form": [
-            "W",
-            "D",
-            "L",
-            "W",
-            "W"
-          ],
-          "zone": "safe",
-          "gd": 5
-        },
-        {
           "pos": 12,
           "team": "Tottenham",
-          "played": 14,
+          "played": 15,
           "wins": 5,
           "draws": 5,
-          "losses": 4,
+          "losses": 5,
           "gf": 16,
-          "ga": 13,
+          "ga": 15,
           "points": 20,
           "form": [
+            "L",
             "D",
-            "W",
             "W",
             "W",
             "W"
           ],
           "zone": "safe",
-          "gd": 3
+          "gd": 1,
+          "r": "L"
         },
         {
           "pos": 13,
@@ -422,6 +424,12 @@
       ],
       "lastMatches": [
         {
+          "time": "14 Dec",
+          "match": "Hull City vs Tottenham",
+          "score": "2:0",
+          "status": "finished"
+        },
+        {
           "time": "13 Dec",
           "match": "Arsenal vs Bournemouth",
           "score": "4:1",
@@ -486,18 +494,66 @@
           "match": "Newcastle vs Sunderland",
           "score": "0:1",
           "status": "finished"
-        },
-        {
-          "time": "6 Dec",
-          "match": "Tottenham vs Arsenal",
-          "score": "1:1",
-          "status": "finished"
         }
       ],
       "upcomingMatches": [
         {
-          "time": "14 Dec · 22:00 EET",
-          "match": "Hull City vs Tottenham",
+          "time": "19 Dec · 14:30 EET",
+          "match": "Brentford vs Newcastle",
+          "score": "—",
+          "status": "upcoming"
+        },
+        {
+          "time": "19 Dec · 17:00 EET",
+          "match": "Bournemouth vs Coventry City",
+          "score": "—",
+          "status": "upcoming"
+        },
+        {
+          "time": "19 Dec · 17:00 EET",
+          "match": "Leeds United vs Fulham",
+          "score": "—",
+          "status": "upcoming"
+        },
+        {
+          "time": "19 Dec · 17:00 EET",
+          "match": "Man City vs Hull City",
+          "score": "—",
+          "status": "upcoming"
+        },
+        {
+          "time": "19 Dec · 17:00 EET",
+          "match": "Nottm Forest vs Everton",
+          "score": "—",
+          "status": "upcoming"
+        },
+        {
+          "time": "19 Dec · 19:30 EET",
+          "match": "Liverpool vs Tottenham",
+          "score": "—",
+          "status": "upcoming"
+        },
+        {
+          "time": "20 Dec · 16:00 EET",
+          "match": "Brighton vs Ipswich Town",
+          "score": "—",
+          "status": "upcoming"
+        },
+        {
+          "time": "20 Dec · 16:00 EET",
+          "match": "Sunderland vs Crystal Palace",
+          "score": "—",
+          "status": "upcoming"
+        },
+        {
+          "time": "20 Dec · 18:30 EET",
+          "match": "Arsenal vs Man United",
+          "score": "—",
+          "status": "upcoming"
+        },
+        {
+          "time": "21 Dec · 22:00 EET",
+          "match": "Chelsea vs Aston Villa",
           "score": "—",
           "status": "upcoming"
         }

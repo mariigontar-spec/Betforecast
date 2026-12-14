@@ -1,74 +1,109 @@
 const GLOBAL_MATCH_RADAR = [
   {
-    "id": "atalanta-genoa-dec14",
-    "home": "Atalanta",
-    "away": "Genoa",
-    "time": "18:30 EET",
-    "date": "14 Dec",
-    "competition": "Serie A",
-    "stage": "Matchday 15",
+    "id": "man-city-bradford-dec15",
+    "home": "Manchester City",
+    "away": "Bradford City",
+    "time": "22:00 EET",
+    "date": "15 Dec",
+    "competition": "Carabao Cup",
+    "stage": "Quarter-final",
     "status": "Featured",
     "featured": true,
     "type": "event",
     "sport": "Football",
-    "title": "Atalanta vs Genoa",
+    "title": "Manchester City vs Bradford City",
     "signals": [
-      "Official Serie A fixture",
-      "Kick-off 18:30 EET (Europe/Tallinn)"
+      "Official EFL quarter-final",
+      "Kick-off 22:00 EET (20:00 GMT)",
+      "City rotation expected; final lineups pending"
+    ]
+  },
+  {
+    "id": "atalanta-genoa-dec14",
+    "home": "Atalanta",
+    "away": "Genoa",
+    "hs": "3",
+    "as": "0",
+    "competition": "Serie A",
+    "stage": "Matchday 15",
+    "homeScore": "3",
+    "awayScore": "0",
+    "time": "Final",
+    "date": "14 Dec",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "title": "Atalanta 3-0 Genoa",
+    "status": "Result",
+    "signals": [
+      "Final score: 3-0",
+      "Result verified after full time"
     ]
   },
   {
     "id": "juventus-monza-dec14",
     "home": "Juventus",
     "away": "Monza",
-    "time": "20:45 EET",
-    "date": "14 Dec",
+    "hs": "1",
+    "as": "2",
     "competition": "Serie A",
     "stage": "Matchday 15",
-    "status": "Upcoming",
+    "homeScore": "1",
+    "awayScore": "2",
+    "time": "Final",
+    "date": "14 Dec",
     "featured": false,
     "type": "event",
     "sport": "Football",
-    "title": "Juventus vs Monza",
+    "title": "Juventus 1-2 Monza",
+    "status": "Result",
     "signals": [
-      "Official Serie A fixture",
-      "Kick-off 20:45 EET (Europe/Tallinn)"
+      "Final score: 1-2",
+      "Result verified after full time"
     ]
   },
   {
     "id": "espanyol-celta-dec14",
     "home": "Espanyol",
     "away": "Celta Vigo",
-    "time": "22:00 EET",
-    "date": "14 Dec",
+    "hs": "1",
+    "as": "1",
     "competition": "La Liga",
     "stage": "Matchday 16",
-    "status": "Upcoming",
+    "homeScore": "1",
+    "awayScore": "1",
+    "time": "Final",
+    "date": "14 Dec",
     "featured": false,
     "type": "event",
     "sport": "Football",
-    "title": "Espanyol vs Celta Vigo",
+    "title": "Espanyol 1-1 Celta Vigo",
+    "status": "Result",
     "signals": [
-      "Official La Liga fixture",
-      "Kick-off 22:00 EET (Europe/Tallinn)"
+      "Final score: 1-1",
+      "Result verified after full time"
     ]
   },
   {
     "id": "hull-tottenham-dec14",
     "home": "Hull City",
     "away": "Tottenham",
-    "time": "22:00 EET",
-    "date": "14 Dec",
+    "hs": "2",
+    "as": "0",
     "competition": "Premier League",
     "stage": "Matchweek 15",
-    "status": "Upcoming",
+    "homeScore": "2",
+    "awayScore": "0",
+    "time": "Final",
+    "date": "14 Dec",
     "featured": false,
     "type": "event",
     "sport": "Football",
-    "title": "Hull City vs Tottenham",
+    "title": "Hull City 2-0 Tottenham",
+    "status": "Result",
     "signals": [
-      "Official Premier League fixture",
-      "Kick-off 22:00 EET (Europe/Tallinn)"
+      "Final score: 2-0",
+      "Result verified after full time"
     ]
   },
   {

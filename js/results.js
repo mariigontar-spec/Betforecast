@@ -7,6 +7,50 @@
   {
     "round": "Football · Serie A Matchday 15",
     "status": "FINAL",
+    "homeName": "Atalanta",
+    "awayName": "Genoa",
+    "homeGoals": "3",
+    "awayGoals": "0",
+    "venue": "Serie A",
+    "date": "14 Dec",
+    "href": "match.html?id=atalanta-genoa-dec14"
+  },
+  {
+    "round": "Football · Serie A Matchday 15",
+    "status": "FINAL",
+    "homeName": "Juventus",
+    "awayName": "Monza",
+    "homeGoals": "1",
+    "awayGoals": "2",
+    "venue": "Serie A",
+    "date": "14 Dec",
+    "href": "match.html?id=juventus-monza-dec14"
+  },
+  {
+    "round": "Football · La Liga Matchday 16",
+    "status": "FINAL",
+    "homeName": "Espanyol",
+    "awayName": "Celta Vigo",
+    "homeGoals": "1",
+    "awayGoals": "1",
+    "venue": "La Liga",
+    "date": "14 Dec",
+    "href": "match.html?id=espanyol-celta-dec14"
+  },
+  {
+    "round": "Football · Premier League Matchweek 15",
+    "status": "FINAL",
+    "homeName": "Hull City",
+    "awayName": "Tottenham",
+    "homeGoals": "2",
+    "awayGoals": "0",
+    "venue": "Premier League",
+    "date": "14 Dec",
+    "href": "match.html?id=hull-tottenham-dec14"
+  },
+  {
+    "round": "Football · Serie A Matchday 15",
+    "status": "FINAL",
     "homeName": "Lazio",
     "awayName": "Roma",
     "homeGoals": "2",
@@ -5204,7 +5248,7 @@
   function render(items) {
     grid.className = "wc-results-grid";
     grid.innerHTML = items.map((item) => `<a class="wc-result-card" href="${esc(item.href || "news.html")}"><div class="wc-result-round"><span>${esc(item.round)}</span><strong class="wc-status-pill">${esc(item.status)}</strong></div><div class="wc-score-stack">${team(item.homeName, item.homeGoals)}${team(item.awayName, item.awayGoals)}</div><div class="wc-result-meta"><span>${esc(item.venue)}</span><span>${esc(item.date)}</span></div></a>`).join("");
-    setStatus("World sports results · checked 14 Dec 2026");
+    setStatus("World sports results · checked 15 Dec 2026");
   }
   function copy() {
     const badge = document.querySelector(".results-hero .hero-ai-badge");
@@ -5214,7 +5258,7 @@
     document.title = "World Sports Results | Betforecast.ai";
     if (badge) badge.textContent = "World sports results";
     if (title) title.textContent = "Latest verified results.";
-    if (intro) intro.textContent = "Nineteen verified Sunday results from the Premier League, La Liga, Bundesliga, Serie A and Ligue 1 have been added. Older scores remain available in the archive.";
+    if (intro) intro.textContent = "Four verified Monday results have been added: Atalanta 3-0 Genoa, Juventus 1-2 Monza, Espanyol 1-1 Celta Vigo and Hull City 2-0 Tottenham. Older scores remain available in the archive.";
     if (heading) heading.textContent = "Global Sports Result Board";
   }
   function run() { copy(); render(GLOBAL_RESULTS); }
