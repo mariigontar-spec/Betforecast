@@ -48,7 +48,7 @@ function updateNewsPageLabels() {
     c.innerHTML = `<a class="sidebar-link-card" href="news.html#football">Football</a><a class="sidebar-link-card" href="news.html#tennis">Tennis</a><a class="sidebar-link-card" href="news.html#cycling">Cycling</a><a class="sidebar-link-card" href="news.html#f1">Formula 1</a><a class="sidebar-link-card" href="news.html#transfers">Transfers</a><a class="sidebar-link-card" href="news.html#ai-sports">AI Sports</a>`;
   const tr = document.querySelector(".trending-list");
   if (tr)
-    tr.innerHTML = `<a class="sidebar-link-card" href="match.html?id=atalanta-genoa-dec14">Atalanta–Genoa · 18:30 EET</a><a class="sidebar-link-card" href="results.html">Aston Villa win 6–0</a><a class="sidebar-link-card" href="results.html">Real Madrid 5–0 Osasuna</a><a class="sidebar-link-card" href="results.html">Hoffenheim beat Bayern 3–1</a><a class="sidebar-link-card" href="standings.html">Updated Premier League table</a>`;
+    tr.innerHTML = `<a class="sidebar-link-card" href="match.html?id=man-city-bradford-dec15">Man City–Bradford · 22:00 EET</a><a class="sidebar-link-card" href="ai-insights.html#editorial-preview">Original tactical preview</a><a class="sidebar-link-card" href="results.html">Hull City 2–0 Tottenham</a><a class="sidebar-link-card" href="results.html">Monza win 2–1 at Juventus</a><a class="sidebar-link-card" href="standings.html">Matchweek 15 complete</a>`;
   const f = document.querySelector(".news-focus-box");
   if (f)
     f.innerHTML = `<strong>Latest verified sports focus</strong><p>Manchester City–Bradford team news leads today’s match-impacting coverage; four verified 14 December finals are archived and reflected in the tables.</p>`;
