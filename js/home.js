@@ -41,7 +41,7 @@
     if (radar) radar.innerHTML = `
       <div><strong>Featured</strong><span>Crystal Palace–Sunderland · 16 Dec · 21:30 EET</span></div>
       <div><strong>Latest results</strong><span>Man City 5–0 Bradford</span></div>
-      <div><strong>EPL table</strong><span>8 Women’s UCL matches · 22:00 EET</span></div>`;
+      <div><strong>EPL table</strong><span>9 Women’s UCL matches · 22:00 EET</span></div>`;
     const input = document.getElementById("home-search-input");
     if (input) input.placeholder = "Try: Palace, Liverpool, Women’s UCL";
     const chips = document.querySelector(".search-chips");
