@@ -3,7 +3,7 @@ function ensureSiteSkinManager(){if(document.querySelector('script[src^="/js/sit
 const insightsMatches=[
  {"league":"Carabao Cup · 16 Dec","match":"Crystal Palace vs Sunderland","summary":"Quarter-final at Selhurst Park, 19:30 GMT / 21:30 EET. Sunderland’s confirmed midfield absences shape the tactical balance.","tip":"Original preview","score":"21:30 EET"},
  {"league":"Carabao Cup · 16 Dec","match":"Liverpool vs Bournemouth","summary":"Quarter-final at Anfield, 20:00 GMT / 22:00 EET. Liverpool rotate without Van Dijk, Gravenberch and Endo; Bournemouth bring a clean-sheet cup run.","tip":"Original preview","score":"22:00 EET"},
- {"league":"UEFA Women’s Champions League","match":"Matchday 6","summary":"Eight verified fixtures kick off at 22:00 EET, including Bayern–Barcelona, Inter–Arsenal and Roma–Real Madrid.","tip":"Official schedule","score":"8 matches"},
+ {"league":"UEFA Women’s Champions League","match":"Matchday 6","summary":"Nine verified fixtures kick off at 22:00 EET, including Bayern–Barcelona, Inter–Arsenal and Roma–Real Madrid.","tip":"Official schedule","score":"9 matches"},
  {"league":"Carabao Cup · 15 Dec","match":"Manchester City 5-0 Bradford City","summary":"Verified final score archived across Results and the match page.","tip":"Final","score":"5-0"}
 ];
 function previewSection(id,title,time,body){const section=document.createElement("section");section.className="panel";section.id=id;section.innerHTML=`<div class="panel-head"><div><span class="section-kicker">Betforecast original preview</span><h2>${title}</h2></div><span class="confidence-pill">${time}</span></div><div style="padding:0 24px 24px;display:grid;gap:18px;line-height:1.65">${body}</div>`;return section}

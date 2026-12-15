@@ -182,6 +182,24 @@ const GLOBAL_MATCH_RADAR = [
     ]
   },
   {
+    "id": "servette-parisfc-w-dec16",
+    "home": "Servette Women",
+    "away": "Paris FC Women",
+    "time": "22:00 EET",
+    "date": "16 Dec",
+    "competition": "UEFA Women's Champions League",
+    "stage": "League phase · Matchday 6",
+    "status": "Upcoming",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "title": "Servette Women vs Paris FC Women",
+    "signals": [
+      "Official UEFA fixture",
+      "Kick-off 22:00 EET (21:00 CET)"
+    ]
+  },
+  {
     "id": "man-city-bradford-dec15",
     "home": "Manchester City",
     "away": "Bradford City",

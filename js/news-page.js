@@ -51,7 +51,7 @@ function updateNewsPageLabels() {
     tr.innerHTML = `<a class="sidebar-link-card" href="match.html?id=palace-sunderland-dec16">Palace–Sunderland · 21:30 EET</a><a class="sidebar-link-card" href="match.html?id=liverpool-bournemouth-dec16">Liverpool–Bournemouth · 22:00 EET</a><a class="sidebar-link-card" href="ai-insights.html#preview-palace-sunderland">Two original cup previews</a><a class="sidebar-link-card" href="results.html">Man City 5–0 Bradford</a><a class="sidebar-link-card" href="standings.html">Premier League table checked</a>`;
   const f = document.querySelector(".news-focus-box");
   if (f)
-    f.innerHTML = `<strong>Latest verified sports focus</strong><p>Confirmed absences for Liverpool and Sunderland lead today’s match-impacting coverage. Manchester City’s 5-0 result is archived, and eight Women’s Champions League fixtures are scheduled for 22:00 EET.</p>`;
+    f.innerHTML = `<strong>Latest verified sports focus</strong><p>Confirmed absences for Liverpool and Sunderland lead today’s match-impacting coverage. Manchester City’s 5-0 result is archived, and nine Women’s Champions League fixtures are scheduled for 22:00 EET.</p>`;
 }
 async function loadCachedNews() {
   const f = document.getElementById("featured-story"),

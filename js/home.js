@@ -36,7 +36,7 @@
 
   function updateHomepageCopy() {
     const lead = document.querySelector(".hero-lead");
-    if (lead) lead.textContent = "Wednesday’s verified schedule starts with Crystal Palace–Sunderland at 21:30 EET, followed by Liverpool–Bournemouth and eight UEFA Women’s Champions League fixtures at 22:00 EET.";
+    if (lead) lead.textContent = "Wednesday’s verified schedule starts with Crystal Palace–Sunderland at 21:30 EET, followed by Liverpool–Bournemouth and nine UEFA Women’s Champions League fixtures at 22:00 EET.";
     const radar = document.querySelector(".hero-radar");
     if (radar) radar.innerHTML = `
       <div><strong>Featured</strong><span>Crystal Palace–Sunderland · 16 Dec · 21:30 EET</span></div>
