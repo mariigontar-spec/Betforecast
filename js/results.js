@@ -5,6 +5,17 @@
   if (!grid) return;
   const GLOBAL_RESULTS = [
   {
+    "round": "Football · Carabao Cup Quarter-final",
+    "status": "FINAL",
+    "homeName": "Manchester City",
+    "awayName": "Bradford City",
+    "homeGoals": "5",
+    "awayGoals": "0",
+    "venue": "Etihad Stadium",
+    "date": "15 Dec",
+    "href": "match.html?id=man-city-bradford-dec15"
+  },
+  {
     "round": "Football · Serie A Matchday 15",
     "status": "FINAL",
     "homeName": "Atalanta",
@@ -5248,7 +5259,7 @@
   function render(items) {
     grid.className = "wc-results-grid";
     grid.innerHTML = items.map((item) => `<a class="wc-result-card" href="${esc(item.href || "news.html")}"><div class="wc-result-round"><span>${esc(item.round)}</span><strong class="wc-status-pill">${esc(item.status)}</strong></div><div class="wc-score-stack">${team(item.homeName, item.homeGoals)}${team(item.awayName, item.awayGoals)}</div><div class="wc-result-meta"><span>${esc(item.venue)}</span><span>${esc(item.date)}</span></div></a>`).join("");
-    setStatus("World sports results · checked 15 Dec 2026");
+    setStatus("World sports results · checked 16 Dec 2026");
   }
   function copy() {
     const badge = document.querySelector(".results-hero .hero-ai-badge");
@@ -5258,7 +5269,7 @@
     document.title = "World Sports Results | Betforecast.ai";
     if (badge) badge.textContent = "World sports results";
     if (title) title.textContent = "Latest verified results.";
-    if (intro) intro.textContent = "Four verified Monday results have been added: Atalanta 3-0 Genoa, Juventus 1-2 Monza, Espanyol 1-1 Celta Vigo and Hull City 2-0 Tottenham. Older scores remain available in the archive.";
+    if (intro) intro.textContent = "Manchester City’s verified 5-0 win over Bradford City has been added from 15 December. The four confirmed results from 14 December and all older scores remain available in the archive.";
     if (heading) heading.textContent = "Global Sports Result Board";
   }
   function run() { copy(); render(GLOBAL_RESULTS); }

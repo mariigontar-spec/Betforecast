@@ -37,7 +37,7 @@ function updateNewsPageLabels() {
   document.title = "World Sports News | Betforecast.ai";
   const k = document.querySelector(".news-title-strip span"),
     t = document.querySelector(".news-title-strip h1");
-  if (k) k.textContent = "World Sports News · 15 Dec 2026";
+  if (k) k.textContent = "World Sports News · 16 Dec 2026";
   if (t) t.textContent = "World sports · latest verified updates";
   const heads = document.querySelectorAll(".news-sidebar-v2 .panel-head h2");
   if (heads[0]) heads[0].textContent = "Top Categories";
@@ -48,10 +48,10 @@ function updateNewsPageLabels() {
     c.innerHTML = `<a class="sidebar-link-card" href="news.html#football">Football</a><a class="sidebar-link-card" href="news.html#tennis">Tennis</a><a class="sidebar-link-card" href="news.html#cycling">Cycling</a><a class="sidebar-link-card" href="news.html#f1">Formula 1</a><a class="sidebar-link-card" href="news.html#transfers">Transfers</a><a class="sidebar-link-card" href="news.html#ai-sports">AI Sports</a>`;
   const tr = document.querySelector(".trending-list");
   if (tr)
-    tr.innerHTML = `<a class="sidebar-link-card" href="match.html?id=man-city-bradford-dec15">Man City–Bradford · 22:00 EET</a><a class="sidebar-link-card" href="ai-insights.html#editorial-preview">Original tactical preview</a><a class="sidebar-link-card" href="results.html">Hull City 2–0 Tottenham</a><a class="sidebar-link-card" href="results.html">Monza win 2–1 at Juventus</a><a class="sidebar-link-card" href="standings.html">Matchweek 15 complete</a>`;
+    tr.innerHTML = `<a class="sidebar-link-card" href="match.html?id=palace-sunderland-dec16">Palace–Sunderland · 21:30 EET</a><a class="sidebar-link-card" href="match.html?id=liverpool-bournemouth-dec16">Liverpool–Bournemouth · 22:00 EET</a><a class="sidebar-link-card" href="ai-insights.html#preview-palace-sunderland">Two original cup previews</a><a class="sidebar-link-card" href="results.html">Man City 5–0 Bradford</a><a class="sidebar-link-card" href="standings.html">Premier League table checked</a>`;
   const f = document.querySelector(".news-focus-box");
   if (f)
-    f.innerHTML = `<strong>Latest verified sports focus</strong><p>Manchester City–Bradford team news leads today’s match-impacting coverage; four verified 14 December finals are archived and reflected in the tables.</p>`;
+    f.innerHTML = `<strong>Latest verified sports focus</strong><p>Confirmed absences for Liverpool and Sunderland lead today’s match-impacting coverage. Manchester City’s 5-0 result is archived, and eight Women’s Champions League fixtures are scheduled for 22:00 EET.</p>`;
 }
 async function loadCachedNews() {
   const f = document.getElementById("featured-story"),

@@ -1,5 +1,59 @@
 [
   {
+    "id": "bf-20261216-1",
+    "category": "Football",
+    "title": "Sunderland confirm midfield absences before Palace quarter-final",
+    "excerpt": "Granit Xhaka, Enzo Le Fée and Alan Browne are unavailable, while Dan Ballard and Romaine Mundle remain long-term absentees. The missing midfield control increases Sunderland’s reliance on compact defending and transition moments.",
+    "time": "",
+    "date": "2026-12-15T20:30:00.000Z",
+    "readTime": "3 min read",
+    "image": "assets/bet-logo.png?v=2",
+    "source": "Sunderland AFC",
+    "sourceUrl": "https://www.safc.com/news/2026/december/15/le-bris--team-news-update-and-previews-carabao-cup-quarter-final/",
+    "content": [
+      "Régis Le Bris confirmed that Granit Xhaka, Enzo Le Fée and Alan Browne will miss the Carabao Cup quarter-final at Crystal Palace.",
+      "Dan Ballard and Romaine Mundle also remain unavailable, although both are expected back before the end of December.",
+      "The absences matter tactically because Sunderland lose experienced midfield control and may need a more compact, transition-led plan at Selhurst Park.",
+      "Source: Sunderland AFC, 15 December 2026."
+    ]
+  },
+  {
+    "id": "bf-20261216-2",
+    "category": "Football",
+    "title": "Liverpool confirm Van Dijk, Gravenberch and Endo out against Bournemouth",
+    "excerpt": "Giorgi Mamardashvili will start in goal while Liverpool balance rotation with a place in the Carabao Cup semi-finals. The absences affect build-up security and defensive organisation.",
+    "time": "",
+    "date": "2026-12-15T18:00:00.000Z",
+    "readTime": "3 min read",
+    "image": "assets/bet-logo.png?v=2",
+    "source": "Liverpool FC",
+    "sourceUrl": "https://www.liverpoolfc.com/news/liverpool-v-bournemouth-carabao-cup-team-news",
+    "content": [
+      "Liverpool confirmed Virgil van Dijk and Ryan Gravenberch remain unavailable, with Wataru Endo also sidelined by a muscle issue.",
+      "Giorgi Mamardashvili is confirmed to start in goal. Andoni Iraola said some players may need rest but stressed that progression is the priority.",
+      "The selection changes matter because Bournemouth have not conceded in this season’s Carabao Cup and can test a changed build-up structure.",
+      "Source: Liverpool FC, 15 December 2026."
+    ]
+  },
+  {
+    "id": "bf-20261216-3",
+    "category": "Football",
+    "title": "Manchester City reach Carabao Cup semi-finals with 5-0 win",
+    "excerpt": "City beat Bradford 5-0 after an early red card changed the quarter-final. The completed result replaces the preview across Betforecast and is retained in the archive.",
+    "time": "",
+    "date": "2026-12-15T21:52:29.000Z",
+    "readTime": "2 min read",
+    "image": "assets/bet-logo.png?v=2",
+    "source": "The Guardian",
+    "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/15/manchester-city-v-bradford-city-carabao-cup-quarter-final-live",
+    "content": [
+      "Manchester City beat Bradford City 5-0 in the first Carabao Cup quarter-final.",
+      "Nico O’Reilly scored early and Bradford were reduced to ten players in the opening minutes; City then controlled the match and added four further goals.",
+      "The result is now archived across Results, Match and Sports Hub rather than remaining as an outdated preview.",
+      "Source: The Guardian, 15 December 2026."
+    ]
+  },
+  {
     "id": "1",
     "category": "Football",
     "title": "What now as Dundee search for eighth manager in eight years?",
@@ -480,60 +534,6 @@
     "sourceUrl": "https://www.bbc.co.uk/sounds/play/p0pt7dsp?at_medium=RSS&at_campaign=rss",
     "content": [
       "Was WSL rivalry between Chelsea and London City Lionesses built up too soon?",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: BBC Football."
-    ]
-  },
-  {
-    "id": "28",
-    "category": "Football",
-    "title": "Rangers and Hibs face sanctions over use of flares",
-    "excerpt": "Fans of both clubs were warned not to use pyrotechnics ahead of the Premier Sports Cup final at Hampden.",
-    "time": "1 day ago",
-    "date": "2026-12-14T15:02:39.000Z",
-    "readTime": "2 min read",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d81/live/18c288e0-f7cb-11f1-9602-df1e2a6c7f07.jpg",
-    "source": "BBC Football",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/ckeq48p5v379o?at_medium=RSS&at_campaign=rss",
-    "content": [
-      "Fans of both clubs were warned not to use pyrotechnics ahead of the Premier Sports Cup final at Hampden.",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: BBC Football."
-    ]
-  },
-  {
-    "id": "29",
-    "category": "Football",
-    "title": "Rangers and Hibs face pyro sanctions as SPFL aware of sectarian chants",
-    "excerpt": "Fans of both clubs were warned not to use pyrotechnics ahead of the Premier Sports Cup final at Hampden.",
-    "time": "1 day ago",
-    "date": "2026-12-14T15:02:39.000Z",
-    "readTime": "2 min read",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d81/live/18c288e0-f7cb-11f1-9602-df1e2a6c7f07.jpg",
-    "source": "BBC Football",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/ckeq48p5v379o?at_medium=RSS&at_campaign=rss",
-    "content": [
-      "Fans of both clubs were warned not to use pyrotechnics ahead of the Premier Sports Cup final at Hampden.",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: BBC Football."
-    ]
-  },
-  {
-    "id": "30",
-    "category": "Football",
-    "title": "Rangers lose £14.7m despite profit on player sales",
-    "excerpt": "Rangers post a loss of £14.7m to the year ending in June - almost identical to the previous year - despite enjoying a £10.9m profit on player sales.",
-    "time": "1 day ago",
-    "date": "2026-12-14T13:55:11.000Z",
-    "readTime": "2 min read",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3572/live/9fd67a00-f7c4-11f1-9602-df1e2a6c7f07.jpg",
-    "source": "BBC Football",
-    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c6kgd89ygxnqo?at_medium=RSS&at_campaign=rss",
-    "content": [
-      "Rangers post a loss of £14.7m to the year ending in June - almost identical to the previous year - despite enjoying a £10.9m profit on player sales.",
       "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
       "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
       "Source feed: BBC Football."

@@ -1,24 +1,209 @@
 {
-  "updatedAt": "2026-12-15T00:01:00+02:00",
-  "featuredId": "man-city-bradford-dec15",
+  "updatedAt": "2026-12-16T00:01:00+02:00",
+  "featuredId": "palace-sunderland-dec16",
   "events": [
     {
-      "id": "man-city-bradford-dec15",
-      "home": "Manchester City",
-      "away": "Bradford City",
-      "time": "22:00 EET",
-      "date": "15 Dec",
+      "id": "palace-sunderland-dec16",
+      "home": "Crystal Palace",
+      "away": "Sunderland",
+      "time": "21:30 EET",
+      "date": "16 Dec",
       "competition": "Carabao Cup",
       "stage": "Quarter-final",
       "status": "Featured",
       "featured": true,
       "type": "event",
       "sport": "Football",
-      "title": "Manchester City vs Bradford City",
+      "title": "Crystal Palace vs Sunderland",
+      "signals": [
+        "Official EFL quarter-final",
+        "Kick-off 21:30 EET (19:30 GMT)",
+        "Sunderland confirm five first-team absences"
+      ]
+    },
+    {
+      "id": "liverpool-bournemouth-dec16",
+      "home": "Liverpool",
+      "away": "Bournemouth",
+      "time": "22:00 EET",
+      "date": "16 Dec",
+      "competition": "Carabao Cup",
+      "stage": "Quarter-final",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Liverpool vs Bournemouth",
       "signals": [
         "Official EFL quarter-final",
         "Kick-off 22:00 EET (20:00 GMT)",
-        "City rotation expected; final lineups pending"
+        "Liverpool confirm rotation and three midfield/defensive absences"
+      ]
+    },
+    {
+      "id": "bayern-barcelona-w-dec16",
+      "home": "Bayern Munich Women",
+      "away": "Barcelona Women",
+      "time": "22:00 EET",
+      "date": "16 Dec",
+      "competition": "UEFA Women's Champions League",
+      "stage": "League phase · Matchday 6",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Bayern Munich Women vs Barcelona Women",
+      "signals": [
+        "Official UEFA fixture",
+        "Kick-off 22:00 EET (21:00 CET)"
+      ]
+    },
+    {
+      "id": "hbkoge-benfica-w-dec16",
+      "home": "HB Køge Women",
+      "away": "Benfica Women",
+      "time": "22:00 EET",
+      "date": "16 Dec",
+      "competition": "UEFA Women's Champions League",
+      "stage": "League phase · Matchday 6",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "HB Køge Women vs Benfica Women",
+      "signals": [
+        "Official UEFA fixture",
+        "Kick-off 22:00 EET (21:00 CET)"
+      ]
+    },
+    {
+      "id": "inter-arsenal-w-dec16",
+      "home": "Inter Women",
+      "away": "Arsenal Women",
+      "time": "22:00 EET",
+      "date": "16 Dec",
+      "competition": "UEFA Women's Champions League",
+      "stage": "League phase · Matchday 6",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Inter Women vs Arsenal Women",
+      "signals": [
+        "Official UEFA fixture",
+        "Kick-off 22:00 EET (21:00 CET)"
+      ]
+    },
+    {
+      "id": "leuven-chelsea-w-dec16",
+      "home": "OH Leuven Women",
+      "away": "Chelsea Women",
+      "time": "22:00 EET",
+      "date": "16 Dec",
+      "competition": "UEFA Women's Champions League",
+      "stage": "League phase · Matchday 6",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "OH Leuven Women vs Chelsea Women",
+      "signals": [
+        "Official UEFA fixture",
+        "Kick-off 22:00 EET (21:00 CET)"
+      ]
+    },
+    {
+      "id": "mancity-austria-w-dec16",
+      "home": "Manchester City Women",
+      "away": "Austria Wien Women",
+      "time": "22:00 EET",
+      "date": "16 Dec",
+      "competition": "UEFA Women's Champions League",
+      "stage": "League phase · Matchday 6",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Manchester City Women vs Austria Wien Women",
+      "signals": [
+        "Official UEFA fixture",
+        "Kick-off 22:00 EET (21:00 CET)"
+      ]
+    },
+    {
+      "id": "lyon-hacken-w-dec16",
+      "home": "OL Lyonnes",
+      "away": "Häcken Women",
+      "time": "22:00 EET",
+      "date": "16 Dec",
+      "competition": "UEFA Women's Champions League",
+      "stage": "League phase · Matchday 6",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "OL Lyonnes vs Häcken Women",
+      "signals": [
+        "Official UEFA fixture",
+        "Kick-off 22:00 EET (21:00 CET)"
+      ]
+    },
+    {
+      "id": "psg-juventus-w-dec16",
+      "home": "Paris Saint-Germain Women",
+      "away": "Juventus Women",
+      "time": "22:00 EET",
+      "date": "16 Dec",
+      "competition": "UEFA Women's Champions League",
+      "stage": "League phase · Matchday 6",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Paris Saint-Germain Women vs Juventus Women",
+      "signals": [
+        "Official UEFA fixture",
+        "Kick-off 22:00 EET (21:00 CET)"
+      ]
+    },
+    {
+      "id": "roma-realmadrid-w-dec16",
+      "home": "Roma Women",
+      "away": "Real Madrid Women",
+      "time": "22:00 EET",
+      "date": "16 Dec",
+      "competition": "UEFA Women's Champions League",
+      "stage": "League phase · Matchday 6",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Roma Women vs Real Madrid Women",
+      "signals": [
+        "Official UEFA fixture",
+        "Kick-off 22:00 EET (21:00 CET)"
+      ]
+    },
+    {
+      "id": "man-city-bradford-dec15",
+      "home": "Manchester City",
+      "away": "Bradford City",
+      "hs": "5",
+      "as": "0",
+      "homeScore": "5",
+      "awayScore": "0",
+      "time": "Final",
+      "date": "15 Dec",
+      "competition": "Carabao Cup",
+      "stage": "Quarter-final",
+      "status": "Result",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Manchester City 5-0 Bradford City",
+      "signals": [
+        "Final score: 5-0",
+        "Result verified after full time"
       ]
     },
     {
