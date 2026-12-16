@@ -1,205 +1,552 @@
 {
-  "updatedAt": "2026-12-16T00:01:00+02:00",
-  "featuredId": "palace-sunderland-dec16",
+  "updatedAt": "2026-12-17T00:01:00+02:00",
+  "featuredId": "fleetwood-everton-dec17",
   "events": [
     {
-      "id": "palace-sunderland-dec16",
-      "home": "Crystal Palace",
-      "away": "Sunderland",
-      "time": "21:30 EET",
-      "date": "16 Dec",
+      "id": "fleetwood-everton-dec17",
+      "home": "Fleetwood Town",
+      "away": "Everton",
+      "time": "22:00 EET",
+      "date": "17 Dec",
       "competition": "Carabao Cup",
       "stage": "Quarter-final",
       "status": "Featured",
       "featured": true,
       "type": "event",
       "sport": "Football",
-      "title": "Crystal Palace vs Sunderland",
+      "title": "Fleetwood Town vs Everton",
       "signals": [
         "Official EFL quarter-final",
-        "Kick-off 21:30 EET (19:30 GMT)",
-        "Sunderland confirm five first-team absences"
+        "Kick-off 22:00 EET (20:00 GMT)",
+        "Christian Nørgaard confirmed unavailable"
+      ]
+    },
+    {
+      "id": "ajax-getafe-dec17",
+      "home": "Ajax",
+      "away": "Getafe",
+      "time": "22:00 EET",
+      "date": "17 Dec",
+      "competition": "UEFA Conference League",
+      "stage": "League phase · Matchday 6",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Ajax vs Getafe",
+      "signals": [
+        "Official UEFA fixture",
+        "Kick-off 22:00 EET (21:00 CET)"
+      ]
+    },
+    {
+      "id": "monaco-lincoln-dec17",
+      "home": "Monaco",
+      "away": "Lincoln Red Imps",
+      "time": "22:00 EET",
+      "date": "17 Dec",
+      "competition": "UEFA Conference League",
+      "stage": "League phase · Matchday 6",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Monaco vs Lincoln Red Imps",
+      "signals": [
+        "Official UEFA fixture",
+        "Kick-off 22:00 EET (21:00 CET)"
+      ]
+    },
+    {
+      "id": "atalanta-mjallby-dec17",
+      "home": "Atalanta",
+      "away": "Mjällby",
+      "time": "22:00 EET",
+      "date": "17 Dec",
+      "competition": "UEFA Conference League",
+      "stage": "League phase · Matchday 6",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Atalanta vs Mjällby",
+      "signals": [
+        "Official UEFA fixture",
+        "Kick-off 22:00 EET (21:00 CET)"
+      ]
+    },
+    {
+      "id": "lugano-sttruiden-dec17",
+      "home": "Lugano",
+      "away": "Sint-Truidense",
+      "time": "22:00 EET",
+      "date": "17 Dec",
+      "competition": "UEFA Conference League",
+      "stage": "League phase · Matchday 6",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Lugano vs Sint-Truidense",
+      "signals": [
+        "Official UEFA fixture",
+        "Kick-off 22:00 EET (21:00 CET)"
+      ]
+    },
+    {
+      "id": "midtjylland-hajduk-dec17",
+      "home": "Midtjylland",
+      "away": "Hajduk Split",
+      "time": "22:00 EET",
+      "date": "17 Dec",
+      "competition": "UEFA Conference League",
+      "stage": "League phase · Matchday 6",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Midtjylland vs Hajduk Split",
+      "signals": [
+        "Official UEFA fixture",
+        "Kick-off 22:00 EET (21:00 CET)"
+      ]
+    },
+    {
+      "id": "nordsjaelland-kups-dec17",
+      "home": "Nordsjælland",
+      "away": "KuPS Kuopio",
+      "time": "22:00 EET",
+      "date": "17 Dec",
+      "competition": "UEFA Conference League",
+      "stage": "League phase · Matchday 6",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Nordsjælland vs KuPS Kuopio",
+      "signals": [
+        "Official UEFA fixture",
+        "Kick-off 22:00 EET (21:00 CET)"
+      ]
+    },
+    {
+      "id": "twente-kairat-dec17",
+      "home": "Twente",
+      "away": "Kairat Almaty",
+      "time": "22:00 EET",
+      "date": "17 Dec",
+      "competition": "UEFA Conference League",
+      "stage": "League phase · Matchday 6",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Twente vs Kairat Almaty",
+      "signals": [
+        "Official UEFA fixture",
+        "Kick-off 22:00 EET (21:00 CET)"
+      ]
+    },
+    {
+      "id": "borac-riga-dec17",
+      "home": "Borac Banja Luka",
+      "away": "Riga",
+      "time": "22:00 EET",
+      "date": "17 Dec",
+      "competition": "UEFA Conference League",
+      "stage": "League phase · Matchday 6",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Borac Banja Luka vs Riga",
+      "signals": [
+        "Official UEFA fixture",
+        "Kick-off 22:00 EET (21:00 CET)"
+      ]
+    },
+    {
+      "id": "crvenazvezda-trabzonspor-dec17",
+      "home": "Crvena Zvezda",
+      "away": "Trabzonspor",
+      "time": "22:00 EET",
+      "date": "17 Dec",
+      "competition": "UEFA Conference League",
+      "stage": "League phase · Matchday 6",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Crvena Zvezda vs Trabzonspor",
+      "signals": [
+        "Official UEFA fixture",
+        "Kick-off 22:00 EET (21:00 CET)"
+      ]
+    },
+    {
+      "id": "jablonec-iberia-dec17",
+      "home": "Jablonec",
+      "away": "Iberia Tbilisi",
+      "time": "22:00 EET",
+      "date": "17 Dec",
+      "competition": "UEFA Conference League",
+      "stage": "League phase · Matchday 6",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Jablonec vs Iberia Tbilisi",
+      "signals": [
+        "Official UEFA fixture",
+        "Kick-off 22:00 EET (21:00 CET)"
+      ]
+    },
+    {
+      "id": "kauno-freiburg-dec17",
+      "home": "Kauno Žalgiris",
+      "away": "Freiburg",
+      "time": "22:00 EET",
+      "date": "17 Dec",
+      "competition": "UEFA Conference League",
+      "stage": "League phase · Matchday 6",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Kauno Žalgiris vs Freiburg",
+      "signals": [
+        "Official UEFA fixture",
+        "Kick-off 22:00 EET (21:00 CET)"
+      ]
+    },
+    {
+      "id": "interescaldes-aarhus-dec17",
+      "home": "Inter Escaldes",
+      "away": "Aarhus",
+      "time": "22:00 EET",
+      "date": "17 Dec",
+      "competition": "UEFA Conference League",
+      "stage": "League phase · Matchday 6",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Inter Escaldes vs Aarhus",
+      "signals": [
+        "Official UEFA fixture",
+        "Kick-off 22:00 EET (21:00 CET)"
+      ]
+    },
+    {
+      "id": "gent-brann-dec17",
+      "home": "Gent",
+      "away": "Brann",
+      "time": "22:00 EET",
+      "date": "17 Dec",
+      "competition": "UEFA Conference League",
+      "stage": "League phase · Matchday 6",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Gent vs Brann",
+      "signals": [
+        "Official UEFA fixture",
+        "Kick-off 22:00 EET (21:00 CET)"
+      ]
+    },
+    {
+      "id": "pafos-hearts-dec17",
+      "home": "Pafos",
+      "away": "Hearts",
+      "time": "22:00 EET",
+      "date": "17 Dec",
+      "competition": "UEFA Conference League",
+      "stage": "League phase · Matchday 6",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Pafos vs Hearts",
+      "signals": [
+        "Official UEFA fixture",
+        "Kick-off 22:00 EET (21:00 CET)"
+      ]
+    },
+    {
+      "id": "panathinaikos-brighton-dec17",
+      "home": "Panathinaikos",
+      "away": "Brighton",
+      "time": "22:00 EET",
+      "date": "17 Dec",
+      "competition": "UEFA Conference League",
+      "stage": "League phase · Matchday 6",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Panathinaikos vs Brighton",
+      "signals": [
+        "Official UEFA fixture",
+        "Kick-off 22:00 EET (21:00 CET)"
+      ]
+    },
+    {
+      "id": "cskasofia-thun-dec17",
+      "home": "CSKA Sofia",
+      "away": "Thun",
+      "time": "22:00 EET",
+      "date": "17 Dec",
+      "competition": "UEFA Conference League",
+      "stage": "League phase · Matchday 6",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "CSKA Sofia vs Thun",
+      "signals": [
+        "Official UEFA fixture",
+        "Kick-off 22:00 EET (21:00 CET)"
+      ]
+    },
+    {
+      "id": "braga-egnatia-dec17",
+      "home": "Braga",
+      "away": "Egnatia",
+      "time": "22:00 EET",
+      "date": "17 Dec",
+      "competition": "UEFA Conference League",
+      "stage": "League phase · Matchday 6",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Braga vs Egnatia",
+      "signals": [
+        "Official UEFA fixture",
+        "Kick-off 22:00 EET (21:00 CET)"
+      ]
+    },
+    {
+      "id": "craiova-copenhagen-dec17",
+      "home": "Universitatea Craiova",
+      "away": "Copenhagen",
+      "time": "22:00 EET",
+      "date": "17 Dec",
+      "competition": "UEFA Conference League",
+      "stage": "League phase · Matchday 6",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Universitatea Craiova vs Copenhagen",
+      "signals": [
+        "Official UEFA fixture",
+        "Kick-off 22:00 EET (21:00 CET)"
+      ]
+    },
+    {
+      "id": "palace-sunderland-dec16",
+      "home": "Crystal Palace",
+      "away": "Sunderland",
+      "homeScore": 1,
+      "awayScore": 0,
+      "time": "Final",
+      "date": "16 Dec",
+      "competition": "Carabao Cup",
+      "stage": "Quarter-final",
+      "status": "Result",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Crystal Palace 1-0 Sunderland",
+      "signals": [
+        "Full time",
+        "Quinten Timber 42'",
+        "Confirmed by The Guardian"
       ]
     },
     {
       "id": "liverpool-bournemouth-dec16",
       "home": "Liverpool",
       "away": "Bournemouth",
-      "time": "22:00 EET",
+      "homeScore": 4,
+      "awayScore": 2,
+      "time": "Final",
       "date": "16 Dec",
       "competition": "Carabao Cup",
       "stage": "Quarter-final",
-      "status": "Upcoming",
+      "status": "Result",
       "featured": false,
       "type": "event",
       "sport": "Football",
-      "title": "Liverpool vs Bournemouth",
+      "title": "Liverpool 4-2 Bournemouth",
       "signals": [
-        "Official EFL quarter-final",
-        "Kick-off 22:00 EET (20:00 GMT)",
-        "Liverpool confirm rotation and three midfield/defensive absences"
+        "Full time",
+        "Liverpool reach the semi-finals",
+        "Confirmed by The Guardian"
       ]
     },
     {
       "id": "bayern-barcelona-w-dec16",
       "home": "Bayern Munich Women",
       "away": "Barcelona Women",
-      "time": "22:00 EET",
+      "time": "Awaiting official score",
       "date": "16 Dec",
       "competition": "UEFA Women's Champions League",
       "stage": "League phase · Matchday 6",
-      "status": "Upcoming",
+      "status": "Result pending",
       "featured": false,
       "type": "event",
       "sport": "Football",
       "title": "Bayern Munich Women vs Barcelona Women",
       "signals": [
-        "Official UEFA fixture",
-        "Kick-off 22:00 EET (21:00 CET)"
+        "Fixture completed",
+        "Official final score not yet confirmed by UEFA"
       ]
     },
     {
       "id": "hbkoge-benfica-w-dec16",
       "home": "HB Køge Women",
       "away": "Benfica Women",
-      "time": "22:00 EET",
+      "time": "Awaiting official score",
       "date": "16 Dec",
       "competition": "UEFA Women's Champions League",
       "stage": "League phase · Matchday 6",
-      "status": "Upcoming",
+      "status": "Result pending",
       "featured": false,
       "type": "event",
       "sport": "Football",
       "title": "HB Køge Women vs Benfica Women",
       "signals": [
-        "Official UEFA fixture",
-        "Kick-off 22:00 EET (21:00 CET)"
+        "Fixture completed",
+        "Official final score not yet confirmed by UEFA"
       ]
     },
     {
       "id": "inter-arsenal-w-dec16",
       "home": "Inter Women",
       "away": "Arsenal Women",
-      "time": "22:00 EET",
+      "time": "Awaiting official score",
       "date": "16 Dec",
       "competition": "UEFA Women's Champions League",
       "stage": "League phase · Matchday 6",
-      "status": "Upcoming",
+      "status": "Result pending",
       "featured": false,
       "type": "event",
       "sport": "Football",
       "title": "Inter Women vs Arsenal Women",
       "signals": [
-        "Official UEFA fixture",
-        "Kick-off 22:00 EET (21:00 CET)"
+        "Fixture completed",
+        "Official final score not yet confirmed by UEFA"
       ]
     },
     {
       "id": "leuven-chelsea-w-dec16",
       "home": "OH Leuven Women",
       "away": "Chelsea Women",
-      "time": "22:00 EET",
+      "time": "Awaiting official score",
       "date": "16 Dec",
       "competition": "UEFA Women's Champions League",
       "stage": "League phase · Matchday 6",
-      "status": "Upcoming",
+      "status": "Result pending",
       "featured": false,
       "type": "event",
       "sport": "Football",
       "title": "OH Leuven Women vs Chelsea Women",
       "signals": [
-        "Official UEFA fixture",
-        "Kick-off 22:00 EET (21:00 CET)"
+        "Fixture completed",
+        "Official final score not yet confirmed by UEFA"
       ]
     },
     {
       "id": "mancity-austria-w-dec16",
       "home": "Manchester City Women",
       "away": "Austria Wien Women",
-      "time": "22:00 EET",
+      "time": "Awaiting official score",
       "date": "16 Dec",
       "competition": "UEFA Women's Champions League",
       "stage": "League phase · Matchday 6",
-      "status": "Upcoming",
+      "status": "Result pending",
       "featured": false,
       "type": "event",
       "sport": "Football",
       "title": "Manchester City Women vs Austria Wien Women",
       "signals": [
-        "Official UEFA fixture",
-        "Kick-off 22:00 EET (21:00 CET)"
+        "Fixture completed",
+        "Official final score not yet confirmed by UEFA"
       ]
     },
     {
       "id": "lyon-hacken-w-dec16",
       "home": "OL Lyonnes",
       "away": "Häcken Women",
-      "time": "22:00 EET",
+      "time": "Awaiting official score",
       "date": "16 Dec",
       "competition": "UEFA Women's Champions League",
       "stage": "League phase · Matchday 6",
-      "status": "Upcoming",
+      "status": "Result pending",
       "featured": false,
       "type": "event",
       "sport": "Football",
       "title": "OL Lyonnes vs Häcken Women",
       "signals": [
-        "Official UEFA fixture",
-        "Kick-off 22:00 EET (21:00 CET)"
+        "Fixture completed",
+        "Official final score not yet confirmed by UEFA"
       ]
     },
     {
       "id": "psg-juventus-w-dec16",
       "home": "Paris Saint-Germain Women",
       "away": "Juventus Women",
-      "time": "22:00 EET",
+      "time": "Awaiting official score",
       "date": "16 Dec",
       "competition": "UEFA Women's Champions League",
       "stage": "League phase · Matchday 6",
-      "status": "Upcoming",
+      "status": "Result pending",
       "featured": false,
       "type": "event",
       "sport": "Football",
       "title": "Paris Saint-Germain Women vs Juventus Women",
       "signals": [
-        "Official UEFA fixture",
-        "Kick-off 22:00 EET (21:00 CET)"
+        "Fixture completed",
+        "Official final score not yet confirmed by UEFA"
       ]
     },
     {
       "id": "roma-realmadrid-w-dec16",
       "home": "Roma Women",
       "away": "Real Madrid Women",
-      "time": "22:00 EET",
+      "time": "Awaiting official score",
       "date": "16 Dec",
       "competition": "UEFA Women's Champions League",
       "stage": "League phase · Matchday 6",
-      "status": "Upcoming",
+      "status": "Result pending",
       "featured": false,
       "type": "event",
       "sport": "Football",
       "title": "Roma Women vs Real Madrid Women",
       "signals": [
-        "Official UEFA fixture",
-        "Kick-off 22:00 EET (21:00 CET)"
+        "Fixture completed",
+        "Official final score not yet confirmed by UEFA"
       ]
     },
     {
       "id": "servette-parisfc-w-dec16",
       "home": "Servette Women",
       "away": "Paris FC Women",
-      "time": "22:00 EET",
+      "time": "Awaiting official score",
       "date": "16 Dec",
       "competition": "UEFA Women's Champions League",
       "stage": "League phase · Matchday 6",
-      "status": "Upcoming",
+      "status": "Result pending",
       "featured": false,
       "type": "event",
       "sport": "Football",
       "title": "Servette Women vs Paris FC Women",
       "signals": [
-        "Official UEFA fixture",
-        "Kick-off 22:00 EET (21:00 CET)"
+        "Fixture completed",
+        "Official final score not yet confirmed by UEFA"
       ]
     },
     {

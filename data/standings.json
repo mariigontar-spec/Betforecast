@@ -6,8 +6,8 @@
       "country": "England",
       "name": "Premier League",
       "season": "2026/27 season",
-      "insightTitle": "Matchweek 15 complete · checked 16 Dec",
-      "insightText": "No Premier League match was played on 15 December, so all positions and team totals remain unchanged. Arsenal lead on 34 points; Hull City are sixth on 24 points. Recent and Upcoming remain aligned with the verified league schedule.",
+      "insightTitle": "Matchweek 15 complete · checked 17 Dec",
+      "insightText": "No Premier League match was played on 16 December. Table positions, played, wins, draws, losses, goal difference and points remain at the last verified values; Recent and Upcoming are unchanged and cross-checked.",
       "table": [
         {
           "pos": 1,
@@ -735,5 +735,6 @@
       "lastMatches": [],
       "upcomingMatches": []
     }
-  ]
+  ],
+  "updatedAt": "2026-12-17T00:01:00+02:00"
 }

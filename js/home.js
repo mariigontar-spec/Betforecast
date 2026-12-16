@@ -35,27 +35,15 @@
   }
 
   function updateHomepageCopy() {
-    const lead = document.querySelector(".hero-lead");
-    if (lead) lead.textContent = "Wednesday’s verified schedule starts with Crystal Palace–Sunderland at 21:30 EET, followed by Liverpool–Bournemouth and nine UEFA Women’s Champions League fixtures at 22:00 EET.";
-    const radar = document.querySelector(".hero-radar");
-    if (radar) radar.innerHTML = `
-      <div><strong>Featured</strong><span>Crystal Palace–Sunderland · 16 Dec · 21:30 EET</span></div>
-      <div><strong>Latest results</strong><span>Man City 5–0 Bradford</span></div>
-      <div><strong>EPL table</strong><span>9 Women’s UCL matches · 22:00 EET</span></div>`;
-    const input = document.getElementById("home-search-input");
-    if (input) input.placeholder = "Try: Palace, Liverpool, Women’s UCL";
-    const chips = document.querySelector(".search-chips");
-    if (chips) chips.innerHTML = `
-      <button type="button" data-query="Crystal Palace Sunderland">Palace–Sunderland</button>
-      <button type="button" data-query="Liverpool Bournemouth">Liverpool–Bournemouth</button>
-      <button type="button" data-query="Women Champions League">Women’s UCL</button>`;
-    const lines = document.querySelectorAll(".competition-line");
-    const content = [
-      { href: "match.html?id=palace-sunderland-dec16", title: "Crystal Palace vs Sunderland", detail: "16 Dec · Carabao Cup · 21:30 EET", tag: "Featured" },
-      { href: "results.html", title: "Manchester City 5-0 Bradford", detail: "15 Dec · Carabao Cup · Final", tag: "Results" },
-      { href: "ai-insights.html", title: "Liverpool vs Bournemouth preview", detail: "Facts, absences and tactical matchup", tag: "Analysis" },
-      { href: "standings.html", title: "Premier League · Matchweek 15", detail: "Unchanged · checked 16 Dec", tag: "Table" },
-    ];
+    const lead=document.querySelector(".hero-lead"); if(lead) lead.textContent="Thursday’s verified schedule starts with Fleetwood Town–Everton and all 18 UEFA Conference League Matchday 6 fixtures at 22:00 EET.";
+    const radar=document.querySelector(".hero-radar"); if(radar) radar.innerHTML=`<div><strong>Featured</strong><span>Fleetwood–Everton · 17 Dec · 22:00 EET</span></div><div><strong>Latest result</strong><span>Liverpool 4–2 Bournemouth</span></div><div><strong>Europe</strong><span>18 Conference League matches · 22:00 EET</span></div>`;
+    const input=document.getElementById("home-search-input"); if(input) input.placeholder="Try: Fleetwood, Everton, Brighton";
+    const chips=document.querySelector(".search-chips"); if(chips) chips.innerHTML=`<button type="button" data-query="Fleetwood Everton">Fleetwood–Everton</button><button type="button" data-query="Panathinaikos Brighton">Panathinaikos–Brighton</button><button type="button" data-query="Conference League">Conference League</button>`;
+    const lines=document.querySelectorAll(".competition-line"); const content=[
+      {href:"match.html?id=fleetwood-everton-dec17",title:"Fleetwood Town vs Everton",detail:"17 Dec · Carabao Cup · 22:00 EET",tag:"Featured"},
+      {href:"results.html",title:"Liverpool 4-2 Bournemouth",detail:"16 Dec · Carabao Cup · Final",tag:"Results"},
+      {href:"ai-insights.html#preview-panathinaikos-brighton",title:"Panathinaikos vs Brighton preview",detail:"Facts, form and tactical matchup",tag:"Analysis"},
+      {href:"standings.html",title:"Premier League · Matchweek 15",detail:"Unchanged · checked 17 Dec",tag:"Table"}];
     lines.forEach((line,index)=>{const item=content[index];if(!item)return;line.href=item.href;const strong=line.querySelector("strong"),small=line.querySelector("small"),tag=line.querySelector(".competition-tag");if(strong)strong.textContent=item.title;if(small)small.textContent=item.detail;if(tag)tag.textContent=item.tag;});
   }
   function renderFeatured(event) {

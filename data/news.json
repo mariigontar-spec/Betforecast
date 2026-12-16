@@ -1,5 +1,45 @@
 [
   {
+    "id": "fleetwood-everton-preview-dec17",
+    "title": "Fleetwood–Everton: Nørgaard absence shapes the cup quarter-final",
+    "category": "Football",
+    "date": "2026-12-16T20:00:00Z",
+    "source": "Everton FC",
+    "sourceUrl": "https://www.evertonfc.com/news/2026/december/16/away-guide--fleetwood-town-v-everton/",
+    "image": "assets/news/everton.jpg",
+    "excerpt": "Everton visit sold-out Highbury at 20:00 GMT on Thursday. Christian Nørgaard is a confirmed long-term absentee; Fleetwood’s compact home structure and set pieces are the main tactical test."
+  },
+  {
+    "id": "panathinaikos-brighton-preview-dec17",
+    "title": "Panathinaikos–Brighton: top-eight stakes meet a powerful Athens home record",
+    "category": "Football",
+    "date": "2026-12-16T19:30:00Z",
+    "source": "Brighton & Hove Albion",
+    "sourceUrl": "https://www.brightonandhovealbion.com/media-article/can-we-beat-brighton-in-front-of-50-000-fans-of-course-we-can",
+    "image": "assets/news/brighton.jpg",
+    "excerpt": "Both teams are already through, but direct round-of-16 qualification remains in play. Panathinaikos bring strong domestic home form; Brighton must manage transitions after letting a two-goal lead slip against Monaco."
+  },
+  {
+    "id": "liverpool-bournemouth-result-dec16",
+    "title": "Liverpool beat Bournemouth 4–2 to reach Carabao Cup semi-finals",
+    "category": "Football",
+    "date": "2026-12-16T21:58:00Z",
+    "source": "The Guardian",
+    "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/16/liverpool-v-bournemouth-carabao-cup-quarter-final-live",
+    "image": "assets/news/liverpool.jpg",
+    "excerpt": "Liverpool led 4–0 through James McConnell, Víctor Muñoz twice and Trey Nyoni before Bournemouth replied through Ousmane Diakité and Amine Adli."
+  },
+  {
+    "id": "palace-sunderland-result-dec16",
+    "title": "Crystal Palace edge Sunderland 1–0 in Carabao Cup quarter-final",
+    "category": "Football",
+    "date": "2026-12-16T21:41:00Z",
+    "source": "The Guardian",
+    "sourceUrl": "https://www.theguardian.com/football/2026/dec/16/crystal-palace-sunderland-carabao-cup-quarter-final-match-report",
+    "image": "assets/news/default-1.jpg",
+    "excerpt": "Quinten Timber’s 42nd-minute strike sent Palace into the semi-finals. The verified final replaces the expired preview across the site."
+  },
+  {
     "id": "1",
     "category": "Football",
     "title": "FIFA says no to 64-team World Cup in 2030, entry quotas set at 48",
