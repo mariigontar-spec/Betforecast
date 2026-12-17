@@ -5589,7 +5589,7 @@
   function render(items) {
     grid.className = "wc-results-grid";
     grid.innerHTML = items.map((item) => `<a class="wc-result-card" href="${esc(item.href || "news.html")}"><div class="wc-result-round"><span>${esc(item.round)}</span><strong class="wc-status-pill">${esc(item.status)}</strong></div><div class="wc-score-stack">${team(item.homeName, item.homeGoals)}${team(item.awayName, item.awayGoals)}</div><div class="wc-result-meta"><span>${esc(item.venue)}</span><span>${esc(item.date)}</span></div></a>`).join("");
-    setStatus("World sports results · checked 17 Dec 2026");
+    setStatus("World sports results · checked 18 Dec 2026");
   }
   function copy() {
     const badge = document.querySelector(".results-hero .hero-ai-badge");
@@ -5599,7 +5599,7 @@
     document.title = "World Sports Results | Betforecast.ai";
     if (badge) badge.textContent = "World sports results";
     if (title) title.textContent = "Latest verified results.";
-    if (intro) intro.textContent = "Liverpool’s verified 4-2 win over Bournemouth and Crystal Palace’s 1-0 win over Sunderland have been added from 16 December. Older confirmed scores remain available in the archive.";
+    if (intro) intro.textContent = "Fleetwood–Everton, all 18 Conference League finals and all nine Women’s Champions League Matchday 6 scores are confirmed and archived. Older verified results remain available.";
     if (heading) heading.textContent = "Global Sports Result Board";
   }
   function run() { copy(); render(GLOBAL_RESULTS); }
