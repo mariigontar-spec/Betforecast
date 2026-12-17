@@ -1,212 +1,64 @@
 [
   {
-    "id": "fleetwood-everton-preview-dec17",
-    "title": "Fleetwood–Everton: Nørgaard absence shapes the cup quarter-final",
-    "category": "Football",
-    "date": "2026-12-16T20:00:00Z",
-    "source": "Everton FC",
-    "sourceUrl": "https://www.evertonfc.com/news/2026/december/16/away-guide--fleetwood-town-v-everton/",
-    "image": "assets/news/everton.jpg",
-    "excerpt": "Everton visit sold-out Highbury at 20:00 GMT on Thursday. Christian Nørgaard is a confirmed long-term absentee; Fleetwood’s compact home structure and set pieces are the main tactical test."
-  },
-  {
-    "id": "panathinaikos-brighton-preview-dec17",
-    "title": "Panathinaikos–Brighton: top-eight stakes meet a powerful Athens home record",
-    "category": "Football",
-    "date": "2026-12-16T19:30:00Z",
-    "source": "Brighton & Hove Albion",
-    "sourceUrl": "https://www.brightonandhovealbion.com/media-article/can-we-beat-brighton-in-front-of-50-000-fans-of-course-we-can",
-    "image": "assets/news/brighton.jpg",
-    "excerpt": "Both teams are already through, but direct round-of-16 qualification remains in play. Panathinaikos bring strong domestic home form; Brighton must manage transitions after letting a two-goal lead slip against Monaco."
-  },
-  {
-    "id": "liverpool-bournemouth-result-dec16",
-    "title": "Liverpool beat Bournemouth 4–2 to reach Carabao Cup semi-finals",
-    "category": "Football",
-    "date": "2026-12-16T21:58:00Z",
-    "source": "The Guardian",
-    "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/16/liverpool-v-bournemouth-carabao-cup-quarter-final-live",
-    "image": "assets/news/liverpool.jpg",
-    "excerpt": "Liverpool led 4–0 through James McConnell, Víctor Muñoz twice and Trey Nyoni before Bournemouth replied through Ousmane Diakité and Amine Adli."
-  },
-  {
-    "id": "palace-sunderland-result-dec16",
-    "title": "Crystal Palace edge Sunderland 1–0 in Carabao Cup quarter-final",
-    "category": "Football",
-    "date": "2026-12-16T21:41:00Z",
-    "source": "The Guardian",
-    "sourceUrl": "https://www.theguardian.com/football/2026/dec/16/crystal-palace-sunderland-carabao-cup-quarter-final-match-report",
-    "image": "assets/news/default-1.jpg",
-    "excerpt": "Quinten Timber’s 42nd-minute strike sent Palace into the semi-finals. The verified final replaces the expired preview across the site."
-  },
-  {
     "id": "1",
     "category": "Football",
-    "title": "FIFA says no to 64-team World Cup in 2030, entry quotas set at 48",
-    "excerpt": "FIFA shut down a proposal for a 64-team men's World Cup in 2030 by confirming entry quotas Thursday for another edition of 48 teams.",
-    "time": "27 min ago",
-    "date": "2026-12-16T20:10:10.000Z",
+    "title": "Why Arsenal & Man City enter play-offs without fear",
+    "excerpt": "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further.",
+    "time": "4 hrs ago",
+    "date": "2026-12-17T00:20:59.000Z",
     "readTime": "2 min read",
-    "image": "assets/news/default-1.jpg",
-    "source": "ESPN Soccer",
-    "sourceUrl": "https://www.espn.com/soccer/story/_/id/50800034/fifa-shuts-plan-64-team-2030-world-cup",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dab5/live/3fdd3680-f9a8-11f1-83aa-1be806eb3ef7.png",
+    "source": "BBC Football",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo?at_medium=RSS&at_campaign=rss",
     "content": [
-      "FIFA shut down a proposal for a 64-team men's World Cup in 2030 by confirming entry quotas Thursday for another edition of 48 teams.",
+      "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further.",
       "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
       "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: ESPN Soccer."
+      "Source feed: BBC Football."
     ]
   },
   {
     "id": "2",
     "category": "Football",
-    "title": "World Cup hero Torres leads PSG to back-to-back Intercontinental Cup titles",
-    "excerpt": "Ferran Torres led Paris Saint-Germain past South Africa's Mamelodi Sundowns to retain the Intercontinental Cup crown in Doha, Qatar, on Wednesday.",
-    "time": "27 min ago",
-    "date": "2026-12-16T20:10:10.000Z",
+    "title": "'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
+    "excerpt": "Teenager Trey Nyoni's breakout season continues as he scores a special individual goal to put Liverpool into the EFL Cup semi-finals.",
+    "time": "4 hrs ago",
+    "date": "2026-12-16T23:56:54.000Z",
     "readTime": "2 min read",
-    "image": "assets/news/title-race.jpg",
-    "source": "ESPN Soccer",
-    "sourceUrl": "https://www.espn.com/soccer/story/_/id/50800613/2026-intercontinental-cup-final-psg-mamelodi-sundowns",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c045/live/78ac0f40-f9a8-11f1-ab69-eba21f5145db.jpg",
+    "source": "BBC Football",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo?at_medium=RSS&at_campaign=rss",
     "content": [
-      "Ferran Torres led Paris Saint-Germain past South Africa's Mamelodi Sundowns to retain the Intercontinental Cup crown in Doha, Qatar, on Wednesday.",
+      "Teenager Trey Nyoni's breakout season continues as he scores a special individual goal to put Liverpool into the EFL Cup semi-finals.",
       "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
       "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: ESPN Soccer."
+      "Source feed: BBC Football."
     ]
   },
   {
     "id": "3",
     "category": "Football",
-    "title": "FIFA to refocus Peace Prize after backlash to awarding it to President Trump",
-    "excerpt": "FIFA will \"relaunch\" its controversial Peace Prize following widespread criticism over handing the inaugural award to U.S. President Donald Trump.",
-    "time": "27 min ago",
-    "date": "2026-12-16T20:10:10.000Z",
+    "title": "Man Utd target Schlotterbeck move - Thursday's gossip",
+    "excerpt": "Manchester United targeting move for Borussia Dortmund defender Nico Schlotterbeck, Arsenal yet to start contract talks with Kai Havertz and Martin Odegaard, plus more.",
+    "time": "5 hrs ago",
+    "date": "2026-12-16T23:24:15.000Z",
     "readTime": "2 min read",
-    "image": "assets/news/default-1.jpg",
-    "source": "ESPN Soccer",
-    "sourceUrl": "https://www.espn.com/soccer/story/_/id/50799464/fifa-refocus-peace-prize-football-award-president-trump",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca37/live/19a6e390-f97a-11f1-83aa-1be806eb3ef7.png",
+    "source": "BBC Football",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o?at_medium=RSS&at_campaign=rss",
     "content": [
-      "FIFA will \"relaunch\" its controversial Peace Prize following widespread criticism over handing the inaugural award to U.S. President Donald Trump.",
+      "Manchester United targeting move for Borussia Dortmund defender Nico Schlotterbeck, Arsenal yet to start contract talks with Kai Havertz and Martin Odegaard, plus more.",
       "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
       "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: ESPN Soccer."
+      "Source feed: BBC Football."
     ]
   },
   {
     "id": "4",
     "category": "Football",
-    "title": "Ronaldo 9 goals from history after scoring brace in Al Nassr win",
-    "excerpt": "Cristiano Ronaldo scored twice in Al Nassr's 4-2 victory over Al Fayha on Wednesday to edge closer to a landmark thousand career goals.",
-    "time": "27 min ago",
-    "date": "2026-12-16T20:10:10.000Z",
-    "readTime": "2 min read",
-    "image": "assets/news/default-1.jpg",
-    "source": "ESPN Soccer",
-    "sourceUrl": "https://www.espn.com/soccer/story/_/id/50800918/cristiano-ronaldo-1000-goals-al-nassr-saudi-pro-league",
-    "content": [
-      "Cristiano Ronaldo scored twice in Al Nassr's 4-2 victory over Al Fayha on Wednesday to edge closer to a landmark thousand career goals.",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: ESPN Soccer."
-    ]
-  },
-  {
-    "id": "5",
-    "category": "Football",
-    "title": "Red Bull make offer to sign Mexico, Chivas midfielder Gutiérrez",
-    "excerpt": "Red Bull New York have made an offer to sign Mexico midfielder Brian Gutiérrez from Liga MX runners-up Chivas, sources said.",
-    "time": "27 min ago",
-    "date": "2026-12-16T20:10:10.000Z",
-    "readTime": "2 min read",
-    "image": "assets/news/transfer.jpg",
-    "source": "ESPN Soccer",
-    "sourceUrl": "https://www.espn.com/soccer/story/_/id/50801131/red-bull-ny-talks-chivas-sign-mexico-brian-gutierrez-sources",
-    "content": [
-      "Red Bull New York have made an offer to sign Mexico midfielder Brian Gutiérrez from Liga MX runners-up Chivas, sources said.",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: ESPN Soccer."
-    ]
-  },
-  {
-    "id": "6",
-    "category": "Football",
-    "title": "FIFA details Club World Cup solidarity fund: Top clubs to get $880K each",
-    "excerpt": "Almost 18 months after the 2025 Club World Cup finished, FIFA confirmed the total global fund Wednesday for paying teams that did not qualify.",
-    "time": "27 min ago",
-    "date": "2026-12-16T20:10:10.000Z",
-    "readTime": "2 min read",
-    "image": "assets/news/default-1.jpg",
-    "source": "ESPN Soccer",
-    "sourceUrl": "https://www.espn.com/soccer/story/_/id/50800646/fifa-club-world-cup-fund-top-clubs-get-880k-each",
-    "content": [
-      "Almost 18 months after the 2025 Club World Cup finished, FIFA confirmed the total global fund Wednesday for paying teams that did not qualify.",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: ESPN Soccer."
-    ]
-  },
-  {
-    "id": "7",
-    "category": "Football",
-    "title": "Madrid's Mourinho blasts Endrick entourage: 'They are not helping him'",
-    "excerpt": "Real Madrid coach José Mourinho has insisted again that Endrick will remain at the club while also criticising the forward's entourage.",
-    "time": "27 min ago",
-    "date": "2026-12-16T20:10:10.000Z",
-    "readTime": "2 min read",
-    "image": "assets/news/default-1.jpg",
-    "source": "ESPN Soccer",
-    "sourceUrl": "https://www.espn.com/soccer/story/_/id/50799872/madrid-mourinho-blasts-endrick-entourage-not-helping-him",
-    "content": [
-      "Real Madrid coach José Mourinho has insisted again that Endrick will remain at the club while also criticising the forward's entourage.",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: ESPN Soccer."
-    ]
-  },
-  {
-    "id": "8",
-    "category": "Football",
-    "title": "Arsenal agree deal to appoint Denver Summit coach Cushing",
-    "excerpt": "Arsenal have reached an agreement with NWSL side Denver Summit to appoint Nick Cushing as head coach, sources have told ESPN.",
-    "time": "27 min ago",
-    "date": "2026-12-16T20:10:10.000Z",
-    "readTime": "2 min read",
-    "image": "assets/news/arsenal.jpg",
-    "source": "ESPN Soccer",
-    "sourceUrl": "https://www.espn.com/soccer/story/_/id/50800091/arsenal-agree-deal-appoint-nick-cushing-sources",
-    "content": [
-      "Arsenal have reached an agreement with NWSL side Denver Summit to appoint Nick Cushing as head coach, sources have told ESPN.",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: ESPN Soccer."
-    ]
-  },
-  {
-    "id": "9",
-    "category": "Football",
-    "title": "⚽ What next for the Glazers at Man United? Will they sell amid relegation battle?",
-    "excerpt": "Would the Glazer family sell Manchester United amid their battle against Premier League relegation? And why is Feb. 20 such an important date?",
-    "time": "27 min ago",
-    "date": "2026-12-16T20:10:10.000Z",
-    "readTime": "2 min read",
-    "image": "assets/news/default-1.jpg",
-    "source": "ESPN Soccer",
-    "sourceUrl": "https://www.espn.com/soccer/story/_/id/50788899/glazers-manchester-united-ratcliffe-sell-relegation",
-    "content": [
-      "Would the Glazer family sell Manchester United amid their battle against Premier League relegation? And why is Feb. 20 such an important date?",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: ESPN Soccer."
-    ]
-  },
-  {
-    "id": "10",
-    "category": "Football",
     "title": "Vrancken demands 'top level' as Hearts enter defining four days",
     "excerpt": "Wouter Vrancken urges Hearts to deliver their best performance of the season in their must-win Conference League decider against Pafos as they enter a potentially season-defining four-day spell.",
-    "time": "43 min ago",
+    "time": "8 hrs ago",
     "date": "2026-12-16T19:54:15.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5448/live/036cbe10-f989-11f1-8ec8-a5714a53bc30.jpg",
@@ -220,11 +72,11 @@
     ]
   },
   {
-    "id": "11",
+    "id": "5",
     "category": "Football",
     "title": "'Nonsense' - clubs frustrated by potential Man City January transfers",
     "excerpt": "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.",
-    "time": "2 hrs ago",
+    "time": "9 hrs ago",
     "date": "2026-12-16T19:05:54.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0d7d/live/3dce2b10-f944-11f1-91f0-89536d3253f4.jpg",
@@ -238,101 +90,11 @@
     ]
   },
   {
-    "id": "12",
-    "category": "Football",
-    "title": "Man City reach Carabao Cup semifinals -- and it might mean more than any Premier League result",
-    "excerpt": "Lifting the Carabao Cup might mean more for Man City than winning the Premier League in a sign of these bizarre times.",
-    "time": "2 hrs ago",
-    "date": "2026-12-16T19:01:23.000Z",
-    "readTime": "2 min read",
-    "image": "assets/news/default-1.jpg",
-    "source": "ESPN Soccer",
-    "sourceUrl": "https://www.espn.com/soccer/story/_/id/50792237/man-city-efl-cup-carabao-premier-league-sanctions-punishment",
-    "content": [
-      "Lifting the Carabao Cup might mean more for Man City than winning the Premier League in a sign of these bizarre times.",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: ESPN Soccer."
-    ]
-  },
-  {
-    "id": "13",
-    "category": "Football",
-    "title": "Has Women's Champions League become predictable? Can it be fixed?",
-    "excerpt": "The top of the Women's Champions League table has largely been a repeat of last leason's league phase of last season's table, but is that a bad thing?",
-    "time": "2 hrs ago",
-    "date": "2026-12-16T18:48:55.000Z",
-    "readTime": "2 min read",
-    "image": "assets/news/default-1.jpg",
-    "source": "ESPN Soccer",
-    "sourceUrl": "https://www.espn.com/soccer/story/_/id/50788418/women-champions-league-barcelona-chelsea-arsenal-bayern",
-    "content": [
-      "The top of the Women's Champions League table has largely been a repeat of last leason's league phase of last season's table, but is that a bad thing?",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: ESPN Soccer."
-    ]
-  },
-  {
-    "id": "14",
-    "category": "Football",
-    "title": "Women's Champions League permutations: Who has qualified ahead of final round?",
-    "excerpt": "The UEFA Women's Champions League group stage has one matchday left, so who has qualified and how does the knockout draw work?",
-    "time": "2 hrs ago",
-    "date": "2026-12-16T18:48:55.000Z",
-    "readTime": "2 min read",
-    "image": "assets/news/default-1.jpg",
-    "source": "ESPN Soccer",
-    "sourceUrl": "https://www.espn.com/soccer/story/_/id/50540247/womens-champions-league-permutations-qualified",
-    "content": [
-      "The UEFA Women's Champions League group stage has one matchday left, so who has qualified and how does the knockout draw work?",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: ESPN Soccer."
-    ]
-  },
-  {
-    "id": "15",
-    "category": "Football",
-    "title": "ESPN FC Women's Rank: The top 50 soccer players in the world",
-    "excerpt": "With just six months until the Women's World Cup, we rank the world's best players with help from an expert voting panel of renowned coaches, sporting directors and analysts.",
-    "time": "3 hrs ago",
-    "date": "2026-12-16T18:01:02.000Z",
-    "readTime": "2 min read",
-    "image": "assets/news/default-1.jpg",
-    "source": "ESPN Soccer",
-    "sourceUrl": "https://www.espn.com/soccer/story/_/id/50650340/rank-best-50-women-soccer-players-world-cup-2026",
-    "content": [
-      "With just six months until the Women's World Cup, we rank the world's best players with help from an expert voting panel of renowned coaches, sporting directors and analysts.",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: ESPN Soccer."
-    ]
-  },
-  {
-    "id": "16",
-    "category": "Football",
-    "title": "Meet Will Lankshear: Hyped as 'the next Kane,' and with more goals than Haaland",
-    "excerpt": "Middlesbrough striker Will Lankshear is the name on everyone's lips ahead of the January transfer window. But could he step up to the Premier League?",
-    "time": "3 hrs ago",
-    "date": "2026-12-16T18:00:28.000Z",
-    "readTime": "2 min read",
-    "image": "assets/news/default-1.jpg",
-    "source": "ESPN Soccer",
-    "sourceUrl": "https://www.espn.com/soccer/story/_/id/50788188/transfers-spurs-middlesbrough-lankshear-kane-haaland",
-    "content": [
-      "Middlesbrough striker Will Lankshear is the name on everyone's lips ahead of the January transfer window. But could he step up to the Premier League?",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: ESPN Soccer."
-    ]
-  },
-  {
-    "id": "17",
+    "id": "6",
     "category": "Football",
     "title": "Watford owner Pozzo in talks to sell Championship club",
     "excerpt": "Watford owner Gino Pozzo is in advanced talks over a takeover that would see his family's 14-year ownership come to an end.",
-    "time": "3 hrs ago",
+    "time": "10 hrs ago",
     "date": "2026-12-16T17:59:05.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/988c/live/e9bff5f0-f969-11f1-a11e-7d1d67700488.png",
@@ -346,11 +108,11 @@
     ]
   },
   {
-    "id": "18",
+    "id": "7",
     "category": "Football",
     "title": "'Injustice' and safety behind Senegal's Afcon final walk-off - Thiaw",
     "excerpt": "Former Senegal boss Pape Thiaw says a sense of \"injustice\" and safety concerns for his players were the reasons he called his side off the pitch in the Afcon 2025 final.",
-    "time": "3 hrs ago",
+    "time": "10 hrs ago",
     "date": "2026-12-16T17:57:44.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f94/live/e10b63c0-f961-11f1-9ec6-e95abe20823b.jpg",
@@ -364,11 +126,11 @@
     ]
   },
   {
-    "id": "19",
+    "id": "8",
     "category": "Football",
     "title": "Clubs set to agree £220m Scottish Premiership TV rights deal",
     "excerpt": "Clubs could agree to the proposed six-year agreement with Sky Sports and Premier Sports in the coming days.",
-    "time": "3 hrs ago",
+    "time": "10 hrs ago",
     "date": "2026-12-16T17:52:08.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f354/live/0ddac640-f974-11f1-b462-6bbda1ac84cb.jpg",
@@ -382,11 +144,11 @@
     ]
   },
   {
-    "id": "20",
+    "id": "9",
     "category": "Football",
     "title": "Arsenal agree deal to appoint Cushing as manager",
     "excerpt": "Arsenal have agreed a deal to appoint Denver Summit boss Nick Cushing as their new manager.",
-    "time": "3 hrs ago",
+    "time": "11 hrs ago",
     "date": "2026-12-16T17:22:44.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8e3/live/0d2d7020-f880-11f1-9aef-8f395e25563d.jpg",
@@ -400,11 +162,11 @@
     ]
   },
   {
-    "id": "21",
+    "id": "10",
     "category": "Football",
     "title": "Does being bottom of Premiership at Christmas mean you're doomed?",
     "excerpt": "Three quarters of the Scottish Premiership are in the fight for Europe and the one to avoid relegation. But how do they stand as Christmas looms?",
-    "time": "4 hrs ago",
+    "time": "11 hrs ago",
     "date": "2026-12-16T16:40:52.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e3e8/live/6f1c7ca0-f96f-11f1-b71d-2b58b566d9bd.png",
@@ -418,47 +180,11 @@
     ]
   },
   {
-    "id": "22",
-    "category": "Football",
-    "title": "Transfer rumors, news: Liverpool to rival Man United for Barcelona's Balde",
-    "excerpt": "Liverpool could rival Manchester United for the signature of Barcelona left back Alejandro Balde in January. Transfer Talk has the latest.",
-    "time": "4 hrs ago",
-    "date": "2026-12-16T16:37:35.000Z",
-    "readTime": "2 min read",
-    "image": "assets/news/barcelona.jpg",
-    "source": "ESPN Soccer",
-    "sourceUrl": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde",
-    "content": [
-      "Liverpool could rival Manchester United for the signature of Barcelona left back Alejandro Balde in January. Transfer Talk has the latest.",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: ESPN Soccer."
-    ]
-  },
-  {
-    "id": "23",
-    "category": "Football",
-    "title": "January transfers to watch: Foden, Cherki due for Man City exit? Balogun to Man United?",
-    "excerpt": "The winter window opens on Jan. 1, and there are plenty of players who will see it as a chance to land a big move or kick-start their career elsewhere.",
-    "time": "4 hrs ago",
-    "date": "2026-12-16T16:37:35.000Z",
-    "readTime": "2 min read",
-    "image": "assets/news/transfer.jpg",
-    "source": "ESPN Soccer",
-    "sourceUrl": "https://www.espn.com/soccer/story/_/id/50778750/january-transfers-phil-foden-folarin-balogun-joshua-zirkzee",
-    "content": [
-      "The winter window opens on Jan. 1, and there are plenty of players who will see it as a chance to land a big move or kick-start their career elsewhere.",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: ESPN Soccer."
-    ]
-  },
-  {
-    "id": "24",
+    "id": "11",
     "category": "Football",
     "title": "Fifa to revamp Peace Prize after Trump controversy",
     "excerpt": "The Fifa Peace Prize will not be awarded this year and it is to be reimagined after being controversially given to US President Donald Trump 12 months ago.",
-    "time": "5 hrs ago",
+    "time": "12 hrs ago",
     "date": "2026-12-16T16:06:39.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/acf0/live/3418bc20-f967-11f1-aa4a-73337801dd7a.jpg",
@@ -472,11 +198,11 @@
     ]
   },
   {
-    "id": "25",
+    "id": "12",
     "category": "Football",
     "title": "O'Neill cited by SFA over criticism of referee in Hearts defeat",
     "excerpt": "Celtic manager Martin O'Neill faces a potential touchline ban after being cited by the Scottish FA for comments he made following his side's Scottish Premiership defeat at Hearts last month.",
-    "time": "5 hrs ago",
+    "time": "12 hrs ago",
     "date": "2026-12-16T16:05:17.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/736f/live/24c57a40-f969-11f1-aa4a-73337801dd7a.jpg",
@@ -490,11 +216,11 @@
     ]
   },
   {
-    "id": "26",
+    "id": "13",
     "category": "Football",
     "title": "Dundee won't rush finding Pressley's successor - Longwell",
     "excerpt": "Dundee interim boss David Longwell says it could take weeks to appoint Steven Pressley's successor and confirms he will be involved in the search for a new head coach.",
-    "time": "5 hrs ago",
+    "time": "12 hrs ago",
     "date": "2026-12-16T15:54:07.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e20/live/04c20d50-f967-11f1-aa4a-73337801dd7a.jpg",
@@ -508,11 +234,11 @@
     ]
   },
   {
-    "id": "27",
+    "id": "14",
     "category": "Football",
     "title": "Arsenal won title despite most injuries in Europe",
     "excerpt": "Arsenal won the Premier League title last season despite having more injuries than any other team in Europe's top-five leagues.",
-    "time": "6 hrs ago",
+    "time": "13 hrs ago",
     "date": "2026-12-16T15:00:09.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e711/live/107f62c0-f95b-11f1-b36e-f5b06db2f034.jpg",
@@ -526,11 +252,11 @@
     ]
   },
   {
-    "id": "28",
+    "id": "15",
     "category": "Football",
     "title": "When is the EFL Cup semi-final draw?",
     "excerpt": "The semi-final draw for this season's EFL Cup will take place later this week",
-    "time": "7 hrs ago",
+    "time": "14 hrs ago",
     "date": "2026-12-16T14:02:39.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/71fa/live/dc712160-a09c-11f1-8a1f-314a01485cf4.jpg",
@@ -544,11 +270,11 @@
     ]
   },
   {
-    "id": "29",
+    "id": "16",
     "category": "Football",
     "title": "Man City will still qualify for Europe if they win EFL Cup",
     "excerpt": "Manchester City will qualify for Europe if they win the EFL Cup - even though they have been found guilty of breaching financial rules.",
-    "time": "7 hrs ago",
+    "time": "15 hrs ago",
     "date": "2026-12-16T13:25:47.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc19/live/c8b98c30-f94c-11f1-91f0-89536d3253f4.jpg",
@@ -562,11 +288,11 @@
     ]
   },
   {
-    "id": "30",
+    "id": "17",
     "category": "Football",
     "title": "Sorrow & joy - why Notts' new badge ideas are causing a stir",
     "excerpt": "Notts County's plans to redesign their badge with a single magpie are causing a mixture of sorrow and joy in the city.",
-    "time": "7 hrs ago",
+    "time": "15 hrs ago",
     "date": "2026-12-16T13:23:56.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4250/live/cad662a0-f955-11f1-b36e-f5b06db2f034.png",
@@ -574,6 +300,240 @@
     "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/ckregy41np91o?at_medium=RSS&at_campaign=rss",
     "content": [
       "Notts County's plans to redesign their badge with a single magpie are causing a mixture of sorrow and joy in the city.",
+      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
+      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
+      "Source feed: BBC Football."
+    ]
+  },
+  {
+    "id": "18",
+    "category": "Football",
+    "title": "Newcastle United announce plan to build new stadium",
+    "excerpt": "Newcastle United announce that building a new stadium is the club's \"preferred direction\" for the future.",
+    "time": "15 hrs ago",
+    "date": "2026-12-16T13:03:29.000Z",
+    "readTime": "2 min read",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/49ac/live/975b3870-f94a-11f1-91f0-89536d3253f4.jpg",
+    "source": "BBC Football",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo?at_medium=RSS&at_campaign=rss",
+    "content": [
+      "Newcastle United announce that building a new stadium is the club's \"preferred direction\" for the future.",
+      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
+      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
+      "Source feed: BBC Football."
+    ]
+  },
+  {
+    "id": "19",
+    "category": "Football",
+    "title": "'It still feels like the beginning' - Timber extends Arsenal deal",
+    "excerpt": "Defender Jurrien Timber sign a new long-term contract with Arsenal until 2031.",
+    "time": "16 hrs ago",
+    "date": "2026-12-16T12:18:16.000Z",
+    "readTime": "2 min read",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f0d/live/ec5809f0-f93d-11f1-a1cb-233952900ca7.jpg",
+    "source": "BBC Football",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c3dx1w7djjk2o?at_medium=RSS&at_campaign=rss",
+    "content": [
+      "Defender Jurrien Timber sign a new long-term contract with Arsenal until 2031.",
+      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
+      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
+      "Source feed: BBC Football."
+    ]
+  },
+  {
+    "id": "20",
+    "category": "Football",
+    "title": "Everton to stage gigs at Hill Dickinson Stadium",
+    "excerpt": "Stadium shows and summer concerts are part of plans revealed by Everton FC.",
+    "time": "16 hrs ago",
+    "date": "2026-12-16T12:08:37.000Z",
+    "readTime": "2 min read",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ecfd/live/fd4ce9a0-75d7-11f0-800c-75cc9c5c9883.jpg",
+    "source": "BBC Football",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/c6vg2xq21nkxo?at_medium=RSS&at_campaign=rss",
+    "content": [
+      "Stadium shows and summer concerts are part of plans revealed by Everton FC.",
+      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
+      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
+      "Source feed: BBC Football."
+    ]
+  },
+  {
+    "id": "21",
+    "category": "Football",
+    "title": "No win in nine - can O'Neil save big-spending Ipswich?",
+    "excerpt": "Ipswich are 18th in the Premier League and winless in their past nine games - can boss Gary O'Neil turn things around?",
+    "time": "20 hrs ago",
+    "date": "2026-12-16T08:23:02.000Z",
+    "readTime": "2 min read",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/181f/live/18cc0a40-f885-11f1-9aef-8f395e25563d.jpg",
+    "source": "BBC Football",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c5y4jz22v4lro?at_medium=RSS&at_campaign=rss",
+    "content": [
+      "Ipswich are 18th in the Premier League and winless in their past nine games - can boss Gary O'Neil turn things around?",
+      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
+      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
+      "Source feed: BBC Football."
+    ]
+  },
+  {
+    "id": "22",
+    "category": "Football",
+    "title": "How Man Utd youngsters can help first-team situation",
+    "excerpt": "Manchester United U21s boss Adam Lawrence wants the club's youngsters to prove they are ready for a first-team chance.",
+    "time": "20 hrs ago",
+    "date": "2026-12-16T07:52:48.000Z",
+    "readTime": "2 min read",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/982c/live/db123b90-f8aa-11f1-a177-cdd300155b36.jpg",
+    "source": "BBC Football",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmg467vwdkp9o?at_medium=RSS&at_campaign=rss",
+    "content": [
+      "Manchester United U21s boss Adam Lawrence wants the club's youngsters to prove they are ready for a first-team chance.",
+      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
+      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
+      "Source feed: BBC Football."
+    ]
+  },
+  {
+    "id": "23",
+    "category": "Football",
+    "title": "Rangers midfielder Neil set for two months out - gossip",
+    "excerpt": "Rangers midfielder Dan Neil is set for a spell on the sidelines after his cup final injury, while Leeds United continue to track Celtic star Camilo Duran.",
+    "time": "20 hrs ago",
+    "date": "2026-12-16T07:45:30.000Z",
+    "readTime": "2 min read",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a7f/live/721d2e90-f924-11f1-a177-cdd300155b36.png",
+    "source": "BBC Football",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cxzd967z0vj3o?at_medium=RSS&at_campaign=rss",
+    "content": [
+      "Rangers midfielder Dan Neil is set for a spell on the sidelines after his cup final injury, while Leeds United continue to track Celtic star Camilo Duran.",
+      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
+      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
+      "Source feed: BBC Football."
+    ]
+  },
+  {
+    "id": "24",
+    "category": "Football",
+    "title": "From Man Utd exit to a 'good moment' - what Amorim did next",
+    "excerpt": "Almost a year after being sacked by Manchester United, BBC Sport looks at the challenge Ruben Amorim faces reviving the fortunes of AC Milan.",
+    "time": "21 hrs ago",
+    "date": "2026-12-16T07:28:27.000Z",
+    "readTime": "2 min read",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cba/live/3c0303c0-f79e-11f1-b770-bfef53247cca.png",
+    "source": "BBC Football",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo?at_medium=RSS&at_campaign=rss",
+    "content": [
+      "Almost a year after being sacked by Manchester United, BBC Sport looks at the challenge Ruben Amorim faces reviving the fortunes of AC Milan.",
+      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
+      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
+      "Source feed: BBC Football."
+    ]
+  },
+  {
+    "id": "25",
+    "category": "Football",
+    "title": "Who am I? Plus today's other quizzes",
+    "excerpt": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "time": "21 hrs ago",
+    "date": "2026-12-16T06:44:05.000Z",
+    "readTime": "2 min read",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+    "source": "BBC Football",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cklyej4xvny9o?at_medium=RSS&at_campaign=rss",
+    "content": [
+      "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
+      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
+      "Source feed: BBC Football."
+    ]
+  },
+  {
+    "id": "26",
+    "category": "Football",
+    "title": "Prince William criticises football finance regulations",
+    "excerpt": "The Prince of Wales criticises football's financial regulations, saying they are \"not fit for purpose\" for all clubs.",
+    "time": "1 day ago",
+    "date": "2026-12-15T20:35:36.000Z",
+    "readTime": "2 min read",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f96/live/58f8d650-f8c3-11f1-a579-c307dab33d90.jpg",
+    "source": "BBC Football",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmz6q50np066o?at_medium=RSS&at_campaign=rss",
+    "content": [
+      "The Prince of Wales criticises football's financial regulations, saying they are \"not fit for purpose\" for all clubs.",
+      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
+      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
+      "Source feed: BBC Football."
+    ]
+  },
+  {
+    "id": "27",
+    "category": "Football",
+    "title": "What now as Dundee search for eighth manager in eight years?",
+    "excerpt": "Where does Steven Pressley’s shock resignation leave Dundee as the Dens Park club begin their search for an eighth manager in eight years?",
+    "time": "1 day ago",
+    "date": "2026-12-15T17:39:54.000Z",
+    "readTime": "2 min read",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9941/live/54cc45a0-f8ad-11f1-94a5-a7bbb50a8a75.jpg",
+    "source": "BBC Football",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmj4r72j25z8o?at_medium=RSS&at_campaign=rss",
+    "content": [
+      "Where does Steven Pressley’s shock resignation leave Dundee as the Dens Park club begin their search for an eighth manager in eight years?",
+      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
+      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
+      "Source feed: BBC Football."
+    ]
+  },
+  {
+    "id": "28",
+    "category": "Football",
+    "title": "Is Man City appeal the beginning of the end or just the end of the beginning?",
+    "excerpt": "It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Man City?",
+    "time": "2 days ago",
+    "date": "2026-12-15T14:48:37.000Z",
+    "readTime": "2 min read",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe6b/live/0b76a950-f889-11f1-9640-53a78e398cb4.jpg",
+    "source": "BBC Football",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&at_campaign=rss",
+    "content": [
+      "It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Man City?",
+      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
+      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
+      "Source feed: BBC Football."
+    ]
+  },
+  {
+    "id": "29",
+    "category": "Football",
+    "title": "Why McBurnie got yellow card for mask celebration - and Crooks didn't",
+    "excerpt": "Why striker Oli McBurnie was shown a yellow card for celebrating with a mask of Jamie O'Hara's face on it during Hull City's win over Tottenham.",
+    "time": "2 days ago",
+    "date": "2026-12-15T12:08:58.000Z",
+    "readTime": "2 min read",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/62ce/live/02cdc600-f878-11f1-8602-43a0ec90194e.jpg",
+    "source": "BBC Football",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cqpv9gm1dlvpo?at_medium=RSS&at_campaign=rss",
+    "content": [
+      "Why striker Oli McBurnie was shown a yellow card for celebrating with a mask of Jamie O'Hara's face on it during Hull City's win over Tottenham.",
+      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
+      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
+      "Source feed: BBC Football."
+    ]
+  },
+  {
+    "id": "30",
+    "category": "Football",
+    "title": "Which Premier League players are close to yellow-card suspensions?",
+    "excerpt": "A total of 26 players are at risk of a one-match ban in the 2026-27 Premier League.",
+    "time": "2 days ago",
+    "date": "2026-12-15T09:19:45.000Z",
+    "readTime": "2 min read",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4bb2/live/be464a40-f7a8-11f1-a11e-7d1d67700488.jpg",
+    "source": "BBC Football",
+    "sourceUrl": "https://www.bbc.co.uk/sport/articles/cr3wj7wg35pxo?at_medium=RSS&at_campaign=rss",
+    "content": [
+      "A total of 26 players are at risk of a one-match ban in the 2026-27 Premier League.",
       "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
       "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
       "Source feed: BBC Football."
