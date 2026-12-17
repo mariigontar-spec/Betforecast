@@ -35,15 +35,15 @@
   }
 
   function updateHomepageCopy() {
-    const lead=document.querySelector(".hero-lead"); if(lead) lead.textContent="Thursday’s verified schedule starts with Fleetwood Town–Everton and all 18 UEFA Conference League Matchday 6 fixtures at 22:00 EET.";
-    const radar=document.querySelector(".hero-radar"); if(radar) radar.innerHTML=`<div><strong>Featured</strong><span>Fleetwood–Everton · 17 Dec · 22:00 EET</span></div><div><strong>Latest result</strong><span>Liverpool 4–2 Bournemouth</span></div><div><strong>Europe</strong><span>18 Conference League matches · 22:00 EET</span></div>`;
-    const input=document.getElementById("home-search-input"); if(input) input.placeholder="Try: Fleetwood, Everton, Brighton";
-    const chips=document.querySelector(".search-chips"); if(chips) chips.innerHTML=`<button type="button" data-query="Fleetwood Everton">Fleetwood–Everton</button><button type="button" data-query="Panathinaikos Brighton">Panathinaikos–Brighton</button><button type="button" data-query="Conference League">Conference League</button>`;
+    const lead=document.querySelector(".hero-lead"); if(lead) lead.textContent="Friday’s verified schedule features Bayern–Werder, Frosinone–Lazio and Lecce–Inter with exact Tallinn kick-offs.";
+    const radar=document.querySelector(".hero-radar"); if(radar) radar.innerHTML=`<div><strong>Featured</strong><span>Bayern–Werder · 18 Dec · 21:30 EET</span></div><div><strong>Latest result</strong><span>Fleetwood 0–4 Everton</span></div><div><strong>Italy</strong><span>Frosinone–Lazio · Lecce–Inter</span></div>`;
+    const input=document.getElementById("home-search-input"); if(input) input.placeholder="Try: Bayern, Werder, Inter";
+    const chips=document.querySelector(".search-chips"); if(chips) chips.innerHTML=`<button type="button" data-query="Bayern Werder">Bayern–Werder</button><button type="button" data-query="Lecce Inter">Lecce–Inter</button><button type="button" data-query="Frosinone Lazio">Frosinone–Lazio</button>`;
     const lines=document.querySelectorAll(".competition-line"); const content=[
-      {href:"match.html?id=fleetwood-everton-dec17",title:"Fleetwood Town vs Everton",detail:"17 Dec · Carabao Cup · 22:00 EET",tag:"Featured"},
-      {href:"results.html",title:"Liverpool 4-2 Bournemouth",detail:"16 Dec · Carabao Cup · Final",tag:"Results"},
-      {href:"ai-insights.html#preview-panathinaikos-brighton",title:"Panathinaikos vs Brighton preview",detail:"Facts, form and tactical matchup",tag:"Analysis"},
-      {href:"standings.html",title:"Premier League · Matchweek 15",detail:"Unchanged · checked 17 Dec",tag:"Table"}];
+      {href:"match.html?id=bayern-werder-dec18",title:"Bayern München vs Werder Bremen",detail:"18 Dec · Bundesliga · 21:30 EET",tag:"Featured"},
+      {href:"results.html",title:"Fleetwood Town 0-4 Everton",detail:"17 Dec · Carabao Cup · Final",tag:"Results"},
+      {href:"ai-insights.html#preview-bayern-werder",title:"Bayern vs Werder preview",detail:"Form, absences and tactical matchup",tag:"Analysis"},
+      {href:"standings.html",title:"Premier League · Matchweek 15",detail:"Unchanged · checked 18 Dec",tag:"Table"}];
     lines.forEach((line,index)=>{const item=content[index];if(!item)return;line.href=item.href;const strong=line.querySelector("strong"),small=line.querySelector("small"),tag=line.querySelector(".competition-tag");if(strong)strong.textContent=item.title;if(small)small.textContent=item.detail;if(tag)tag.textContent=item.tag;});
   }
   function renderFeatured(event) {

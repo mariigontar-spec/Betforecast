@@ -6,8 +6,8 @@
       "country": "England",
       "name": "Premier League",
       "season": "2026/27 season",
-      "insightTitle": "Matchweek 15 complete · checked 17 Dec",
-      "insightText": "No Premier League match was played on 16 December. Table positions, played, wins, draws, losses, goal difference and points remain at the last verified values; Recent and Upcoming are unchanged and cross-checked.",
+      "insightTitle": "Matchweek 15 complete · checked 18 Dec",
+      "insightText": "No Premier League match was played on 17 December. Table positions, played, wins, draws, losses, goal difference and points remain at the last verified values; Recent and Upcoming are unchanged and cross-checked.",
       "table": [
         {
           "pos": 1,
@@ -736,5 +736,5 @@
       "upcomingMatches": []
     }
   ],
-  "updatedAt": "2026-12-17T00:01:00+02:00"
+  "updatedAt": "2026-12-18T00:01:00+02:00"
 }

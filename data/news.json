@@ -2,9 +2,77 @@
   {
     "id": "1",
     "category": "Football",
+    "title": "Bayern’s injury crisis shapes the Werder test",
+    "excerpt": "Bayern enter Friday after defeats by Slavia Prague and Hoffenheim. Kane, Kimmich, Laimer, Musiala, Neuer and Saibari are unavailable, so the central question is whether Kompany can restore control without his usual spine.",
+    "time": "",
+    "date": "2026-12-17T17:50:00.000Z",
+    "readTime": "4 min read",
+    "image": "assets/news/injury.jpg",
+    "source": "FC Bayern",
+    "sourceUrl": "https://fcbayern.com/en/news/matchpreviews/2026/12/preview-bayern-vs.-werder-bremen-bundesliga-md14",
+    "content": [
+      "Bayern host Werder Bremen on 18 December at 20:30 CET / 21:30 EET.",
+      "The absences reduce Bayern’s usual control and finishing options; Werder’s compact block and transitions therefore matter more than the league positions alone suggest.",
+      "Source: FC Bayern official match preview."
+    ]
+  },
+  {
+    "id": "2",
+    "category": "Football",
+    "title": "Lecce regain Gaspar before Inter visit",
+    "excerpt": "Gaspar is back after suspension, while Ilić was absent and Pierotti remained in treatment in Lecce’s latest official update. Those availability details affect how the hosts can defend Inter’s width and set pieces.",
+    "time": "",
+    "date": "2026-12-17T12:20:00.000Z",
+    "readTime": "3 min read",
+    "image": "assets/news/default-1.jpg",
+    "source": "US Lecce",
+    "sourceUrl": "https://oo.uslecce.it/news",
+    "content": [
+      "Lecce host Inter on 18 December at 20:45 CET / 21:45 EET.",
+      "Gaspar’s return helps the defensive structure, but the latest club updates still carried uncertainty around Ilić, Pierotti, Berisha and Gandelman.",
+      "Source: US Lecce official team updates."
+    ]
+  },
+  {
+    "id": "3",
+    "category": "Football",
+    "title": "Brighton advance as Conference League league phase closes",
+    "excerpt": "Brighton’s 1-1 draw at Panathinaikos secured direct progress, while all 18 Matchday 6 scores are now archived. The results remove yesterday’s previews from the live schedule.",
+    "time": "",
+    "date": "2026-12-17T21:57:42.000Z",
+    "readTime": "3 min read",
+    "image": "assets/news/default-1.jpg",
+    "source": "The Guardian",
+    "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/17/conference-league-phase-finale-clockwatch-live-updates",
+    "content": [
+      "All 18 Conference League Matchday 6 matches reached full time on 17 December.",
+      "The verified scores have been moved into Results and the match archive.",
+      "Source: The Guardian live results service."
+    ]
+  },
+  {
+    "id": "4",
+    "category": "Football",
+    "title": "Everton reach the Carabao Cup semi-finals",
+    "excerpt": "Everton won 4-0 at Fleetwood, with Thierno Barry scoring twice before Tyrique George completed the scoring. The confirmed result replaces the quarter-final preview across the site.",
+    "time": "",
+    "date": "2026-12-17T21:53:07.000Z",
+    "readTime": "3 min read",
+    "image": "assets/news/default-1.jpg",
+    "source": "The Guardian",
+    "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/17/fleetwood-town-v-everton-carabao-cup-quarter-final-live",
+    "content": [
+      "Everton beat Fleetwood Town 4-0 on 17 December and reached the Carabao Cup semi-finals.",
+      "The result is archived; the live focus now moves to 18 December fixtures.",
+      "Source: The Guardian live match report."
+    ]
+  },
+  {
+    "id": "5",
+    "category": "Football",
     "title": "Man Utd target defender Simakan - Friday's gossip",
     "excerpt": "Manchester United target defender Mohamed Simakan, but are likely to miss out on Jean-Philippe Mateta, while Juventus are also keen on Mateta, and Mateo Kovacic is on AC Milan's radar.",
-    "time": "14 min ago",
+    "time": "",
     "date": "2026-12-17T21:24:52.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d124/live/1df07ba0-fa60-11f1-857b-116d6e26972c.png",
@@ -18,11 +86,11 @@
     ]
   },
   {
-    "id": "2",
+    "id": "6",
     "category": "Football",
     "title": "USWNT's Swanson signs 'landmark' high impact player deal with Chicago",
     "excerpt": "Forward Mallory Swanson signed a new contract with the Chicago Stars FC through 2029 to become the team's first signing under the NWSL's High Impact Player rule.",
-    "time": "44 min ago",
+    "time": "",
     "date": "2026-12-17T20:54:14.000Z",
     "readTime": "2 min read",
     "image": "assets/news/transfer.jpg",
@@ -36,11 +104,11 @@
     ]
   },
   {
-    "id": "3",
+    "id": "7",
     "category": "Football",
     "title": "Sullivan makes USWNT return for January camp, Macario still out",
     "excerpt": "Midfielder Andi Sullivan will return to the United States team for the first time in more than three years in January as coach Emma Hayes searches for options in midfield ahead of the 2027 World Cup.",
-    "time": "44 min ago",
+    "time": "",
     "date": "2026-12-17T20:54:14.000Z",
     "readTime": "2 min read",
     "image": "assets/news/default-1.jpg",
@@ -54,11 +122,11 @@
     ]
   },
   {
-    "id": "4",
+    "id": "8",
     "category": "Football",
     "title": "Police rush to Bayern's training ground after masked man climbs floodlight",
     "excerpt": "Emergency services rushed to Bayern Munich's training ground on Thursday after a masked man climbed a floodlight and apparently demanded to speak to Joshua Kimmich.",
-    "time": "44 min ago",
+    "time": "",
     "date": "2026-12-17T20:54:14.000Z",
     "readTime": "2 min read",
     "image": "assets/news/default-1.jpg",
@@ -72,11 +140,11 @@
     ]
   },
   {
-    "id": "5",
+    "id": "9",
     "category": "Football",
     "title": "Orlando City hires Club América icon André Jardine to coach through 2030",
     "excerpt": "Three-time Liga MX champion manager André Jardine was hired to coach MLS club Orlando City through 2030 on Thursday.",
-    "time": "44 min ago",
+    "time": "",
     "date": "2026-12-17T20:54:14.000Z",
     "readTime": "2 min read",
     "image": "assets/news/default-1.jpg",
@@ -90,11 +158,11 @@
     ]
   },
   {
-    "id": "6",
+    "id": "10",
     "category": "Football",
     "title": "Fire's Lewandowski wishes he could 'help' Bayern amid injury crisis",
     "excerpt": "Chicago Fire striker Robert Lewandowski has said he would gladly return to Bayern Munich to help solve their injury crisis.",
-    "time": "44 min ago",
+    "time": "",
     "date": "2026-12-17T20:54:14.000Z",
     "readTime": "2 min read",
     "image": "assets/news/injury.jpg",
@@ -108,11 +176,11 @@
     ]
   },
   {
-    "id": "7",
+    "id": "11",
     "category": "Football",
     "title": "Scholes backs Rooney on underperforming Man United players: 'Well past their best'",
     "excerpt": "Paul Scholes says several Manchester United players are \"well past their best\" but believes Mauricio Pochettino's under-pressure side will have enough to avoid relegation from the Premier League.",
-    "time": "44 min ago",
+    "time": "",
     "date": "2026-12-17T20:54:14.000Z",
     "readTime": "2 min read",
     "image": "assets/news/default-1.jpg",
@@ -126,11 +194,11 @@
     ]
   },
   {
-    "id": "8",
+    "id": "12",
     "category": "Football",
     "title": "🎅Haaland teases Man United fan while dressed as Santa",
     "excerpt": "Manchester City striker Erling Haaland got into the festive spirit by dressing up as Santa Claus -- and couldn't resist taking a cheeky dig at Manchester United.",
-    "time": "44 min ago",
+    "time": "",
     "date": "2026-12-17T20:54:14.000Z",
     "readTime": "2 min read",
     "image": "assets/news/default-1.jpg",
@@ -144,11 +212,11 @@
     ]
   },
   {
-    "id": "9",
+    "id": "13",
     "category": "Football",
     "title": "FIFA 'surprised' by Belgium weighing legal action over Balogun case",
     "excerpt": "FIFA said it was \"surprised\" by the Belgium FA's statement that it was considering legal action as it continues to push for answers over the Folarin Balogun case.",
-    "time": "44 min ago",
+    "time": "",
     "date": "2026-12-17T20:54:13.000Z",
     "readTime": "2 min read",
     "image": "assets/news/default-1.jpg",
@@ -162,11 +230,11 @@
     ]
   },
   {
-    "id": "10",
+    "id": "14",
     "category": "Football",
     "title": "Dallas to host Concacaf Gold Cup final on July 11",
     "excerpt": "The 2027 Concacaf Gold Cup final will be held at AT&T Stadium in Arlington, Texas on July 11, Concacaf president Victor Montagliani confirmed on Thursday.",
-    "time": "44 min ago",
+    "time": "",
     "date": "2026-12-17T20:54:13.000Z",
     "readTime": "2 min read",
     "image": "assets/news/default-1.jpg",
@@ -180,11 +248,11 @@
     ]
   },
   {
-    "id": "11",
+    "id": "15",
     "category": "Football",
     "title": "MLS Cup predictions: Will Vancouver's revenge tour extend Revs' winless run?",
     "excerpt": "Vancouver is on a mission after losing last year's MLS Cup, but New England has lost five straight finals. Who will win? We make our predictions.",
-    "time": "2 hrs ago",
+    "time": "",
     "date": "2026-12-17T19:53:14.000Z",
     "readTime": "2 min read",
     "image": "assets/news/default-1.jpg",
@@ -198,11 +266,11 @@
     ]
   },
   {
-    "id": "12",
+    "id": "16",
     "category": "Football",
     "title": "Two men charged as Spurs' Udogie allegedly threatened with gun",
     "excerpt": "A football agent is one of two men to be charged by police after Tottenham defender Destiny Udogie is allegedly threatened with an imitation gun.",
-    "time": "2 hrs ago",
+    "time": "",
     "date": "2026-12-17T19:24:16.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b055/live/14b52e40-fa4d-11f1-9e1b-4d8e13ed65dd.jpg",
@@ -216,11 +284,11 @@
     ]
   },
   {
-    "id": "13",
+    "id": "17",
     "category": "Football",
     "title": "Sutton's predictions v Mr Blobby & The Wild Things",
     "excerpt": "BBC Sport football expert Chris Sutton takes on Mr Blobby and rock band The Wild Things, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
-    "time": "4 hrs ago",
+    "time": "",
     "date": "2026-12-17T17:35:39.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78ae/live/1f0aba90-f976-11f1-857b-116d6e26972c.jpg",
@@ -234,11 +302,11 @@
     ]
   },
   {
-    "id": "14",
+    "id": "18",
     "category": "Football",
     "title": "Football Daily",
     "excerpt": "This window could be chaotic. Miguel Delaney & Tom Allnutt join Rick & Lloyd to explain.",
-    "time": "5 hrs ago",
+    "time": "",
     "date": "2026-12-17T16:37:00.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pntn4g.jpg",
@@ -252,11 +320,11 @@
     ]
   },
   {
-    "id": "15",
+    "id": "19",
     "category": "Football",
     "title": "Meet Will Lankshear: Hyped as 'the next Kane,' and with more goals than Haaland",
     "excerpt": "Middlesbrough striker Will Lankshear is the name on everyone's lips ahead of the January transfer window. But could he step up to the Premier League?",
-    "time": "5 hrs ago",
+    "time": "",
     "date": "2026-12-17T16:32:30.000Z",
     "readTime": "2 min read",
     "image": "assets/news/default-1.jpg",
@@ -270,11 +338,11 @@
     ]
   },
   {
-    "id": "16",
+    "id": "20",
     "category": "Football",
     "title": "Transfer rumors, news: Man United eye Dortmund defender Schlotterbeck",
     "excerpt": "Manchester United are exploring a loan deal for center back Mohamed Simakan. Transfer Talk has the latest.",
-    "time": "5 hrs ago",
+    "time": "",
     "date": "2026-12-17T16:32:29.000Z",
     "readTime": "2 min read",
     "image": "assets/news/transfer.jpg",
@@ -288,11 +356,11 @@
     ]
   },
   {
-    "id": "17",
+    "id": "21",
     "category": "Football",
     "title": "Fan protests, relegation fears - Lazio are Serie A's surprise leaders",
     "excerpt": "With the fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000.",
-    "time": "5 hrs ago",
+    "time": "",
     "date": "2026-12-17T16:29:22.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/05fd/live/8044ea30-f89d-11f1-bf9a-b5a2f62eb40e.jpg",
@@ -306,11 +374,11 @@
     ]
   },
   {
-    "id": "18",
+    "id": "22",
     "category": "Football",
     "title": "Ex-England star Ince charged with assaulting police officer",
     "excerpt": "The ex-Manchester United and Liverpool star was allegedly seen driving above the speed limit.",
-    "time": "6 hrs ago",
+    "time": "",
     "date": "2026-12-17T15:31:35.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea23/live/70483a10-fa2d-11f1-89f2-4ff09550d950.jpg",
@@ -324,11 +392,11 @@
     ]
   },
   {
-    "id": "19",
+    "id": "23",
     "category": "Football",
     "title": "Moore not concerned by Wrexham goal drought",
     "excerpt": "Wrexham striker Kieffer Moore says he is not overly concerned by his recent lack of goals and insists he will continue working hard for the team.",
-    "time": "6 hrs ago",
+    "time": "",
     "date": "2026-12-17T15:29:02.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d24/live/d1099580-fa2b-11f1-89f2-4ff09550d950.jpg",
@@ -342,11 +410,11 @@
     ]
   },
   {
-    "id": "20",
+    "id": "24",
     "category": "Football",
     "title": "Edwards in Norwich frame as Canaries assess options",
     "excerpt": "Former Wolves boss Rob Edwards is an option to become interim Norwich City head coach following Philippe Clement's cancer diagnosis.",
-    "time": "7 hrs ago",
+    "time": "",
     "date": "2026-12-17T14:54:53.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e4db/live/a12ead70-fa29-11f1-89f2-4ff09550d950.jpg",
@@ -360,11 +428,11 @@
     ]
   },
   {
-    "id": "21",
+    "id": "25",
     "category": "Football",
     "title": "Rangers' Neil out for two months after operation",
     "excerpt": "Rangers vice-captain Dan Neil faces around eight weeks after having an operation on a broken collarbone.",
-    "time": "7 hrs ago",
+    "time": "",
     "date": "2026-12-17T14:20:42.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c22/live/ee6f22e0-fa29-11f1-89f2-4ff09550d950.jpg",
@@ -378,29 +446,11 @@
     ]
   },
   {
-    "id": "22",
-    "category": "Football",
-    "title": "Rangers' Neil out for two months after collarbone operation",
-    "excerpt": "Rangers vice-captain Dan Neil faces around eight weeks after having an operation on a broken collarbone.",
-    "time": "7 hrs ago",
-    "date": "2026-12-17T14:20:42.000Z",
-    "readTime": "2 min read",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c22/live/ee6f22e0-fa29-11f1-89f2-4ff09550d950.jpg",
-    "source": "BBC Football",
-    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c94gnn5jg4x1o?at_medium=RSS&at_campaign=rss",
-    "content": [
-      "Rangers vice-captain Dan Neil faces around eight weeks after having an operation on a broken collarbone.",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: BBC Football."
-    ]
-  },
-  {
-    "id": "23",
+    "id": "26",
     "category": "Football",
     "title": "ESPN FC Women's Rank: The top 50 soccer players in the world",
     "excerpt": "With just six months until the Women's World Cup, we rank the world's best players with help from an expert voting panel of renowned coaches, sporting directors and analysts.",
-    "time": "8 hrs ago",
+    "time": "",
     "date": "2026-12-17T13:22:13.000Z",
     "readTime": "2 min read",
     "image": "assets/news/default-1.jpg",
@@ -414,11 +464,11 @@
     ]
   },
   {
-    "id": "24",
+    "id": "27",
     "category": "Football",
     "title": "Bah! Humbug! Rating 2026's ugliest Christmas sweaters from top soccer teams",
     "excerpt": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays.",
-    "time": "8 hrs ago",
+    "time": "",
     "date": "2026-12-17T13:19:44.000Z",
     "readTime": "2 min read",
     "image": "assets/news/default-1.jpg",
@@ -432,11 +482,11 @@
     ]
   },
   {
-    "id": "25",
+    "id": "28",
     "category": "Football",
     "title": "ESPN ScoutCenter: Who could Bayern sign to replace the injured Kane?",
     "excerpt": "Bayern Munich have struggled without star striker Harry Kane up front, but who could come in to replace him in the short- and long-term?",
-    "time": "9 hrs ago",
+    "time": "",
     "date": "2026-12-17T13:04:34.000Z",
     "readTime": "2 min read",
     "image": "assets/news/transfer.jpg",
@@ -450,11 +500,11 @@
     ]
   },
   {
-    "id": "26",
+    "id": "29",
     "category": "Football",
     "title": "England's World Cup group stage TV picks revealed",
     "excerpt": "The BBC will show England's final two group-stage matches at next summer's Women's World Cup in Brazil.",
-    "time": "9 hrs ago",
+    "time": "",
     "date": "2026-12-17T13:00:10.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0782/live/e9bce6a0-fa43-11f1-9e1b-4d8e13ed65dd.jpg",
@@ -468,11 +518,11 @@
     ]
   },
   {
-    "id": "27",
+    "id": "30",
     "category": "Football",
     "title": "Euro Leagues",
     "excerpt": "The first red card of Scott McTominay’s career - plus can Lazio stay on top in Serie A?",
-    "time": "9 hrs ago",
+    "time": "",
     "date": "2026-12-17T12:56:00.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0p4zrww.jpg",
@@ -480,60 +530,6 @@
     "sourceUrl": "https://www.bbc.co.uk/sounds/play/p0ptrhsn?at_medium=RSS&at_campaign=rss",
     "content": [
       "The first red card of Scott McTominay’s career - plus can Lazio stay on top in Serie A?",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: BBC Football."
-    ]
-  },
-  {
-    "id": "28",
-    "category": "Football",
-    "title": "Ipswich boss O'Neil's future uncertain before Brighton match",
-    "excerpt": "Sources tell BBC Sport that Ipswich Town boss Gary O'Neil's future is under substantial scrutiny heading into the weekend.",
-    "time": "9 hrs ago",
-    "date": "2026-12-17T12:50:33.000Z",
-    "readTime": "2 min read",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/86db/live/51f1cdc0-fa13-11f1-837e-c9a263082d10.jpg",
-    "source": "BBC Football",
-    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko?at_medium=RSS&at_campaign=rss",
-    "content": [
-      "Sources tell BBC Sport that Ipswich Town boss Gary O'Neil's future is under substantial scrutiny heading into the weekend.",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: BBC Football."
-    ]
-  },
-  {
-    "id": "29",
-    "category": "Football",
-    "title": "Fletcher has 'lot of potential' despite lack of Man Utd minutes",
-    "excerpt": "Tyler Fletcher has potential but must keep pushing to impress new manager Mauricio Pochettino after a frustrating few months since travelling with Scotland to the World Cup, Manchester United Under-21 coach Adam Lawrence has stated.",
-    "time": "10 hrs ago",
-    "date": "2026-12-17T12:03:43.000Z",
-    "readTime": "2 min read",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9dd8/live/8baa5520-fa11-11f1-9bd3-41cc38a77406.jpg",
-    "source": "BBC Football",
-    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cqevrr0mgnj7o?at_medium=RSS&at_campaign=rss",
-    "content": [
-      "Tyler Fletcher has potential but must keep pushing to impress new manager Mauricio Pochettino after a frustrating few months since travelling with Scotland to the World Cup, Manchester United Under-21 coach Adam Lawrence has stated.",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: BBC Football."
-    ]
-  },
-  {
-    "id": "30",
-    "category": "Football",
-    "title": "Russo scores hat-trick as Arsenal thrash Inter",
-    "excerpt": "Alessia Russo scores a hat-trick as Arsenal thrash Inter Milan in Italy - but they still have to settle for a place in the Women's Champions League knockout play-offs.",
-    "time": "10 hrs ago",
-    "date": "2026-12-17T11:53:02.000Z",
-    "readTime": "2 min read",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a7c/live/f082dbf0-fa0e-11f1-857b-116d6e26972c.jpg",
-    "source": "BBC Football",
-    "sourceUrl": "https://www.bbc.co.uk/sport/articles/ck7822nvnxq8o?at_medium=RSS&at_campaign=rss",
-    "content": [
-      "Alessia Russo scores a hat-trick as Arsenal thrash Inter Milan in Italy - but they still have to settle for a place in the Women's Champions League knockout play-offs.",
       "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
       "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
       "Source feed: BBC Football."

@@ -37,7 +37,7 @@ function updateNewsPageLabels() {
   document.title = "World Sports News | Betforecast.ai";
   const k = document.querySelector(".news-title-strip span"),
     t = document.querySelector(".news-title-strip h1");
-  if (k) k.textContent = "World Sports News · 17 Dec 2026";
+  if (k) k.textContent = "World Sports News · 18 Dec 2026";
   if (t) t.textContent = "World sports · latest verified updates";
   const heads = document.querySelectorAll(".news-sidebar-v2 .panel-head h2");
   if (heads[0]) heads[0].textContent = "Top Categories";
@@ -47,10 +47,10 @@ function updateNewsPageLabels() {
   if (c)
     c.innerHTML = `<a class="sidebar-link-card" href="news.html#football">Football</a><a class="sidebar-link-card" href="news.html#tennis">Tennis</a><a class="sidebar-link-card" href="news.html#cycling">Cycling</a><a class="sidebar-link-card" href="news.html#f1">Formula 1</a><a class="sidebar-link-card" href="news.html#transfers">Transfers</a><a class="sidebar-link-card" href="news.html#ai-sports">AI Sports</a>`;
   const tr = document.querySelector(".trending-list");
-  if (tr) tr.innerHTML = `<a class="sidebar-link-card" href="match.html?id=fleetwood-everton-dec17">Fleetwood–Everton · 22:00 EET</a><a class="sidebar-link-card" href="match.html?id=panathinaikos-brighton-dec17">Panathinaikos–Brighton · 22:00 EET</a><a class="sidebar-link-card" href="ai-insights.html#preview-fleetwood-everton">Two original previews</a><a class="sidebar-link-card" href="results.html">Liverpool 4–2 Bournemouth</a><a class="sidebar-link-card" href="standings.html">Premier League table checked</a>`;
+  if (tr) tr.innerHTML = `<a class="sidebar-link-card" href="match.html?id=bayern-werder-dec18">Bayern–Werder · 21:30 EET</a><a class="sidebar-link-card" href="match.html?id=lecce-inter-dec18">Lecce–Inter · 21:45 EET</a><a class="sidebar-link-card" href="ai-insights.html#preview-bayern-werder">Two original previews</a><a class="sidebar-link-card" href="results.html">Fleetwood 0–4 Everton</a><a class="sidebar-link-card" href="standings.html">Premier League table checked</a>`;
   const f = document.querySelector(".news-focus-box");
   if (f)
-    f.innerHTML = `<strong>Latest verified sports focus</strong><p>Fleetwood–Everton and the 18-match Conference League finale lead today’s coverage. Liverpool’s 4–2 win and Palace’s 1–0 win are archived; Women’s Champions League scores remain pending official confirmation.</p>`;
+    f.innerHTML = `<strong>Latest verified sports focus</strong><p>Bayern–Werder and Lecce–Inter lead Friday’s preview coverage. Fleetwood–Everton, all 18 Conference League finals and the nine Women’s Champions League results are now archived with confirmed scores.</p>`;
 }
 async function loadCachedNews() {
   const f = document.getElementById("featured-story"),
