@@ -1,61 +1,371 @@
 {
-  "updatedAt": "2026-12-18T00:01:00+02:00",
-  "featuredId": "bayern-werder-dec18",
+  "updatedAt": "2026-12-19T00:01:00+02:00",
+  "featuredId": "liverpool-tottenham-dec19",
   "events": [
     {
-      "id": "bayern-werder-dec18",
-      "home": "Bayern München",
-      "away": "Werder Bremen",
-      "time": "21:30 EET",
-      "date": "18 Dec",
-      "competition": "Bundesliga",
-      "stage": "Matchday 14",
+      "id": "liverpool-tottenham-dec19",
+      "home": "Liverpool",
+      "away": "Tottenham Hotspur",
+      "time": "19:30 EET",
+      "date": "19 Dec",
+      "competition": "Premier League",
+      "stage": "Matchweek 16",
       "status": "Featured",
       "featured": true,
       "type": "event",
       "sport": "Football",
-      "title": "Bayern München vs Werder Bremen",
+      "title": "Liverpool vs Tottenham Hotspur",
+      "signals": [
+        "Official Premier League fixture",
+        "Kick-off 19:30 EET (17:30 GMT)",
+        "Van Dijk doubtful; Gravenberch out",
+        "Van Hecke and Tonali available for Spurs"
+      ]
+    },
+    {
+      "id": "brentford-newcastle-dec19",
+      "home": "Brentford",
+      "away": "Newcastle United",
+      "time": "14:30 EET",
+      "date": "19 Dec",
+      "competition": "Premier League",
+      "stage": "Matchweek 16",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Brentford vs Newcastle United",
+      "signals": [
+        "Official Premier League fixture",
+        "Kick-off 14:30 EET (12:30 GMT)"
+      ]
+    },
+    {
+      "id": "bournemouth-coventry-dec19",
+      "home": "Bournemouth",
+      "away": "Coventry City",
+      "time": "17:00 EET",
+      "date": "19 Dec",
+      "competition": "Premier League",
+      "stage": "Matchweek 16",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Bournemouth vs Coventry City",
+      "signals": [
+        "Official Premier League fixture",
+        "Kick-off 17:00 EET (15:00 GMT)"
+      ]
+    },
+    {
+      "id": "leeds-fulham-dec19",
+      "home": "Leeds United",
+      "away": "Fulham",
+      "time": "17:00 EET",
+      "date": "19 Dec",
+      "competition": "Premier League",
+      "stage": "Matchweek 16",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Leeds United vs Fulham",
+      "signals": [
+        "Official Premier League fixture",
+        "Kick-off 17:00 EET (15:00 GMT)"
+      ]
+    },
+    {
+      "id": "man-city-hull-dec19",
+      "home": "Manchester City",
+      "away": "Hull City",
+      "time": "17:00 EET",
+      "date": "19 Dec",
+      "competition": "Premier League",
+      "stage": "Matchweek 16",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Manchester City vs Hull City",
+      "signals": [
+        "Official Premier League fixture",
+        "Kick-off 17:00 EET (15:00 GMT)"
+      ]
+    },
+    {
+      "id": "augsburg-paderborn-dec19",
+      "home": "Augsburg",
+      "away": "Paderborn",
+      "time": "16:30 EET",
+      "date": "19 Dec",
+      "competition": "Bundesliga",
+      "stage": "Matchday 14",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Augsburg vs Paderborn",
       "signals": [
         "Official Bundesliga fixture",
-        "Kick-off 21:30 EET (20:30 CET)",
-        "Bayern without Kane and suspended Kimmich"
+        "Kick-off 16:30 EET (15:30 CET)"
+      ]
+    },
+    {
+      "id": "elversberg-hamburg-dec19",
+      "home": "Elversberg",
+      "away": "Hamburg",
+      "time": "16:30 EET",
+      "date": "19 Dec",
+      "competition": "Bundesliga",
+      "stage": "Matchday 14",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Elversberg vs Hamburg",
+      "signals": [
+        "Official Bundesliga fixture",
+        "Kick-off 16:30 EET (15:30 CET)"
+      ]
+    },
+    {
+      "id": "leverkusen-frankfurt-dec19",
+      "home": "Bayer Leverkusen",
+      "away": "Eintracht Frankfurt",
+      "time": "16:30 EET",
+      "date": "19 Dec",
+      "competition": "Bundesliga",
+      "stage": "Matchday 14",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Bayer Leverkusen vs Eintracht Frankfurt",
+      "signals": [
+        "Official Bundesliga fixture",
+        "Kick-off 16:30 EET (15:30 CET)"
+      ]
+    },
+    {
+      "id": "mainz-cologne-dec19",
+      "home": "Mainz",
+      "away": "FC Cologne",
+      "time": "16:30 EET",
+      "date": "19 Dec",
+      "competition": "Bundesliga",
+      "stage": "Matchday 14",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Mainz vs FC Cologne",
+      "signals": [
+        "Official Bundesliga fixture",
+        "Kick-off 16:30 EET (15:30 CET)"
+      ]
+    },
+    {
+      "id": "leipzig-dortmund-dec19",
+      "home": "RB Leipzig",
+      "away": "Borussia Dortmund",
+      "time": "19:30 EET",
+      "date": "19 Dec",
+      "competition": "Bundesliga",
+      "stage": "Matchday 14",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "RB Leipzig vs Borussia Dortmund",
+      "signals": [
+        "Official Bundesliga fixture",
+        "Kick-off 19:30 EET (18:30 CET)",
+        "Leipzig home strength faces Dortmund's unbeaten away record"
+      ]
+    },
+    {
+      "id": "sassuolo-parma-dec19",
+      "home": "Sassuolo",
+      "away": "Parma",
+      "time": "16:00 EET",
+      "date": "19 Dec",
+      "competition": "Serie A",
+      "stage": "Matchday 16",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Sassuolo vs Parma",
+      "signals": [
+        "Official Lega Serie A fixture",
+        "Kick-off 16:00 EET (15:00 CET)"
+      ]
+    },
+    {
+      "id": "milan-como-dec19",
+      "home": "AC Milan",
+      "away": "Como",
+      "time": "19:00 EET",
+      "date": "19 Dec",
+      "competition": "Serie A",
+      "stage": "Matchday 16",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "AC Milan vs Como",
+      "signals": [
+        "Official Lega Serie A fixture",
+        "Kick-off 19:00 EET (18:00 CET)"
+      ]
+    },
+    {
+      "id": "roma-juventus-dec19",
+      "home": "Roma",
+      "away": "Juventus",
+      "time": "21:45 EET",
+      "date": "19 Dec",
+      "competition": "Serie A",
+      "stage": "Matchday 16",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Roma vs Juventus",
+      "signals": [
+        "Official Lega Serie A fixture",
+        "Kick-off 21:45 EET (20:45 CET)"
+      ]
+    },
+    {
+      "id": "sevilla-racing-dec19",
+      "home": "Sevilla",
+      "away": "Racing Santander",
+      "time": "15:00 EET",
+      "date": "19 Dec",
+      "competition": "La Liga",
+      "stage": "Matchday 17",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Sevilla vs Racing Santander",
+      "signals": [
+        "Official LaLiga fixture",
+        "Kick-off 15:00 EET (13:00 local)"
+      ]
+    },
+    {
+      "id": "valencia-espanyol-dec19",
+      "home": "Valencia",
+      "away": "Espanyol",
+      "time": "17:15 EET",
+      "date": "19 Dec",
+      "competition": "La Liga",
+      "stage": "Matchday 17",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Valencia vs Espanyol",
+      "signals": [
+        "Official LaLiga fixture",
+        "Kick-off 17:15 EET (15:15 local)"
+      ]
+    },
+    {
+      "id": "osasuna-villarreal-dec19",
+      "home": "Osasuna",
+      "away": "Villarreal",
+      "time": "19:30 EET",
+      "date": "19 Dec",
+      "competition": "La Liga",
+      "stage": "Matchday 17",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Osasuna vs Villarreal",
+      "signals": [
+        "Official LaLiga fixture",
+        "Kick-off 19:30 EET (17:30 local)"
+      ]
+    },
+    {
+      "id": "barcelona-sociedad-dec19",
+      "home": "Barcelona",
+      "away": "Real Sociedad",
+      "time": "22:00 EET",
+      "date": "19 Dec",
+      "competition": "La Liga",
+      "stage": "Matchday 17",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Barcelona vs Real Sociedad",
+      "signals": [
+        "Official LaLiga fixture",
+        "Kick-off 22:00 EET (20:00 local)"
+      ]
+    },
+    {
+      "id": "bayern-werder-dec18",
+      "home": "Bayern München",
+      "away": "Werder Bremen",
+      "time": "Final",
+      "date": "18 Dec",
+      "competition": "Bundesliga",
+      "stage": "Matchday 14",
+      "status": "Result",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Bayern München 2-0 Werder Bremen",
+      "signals": [
+        "Full time",
+        "Goals: Luis Díaz 13', Dayot Upamecano 66'",
+        "Confirmed by FC Bayern"
       ]
     },
     {
       "id": "frosinone-lazio-dec18",
       "home": "Frosinone",
       "away": "Lazio",
-      "time": "19:30 EET",
+      "time": "Final",
       "date": "18 Dec",
       "competition": "Serie A",
       "stage": "Matchday 16",
-      "status": "Upcoming",
+      "status": "Result",
       "featured": false,
       "type": "event",
       "sport": "Football",
-      "title": "Frosinone vs Lazio",
+      "title": "Frosinone 2-6 Lazio",
       "signals": [
-        "Official Lega Serie A fixture",
-        "Kick-off 19:30 EET (18:30 CET)"
+        "Full time",
+        "Confirmed by S.S. Lazio",
+        "Lazio scored six before Frosinone's late replies"
       ]
     },
     {
       "id": "lecce-inter-dec18",
       "home": "Lecce",
       "away": "Inter",
-      "time": "21:45 EET",
+      "time": "Final",
       "date": "18 Dec",
       "competition": "Serie A",
       "stage": "Matchday 16",
-      "status": "Upcoming",
+      "status": "Result",
       "featured": false,
       "type": "event",
       "sport": "Football",
-      "title": "Lecce vs Inter",
+      "title": "Lecce 1-5 Inter",
       "signals": [
-        "Official Lega Serie A fixture",
-        "Kick-off 21:45 EET (20:45 CET)",
-        "Gaspar returns; Ilić absent for Lecce"
+        "Full time",
+        "Inter led 3-0 at half-time",
+        "Confirmed final score"
       ]
     },
     {

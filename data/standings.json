@@ -6,8 +6,8 @@
       "country": "England",
       "name": "Premier League",
       "season": "2026/27 season",
-      "insightTitle": "Matchweek 15 complete · checked 18 Dec",
-      "insightText": "No Premier League match was played on 17 December. Table positions, played, wins, draws, losses, goal difference and points remain at the last verified values; Recent and Upcoming are unchanged and cross-checked.",
+      "insightTitle": "Matchweek 15 complete · checked 19 Dec",
+      "insightText": "No Premier League match was played on 18 December. Positions, played, wins, draws, losses, goal difference and points remain at the last verified values. Recent is unchanged; Upcoming is corrected to the official Matchweek 16 schedule.",
       "table": [
         {
           "pos": 1,
@@ -522,7 +522,7 @@
           "status": "upcoming"
         },
         {
-          "time": "19 Dec · 17:00 EET",
+          "time": "20 Dec · 16:00 EET",
           "match": "Nottm Forest vs Everton",
           "score": "—",
           "status": "upcoming"

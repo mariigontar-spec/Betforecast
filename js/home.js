@@ -35,15 +35,15 @@
   }
 
   function updateHomepageCopy() {
-    const lead=document.querySelector(".hero-lead"); if(lead) lead.textContent="Friday’s verified schedule features Bayern–Werder, Frosinone–Lazio and Lecce–Inter with exact Tallinn kick-offs.";
-    const radar=document.querySelector(".hero-radar"); if(radar) radar.innerHTML=`<div><strong>Featured</strong><span>Bayern–Werder · 18 Dec · 21:30 EET</span></div><div><strong>Latest result</strong><span>Fleetwood 0–4 Everton</span></div><div><strong>Italy</strong><span>Frosinone–Lazio · Lecce–Inter</span></div>`;
-    const input=document.getElementById("home-search-input"); if(input) input.placeholder="Try: Bayern, Werder, Inter";
-    const chips=document.querySelector(".search-chips"); if(chips) chips.innerHTML=`<button type="button" data-query="Bayern Werder">Bayern–Werder</button><button type="button" data-query="Lecce Inter">Lecce–Inter</button><button type="button" data-query="Frosinone Lazio">Frosinone–Lazio</button>`;
+    const lead=document.querySelector(".hero-lead"); if(lead) lead.textContent="Saturday’s verified schedule spans the Premier League, Bundesliga, Serie A and La Liga, with every kick-off shown in Europe/Tallinn time.";
+    const radar=document.querySelector(".hero-radar"); if(radar) radar.innerHTML=`<div><strong>Featured</strong><span>Liverpool–Tottenham · 19 Dec · 19:30 EET</span></div><div><strong>Latest results</strong><span>Bayern 2–0 Werder · Inter 5–1</span></div><div><strong>Late fixtures</strong><span>Roma–Juventus · Barcelona–Real Sociedad</span></div>`;
+    const input=document.getElementById("home-search-input"); if(input) input.placeholder="Try: Liverpool, Dortmund, Barcelona";
+    const chips=document.querySelector(".search-chips"); if(chips) chips.innerHTML=`<button type="button" data-query="Liverpool Tottenham">Liverpool–Tottenham</button><button type="button" data-query="Leipzig Dortmund">Leipzig–Dortmund</button><button type="button" data-query="Barcelona Real Sociedad">Barcelona–Real Sociedad</button>`;
     const lines=document.querySelectorAll(".competition-line"); const content=[
-      {href:"match.html?id=bayern-werder-dec18",title:"Bayern München vs Werder Bremen",detail:"18 Dec · Bundesliga · 21:30 EET",tag:"Featured"},
-      {href:"results.html",title:"Fleetwood Town 0-4 Everton",detail:"17 Dec · Carabao Cup · Final",tag:"Results"},
-      {href:"ai-insights.html#preview-bayern-werder",title:"Bayern vs Werder preview",detail:"Form, absences and tactical matchup",tag:"Analysis"},
-      {href:"standings.html",title:"Premier League · Matchweek 15",detail:"Unchanged · checked 18 Dec",tag:"Table"}];
+      {href:"match.html?id=liverpool-tottenham-dec19",title:"Liverpool vs Tottenham",detail:"19 Dec · Premier League · 19:30 EET",tag:"Featured"},
+      {href:"results.html",title:"Friday finals verified",detail:"Bayern 2–0 · Lazio 6–2 · Inter 5–1",tag:"Results"},
+      {href:"ai-insights.html#preview-liverpool-tottenham",title:"Liverpool vs Tottenham preview",detail:"Form, absences and press-v-build-up",tag:"Analysis"},
+      {href:"standings.html",title:"Premier League · Matchweek 15",detail:"Unchanged · checked 19 Dec",tag:"Table"}];
     lines.forEach((line,index)=>{const item=content[index];if(!item)return;line.href=item.href;const strong=line.querySelector("strong"),small=line.querySelector("small"),tag=line.querySelector(".competition-tag");if(strong)strong.textContent=item.title;if(small)small.textContent=item.detail;if(tag)tag.textContent=item.tag;});
   }
   function renderFeatured(event) {
