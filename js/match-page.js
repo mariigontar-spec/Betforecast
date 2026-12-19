@@ -1,312 +1,658 @@
 const GLOBAL_MATCH_RADAR = [
   {
-    "id": "liverpool-tottenham-dec19",
-    "home": "Liverpool",
-    "away": "Tottenham Hotspur",
-    "time": "19:30 EET",
-    "date": "19 Dec",
+    "id": "arsenal-man-united-dec20",
+    "home": "Arsenal",
+    "away": "Manchester United",
+    "time": "18:30 EET",
+    "date": "20 Dec",
     "competition": "Premier League",
     "stage": "Matchweek 16",
     "status": "Featured",
     "featured": true,
     "type": "event",
     "sport": "Football",
-    "title": "Liverpool vs Tottenham Hotspur",
+    "title": "Arsenal vs Manchester United",
     "signals": [
       "Official Premier League fixture",
-      "Kick-off 19:30 EET (17:30 GMT)",
+      "Kick-off 18:30 EET (16:30 GMT)",
+      "Saka remains a fitness doubt",
+      "De Ligt, Martínez and Cunha require late checks"
+    ]
+  },
+  {
+    "id": "brighton-ipswich-dec20",
+    "home": "Brighton",
+    "away": "Ipswich Town",
+    "time": "16:00 EET",
+    "date": "20 Dec",
+    "competition": "Premier League",
+    "stage": "Matchweek 16",
+    "status": "Upcoming",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "title": "Brighton vs Ipswich Town",
+    "signals": [
+      "Official Premier League fixture",
+      "Kick-off 16:00 EET (14:00 GMT)"
+    ]
+  },
+  {
+    "id": "nottingham-everton-dec20",
+    "home": "Nottingham Forest",
+    "away": "Everton",
+    "time": "16:00 EET",
+    "date": "20 Dec",
+    "competition": "Premier League",
+    "stage": "Matchweek 16",
+    "status": "Upcoming",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "title": "Nottingham Forest vs Everton",
+    "signals": [
+      "Official Premier League fixture",
+      "Kick-off 16:00 EET (14:00 GMT)"
+    ]
+  },
+  {
+    "id": "sunderland-palace-dec20",
+    "home": "Sunderland",
+    "away": "Crystal Palace",
+    "time": "16:00 EET",
+    "date": "20 Dec",
+    "competition": "Premier League",
+    "stage": "Matchweek 16",
+    "status": "Upcoming",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "title": "Sunderland vs Crystal Palace",
+    "signals": [
+      "Official Premier League fixture",
+      "Kick-off 16:00 EET (14:00 GMT)"
+    ]
+  },
+  {
+    "id": "freiburg-stuttgart-dec20",
+    "home": "Freiburg",
+    "away": "VfB Stuttgart",
+    "time": "16:30 EET",
+    "date": "20 Dec",
+    "competition": "Bundesliga",
+    "stage": "Matchday 14",
+    "status": "Preview",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "title": "Freiburg vs VfB Stuttgart",
+    "signals": [
+      "Official Bundesliga fixture",
+      "Kick-off 16:30 EET (15:30 CET)",
+      "Freiburg unbeaten in 11 across all competitions",
+      "Stuttgart regain goalkeeper Dennis Seimen"
+    ]
+  },
+  {
+    "id": "union-hoffenheim-dec20",
+    "home": "Union Berlin",
+    "away": "Hoffenheim",
+    "time": "18:30 EET",
+    "date": "20 Dec",
+    "competition": "Bundesliga",
+    "stage": "Matchday 14",
+    "status": "Upcoming",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "title": "Union Berlin vs Hoffenheim",
+    "signals": [
+      "Official Bundesliga fixture",
+      "Kick-off 18:30 EET (17:30 CET)"
+    ]
+  },
+  {
+    "id": "schalke-gladbach-dec20",
+    "home": "Schalke 04",
+    "away": "Borussia Mönchengladbach",
+    "time": "20:30 EET",
+    "date": "20 Dec",
+    "competition": "Bundesliga",
+    "stage": "Matchday 14",
+    "status": "Upcoming",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "title": "Schalke 04 vs Borussia Mönchengladbach",
+    "signals": [
+      "Official Bundesliga fixture",
+      "Kick-off 20:30 EET (19:30 CET)"
+    ]
+  },
+  {
+    "id": "fiorentina-bologna-dec20",
+    "home": "Fiorentina",
+    "away": "Bologna",
+    "time": "13:30 EET",
+    "date": "20 Dec",
+    "competition": "Serie A",
+    "stage": "Matchday 16",
+    "status": "Upcoming",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "title": "Fiorentina vs Bologna",
+    "signals": [
+      "Official Serie A fixture",
+      "Kick-off 13:30 EET (12:30 CET)"
+    ]
+  },
+  {
+    "id": "torino-cagliari-dec20",
+    "home": "Torino",
+    "away": "Cagliari",
+    "time": "16:00 EET",
+    "date": "20 Dec",
+    "competition": "Serie A",
+    "stage": "Matchday 16",
+    "status": "Upcoming",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "title": "Torino vs Cagliari",
+    "signals": [
+      "Official Serie A fixture",
+      "Kick-off 16:00 EET (15:00 CET)"
+    ]
+  },
+  {
+    "id": "venezia-monza-dec20",
+    "home": "Venezia",
+    "away": "Monza",
+    "time": "16:00 EET",
+    "date": "20 Dec",
+    "competition": "Serie A",
+    "stage": "Matchday 16",
+    "status": "Upcoming",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "title": "Venezia vs Monza",
+    "signals": [
+      "Official Serie A fixture",
+      "Kick-off 16:00 EET (15:00 CET)"
+    ]
+  },
+  {
+    "id": "genoa-udinese-dec20",
+    "home": "Genoa",
+    "away": "Udinese",
+    "time": "19:00 EET",
+    "date": "20 Dec",
+    "competition": "Serie A",
+    "stage": "Matchday 16",
+    "status": "Upcoming",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "title": "Genoa vs Udinese",
+    "signals": [
+      "Official Serie A fixture",
+      "Kick-off 19:00 EET (18:00 CET)"
+    ]
+  },
+  {
+    "id": "atalanta-napoli-dec20",
+    "home": "Atalanta",
+    "away": "Napoli",
+    "time": "21:45 EET",
+    "date": "20 Dec",
+    "competition": "Serie A",
+    "stage": "Matchday 16",
+    "status": "Preview",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "title": "Atalanta vs Napoli",
+    "signals": [
+      "Official Serie A fixture",
+      "Kick-off 21:45 EET (20:45 CET)",
+      "Atalanta unbeaten in five league matches",
+      "Napoli without a league win in three"
+    ]
+  },
+  {
+    "id": "rayo-malaga-dec20",
+    "home": "Rayo Vallecano",
+    "away": "Málaga",
+    "time": "15:00 EET",
+    "date": "20 Dec",
+    "competition": "La Liga",
+    "stage": "Matchday 17",
+    "status": "Upcoming",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "title": "Rayo Vallecano vs Málaga",
+    "signals": [
+      "Official La Liga fixture",
+      "Kick-off 15:00 EET (13:00 local)"
+    ]
+  },
+  {
+    "id": "celta-atletico-dec20",
+    "home": "Celta Vigo",
+    "away": "Atlético Madrid",
+    "time": "17:15 EET",
+    "date": "20 Dec",
+    "competition": "La Liga",
+    "stage": "Matchday 17",
+    "status": "Upcoming",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "title": "Celta Vigo vs Atlético Madrid",
+    "signals": [
+      "Official La Liga fixture",
+      "Kick-off 17:15 EET (15:15 local)"
+    ]
+  },
+  {
+    "id": "alaves-elche-dec20",
+    "home": "Alavés",
+    "away": "Elche",
+    "time": "19:30 EET",
+    "date": "20 Dec",
+    "competition": "La Liga",
+    "stage": "Matchday 17",
+    "status": "Upcoming",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "title": "Alavés vs Elche",
+    "signals": [
+      "Official La Liga fixture",
+      "Kick-off 19:30 EET (17:30 local)"
+    ]
+  },
+  {
+    "id": "getafe-levante-dec20",
+    "home": "Getafe",
+    "away": "Levante",
+    "time": "19:30 EET",
+    "date": "20 Dec",
+    "competition": "La Liga",
+    "stage": "Matchday 17",
+    "status": "Upcoming",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "title": "Getafe vs Levante",
+    "signals": [
+      "Official La Liga fixture",
+      "Kick-off 19:30 EET (17:30 local)"
+    ]
+  },
+  {
+    "id": "deportivo-real-madrid-dec20",
+    "home": "Deportivo La Coruña",
+    "away": "Real Madrid",
+    "time": "22:00 EET",
+    "date": "20 Dec",
+    "competition": "La Liga",
+    "stage": "Matchday 17",
+    "status": "Upcoming",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "title": "Deportivo La Coruña vs Real Madrid",
+    "signals": [
+      "Official La Liga fixture",
+      "Kick-off 22:00 EET (20:00 local)"
+    ]
+  },
+  {
+    "id": "liverpool-tottenham-dec19",
+    "home": "Liverpool",
+    "away": "Tottenham Hotspur",
+    "time": "FT",
+    "date": "19 Dec",
+    "competition": "Premier League",
+    "stage": "Matchweek 16",
+    "status": "Result",
+    "featured": false,
+    "type": "event",
+    "sport": "Football",
+    "title": "Liverpool vs Tottenham Hotspur",
+    "signals": [
+      "Confirmed final score: 2–1",
+      "Official Premier League fixture",
       "Van Dijk doubtful; Gravenberch out",
       "Van Hecke and Tonali available for Spurs"
-    ]
+    ],
+    "homeScore": 2,
+    "awayScore": 1
   },
   {
     "id": "brentford-newcastle-dec19",
     "home": "Brentford",
     "away": "Newcastle United",
-    "time": "14:30 EET",
+    "time": "FT",
     "date": "19 Dec",
     "competition": "Premier League",
     "stage": "Matchweek 16",
-    "status": "Upcoming",
+    "status": "Result",
     "featured": false,
     "type": "event",
     "sport": "Football",
     "title": "Brentford vs Newcastle United",
     "signals": [
-      "Official Premier League fixture",
-      "Kick-off 14:30 EET (12:30 GMT)"
-    ]
+      "Confirmed final score: 1–4",
+      "Official Premier League fixture"
+    ],
+    "homeScore": 1,
+    "awayScore": 4
   },
   {
     "id": "bournemouth-coventry-dec19",
     "home": "Bournemouth",
     "away": "Coventry City",
-    "time": "17:00 EET",
+    "time": "FT",
     "date": "19 Dec",
     "competition": "Premier League",
     "stage": "Matchweek 16",
-    "status": "Upcoming",
+    "status": "Result",
     "featured": false,
     "type": "event",
     "sport": "Football",
     "title": "Bournemouth vs Coventry City",
     "signals": [
-      "Official Premier League fixture",
-      "Kick-off 17:00 EET (15:00 GMT)"
-    ]
+      "Confirmed final score: 1–1",
+      "Official Premier League fixture"
+    ],
+    "homeScore": 1,
+    "awayScore": 1
   },
   {
     "id": "leeds-fulham-dec19",
     "home": "Leeds United",
     "away": "Fulham",
-    "time": "17:00 EET",
+    "time": "FT",
     "date": "19 Dec",
     "competition": "Premier League",
     "stage": "Matchweek 16",
-    "status": "Upcoming",
+    "status": "Result",
     "featured": false,
     "type": "event",
     "sport": "Football",
     "title": "Leeds United vs Fulham",
     "signals": [
-      "Official Premier League fixture",
-      "Kick-off 17:00 EET (15:00 GMT)"
-    ]
+      "Confirmed final score: 3–0",
+      "Official Premier League fixture"
+    ],
+    "homeScore": 3,
+    "awayScore": 0
   },
   {
     "id": "man-city-hull-dec19",
     "home": "Manchester City",
     "away": "Hull City",
-    "time": "17:00 EET",
+    "time": "FT",
     "date": "19 Dec",
     "competition": "Premier League",
     "stage": "Matchweek 16",
-    "status": "Upcoming",
+    "status": "Result",
     "featured": false,
     "type": "event",
     "sport": "Football",
     "title": "Manchester City vs Hull City",
     "signals": [
-      "Official Premier League fixture",
-      "Kick-off 17:00 EET (15:00 GMT)"
-    ]
+      "Confirmed final score: 2–1",
+      "Official Premier League fixture"
+    ],
+    "homeScore": 2,
+    "awayScore": 1
   },
   {
     "id": "augsburg-paderborn-dec19",
     "home": "Augsburg",
     "away": "Paderborn",
-    "time": "16:30 EET",
+    "time": "FT",
     "date": "19 Dec",
     "competition": "Bundesliga",
     "stage": "Matchday 14",
-    "status": "Upcoming",
+    "status": "Result",
     "featured": false,
     "type": "event",
     "sport": "Football",
     "title": "Augsburg vs Paderborn",
     "signals": [
-      "Official Bundesliga fixture",
-      "Kick-off 16:30 EET (15:30 CET)"
-    ]
+      "Confirmed final score: 3–2",
+      "Official Bundesliga fixture"
+    ],
+    "homeScore": 3,
+    "awayScore": 2
   },
   {
     "id": "elversberg-hamburg-dec19",
     "home": "Elversberg",
     "away": "Hamburg",
-    "time": "16:30 EET",
+    "time": "FT",
     "date": "19 Dec",
     "competition": "Bundesliga",
     "stage": "Matchday 14",
-    "status": "Upcoming",
+    "status": "Result",
     "featured": false,
     "type": "event",
     "sport": "Football",
     "title": "Elversberg vs Hamburg",
     "signals": [
-      "Official Bundesliga fixture",
-      "Kick-off 16:30 EET (15:30 CET)"
-    ]
+      "Confirmed final score: 1–1",
+      "Official Bundesliga fixture"
+    ],
+    "homeScore": 1,
+    "awayScore": 1
   },
   {
     "id": "leverkusen-frankfurt-dec19",
     "home": "Bayer Leverkusen",
     "away": "Eintracht Frankfurt",
-    "time": "16:30 EET",
+    "time": "FT",
     "date": "19 Dec",
     "competition": "Bundesliga",
     "stage": "Matchday 14",
-    "status": "Upcoming",
+    "status": "Result",
     "featured": false,
     "type": "event",
     "sport": "Football",
     "title": "Bayer Leverkusen vs Eintracht Frankfurt",
     "signals": [
-      "Official Bundesliga fixture",
-      "Kick-off 16:30 EET (15:30 CET)"
-    ]
+      "Confirmed final score: 4–1",
+      "Official Bundesliga fixture"
+    ],
+    "homeScore": 4,
+    "awayScore": 1
   },
   {
     "id": "mainz-cologne-dec19",
     "home": "Mainz",
     "away": "FC Cologne",
-    "time": "16:30 EET",
+    "time": "FT",
     "date": "19 Dec",
     "competition": "Bundesliga",
     "stage": "Matchday 14",
-    "status": "Upcoming",
+    "status": "Result",
     "featured": false,
     "type": "event",
     "sport": "Football",
     "title": "Mainz vs FC Cologne",
     "signals": [
-      "Official Bundesliga fixture",
-      "Kick-off 16:30 EET (15:30 CET)"
-    ]
+      "Confirmed final score: 2–2",
+      "Official Bundesliga fixture"
+    ],
+    "homeScore": 2,
+    "awayScore": 2
   },
   {
     "id": "leipzig-dortmund-dec19",
     "home": "RB Leipzig",
     "away": "Borussia Dortmund",
-    "time": "19:30 EET",
+    "time": "FT",
     "date": "19 Dec",
     "competition": "Bundesliga",
     "stage": "Matchday 14",
-    "status": "Upcoming",
+    "status": "Result",
     "featured": false,
     "type": "event",
     "sport": "Football",
     "title": "RB Leipzig vs Borussia Dortmund",
     "signals": [
+      "Confirmed final score: 2–0",
       "Official Bundesliga fixture",
-      "Kick-off 19:30 EET (18:30 CET)",
       "Leipzig home strength faces Dortmund's unbeaten away record"
-    ]
+    ],
+    "homeScore": 2,
+    "awayScore": 0
   },
   {
     "id": "sassuolo-parma-dec19",
     "home": "Sassuolo",
     "away": "Parma",
-    "time": "16:00 EET",
+    "time": "FT",
     "date": "19 Dec",
     "competition": "Serie A",
     "stage": "Matchday 16",
-    "status": "Upcoming",
+    "status": "Result",
     "featured": false,
     "type": "event",
     "sport": "Football",
     "title": "Sassuolo vs Parma",
     "signals": [
-      "Official Lega Serie A fixture",
-      "Kick-off 16:00 EET (15:00 CET)"
-    ]
+      "Confirmed final score: 4–1",
+      "Official Lega Serie A fixture"
+    ],
+    "homeScore": 4,
+    "awayScore": 1
   },
   {
     "id": "milan-como-dec19",
     "home": "AC Milan",
     "away": "Como",
-    "time": "19:00 EET",
+    "time": "FT",
     "date": "19 Dec",
     "competition": "Serie A",
     "stage": "Matchday 16",
-    "status": "Upcoming",
+    "status": "Result",
     "featured": false,
     "type": "event",
     "sport": "Football",
     "title": "AC Milan vs Como",
     "signals": [
-      "Official Lega Serie A fixture",
-      "Kick-off 19:00 EET (18:00 CET)"
-    ]
+      "Confirmed final score: 1–1",
+      "Official Lega Serie A fixture"
+    ],
+    "homeScore": 1,
+    "awayScore": 1
   },
   {
     "id": "roma-juventus-dec19",
     "home": "Roma",
     "away": "Juventus",
-    "time": "21:45 EET",
+    "time": "FT",
     "date": "19 Dec",
     "competition": "Serie A",
     "stage": "Matchday 16",
-    "status": "Upcoming",
+    "status": "Result",
     "featured": false,
     "type": "event",
     "sport": "Football",
     "title": "Roma vs Juventus",
     "signals": [
-      "Official Lega Serie A fixture",
-      "Kick-off 21:45 EET (20:45 CET)"
-    ]
+      "Confirmed final score: 0–3",
+      "Official Lega Serie A fixture"
+    ],
+    "homeScore": 0,
+    "awayScore": 3
   },
   {
     "id": "sevilla-racing-dec19",
     "home": "Sevilla",
     "away": "Racing Santander",
-    "time": "15:00 EET",
+    "time": "FT",
     "date": "19 Dec",
     "competition": "La Liga",
     "stage": "Matchday 17",
-    "status": "Upcoming",
+    "status": "Result",
     "featured": false,
     "type": "event",
     "sport": "Football",
     "title": "Sevilla vs Racing Santander",
     "signals": [
-      "Official LaLiga fixture",
-      "Kick-off 15:00 EET (13:00 local)"
-    ]
+      "Confirmed final score: 4–0",
+      "Official LaLiga fixture"
+    ],
+    "homeScore": 4,
+    "awayScore": 0
   },
   {
     "id": "valencia-espanyol-dec19",
     "home": "Valencia",
     "away": "Espanyol",
-    "time": "17:15 EET",
+    "time": "FT",
     "date": "19 Dec",
     "competition": "La Liga",
     "stage": "Matchday 17",
-    "status": "Upcoming",
+    "status": "Result",
     "featured": false,
     "type": "event",
     "sport": "Football",
     "title": "Valencia vs Espanyol",
     "signals": [
-      "Official LaLiga fixture",
-      "Kick-off 17:15 EET (15:15 local)"
-    ]
+      "Confirmed final score: 0–2",
+      "Official LaLiga fixture"
+    ],
+    "homeScore": 0,
+    "awayScore": 2
   },
   {
     "id": "osasuna-villarreal-dec19",
     "home": "Osasuna",
     "away": "Villarreal",
-    "time": "19:30 EET",
+    "time": "FT",
     "date": "19 Dec",
     "competition": "La Liga",
     "stage": "Matchday 17",
-    "status": "Upcoming",
+    "status": "Result",
     "featured": false,
     "type": "event",
     "sport": "Football",
     "title": "Osasuna vs Villarreal",
     "signals": [
-      "Official LaLiga fixture",
-      "Kick-off 19:30 EET (17:30 local)"
-    ]
+      "Confirmed final score: 1–3",
+      "Official LaLiga fixture"
+    ],
+    "homeScore": 1,
+    "awayScore": 3
   },
   {
     "id": "barcelona-sociedad-dec19",
     "home": "Barcelona",
     "away": "Real Sociedad",
-    "time": "22:00 EET",
+    "time": "FT",
     "date": "19 Dec",
     "competition": "La Liga",
     "stage": "Matchday 17",
-    "status": "Upcoming",
+    "status": "Result",
     "featured": false,
     "type": "event",
     "sport": "Football",
     "title": "Barcelona vs Real Sociedad",
     "signals": [
-      "Official LaLiga fixture",
-      "Kick-off 22:00 EET (20:00 local)"
-    ]
+      "Confirmed final score: 3–0",
+      "Official LaLiga fixture"
+    ],
+    "homeScore": 3,
+    "awayScore": 0
   },
   {
     "id": "bayern-werder-dec18",
@@ -10577,7 +10923,16 @@ function renderBadges(id,items=[]){setHtml(id,items.map(item=>`<span>${item}</sp
 function renderList(id,items=[]){setHtml(id,items.map(item=>`<li>${item}</li>`).join(""))}
 function renderKeySignals(event){setHtml("key-signal-list",`<div class="key-signal-item"><span>Status</span><strong>${event.league}</strong></div><div class="key-signal-item"><span>Focus</span><strong>${event.bestTip}</strong></div><div class="key-signal-item"><span>Context</span><strong>${event.goalsLean}</strong></div><div class="key-signal-item"><span>Update</span><strong>${event.btts}</strong></div>`)}
 function renderRelated(event){setHtml("related-match-list",(event.related||[]).map(item=>`<a class="related-match-card" href="match.html?id=${encodeURIComponent(item.id)}"><span>${item.league}</span><strong>${item.home} vs ${item.away}</strong></a>`).join(""))}
-function renderEvent(event){setText("match-league-badge",event.league);setText("match-title",`${event.home} vs ${event.away}`);setText("match-subtitle",event.summary);setText("match-date",event.date);setText("match-time",event.time);setText("match-stadium",event.stadium);setText("match-confidence-pill",event.confidenceLabel || `Update ${event.confidence}%`);setText("team-home-short",event.homeShort);setText("team-away-short",event.awayShort);setText("team-home-name",event.home);setText("team-away-name",event.away);setText("projected-score",event.projectedScore);setImage("team-home-logo",event.home,event.homeLogo);setImage("team-away-logo",event.away,event.awayLogo);const hasProbabilities = event.homePct + event.drawPct + event.awayPct > 0;setText("prob-home",hasProbabilities ? `${event.homePct}%` : "—");setText("prob-draw",hasProbabilities ? `${event.drawPct}%` : "—");setText("prob-away",hasProbabilities ? `${event.awayPct}%` : "—");setText("prob-home-label",`${event.homeShort} Status`);setText("prob-away-label",`${event.awayShort} Status`);[["hero-bar-home",event.homePct],["hero-bar-draw",event.drawPct],["hero-bar-away",event.awayPct]].forEach(([id,width])=>{const bar=document.getElementById(id);if(bar)bar.style.width=`${width}%`});setText("match-summary",event.summary);setText("best-tip",event.bestTip);setText("goals-lean",event.goalsLean);setText("btts-signal",event.btts);setHtml("factor-tags",event.factors.map(factor=>`<span>${factor}</span>`).join(""));setText("form-home-title",event.home);setText("form-away-title",event.away);renderBadges("form-home-badges",event.formHome);renderBadges("form-away-badges",event.formAway);renderList("form-home-list",event.homeStats);renderList("form-away-list",event.awayStats);renderKeySignals(event);renderRelated(event);setText("quick-insight-title",event.quickInsightTitle);setText("quick-insight-text",event.quickInsight)}
+function renderEvent(event){
+  const summary=event.summary || (event.signals||[]).join(" · ") || "Verified fixture details.";
+  const homeShort=event.homeShort || String(event.home||"HOME").split(/\s+/).map(x=>x[0]).join("").slice(0,3).toUpperCase();
+  const awayShort=event.awayShort || String(event.away||"AWAY").split(/\s+/).map(x=>x[0]).join("").slice(0,3).toUpperCase();
+  const factors=event.factors || event.signals || [];
+  const homeStats=event.homeStats || factors.slice(0,3);
+  const awayStats=event.awayStats || factors.slice(0,3);
+  const safe={...event,summary,homeShort,awayShort,stadium:event.stadium||event.stage||"Official fixture",confidenceLabel:event.confidenceLabel||event.status||"Verified",projectedScore:event.projectedScore||"—",homePct:Number(event.homePct)||0,drawPct:Number(event.drawPct)||0,awayPct:Number(event.awayPct)||0,bestTip:event.bestTip||"Verified fixture",goalsLean:event.goalsLean||"No invented forecast",btts:event.btts||"Line-ups pending",factors,formHome:event.formHome||[],formAway:event.formAway||[],homeStats,awayStats,quickInsightTitle:event.quickInsightTitle||"Verified match context",quickInsight:event.quickInsight||summary,related:event.related||[]};
+  setText("match-league-badge",safe.competition||safe.league);setText("match-title",`${safe.home} vs ${safe.away}`);setText("match-subtitle",safe.summary);setText("match-date",safe.date);setText("match-time",safe.time);setText("match-stadium",safe.stadium);setText("match-confidence-pill",safe.confidenceLabel);setText("team-home-short",safe.homeShort);setText("team-away-short",safe.awayShort);setText("team-home-name",safe.home);setText("team-away-name",safe.away);setText("projected-score",safe.projectedScore);setImage("team-home-logo",safe.home,safe.homeLogo);setImage("team-away-logo",safe.away,safe.awayLogo);const hasProbabilities=safe.homePct+safe.drawPct+safe.awayPct>0;setText("prob-home",hasProbabilities?`${safe.homePct}%`:"—");setText("prob-draw",hasProbabilities?`${safe.drawPct}%`:"—");setText("prob-away",hasProbabilities?`${safe.awayPct}%`:"—");setText("prob-home-label",`${safe.homeShort} Status`);setText("prob-away-label",`${safe.awayShort} Status`);[["hero-bar-home",safe.homePct],["hero-bar-draw",safe.drawPct],["hero-bar-away",safe.awayPct]].forEach(([id,width])=>{const bar=document.getElementById(id);if(bar)bar.style.width=`${width}%`});setText("match-summary",safe.summary);setText("best-tip",safe.bestTip);setText("goals-lean",safe.goalsLean);setText("btts-signal",safe.btts);setHtml("factor-tags",safe.factors.map(factor=>`<span>${factor}</span>`).join(""));setText("form-home-title",safe.home);setText("form-away-title",safe.away);renderBadges("form-home-badges",safe.formHome);renderBadges("form-away-badges",safe.formAway);renderList("form-home-list",safe.homeStats);renderList("form-away-list",safe.awayStats);renderKeySignals(safe);renderRelated(safe);setText("quick-insight-title",safe.quickInsightTitle);setText("quick-insight-text",safe.quickInsight)
+}
 async function findArchivedEvent(matchId) {
   try {
     const response = await fetch("/data/home-schedule.json");

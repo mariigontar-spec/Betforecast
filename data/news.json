@@ -1,5 +1,73 @@
 [
   {
+    "id": "editorial-20261220-arsenal-man-utd",
+    "category": "Match News",
+    "title": "Manchester United assess three players before Arsenal trip",
+    "excerpt": "Manchester United say Matthijs de Ligt, Lisandro Martínez and Matheus Cunha require late assessments. Their availability will affect how aggressively the visitors can defend and counter at the Emirates.",
+    "time": "19 Dec 2026",
+    "date": "2026-12-19",
+    "readTime": "3 min read",
+    "image": "",
+    "source": "Manchester United",
+    "sourceUrl": "https://www.manutd.com/en/news/team-news-for-arsenal-v-man-united-encounter",
+    "content": [
+      "Manchester United confirm that De Ligt, Martínez and Cunha will be assessed before the 20 December match at Arsenal.",
+      "Leny Yoro, Carlos Baleba, Manuel Ugarte and Benjamin Šeško remain unavailable. Ayden Heaven is available.",
+      "The selection picture matters because United may need to protect central space while retaining enough pace for counter-attacks."
+    ]
+  },
+  {
+    "id": "editorial-20261220-atalanta-napoli",
+    "category": "Match News",
+    "title": "Late availability calls shape Atalanta–Napoli",
+    "excerpt": "Atalanta report treatment work for Carnesecchi and Hien, while Raspadori trained partly with the team. Napoli omit Giovane and De Bruyne from the official squad after separate injury updates.",
+    "time": "19 Dec 2026",
+    "date": "2026-12-19",
+    "readTime": "3 min read",
+    "image": "",
+    "source": "Atalanta / SSC Napoli",
+    "sourceUrl": "https://en.atalanta.it/news/the-zingonia-report-december-19",
+    "content": [
+      "Atalanta’s 19 December training report says Raspadori split work between the team and gym, while Carnesecchi and Hien received treatment.",
+      "Napoli’s squad list includes Neres and Anguissa but not Giovane or De Bruyne. Giovane has a confirmed high-grade right hamstring injury.",
+      "Those absences and late checks can change pressing height, build-up security and the balance of the forward line."
+    ]
+  },
+  {
+    "id": "editorial-20261220-freiburg-stuttgart",
+    "category": "Match News",
+    "title": "Freiburg momentum meets a fully prepared Stuttgart",
+    "excerpt": "Freiburg return from a Thursday European win, while Stuttgart had a full training week and regain goalkeeper Dennis Seimen. Chabot, Hendriks and Spalt are ruled out for the visitors.",
+    "time": "18 Dec 2026",
+    "date": "2026-12-18",
+    "readTime": "3 min read",
+    "image": "",
+    "source": "SC Freiburg / VfB Stuttgart",
+    "sourceUrl": "https://www.scfreiburg.com/en/latest/first-team/match-previews/2026-27/one-last-push-before-the-winter-break/",
+    "content": [
+      "Freiburg are unbeaten in 11 matches in all competitions and beat Kauno Žalgiris 3–0 on Thursday.",
+      "Stuttgart confirm Dennis Seimen will start after returning to full training; Jeff Chabot, Ramon Hendriks and Yanik Spalt are injured.",
+      "Freiburg’s turnaround from European travel and Stuttgart’s longer preparation are opposing factors in the derby."
+    ]
+  },
+  {
+    "id": "editorial-20261220-pl-results",
+    "category": "Football",
+    "title": "City, Liverpool, Leeds and Newcastle win on 19 December",
+    "excerpt": "Reuters confirms wins for Manchester City, Liverpool, Leeds and Newcastle, while Bournemouth and Coventry drew. Those results are now reflected across Results and the Premier League table.",
+    "time": "19 Dec 2026",
+    "date": "2026-12-19",
+    "readTime": "2 min read",
+    "image": "",
+    "source": "Reuters",
+    "sourceUrl": "https://www.reuters.com/sports/soccer/barnes-inspires-newcastle-4-1-win-brentford-after-kelleher-sees-red-2026-12-19/",
+    "content": [
+      "Manchester City beat Hull 2–1, Liverpool beat Tottenham 2–1, Leeds beat Fulham 3–0 and Newcastle won 4–1 at Brentford.",
+      "Bournemouth and Coventry drew 1–1.",
+      "Betforecast uses the confirmed scores to update Results, Recent and the live Premier League standings."
+    ]
+  },
+  {
     "id": "1",
     "category": "Football",
     "title": "Spurs denied 'clear penalty' in Liverpool defeat - De Zerbi",

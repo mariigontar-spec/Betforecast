@@ -5,6 +5,193 @@
   if (!grid) return;
   const GLOBAL_RESULTS = [
   {
+    "round": "Football · Premier League Matchweek 16",
+    "status": "FINAL",
+    "homeName": "Brentford",
+    "awayName": "Newcastle United",
+    "homeGoals": "1",
+    "awayGoals": "4",
+    "venue": "Gtech Community Stadium",
+    "date": "19 Dec",
+    "href": "match.html?id=brentford-newcastle-dec19"
+  },
+  {
+    "round": "Football · Premier League Matchweek 16",
+    "status": "FINAL",
+    "homeName": "Bournemouth",
+    "awayName": "Coventry City",
+    "homeGoals": "1",
+    "awayGoals": "1",
+    "venue": "Vitality Stadium",
+    "date": "19 Dec",
+    "href": "match.html?id=bournemouth-coventry-dec19"
+  },
+  {
+    "round": "Football · Premier League Matchweek 16",
+    "status": "FINAL",
+    "homeName": "Leeds United",
+    "awayName": "Fulham",
+    "homeGoals": "3",
+    "awayGoals": "0",
+    "venue": "Elland Road",
+    "date": "19 Dec",
+    "href": "match.html?id=leeds-fulham-dec19"
+  },
+  {
+    "round": "Football · Premier League Matchweek 16",
+    "status": "FINAL",
+    "homeName": "Manchester City",
+    "awayName": "Hull City",
+    "homeGoals": "2",
+    "awayGoals": "1",
+    "venue": "Etihad Stadium",
+    "date": "19 Dec",
+    "href": "match.html?id=man-city-hull-dec19"
+  },
+  {
+    "round": "Football · Premier League Matchweek 16",
+    "status": "FINAL",
+    "homeName": "Liverpool",
+    "awayName": "Tottenham Hotspur",
+    "homeGoals": "2",
+    "awayGoals": "1",
+    "venue": "Anfield",
+    "date": "19 Dec",
+    "href": "match.html?id=liverpool-tottenham-dec19"
+  },
+  {
+    "round": "Football · Bundesliga Matchday 14",
+    "status": "FINAL",
+    "homeName": "Augsburg",
+    "awayName": "Paderborn",
+    "homeGoals": "3",
+    "awayGoals": "2",
+    "venue": "WWK Arena",
+    "date": "19 Dec",
+    "href": "match.html?id=augsburg-paderborn-dec19"
+  },
+  {
+    "round": "Football · Bundesliga Matchday 14",
+    "status": "FINAL",
+    "homeName": "Elversberg",
+    "awayName": "Hamburg",
+    "homeGoals": "1",
+    "awayGoals": "1",
+    "venue": "URSAPHARM-Arena",
+    "date": "19 Dec",
+    "href": "match.html?id=elversberg-hamburg-dec19"
+  },
+  {
+    "round": "Football · Bundesliga Matchday 14",
+    "status": "FINAL",
+    "homeName": "Bayer Leverkusen",
+    "awayName": "Eintracht Frankfurt",
+    "homeGoals": "4",
+    "awayGoals": "1",
+    "venue": "BayArena",
+    "date": "19 Dec",
+    "href": "match.html?id=leverkusen-frankfurt-dec19"
+  },
+  {
+    "round": "Football · Bundesliga Matchday 14",
+    "status": "FINAL",
+    "homeName": "Mainz",
+    "awayName": "FC Cologne",
+    "homeGoals": "2",
+    "awayGoals": "2",
+    "venue": "MEWA Arena",
+    "date": "19 Dec",
+    "href": "match.html?id=mainz-cologne-dec19"
+  },
+  {
+    "round": "Football · Bundesliga Matchday 14",
+    "status": "FINAL",
+    "homeName": "RB Leipzig",
+    "awayName": "Borussia Dortmund",
+    "homeGoals": "2",
+    "awayGoals": "0",
+    "venue": "Red Bull Arena",
+    "date": "19 Dec",
+    "href": "match.html?id=leipzig-dortmund-dec19"
+  },
+  {
+    "round": "Football · Serie A Matchday 16",
+    "status": "FINAL",
+    "homeName": "Sassuolo",
+    "awayName": "Parma",
+    "homeGoals": "4",
+    "awayGoals": "1",
+    "venue": "Mapei Stadium",
+    "date": "19 Dec",
+    "href": "match.html?id=sassuolo-parma-dec19"
+  },
+  {
+    "round": "Football · Serie A Matchday 16",
+    "status": "FINAL",
+    "homeName": "AC Milan",
+    "awayName": "Como",
+    "homeGoals": "1",
+    "awayGoals": "1",
+    "venue": "San Siro",
+    "date": "19 Dec",
+    "href": "match.html?id=milan-como-dec19"
+  },
+  {
+    "round": "Football · Serie A Matchday 16",
+    "status": "FINAL",
+    "homeName": "Roma",
+    "awayName": "Juventus",
+    "homeGoals": "0",
+    "awayGoals": "3",
+    "venue": "Stadio Olimpico",
+    "date": "19 Dec",
+    "href": "match.html?id=roma-juventus-dec19"
+  },
+  {
+    "round": "Football · La Liga Matchday 17",
+    "status": "FINAL",
+    "homeName": "Sevilla",
+    "awayName": "Racing Santander",
+    "homeGoals": "4",
+    "awayGoals": "0",
+    "venue": "Ramón Sánchez-Pizjuán",
+    "date": "19 Dec",
+    "href": "match.html?id=sevilla-racing-dec19"
+  },
+  {
+    "round": "Football · La Liga Matchday 17",
+    "status": "FINAL",
+    "homeName": "Valencia",
+    "awayName": "Espanyol",
+    "homeGoals": "0",
+    "awayGoals": "2",
+    "venue": "Mestalla",
+    "date": "19 Dec",
+    "href": "match.html?id=valencia-espanyol-dec19"
+  },
+  {
+    "round": "Football · La Liga Matchday 17",
+    "status": "FINAL",
+    "homeName": "Osasuna",
+    "awayName": "Villarreal",
+    "homeGoals": "1",
+    "awayGoals": "3",
+    "venue": "El Sadar",
+    "date": "19 Dec",
+    "href": "match.html?id=osasuna-villarreal-dec19"
+  },
+  {
+    "round": "Football · La Liga Matchday 17",
+    "status": "FINAL",
+    "homeName": "Barcelona",
+    "awayName": "Real Sociedad",
+    "homeGoals": "3",
+    "awayGoals": "0",
+    "venue": "Camp Nou",
+    "date": "19 Dec",
+    "href": "match.html?id=barcelona-sociedad-dec19"
+  },
+  {
     "round": "Football · Bundesliga Matchday 14",
     "status": "FINAL",
     "homeName": "Bayern München",
@@ -5622,7 +5809,7 @@
   function render(items) {
     grid.className = "wc-results-grid";
     grid.innerHTML = items.map((item) => `<a class="wc-result-card" href="${esc(item.href || "news.html")}"><div class="wc-result-round"><span>${esc(item.round)}</span><strong class="wc-status-pill">${esc(item.status)}</strong></div><div class="wc-score-stack">${team(item.homeName, item.homeGoals)}${team(item.awayName, item.awayGoals)}</div><div class="wc-result-meta"><span>${esc(item.venue)}</span><span>${esc(item.date)}</span></div></a>`).join("");
-    setStatus("World sports results · checked 19 Dec 2026");
+    setStatus("World sports results · checked 20 Dec 2026");
   }
   function copy() {
     const badge = document.querySelector(".results-hero .hero-ai-badge");
@@ -5632,7 +5819,7 @@
     document.title = "World Sports Results | Betforecast.ai";
     if (badge) badge.textContent = "World sports results";
     if (title) title.textContent = "Latest verified results.";
-    if (intro) intro.textContent = "Bayern 2–0 Werder, Frosinone 2–6 Lazio and Lecce 1–5 Inter are confirmed and archived with the earlier cup and European results.";
+    if (intro) intro.textContent = "Seventeen confirmed football results from 19 December are archived, including Liverpool 2–1 Tottenham, Manchester City 2–1 Hull and Barcelona 3–0 Real Sociedad.";
     if (heading) heading.textContent = "Global Sports Result Board";
   }
   function run() { copy(); render(GLOBAL_RESULTS); }
