@@ -6,28 +6,28 @@
       "country": "England",
       "name": "Premier League",
       "season": "2026/27 season",
-      "insightTitle": "Matchweek 16 in progress · updated 20 Dec",
-      "insightText": "Five Premier League results from 19 December are included. Positions, played, wins, draws, losses, goals, goal difference and points were recalculated; four Sunday fixtures and Chelsea–Aston Villa on Monday remain in Upcoming.",
+      "insightTitle": "Matchweek 16 · one match remaining · updated 21 Dec",
+      "insightText": "Nine Premier League matches from 19–20 December are included. Positions, played, wins, draws, losses, goals, goal difference and points are recalculated; Chelsea–Aston Villa closes the round on Monday.",
       "table": [
         {
           "pos": 1,
           "team": "Arsenal",
-          "played": 15,
-          "wins": 10,
+          "played": 16,
+          "wins": 11,
           "draws": 4,
           "losses": 1,
-          "gf": 25,
-          "ga": 12,
-          "points": 34,
+          "gf": 28,
+          "ga": 14,
+          "points": 37,
           "form": [
-            "W",
             "D",
             "W",
             "W",
-            "D"
+            "D",
+            "W"
           ],
           "zone": "cl",
-          "gd": 13,
+          "gd": 14,
           "r": "W"
         },
         {
@@ -53,6 +53,27 @@
         },
         {
           "pos": 3,
+          "team": "Brighton",
+          "played": 16,
+          "wins": 9,
+          "draws": 3,
+          "losses": 4,
+          "gf": 32,
+          "ga": 11,
+          "points": 30,
+          "form": [
+            "D",
+            "W",
+            "W",
+            "L",
+            "W"
+          ],
+          "zone": "cl",
+          "gd": 21,
+          "r": "W"
+        },
+        {
+          "pos": 4,
           "team": "Liverpool",
           "played": 16,
           "wins": 8,
@@ -70,27 +91,6 @@
           ],
           "zone": "cl",
           "gd": 7,
-          "r": "W"
-        },
-        {
-          "pos": 4,
-          "team": "Brighton",
-          "played": 15,
-          "wins": 8,
-          "draws": 3,
-          "losses": 4,
-          "gf": 28,
-          "ga": 11,
-          "points": 27,
-          "form": [
-            "W",
-            "D",
-            "W",
-            "W",
-            "L"
-          ],
-          "zone": "cl",
-          "gd": 17,
           "r": "W"
         },
         {
@@ -262,27 +262,48 @@
         },
         {
           "pos": 13,
-          "team": "Everton",
-          "played": 15,
+          "team": "Nottm Forest",
+          "played": 16,
           "wins": 4,
           "draws": 6,
-          "losses": 5,
+          "losses": 6,
           "gf": 17,
           "ga": 21,
           "points": 18,
           "form": [
-            "L",
             "D",
+            "L",
             "W",
-            "W",
-            "L"
+            "L",
+            "W"
           ],
           "zone": "safe",
           "gd": -4,
-          "r": "L"
+          "r": "W"
         },
         {
           "pos": 14,
+          "team": "Everton",
+          "played": 16,
+          "wins": 4,
+          "draws": 6,
+          "losses": 6,
+          "gf": 18,
+          "ga": 23,
+          "points": 18,
+          "form": [
+            "D",
+            "W",
+            "W",
+            "L",
+            "L"
+          ],
+          "zone": "safe",
+          "gd": -5,
+          "r": "L"
+        },
+        {
+          "pos": 15,
           "team": "Coventry City",
           "played": 16,
           "wins": 5,
@@ -303,28 +324,28 @@
           "r": "D"
         },
         {
-          "pos": 15,
-          "team": "Nottm Forest",
-          "played": 15,
+          "pos": 16,
+          "team": "Sunderland",
+          "played": 16,
           "wins": 3,
-          "draws": 6,
-          "losses": 6,
-          "gf": 15,
-          "ga": 20,
-          "points": 15,
+          "draws": 5,
+          "losses": 8,
+          "gf": 14,
+          "ga": 25,
+          "points": 14,
           "form": [
-            "D",
-            "D",
+            "W",
             "L",
             "W",
-            "L"
+            "D",
+            "D"
           ],
           "zone": "safe",
-          "gd": -5,
+          "gd": -11,
           "r": "D"
         },
         {
-          "pos": 16,
+          "pos": 17,
           "team": "Fulham",
           "played": 16,
           "wins": 2,
@@ -345,90 +366,94 @@
           "r": "L"
         },
         {
-          "pos": 17,
-          "team": "Sunderland",
-          "played": 15,
-          "wins": 3,
-          "draws": 4,
-          "losses": 8,
-          "gf": 12,
-          "ga": 23,
-          "points": 13,
-          "form": [
-            "D",
-            "W",
-            "L",
-            "W",
-            "D"
-          ],
-          "zone": "safe",
-          "gd": -11,
-          "r": "D"
-        },
-        {
           "pos": 18,
-          "team": "Ipswich Town",
-          "played": 15,
+          "team": "Crystal Palace",
+          "played": 16,
           "wins": 3,
           "draws": 3,
-          "losses": 9,
-          "gf": 18,
-          "ga": 31,
+          "losses": 10,
+          "gf": 22,
+          "ga": 38,
           "points": 12,
           "form": [
             "D",
             "L",
             "L",
-            "D",
-            "L"
+            "L",
+            "D"
           ],
           "zone": "relegation",
-          "gd": -13
+          "gd": -16,
+          "r": "D"
         },
         {
           "pos": 19,
-          "team": "Man United",
-          "played": 15,
-          "wins": 2,
-          "draws": 5,
-          "losses": 8,
-          "gf": 19,
-          "ga": 32,
-          "points": 11,
+          "team": "Ipswich Town",
+          "played": 16,
+          "wins": 3,
+          "draws": 3,
+          "losses": 10,
+          "gf": 18,
+          "ga": 35,
+          "points": 12,
           "form": [
             "L",
-            "W",
             "L",
             "D",
+            "L",
             "L"
           ],
           "zone": "relegation",
-          "gd": -13,
+          "gd": -17,
           "r": "L"
         },
         {
           "pos": 20,
-          "team": "Crystal Palace",
-          "played": 15,
-          "wins": 3,
-          "draws": 2,
-          "losses": 10,
-          "gf": 20,
-          "ga": 36,
+          "team": "Man United",
+          "played": 16,
+          "wins": 2,
+          "draws": 5,
+          "losses": 9,
+          "gf": 21,
+          "ga": 35,
           "points": 11,
           "form": [
             "W",
-            "D",
             "L",
+            "D",
             "L",
             "L"
           ],
           "zone": "relegation",
-          "gd": -16,
-          "r": "W"
+          "gd": -14,
+          "r": "L"
         }
       ],
       "lastMatches": [
+        {
+          "time": "20 Dec",
+          "match": "Arsenal vs Man United",
+          "score": "3:2",
+          "status": "finished"
+        },
+        {
+          "time": "20 Dec",
+          "match": "Brighton vs Ipswich Town",
+          "score": "4:0",
+          "status": "finished"
+        },
+        {
+          "time": "20 Dec",
+          "match": "Nottm Forest vs Everton",
+          "score": "2:1",
+          "status": "finished"
+        },
+        {
+          "time": "20 Dec",
+          "match": "Sunderland vs Crystal Palace",
+          "score": "2:2",
+          "status": "finished"
+        },
         {
           "time": "19 Dec",
           "match": "Liverpool vs Tottenham",
@@ -533,30 +558,6 @@
         }
       ],
       "upcomingMatches": [
-        {
-          "time": "20 Dec · 16:00 EET",
-          "match": "Brighton vs Ipswich Town",
-          "score": "—",
-          "status": "upcoming"
-        },
-        {
-          "time": "20 Dec · 16:00 EET",
-          "match": "Nottm Forest vs Everton",
-          "score": "—",
-          "status": "upcoming"
-        },
-        {
-          "time": "20 Dec · 16:00 EET",
-          "match": "Sunderland vs Crystal Palace",
-          "score": "—",
-          "status": "upcoming"
-        },
-        {
-          "time": "20 Dec · 18:30 EET",
-          "match": "Arsenal vs Man United",
-          "score": "—",
-          "status": "upcoming"
-        },
         {
           "time": "21 Dec · 22:00 EET",
           "match": "Chelsea vs Aston Villa",
@@ -742,5 +743,5 @@
       "upcomingMatches": []
     }
   ],
-  "updatedAt": "2026-12-18T00:01:00+02:00"
+  "updatedAt": "2026-12-21T00:01:00+02:00"
 }

@@ -36,13 +36,13 @@
 
   function updateHomepageCopy() {
     const lead=document.querySelector(".hero-lead"); if(lead) lead.textContent="Sunday’s verified schedule spans the Premier League, Bundesliga, Serie A and La Liga, with every kick-off shown in Europe/Tallinn time.";
-    const radar=document.querySelector(".hero-radar"); if(radar) radar.innerHTML=`<div><strong>Featured</strong><span>Arsenal–Manchester United · 20 Dec · 18:30 EET</span></div><div><strong>Latest results</strong><span>Liverpool 2–1 Spurs · City 2–1 Hull</span></div><div><strong>Late fixtures</strong><span>Atalanta–Napoli · Deportivo–Real Madrid</span></div>`;
-    const input=document.getElementById("home-search-input"); if(input) input.placeholder="Try: Arsenal, Napoli, Real Madrid";
-    const chips=document.querySelector(".search-chips"); if(chips) chips.innerHTML=`<button type="button" data-query="Arsenal Manchester United">Arsenal–Manchester United</button><button type="button" data-query="Atalanta Napoli">Atalanta–Napoli</button><button type="button" data-query="Freiburg Stuttgart">Freiburg–Stuttgart</button>`;
+    const radar=document.querySelector(".hero-radar"); if(radar) radar.innerHTML=`<div><strong>Featured</strong><span>Chelsea–Aston Villa · 21 Dec · 22:00 EET</span></div><div><strong>Latest results</strong><span>Arsenal 3–2 Man United · Real Madrid win 3–0</span></div><div><strong>Also today</strong><span>Athletic Club–Real Betis · 22:00 EET</span></div>`;
+    const input=document.getElementById("home-search-input"); if(input) input.placeholder="Try: Chelsea, Aston Villa, Athletic Club";
+    const chips=document.querySelector(".search-chips"); if(chips) chips.innerHTML=`<button type="button" data-query="Chelsea Aston Villa">Chelsea–Aston Villa</button><button type="button" data-query="Athletic Club Real Betis">Athletic–Betis</button><button type="button" data-query="Arsenal Manchester United">Arsenal 3–2 Man United</button>`;
     const lines=document.querySelectorAll(".competition-line"); const content=[
-      {href:"match.html?id=arsenal-man-united-dec20",title:"Arsenal vs Manchester United",detail:"20 Dec · Premier League · 18:30 EET",tag:"Featured"},
+      {href:"match.html?id=chelsea-aston-villa-dec21",title:"Chelsea vs Aston Villa",detail:"21 Dec · Premier League · 22:00 EET",tag:"Featured"},
       {href:"results.html",title:"Saturday finals verified",detail:"17 confirmed results archived",tag:"Results"},
-      {href:"ai-insights.html#preview-atalanta-napoli",title:"Atalanta vs Napoli preview",detail:"Form, availability and tactical scenario",tag:"Analysis"},
+      {href:"ai-insights.html#preview-chelsea-villa",title:"Chelsea vs Aston Villa preview",detail:"Availability, form and central control",tag:"Analysis"},
       {href:"standings.html",title:"Premier League · Matchweek 16",detail:"Five Saturday results included",tag:"Table"}];
     lines.forEach((line,index)=>{const item=content[index];if(!item)return;line.href=item.href;const strong=line.querySelector("strong"),small=line.querySelector("small"),tag=line.querySelector(".competition-tag");if(strong)strong.textContent=item.title;if(small)small.textContent=item.detail;if(tag)tag.textContent=item.tag;});
   }

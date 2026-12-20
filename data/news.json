@@ -1,5 +1,76 @@
 [
   {
+    "id": "bf-chelsea-team-news-dec21",
+    "category": "Football",
+    "title": "Chelsea assess João Pedro; Caicedo available for Aston Villa",
+    "excerpt": "João Pedro has returned to training after a thigh injury and will be assessed. Moisés Caicedo is fit, while Emmanuel Emegha remains out. The availability update matters to Chelsea’s attacking rotation and midfield control.",
+    "time": "21 Dec 2026",
+    "date": "2026-12-20T18:00:00.000Z",
+    "readTime": "3 min read",
+    "image": "assets/bet-logo.png?v=2",
+    "source": "Chelsea FC",
+    "sourceUrl": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-aston-villa",
+    "content": [
+      "Chelsea’s official preview says João Pedro has returned to training and will be assessed before the Aston Villa match.",
+      "Moisés Caicedo is available after a knock. Emmanuel Emegha is expected to remain out for several weeks with a hamstring injury.",
+      "Why it matters: Chelsea’s ability to rotate the front line and protect central transitions depends on the final availability decision.",
+      "Source: Chelsea FC official team news."
+    ]
+  },
+  {
+    "id": "bf-villa-team-news-dec21",
+    "category": "Football",
+    "title": "Villa target a 12th unbeaten league match with three confirmed absences",
+    "excerpt": "Aston Villa confirm Victor Lindelöf and Leon Goretzka are out for weeks, while Amadou Onana remains unavailable. Matteo Ruggeri is among the available players for the trip to Chelsea.",
+    "time": "21 Dec 2026",
+    "date": "2026-12-20T17:00:00.000Z",
+    "readTime": "3 min read",
+    "image": "assets/bet-logo.png?v=2",
+    "source": "Aston Villa FC",
+    "sourceUrl": "https://www.avfc.co.uk/news/2026/december/18/prematch-team-news-for-chelsea-clash",
+    "content": [
+      "Aston Villa’s official match preview confirms Victor Lindelöf and Leon Goretzka are unavailable for several weeks.",
+      "Amadou Onana remains a longer-term absentee, while Matteo Ruggeri is available.",
+      "Why it matters: the absences reduce Villa’s options for defensive rotation and central midfield control in a demanding away match.",
+      "Source: Aston Villa FC official team news."
+    ]
+  },
+  {
+    "id": "bf-betis-squad-dec21",
+    "category": "Football",
+    "title": "Betis name 22-player squad for San Mamés with five senior omissions",
+    "excerpt": "Real Betis’ official travelling list omits Antony, Pablo Fornals, Valentín Gómez, Giovani Lo Celso and Dani Ceballos for Athletic Club away.",
+    "time": "21 Dec 2026",
+    "date": "2026-12-20T16:00:00.000Z",
+    "readTime": "2 min read",
+    "image": "assets/bet-logo.png?v=2",
+    "source": "Real Betis",
+    "sourceUrl": "https://realbetisbalompie.es/noticias/noticias/lista-de-convocados-del-real-betis-para-enfrentar-al-athletic-club-32963",
+    "content": [
+      "Real Betis published a 22-player squad for the visit to Athletic Club.",
+      "Antony, Pablo Fornals, Valentín Gómez, Giovani Lo Celso and Dani Ceballos are not on the list.",
+      "Why it matters: the omissions narrow Betis’ creative and wide options against Athletic’s home pressure.",
+      "Source: Real Betis official squad announcement."
+    ]
+  },
+  {
+    "id": "bf-pl-results-dec20",
+    "category": "Football",
+    "title": "Arsenal lead by six after a nine-match Premier League weekend",
+    "excerpt": "Arsenal beat Manchester United 3–2, Brighton won 4–0, Nottingham Forest edged Everton 2–1 and Sunderland drew 2–2 with Crystal Palace. The table and Recent tab have been recalculated.",
+    "time": "20 Dec 2026",
+    "date": "2026-12-20T20:55:00.000Z",
+    "readTime": "3 min read",
+    "image": "assets/bet-logo.png?v=2",
+    "source": "Premier League / BBC Sport",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football",
+    "content": [
+      "Arsenal 3–2 Manchester United, Brighton 4–0 Ipswich Town, Nottingham Forest 2–1 Everton and Sunderland 2–2 Crystal Palace are recorded as final.",
+      "The four results are synchronized across Results, Standings and the archived match cards.",
+      "Source: official competition schedule and BBC Sport result reports."
+    ]
+  },
+  {
     "id": "1",
     "category": "Football",
     "title": "'It became a basketball game' - Arteta dissatisfied despite Arsenal win",

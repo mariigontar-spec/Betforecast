@@ -1,318 +1,386 @@
 {
-  "updatedAt": "2026-12-20T00:01:00+02:00",
-  "featuredId": "arsenal-man-united-dec20",
+  "updatedAt": "2026-12-21T00:01:00+02:00",
+  "featuredId": "chelsea-aston-villa-dec21",
   "events": [
     {
-      "id": "arsenal-man-united-dec20",
-      "home": "Arsenal",
-      "away": "Manchester United",
-      "time": "18:30 EET",
-      "date": "20 Dec",
+      "id": "chelsea-aston-villa-dec21",
+      "home": "Chelsea",
+      "away": "Aston Villa",
+      "time": "22:00 EET",
+      "date": "21 Dec",
       "competition": "Premier League",
       "stage": "Matchweek 16",
       "status": "Featured",
       "featured": true,
       "type": "event",
       "sport": "Football",
-      "title": "Arsenal vs Manchester United",
+      "title": "Chelsea vs Aston Villa",
       "signals": [
         "Official Premier League fixture",
-        "Kick-off 18:30 EET (16:30 GMT)",
-        "Saka remains a fitness doubt",
-        "De Ligt, Martínez and Cunha require late checks"
+        "Kick-off 22:00 EET (20:00 GMT)",
+        "Chelsea assess João Pedro after his return to training",
+        "Villa seek a 12th unbeaten league match; Lindelöf, Goretzka and Onana are unavailable"
       ]
+    },
+    {
+      "id": "athletic-betis-dec21",
+      "home": "Athletic Club",
+      "away": "Real Betis",
+      "time": "22:00 EET",
+      "date": "21 Dec",
+      "competition": "La Liga",
+      "stage": "Matchday 17",
+      "status": "Preview",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Athletic Club vs Real Betis",
+      "signals": [
+        "Official La Liga fixture at San Mamés",
+        "Kick-off 22:00 EET (21:00 CET)",
+        "Betis are unbeaten in all competitions in December",
+        "Betis squad omits Antony, Fornals, Valentín Gómez, Lo Celso and Ceballos"
+      ]
+    },
+    {
+      "id": "arsenal-man-united-dec20",
+      "home": "Arsenal",
+      "away": "Manchester United",
+      "time": "FT",
+      "date": "20 Dec",
+      "competition": "Premier League",
+      "stage": "Matchweek 16",
+      "status": "Result",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Arsenal vs Manchester United",
+      "signals": [
+        "Confirmed final score: Arsenal 3–2 Manchester United",
+        "Archived 20 December result"
+      ],
+      "homeScore": "3",
+      "awayScore": "2"
     },
     {
       "id": "brighton-ipswich-dec20",
       "home": "Brighton",
       "away": "Ipswich Town",
-      "time": "16:00 EET",
+      "time": "FT",
       "date": "20 Dec",
       "competition": "Premier League",
       "stage": "Matchweek 16",
-      "status": "Upcoming",
+      "status": "Result",
       "featured": false,
       "type": "event",
       "sport": "Football",
       "title": "Brighton vs Ipswich Town",
       "signals": [
-        "Official Premier League fixture",
-        "Kick-off 16:00 EET (14:00 GMT)"
-      ]
+        "Confirmed final score: Brighton 4–0 Ipswich Town",
+        "Archived 20 December result"
+      ],
+      "homeScore": "4",
+      "awayScore": "0"
     },
     {
       "id": "nottingham-everton-dec20",
       "home": "Nottingham Forest",
       "away": "Everton",
-      "time": "16:00 EET",
+      "time": "FT",
       "date": "20 Dec",
       "competition": "Premier League",
       "stage": "Matchweek 16",
-      "status": "Upcoming",
+      "status": "Result",
       "featured": false,
       "type": "event",
       "sport": "Football",
       "title": "Nottingham Forest vs Everton",
       "signals": [
-        "Official Premier League fixture",
-        "Kick-off 16:00 EET (14:00 GMT)"
-      ]
+        "Confirmed final score: Nottingham Forest 2–1 Everton",
+        "Archived 20 December result"
+      ],
+      "homeScore": "2",
+      "awayScore": "1"
     },
     {
       "id": "sunderland-palace-dec20",
       "home": "Sunderland",
       "away": "Crystal Palace",
-      "time": "16:00 EET",
+      "time": "FT",
       "date": "20 Dec",
       "competition": "Premier League",
       "stage": "Matchweek 16",
-      "status": "Upcoming",
+      "status": "Result",
       "featured": false,
       "type": "event",
       "sport": "Football",
       "title": "Sunderland vs Crystal Palace",
       "signals": [
-        "Official Premier League fixture",
-        "Kick-off 16:00 EET (14:00 GMT)"
-      ]
+        "Confirmed final score: Sunderland 2–2 Crystal Palace",
+        "Archived 20 December result"
+      ],
+      "homeScore": "2",
+      "awayScore": "2"
     },
     {
       "id": "freiburg-stuttgart-dec20",
       "home": "Freiburg",
       "away": "VfB Stuttgart",
-      "time": "16:30 EET",
+      "time": "FT",
       "date": "20 Dec",
       "competition": "Bundesliga",
       "stage": "Matchday 14",
-      "status": "Preview",
+      "status": "Result",
       "featured": false,
       "type": "event",
       "sport": "Football",
       "title": "Freiburg vs VfB Stuttgart",
       "signals": [
-        "Official Bundesliga fixture",
-        "Kick-off 16:30 EET (15:30 CET)",
-        "Freiburg unbeaten in 11 across all competitions",
-        "Stuttgart regain goalkeeper Dennis Seimen"
-      ]
+        "Confirmed final score: Freiburg 2–1 VfB Stuttgart",
+        "Archived 20 December result"
+      ],
+      "homeScore": "2",
+      "awayScore": "1"
     },
     {
       "id": "union-hoffenheim-dec20",
       "home": "Union Berlin",
       "away": "Hoffenheim",
-      "time": "18:30 EET",
+      "time": "FT",
       "date": "20 Dec",
       "competition": "Bundesliga",
       "stage": "Matchday 14",
-      "status": "Upcoming",
+      "status": "Result",
       "featured": false,
       "type": "event",
       "sport": "Football",
       "title": "Union Berlin vs Hoffenheim",
       "signals": [
-        "Official Bundesliga fixture",
-        "Kick-off 18:30 EET (17:30 CET)"
-      ]
+        "Confirmed final score: Union Berlin 1–5 Hoffenheim",
+        "Archived 20 December result"
+      ],
+      "homeScore": "1",
+      "awayScore": "5"
     },
     {
       "id": "schalke-gladbach-dec20",
       "home": "Schalke 04",
       "away": "Borussia Mönchengladbach",
-      "time": "20:30 EET",
+      "time": "FT",
       "date": "20 Dec",
       "competition": "Bundesliga",
       "stage": "Matchday 14",
-      "status": "Upcoming",
+      "status": "Result",
       "featured": false,
       "type": "event",
       "sport": "Football",
       "title": "Schalke 04 vs Borussia Mönchengladbach",
       "signals": [
-        "Official Bundesliga fixture",
-        "Kick-off 20:30 EET (19:30 CET)"
-      ]
+        "Confirmed final score: Schalke 04 2–1 Borussia Mönchengladbach",
+        "Archived 20 December result"
+      ],
+      "homeScore": "2",
+      "awayScore": "1"
     },
     {
       "id": "fiorentina-bologna-dec20",
       "home": "Fiorentina",
       "away": "Bologna",
-      "time": "13:30 EET",
+      "time": "FT",
       "date": "20 Dec",
       "competition": "Serie A",
       "stage": "Matchday 16",
-      "status": "Upcoming",
+      "status": "Result",
       "featured": false,
       "type": "event",
       "sport": "Football",
       "title": "Fiorentina vs Bologna",
       "signals": [
-        "Official Serie A fixture",
-        "Kick-off 13:30 EET (12:30 CET)"
-      ]
+        "Confirmed final score: Fiorentina 1–3 Bologna",
+        "Archived 20 December result"
+      ],
+      "homeScore": "1",
+      "awayScore": "3"
     },
     {
       "id": "torino-cagliari-dec20",
       "home": "Torino",
       "away": "Cagliari",
-      "time": "16:00 EET",
+      "time": "FT",
       "date": "20 Dec",
       "competition": "Serie A",
       "stage": "Matchday 16",
-      "status": "Upcoming",
+      "status": "Result",
       "featured": false,
       "type": "event",
       "sport": "Football",
       "title": "Torino vs Cagliari",
       "signals": [
-        "Official Serie A fixture",
-        "Kick-off 16:00 EET (15:00 CET)"
-      ]
+        "Confirmed final score: Torino 1–0 Cagliari",
+        "Archived 20 December result"
+      ],
+      "homeScore": "1",
+      "awayScore": "0"
     },
     {
       "id": "venezia-monza-dec20",
       "home": "Venezia",
       "away": "Monza",
-      "time": "16:00 EET",
+      "time": "FT",
       "date": "20 Dec",
       "competition": "Serie A",
       "stage": "Matchday 16",
-      "status": "Upcoming",
+      "status": "Result",
       "featured": false,
       "type": "event",
       "sport": "Football",
       "title": "Venezia vs Monza",
       "signals": [
-        "Official Serie A fixture",
-        "Kick-off 16:00 EET (15:00 CET)"
-      ]
+        "Confirmed final score: Venezia 1–2 Monza",
+        "Archived 20 December result"
+      ],
+      "homeScore": "1",
+      "awayScore": "2"
     },
     {
       "id": "genoa-udinese-dec20",
       "home": "Genoa",
       "away": "Udinese",
-      "time": "19:00 EET",
+      "time": "FT",
       "date": "20 Dec",
       "competition": "Serie A",
       "stage": "Matchday 16",
-      "status": "Upcoming",
+      "status": "Result",
       "featured": false,
       "type": "event",
       "sport": "Football",
       "title": "Genoa vs Udinese",
       "signals": [
-        "Official Serie A fixture",
-        "Kick-off 19:00 EET (18:00 CET)"
-      ]
+        "Confirmed final score: Genoa 0–2 Udinese",
+        "Archived 20 December result"
+      ],
+      "homeScore": "0",
+      "awayScore": "2"
     },
     {
       "id": "atalanta-napoli-dec20",
       "home": "Atalanta",
       "away": "Napoli",
-      "time": "21:45 EET",
+      "time": "FT",
       "date": "20 Dec",
       "competition": "Serie A",
       "stage": "Matchday 16",
-      "status": "Preview",
+      "status": "Result",
       "featured": false,
       "type": "event",
       "sport": "Football",
       "title": "Atalanta vs Napoli",
       "signals": [
-        "Official Serie A fixture",
-        "Kick-off 21:45 EET (20:45 CET)",
-        "Atalanta unbeaten in five league matches",
-        "Napoli without a league win in three"
-      ]
+        "Confirmed final score: Atalanta 2–2 Napoli",
+        "Archived 20 December result"
+      ],
+      "homeScore": "2",
+      "awayScore": "2"
     },
     {
       "id": "rayo-malaga-dec20",
       "home": "Rayo Vallecano",
       "away": "Málaga",
-      "time": "15:00 EET",
+      "time": "FT",
       "date": "20 Dec",
       "competition": "La Liga",
       "stage": "Matchday 17",
-      "status": "Upcoming",
+      "status": "Result",
       "featured": false,
       "type": "event",
       "sport": "Football",
       "title": "Rayo Vallecano vs Málaga",
       "signals": [
-        "Official La Liga fixture",
-        "Kick-off 15:00 EET (13:00 local)"
-      ]
+        "Confirmed final score: Rayo Vallecano 3–2 Málaga",
+        "Archived 20 December result"
+      ],
+      "homeScore": "3",
+      "awayScore": "2"
     },
     {
       "id": "celta-atletico-dec20",
       "home": "Celta Vigo",
       "away": "Atlético Madrid",
-      "time": "17:15 EET",
+      "time": "FT",
       "date": "20 Dec",
       "competition": "La Liga",
       "stage": "Matchday 17",
-      "status": "Upcoming",
+      "status": "Result",
       "featured": false,
       "type": "event",
       "sport": "Football",
       "title": "Celta Vigo vs Atlético Madrid",
       "signals": [
-        "Official La Liga fixture",
-        "Kick-off 17:15 EET (15:15 local)"
-      ]
+        "Confirmed final score: Celta Vigo 0–2 Atlético Madrid",
+        "Archived 20 December result"
+      ],
+      "homeScore": "0",
+      "awayScore": "2"
     },
     {
       "id": "alaves-elche-dec20",
       "home": "Alavés",
       "away": "Elche",
-      "time": "19:30 EET",
+      "time": "FT",
       "date": "20 Dec",
       "competition": "La Liga",
       "stage": "Matchday 17",
-      "status": "Upcoming",
+      "status": "Result",
       "featured": false,
       "type": "event",
       "sport": "Football",
       "title": "Alavés vs Elche",
       "signals": [
-        "Official La Liga fixture",
-        "Kick-off 19:30 EET (17:30 local)"
-      ]
+        "Confirmed final score: Alavés 2–0 Elche",
+        "Archived 20 December result"
+      ],
+      "homeScore": "2",
+      "awayScore": "0"
     },
     {
       "id": "getafe-levante-dec20",
       "home": "Getafe",
       "away": "Levante",
-      "time": "19:30 EET",
+      "time": "FT",
       "date": "20 Dec",
       "competition": "La Liga",
       "stage": "Matchday 17",
-      "status": "Upcoming",
+      "status": "Result",
       "featured": false,
       "type": "event",
       "sport": "Football",
       "title": "Getafe vs Levante",
       "signals": [
-        "Official La Liga fixture",
-        "Kick-off 19:30 EET (17:30 local)"
-      ]
+        "Confirmed final score: Getafe 1–0 Levante",
+        "Archived 20 December result"
+      ],
+      "homeScore": "1",
+      "awayScore": "0"
     },
     {
       "id": "deportivo-real-madrid-dec20",
       "home": "Deportivo La Coruña",
       "away": "Real Madrid",
-      "time": "22:00 EET",
+      "time": "FT",
       "date": "20 Dec",
       "competition": "La Liga",
       "stage": "Matchday 17",
-      "status": "Upcoming",
+      "status": "Result",
       "featured": false,
       "type": "event",
       "sport": "Football",
       "title": "Deportivo La Coruña vs Real Madrid",
       "signals": [
-        "Official La Liga fixture",
-        "Kick-off 22:00 EET (20:00 local)"
-      ]
+        "Confirmed final score: Deportivo La Coruña 0–3 Real Madrid",
+        "Archived 20 December result"
+      ],
+      "homeScore": "0",
+      "awayScore": "3"
     },
     {
       "id": "liverpool-tottenham-dec19",

@@ -36,12 +36,12 @@ document.addEventListener("DOMContentLoaded", () => {
 function updateNewsPageLabels() {
   document.title = "World Sports News | Betforecast.ai";
   const k=document.querySelector(".news-title-strip span"),t=document.querySelector(".news-title-strip h1");
-  if(k)k.textContent="World Sports News · 20 Dec 2026";
+  if(k)k.textContent="World Sports News · 21 Dec 2026";
   if(t)t.textContent="Match-impacting football news · verified updates";
   const heads=document.querySelectorAll(".news-sidebar-v2 .panel-head h2");if(heads[0])heads[0].textContent="Top Categories";if(heads[1])heads[1].textContent="Trending Now";if(heads[2])heads[2].textContent="News Focus";
   const c=document.querySelector(".league-list");if(c)c.innerHTML=`<a class="sidebar-link-card" href="news.html#football">Football</a><a class="sidebar-link-card" href="news.html#tennis">Tennis</a><a class="sidebar-link-card" href="news.html#cycling">Cycling</a><a class="sidebar-link-card" href="news.html#f1">Formula 1</a><a class="sidebar-link-card" href="news.html#transfers">Transfers</a><a class="sidebar-link-card" href="news.html#ai-sports">AI Sports</a>`;
-  const tr=document.querySelector(".trending-list");if(tr)tr.innerHTML=`<a class="sidebar-link-card" href="match.html?id=arsenal-man-united-dec20">Arsenal–Man United · 18:30 EET</a><a class="sidebar-link-card" href="match.html?id=atalanta-napoli-dec20">Atalanta–Napoli · 21:45 EET</a><a class="sidebar-link-card" href="ai-insights.html#preview-atalanta-napoli">Two original match previews</a><a class="sidebar-link-card" href="results.html">Saturday’s 17 finals</a><a class="sidebar-link-card" href="standings.html">Premier League table updated</a>`;
-  const f=document.querySelector(".news-focus-box");if(f)f.innerHTML=`<strong>Late selection calls shape Sunday’s biggest matches</strong><p>Manchester United assess De Ligt, Martínez and Cunha before Arsenal. Atalanta have late checks around Carnesecchi, Hien and Raspadori, while Napoli’s official squad omits Giovane and De Bruyne. These decisions can change pressing height, build-up security and counter-attacking options.</p>`;
+  const tr=document.querySelector(".trending-list");if(tr)tr.innerHTML=`<a class="sidebar-link-card" href="match.html?id=chelsea-aston-villa-dec21">Chelsea–Aston Villa · 22:00 EET</a><a class="sidebar-link-card" href="match.html?id=athletic-betis-dec21">Athletic Club–Real Betis · 22:00 EET</a><a class="sidebar-link-card" href="ai-insights.html#preview-chelsea-villa">Two original match previews</a><a class="sidebar-link-card" href="results.html">Sunday’s 17 finals</a><a class="sidebar-link-card" href="standings.html">Premier League table recalculated</a>`;
+  const f=document.querySelector(".news-focus-box");if(f)f.innerHTML=`<strong>Availability shapes Monday’s biggest matches</strong><p>Chelsea’s decision on João Pedro affects attacking rotation; Villa’s confirmed absences reduce defensive and midfield alternatives. Betis travel without five senior names on the official list.</p>`;
 }
 async function loadCachedNews() {
   const f = document.getElementById("featured-story"),
