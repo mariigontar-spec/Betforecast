@@ -1,78 +1,172 @@
 [
   {
-    "id": "editorial-20261220-arsenal-man-utd",
-    "category": "Match News",
-    "title": "Manchester United assess three players before Arsenal trip",
-    "excerpt": "Manchester United say Matthijs de Ligt, Lisandro Martínez and Matheus Cunha require late assessments. Their availability will affect how aggressively the visitors can defend and counter at the Emirates.",
-    "time": "19 Dec 2026",
-    "date": "2026-12-19",
-    "readTime": "3 min read",
-    "image": "",
-    "source": "Manchester United",
-    "sourceUrl": "https://www.manutd.com/en/news/team-news-for-arsenal-v-man-united-encounter",
-    "content": [
-      "Manchester United confirm that De Ligt, Martínez and Cunha will be assessed before the 20 December match at Arsenal.",
-      "Leny Yoro, Carlos Baleba, Manuel Ugarte and Benjamin Šeško remain unavailable. Ayden Heaven is available.",
-      "The selection picture matters because United may need to protect central space while retaining enough pace for counter-attacks."
-    ]
-  },
-  {
-    "id": "editorial-20261220-atalanta-napoli",
-    "category": "Match News",
-    "title": "Late availability calls shape Atalanta–Napoli",
-    "excerpt": "Atalanta report treatment work for Carnesecchi and Hien, while Raspadori trained partly with the team. Napoli omit Giovane and De Bruyne from the official squad after separate injury updates.",
-    "time": "19 Dec 2026",
-    "date": "2026-12-19",
-    "readTime": "3 min read",
-    "image": "",
-    "source": "Atalanta / SSC Napoli",
-    "sourceUrl": "https://en.atalanta.it/news/the-zingonia-report-december-19",
-    "content": [
-      "Atalanta’s 19 December training report says Raspadori split work between the team and gym, while Carnesecchi and Hien received treatment.",
-      "Napoli’s squad list includes Neres and Anguissa but not Giovane or De Bruyne. Giovane has a confirmed high-grade right hamstring injury.",
-      "Those absences and late checks can change pressing height, build-up security and the balance of the forward line."
-    ]
-  },
-  {
-    "id": "editorial-20261220-freiburg-stuttgart",
-    "category": "Match News",
-    "title": "Freiburg momentum meets a fully prepared Stuttgart",
-    "excerpt": "Freiburg return from a Thursday European win, while Stuttgart had a full training week and regain goalkeeper Dennis Seimen. Chabot, Hendriks and Spalt are ruled out for the visitors.",
-    "time": "18 Dec 2026",
-    "date": "2026-12-18",
-    "readTime": "3 min read",
-    "image": "",
-    "source": "SC Freiburg / VfB Stuttgart",
-    "sourceUrl": "https://www.scfreiburg.com/en/latest/first-team/match-previews/2026-27/one-last-push-before-the-winter-break/",
-    "content": [
-      "Freiburg are unbeaten in 11 matches in all competitions and beat Kauno Žalgiris 3–0 on Thursday.",
-      "Stuttgart confirm Dennis Seimen will start after returning to full training; Jeff Chabot, Ramon Hendriks and Yanik Spalt are injured.",
-      "Freiburg’s turnaround from European travel and Stuttgart’s longer preparation are opposing factors in the derby."
-    ]
-  },
-  {
-    "id": "editorial-20261220-pl-results",
-    "category": "Football",
-    "title": "City, Liverpool, Leeds and Newcastle win on 19 December",
-    "excerpt": "Reuters confirms wins for Manchester City, Liverpool, Leeds and Newcastle, while Bournemouth and Coventry drew. Those results are now reflected across Results and the Premier League table.",
-    "time": "19 Dec 2026",
-    "date": "2026-12-19",
-    "readTime": "2 min read",
-    "image": "",
-    "source": "Reuters",
-    "sourceUrl": "https://www.reuters.com/sports/soccer/barnes-inspires-newcastle-4-1-win-brentford-after-kelleher-sees-red-2026-12-19/",
-    "content": [
-      "Manchester City beat Hull 2–1, Liverpool beat Tottenham 2–1, Leeds beat Fulham 3–0 and Newcastle won 4–1 at Brentford.",
-      "Bournemouth and Coventry drew 1–1.",
-      "Betforecast uses the confirmed scores to update Results, Recent and the live Premier League standings."
-    ]
-  },
-  {
     "id": "1",
+    "category": "Football",
+    "title": "'He's forcing it' - What went wrong with Donnarumma blunder?",
+    "excerpt": "Match of the Day pundits Dion Dublin and Joe Hart look at what led to the Manchester City goalkeeper Gianluigi Donnarumma gifting Hull City a goal in his side's 2-1 win in the Premier League.",
+    "time": "3 hrs ago",
+    "date": "2026-12-20T00:01:47.000Z",
+    "readTime": "2 min read",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f8b/live/8fed6fc0-fc03-11f1-857b-116d6e26972c.jpg",
+    "source": "BBC Football",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/cq3dgd7x4epno?at_medium=RSS&at_campaign=rss",
+    "content": [
+      "Match of the Day pundits Dion Dublin and Joe Hart look at what led to the Manchester City goalkeeper Gianluigi Donnarumma gifting Hull City a goal in his side's 2-1 win in the Premier League.",
+      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
+      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
+      "Source feed: BBC Football."
+    ]
+  },
+  {
+    "id": "2",
+    "category": "Football",
+    "title": "Donnarumma slips up again to leave questions over Man City keeper",
+    "excerpt": "Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.",
+    "time": "3 hrs ago",
+    "date": "2026-12-20T00:01:36.000Z",
+    "readTime": "2 min read",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/edd0/live/622ab520-fc08-11f1-83aa-1be806eb3ef7.jpg",
+    "source": "BBC Football",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
+    "content": [
+      "Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.",
+      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
+      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
+      "Source feed: BBC Football."
+    ]
+  },
+  {
+    "id": "3",
+    "category": "Football",
+    "title": "Could Valdimarsson have saved Barnes' free-kick?",
+    "excerpt": "Match of the Day pundit Joe Hart explains why Hakon Valdimarsson struggled to save Harvey Barnes' freekick, having just come on after Caoimhin Kelleher's sending off in Brentford's defeat to Newcastle United.",
+    "time": "3 hrs ago",
+    "date": "2026-12-20T00:01:33.000Z",
+    "readTime": "2 min read",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/44b3/live/75314cf0-fc04-11f1-b462-6bbda1ac84cb.jpg",
+    "source": "BBC Football",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/crwy4yzp51l7o?at_medium=RSS&at_campaign=rss",
+    "content": [
+      "Match of the Day pundit Joe Hart explains why Hakon Valdimarsson struggled to save Harvey Barnes' freekick, having just come on after Caoimhin Kelleher's sending off in Brentford's defeat to Newcastle United.",
+      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
+      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
+      "Source feed: BBC Football."
+    ]
+  },
+  {
+    "id": "4",
+    "category": "Football",
+    "title": "Spurs crying out for a goalscorer - and a penalty",
+    "excerpt": "Tottenham Hotspur desperately need a goalscorer, with Dominic Solanke missing a sitter in the defeat at Liverpool and penalties proving elusive.",
+    "time": "3 hrs ago",
+    "date": "2026-12-19T23:57:30.000Z",
+    "readTime": "2 min read",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ee7/live/2ab143f0-fbec-11f1-8dc0-6d86132c68dd.jpg",
+    "source": "BBC Football",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c98r7r2m84n4o?at_medium=RSS&at_campaign=rss",
+    "content": [
+      "Tottenham Hotspur desperately need a goalscorer, with Dominic Solanke missing a sitter in the defeat at Liverpool and penalties proving elusive.",
+      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
+      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
+      "Source feed: BBC Football."
+    ]
+  },
+  {
+    "id": "5",
+    "category": "Football",
+    "title": "Why Spurs should have been given a penalty in Liverpool loss",
+    "excerpt": "Why Spurs should have been given a penalty in Liverpool loss",
+    "time": "4 hrs ago",
+    "date": "2026-12-19T22:58:57.000Z",
+    "readTime": "2 min read",
+    "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pv6sf0.jpg",
+    "source": "BBC Football",
+    "sourceUrl": "https://www.bbc.co.uk/programmes/p0pv6rqq?at_medium=RSS&at_campaign=rss",
+    "content": [
+      "Why Spurs should have been given a penalty in Liverpool loss",
+      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
+      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
+      "Source feed: BBC Football."
+    ]
+  },
+  {
+    "id": "6",
+    "category": "Football",
+    "title": "Watkins attracting Premier League interest - Sunday's gossip",
+    "excerpt": "Ollie Watkins might be handed a route back to the Premier League, Manchester United are assessing left-back options, Dominik Szoboszlai is considering his Liverpool future, plus more.",
+    "time": "4 hrs ago",
+    "date": "2026-12-19T22:50:08.000Z",
+    "readTime": "2 min read",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6820/live/fc563ec0-fbe1-11f1-8a11-ef5424b11305.png",
+    "source": "BBC Football",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o?at_medium=RSS&at_campaign=rss",
+    "content": [
+      "Ollie Watkins might be handed a route back to the Premier League, Manchester United are assessing left-back options, Dominik Szoboszlai is considering his Liverpool future, plus more.",
+      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
+      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
+      "Source feed: BBC Football."
+    ]
+  },
+  {
+    "id": "7",
+    "category": "Football",
+    "title": "'Thief of our own wallets again' - Reedijk bemoans Hibs collapse",
+    "excerpt": "After yet another disappointing result at Easter Road, Hibernian head coach Marink Reedijk bemoans the \"easy mistakes\" made by his players.",
+    "time": "4 hrs ago",
+    "date": "2026-12-19T22:44:58.000Z",
+    "readTime": "2 min read",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd8c/live/58424ef0-fbe1-11f1-8a11-ef5424b11305.jpg",
+    "source": "BBC Football",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c67020dp5117o?at_medium=RSS&at_campaign=rss",
+    "content": [
+      "After yet another disappointing result at Easter Road, Hibernian head coach Marink Reedijk bemoans the \"easy mistakes\" made by his players.",
+      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
+      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
+      "Source feed: BBC Football."
+    ]
+  },
+  {
+    "id": "8",
+    "category": "Football",
+    "title": "Pochettino was once his 'protection', now Arteta is the benchmark",
+    "excerpt": "Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard?",
+    "time": "4 hrs ago",
+    "date": "2026-12-19T22:30:48.000Z",
+    "readTime": "2 min read",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cb2/live/8e1253c0-fb2a-11f1-8cff-032d5705a4e0.jpg",
+    "source": "BBC Football",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo?at_medium=RSS&at_campaign=rss",
+    "content": [
+      "Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard?",
+      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
+      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
+      "Source feed: BBC Football."
+    ]
+  },
+  {
+    "id": "9",
+    "category": "Football",
+    "title": "Two-goal Gakpo offers Liverpool timely reminder of quality",
+    "excerpt": "Liverpool's win over Tottenham showed that Cody Gakpo is still a valuable asset for Andoni Iraola's side.",
+    "time": "5 hrs ago",
+    "date": "2026-12-19T21:58:13.000Z",
+    "readTime": "2 min read",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0112/live/24de22a0-fbeb-11f1-a108-ebdb8a0af33b.jpg",
+    "source": "BBC Football",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&at_campaign=rss",
+    "content": [
+      "Liverpool's win over Tottenham showed that Cody Gakpo is still a valuable asset for Andoni Iraola's side.",
+      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
+      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
+      "Source feed: BBC Football."
+    ]
+  },
+  {
+    "id": "10",
     "category": "Football",
     "title": "Spurs denied 'clear penalty' in Liverpool defeat - De Zerbi",
     "excerpt": "Tottenham manager Roberto De Zerbi questions VAR's decision not to award his side a penalty for Bradley Barcola's challenge on Destiny Udogie following their 2-1 Premier League defeat at Liverpool.",
-    "time": "2 min ago",
+    "time": "6 hrs ago",
     "date": "2026-12-19T20:41:48.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cbe4/live/404f4820-fbeb-11f1-83aa-1be806eb3ef7.jpg",
@@ -86,29 +180,29 @@
     ]
   },
   {
-    "id": "2",
+    "id": "11",
     "category": "Football",
-    "title": "Steve McClaren takes interim charge of Rotherham after Bruce sacking",
-    "excerpt": "League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge.",
-    "time": "9 min ago",
+    "title": "McClaren takes interim charge of Rotherham after Bruce sacking",
+    "excerpt": "League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge and replace him with head of football Steve McClaren.",
+    "time": "6 hrs ago",
     "date": "2026-12-19T20:35:02.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2255/live/1f79a1a0-fbea-11f1-83aa-1be806eb3ef7.png",
     "source": "BBC Football",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o?at_medium=RSS&at_campaign=rss",
     "content": [
-      "League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge.",
+      "League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge and replace him with head of football Steve McClaren.",
       "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
       "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
       "Source feed: BBC Football."
     ]
   },
   {
-    "id": "3",
+    "id": "12",
     "category": "Football",
     "title": "Liverpool deserved win in 'high-level' game - Iraola",
     "excerpt": "Andoni Iraola reacts to his Liverpool side's 2-1 win over Tottenham in an \"open and entertaining\" contest at Anfield.",
-    "time": "14 min ago",
+    "time": "6 hrs ago",
     "date": "2026-12-19T20:29:47.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7ad/live/d65a9b50-fbe9-11f1-83aa-1be806eb3ef7.jpg",
@@ -122,11 +216,11 @@
     ]
   },
   {
-    "id": "4",
+    "id": "13",
     "category": "Football",
     "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
     "excerpt": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League.",
-    "time": "27 min ago",
+    "time": "7 hrs ago",
     "date": "2026-12-19T20:17:15.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ca6/live/64d88f80-fbe6-11f1-b462-6bbda1ac84cb.jpg",
@@ -140,29 +234,11 @@
     ]
   },
   {
-    "id": "5",
-    "category": "Football",
-    "title": "Watch Sportscene highlights",
-    "excerpt": "Extended highlights from the afternoon's fixtures in the Scottish Premiership.",
-    "time": "29 min ago",
-    "date": "2026-12-19T20:14:54.000Z",
-    "readTime": "2 min read",
-    "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pv649b.jpg",
-    "source": "BBC Football",
-    "sourceUrl": "https://www.bbc.co.uk/iplayer/episode/m00361v1?at_medium=RSS&at_campaign=rss",
-    "content": [
-      "Extended highlights from the afternoon's fixtures in the Scottish Premiership.",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: BBC Football."
-    ]
-  },
-  {
-    "id": "6",
+    "id": "14",
     "category": "Football",
     "title": "Coventry earn late point to extend Bournemouth's winless run",
     "excerpt": "Substitute Tatsuhiro Sakamoto's 89th-minute equaliser earns Coventry City a 1-1 away draw at Bournemouth, as Marco Rose's side go six games without a win in all competitions.",
-    "time": "43 min ago",
+    "time": "7 hrs ago",
     "date": "2026-12-19T20:00:40.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/89dd/live/e8172b20-fbde-11f1-857b-116d6e26972c.jpg",
@@ -176,11 +252,11 @@
     ]
   },
   {
-    "id": "7",
+    "id": "15",
     "category": "Football",
     "title": "Barnes scores twice as Newcastle come back to thrash Brentford",
     "excerpt": "Harvey Barnes scores twice as Newcastle United come from behind to beat 10-man Brentford 4-1 at the Gtech Community Stadium in the Premier League.",
-    "time": "43 min ago",
+    "time": "7 hrs ago",
     "date": "2026-12-19T20:00:34.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/53aa/live/5a76c380-fbd3-11f1-857b-116d6e26972c.jpg",
@@ -194,11 +270,11 @@
     ]
   },
   {
-    "id": "8",
+    "id": "16",
     "category": "Football",
     "title": "Calvert-Lewin at the double as Leeds see off 10-man Fulham",
     "excerpt": "Dominic Calvert-Lewin scores twice as Leeds United beat 10-man Fulham 3-0 at Elland Road, to move up to fifth in the Premier League table.",
-    "time": "43 min ago",
+    "time": "7 hrs ago",
     "date": "2026-12-19T20:00:31.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c8c/live/811b9d40-fbe1-11f1-b462-6bbda1ac84cb.jpg",
@@ -212,11 +288,11 @@
     ]
   },
   {
-    "id": "9",
+    "id": "17",
     "category": "Football",
     "title": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
     "excerpt": "Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in two months, with a 2-1 victory over Hull City at the Etihad to move to within three points of champions Arsenal at the top...",
-    "time": "44 min ago",
+    "time": "7 hrs ago",
     "date": "2026-12-19T20:00:18.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1641/live/bb0414a0-fbe7-11f1-b462-6bbda1ac84cb.jpg",
@@ -230,11 +306,11 @@
     ]
   },
   {
-    "id": "10",
+    "id": "18",
     "category": "Football",
     "title": "Gakpo stars while Solanke flops - player ratings for Liverpool v Spurs",
     "excerpt": "How Liverpool and Tottenham's players rated in their Premier League match at Anfield.",
-    "time": "1 hr ago",
+    "time": "8 hrs ago",
     "date": "2026-12-19T19:24:58.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3047/live/74ef73b0-fbdd-11f1-b5f9-8b264c658e18.jpg",
@@ -248,11 +324,11 @@
     ]
   },
   {
-    "id": "11",
+    "id": "19",
     "category": "Football",
     "title": "Clement celebrates Norwich win on call with team",
     "excerpt": "Norwich City players celebrate win against Wolves with video call with manager Phillippe Clement, who was watching from home.",
-    "time": "1 hr ago",
+    "time": "8 hrs ago",
     "date": "2026-12-19T19:24:12.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5ca2/live/3a226be0-fbdb-11f1-b5f9-8b264c658e18.jpg",
@@ -266,11 +342,11 @@
     ]
   },
   {
-    "id": "12",
+    "id": "20",
     "category": "Football",
     "title": "'Best referees in the galaxy' - Arbeloa fumes after loss",
     "excerpt": "Fulham boss Alvaro Arbeloa sarcastically states he has to say the Premier League has \"the best referees in the galaxy\" after several decisions in the 3-0 defeat by Leeds.",
-    "time": "2 hrs ago",
+    "time": "8 hrs ago",
     "date": "2026-12-19T19:06:55.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/09da/live/e67f8d70-fbd9-11f1-b5f9-8b264c658e18.jpg",
@@ -284,11 +360,11 @@
     ]
   },
   {
-    "id": "13",
+    "id": "21",
     "category": "Football",
     "title": "The Rangers 'revelation' who trains in his local park",
     "excerpt": "Kim Min-Su's influence on Rangers is beginning to tell and the youngster is making his presence felt around Glasgow, too.",
-    "time": "2 hrs ago",
+    "time": "8 hrs ago",
     "date": "2026-12-19T18:49:48.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/75bf/live/d6961e80-fbb9-11f1-8aa7-cd9aa2e3332e.jpg",
@@ -302,29 +378,11 @@
     ]
   },
   {
-    "id": "14",
-    "category": "Football",
-    "title": "Donnarumma slips up again to leave questions over Man City keeper",
-    "excerpt": "Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.",
-    "time": "2 hrs ago",
-    "date": "2026-12-19T18:46:10.000Z",
-    "readTime": "2 min read",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db5a/live/1e122130-fbd0-11f1-9a8c-55ba8513df27.jpg",
-    "source": "BBC Football",
-    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
-    "content": [
-      "Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: BBC Football."
-    ]
-  },
-  {
-    "id": "15",
+    "id": "22",
     "category": "Football",
     "title": "Earps saves penalty on WSL return in narrow London City win over Villa",
     "excerpt": "Mary Earps saves a penalty on her return to the London City Lionesses starting XI in the WSL, as the visitors secure a narrow 1-0 win over Aston Villa.",
-    "time": "2 hrs ago",
+    "time": "8 hrs ago",
     "date": "2026-12-19T18:37:52.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc07/live/ea8758e0-fbbf-11f1-b462-6bbda1ac84cb.jpg",
@@ -338,11 +396,11 @@
     ]
   },
   {
-    "id": "16",
+    "id": "23",
     "category": "Football",
     "title": "WSL leaders Chelsea beat gutsy Brighton to extend unbeaten run",
     "excerpt": "Chelsea earn a hard-fought 2-1 win away to Brighton & Hove Albion to extend their unbeaten run in the Women's Super League to 21 matches and stay top of the table going into the winter break.",
-    "time": "2 hrs ago",
+    "time": "8 hrs ago",
     "date": "2026-12-19T18:37:44.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/34f2/live/cafb1d20-fbd0-11f1-b462-6bbda1ac84cb.jpg",
@@ -356,11 +414,11 @@
     ]
   },
   {
-    "id": "17",
+    "id": "24",
     "category": "Football",
     "title": "Man City 'deserved' to win against 'complicated' Hull - Maresca",
     "excerpt": "Manchester City manager Enzo Maresca believes his side \"deserved\" their 2-1 Premier League win against Hull City, but admits the visitors caused his team problems at the Etihad Stadium.",
-    "time": "3 hrs ago",
+    "time": "9 hrs ago",
     "date": "2026-12-19T18:09:03.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a2d/live/a2fcd340-fbd5-11f1-857b-116d6e26972c.jpg",
@@ -374,11 +432,11 @@
     ]
   },
   {
-    "id": "18",
+    "id": "25",
     "category": "Football",
     "title": "Jaissle's improving Newcastle are Premier League's best away team",
     "excerpt": "Newcastle supporters suffered a painful experience in their last match at St James' Park with a derby loss to Sunderland, but the Magpies' travelling fans are having plenty to celebrate.",
-    "time": "3 hrs ago",
+    "time": "9 hrs ago",
     "date": "2026-12-19T17:35:14.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/938c/live/6ed45670-fbe8-11f1-b462-6bbda1ac84cb.jpg",
@@ -392,11 +450,11 @@
     ]
   },
   {
-    "id": "19",
+    "id": "26",
     "category": "Football",
     "title": "Door 'even more closed' on Endrick exit - Mourinho",
     "excerpt": "Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart.",
-    "time": "9 hrs ago",
+    "time": "15 hrs ago",
     "date": "2026-12-19T11:42:40.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7f69/live/1e3fde30-fb9f-11f1-884f-fddda5f6509e.jpg",
@@ -410,11 +468,11 @@
     ]
   },
   {
-    "id": "20",
+    "id": "27",
     "category": "Football",
     "title": "Do Celtic face goalkeeping conundrum for critical spell?",
     "excerpt": "With a potentially season-defining period approaching, BBC Scotland examines the uncertainty surrounding Celtic's goalkeeping situation.",
-    "time": "11 hrs ago",
+    "time": "17 hrs ago",
     "date": "2026-12-19T09:40:07.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7cec/live/e1c66f00-f964-11f1-86f1-6bc2a33d8627.jpg",
@@ -428,11 +486,29 @@
     ]
   },
   {
-    "id": "21",
+    "id": "28",
+    "category": "Football",
+    "title": "Fernandez v Cherki - Man City's revolving door at number 10",
+    "excerpt": "BBC Sport analyses the evolution of Manchester City’s midfield, focusing on the differing profiles of Enzo Fernandez and Rayan Cherki.",
+    "time": "19 hrs ago",
+    "date": "2026-12-19T07:39:44.000Z",
+    "readTime": "2 min read",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ebe/live/1be53bb0-faf7-11f1-80c4-a99833a66197.jpg",
+    "source": "BBC Football",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&at_campaign=rss",
+    "content": [
+      "BBC Sport analyses the evolution of Manchester City’s midfield, focusing on the differing profiles of Enzo Fernandez and Rayan Cherki.",
+      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
+      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
+      "Source feed: BBC Football."
+    ]
+  },
+  {
+    "id": "29",
     "category": "Football",
     "title": "The people in football with a mission to save lives",
     "excerpt": "This season all 20 teams are taking part in the Premier League's Together Against Suicide campaign.",
-    "time": "14 hrs ago",
+    "time": "21 hrs ago",
     "date": "2026-12-19T06:18:18.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c321/live/735f3070-f8a0-11f1-bf9a-b5a2f62eb40e.png",
@@ -446,162 +522,18 @@
     ]
   },
   {
-    "id": "22",
-    "category": "Football",
-    "title": "Why Arsenal spent £850k to make Cushing head coach",
-    "excerpt": "Arsenal Women appoint Nick Cushing as their new head coach after buying out his contract at Denver Summit for £850,000.",
-    "time": "1 day ago",
-    "date": "2026-12-18T17:00:07.000Z",
-    "readTime": "2 min read",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8e3/live/0d2d7020-f880-11f1-9aef-8f395e25563d.jpg",
-    "source": "BBC Football",
-    "sourceUrl": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
-    "content": [
-      "Arsenal Women appoint Nick Cushing as their new head coach after buying out his contract at Denver Summit for £850,000.",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: BBC Football."
-    ]
-  },
-  {
-    "id": "23",
-    "category": "Football",
-    "title": "'Irritated and angry' - Frank's notes reveal player welfare worries",
-    "excerpt": "Crystal Palace manager Thomas Frank says he got \"irritated and angry\" when seeing his side's fixture schedule after they reached the semi-finals of the EFL Cup, bringing notes to highlight the issue of player welfare.",
-    "time": "1 day ago",
-    "date": "2026-12-18T16:35:49.000Z",
-    "readTime": "2 min read",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/56b5/live/9b11be90-fafc-11f1-83aa-1be806eb3ef7.jpg",
-    "source": "BBC Football",
-    "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/cmlydy6k1512o?at_medium=RSS&at_campaign=rss",
-    "content": [
-      "Crystal Palace manager Thomas Frank says he got \"irritated and angry\" when seeing his side's fixture schedule after they reached the semi-finals of the EFL Cup, bringing notes to highlight the issue of player welfare.",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: BBC Football."
-    ]
-  },
-  {
-    "id": "24",
-    "category": "Football",
-    "title": "Arsenal to face PSG in Champions League play-off",
-    "excerpt": "Arsenal will face Paris St-Germain in the knockout stage play-offs of the Women's Champions League.",
-    "time": "1 day ago",
-    "date": "2026-12-18T12:57:18.000Z",
-    "readTime": "2 min read",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/618a/live/4913c740-fadf-11f1-9a3b-5d1eca5dc5f4.jpg",
-    "source": "BBC Football",
-    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&at_campaign=rss",
-    "content": [
-      "Arsenal will face Paris St-Germain in the knockout stage play-offs of the Women's Champions League.",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: BBC Football."
-    ]
-  },
-  {
-    "id": "25",
-    "category": "Football",
-    "title": "Why the Scottish Premiership is Europe's most entertaining league",
-    "excerpt": "BBC Scotland crunches the numbers and looks across the Scottish Premiership to underline just how wild things have been so far this campaign.",
-    "time": "1 day ago",
-    "date": "2026-12-18T10:04:51.000Z",
-    "readTime": "2 min read",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8038/live/733ae7c0-f86d-11f1-8195-9b194497d3ab.png",
-    "source": "BBC Football",
-    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/crvg26n3p871o?at_medium=RSS&at_campaign=rss",
-    "content": [
-      "BBC Scotland crunches the numbers and looks across the Scottish Premiership to underline just how wild things have been so far this campaign.",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: BBC Football."
-    ]
-  },
-  {
-    "id": "26",
-    "category": "Football",
-    "title": "92 of 92: 'Shambolic' Rotherham struggling to arrest slide",
-    "excerpt": "BBC Sport looks at how Rotherham United have gone from the Championship to bottom of the Football League in three seasons.",
-    "time": "2 days ago",
-    "date": "2026-12-18T08:15:28.000Z",
-    "readTime": "2 min read",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1ab/live/1c1d3a80-fa19-11f1-a380-ff5aea4ad335.jpg",
-    "source": "BBC Football",
-    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cme8770r5y50o?at_medium=RSS&at_campaign=rss",
-    "content": [
-      "BBC Sport looks at how Rotherham United have gone from the Championship to bottom of the Football League in three seasons.",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: BBC Football."
-    ]
-  },
-  {
-    "id": "27",
-    "category": "Football",
-    "title": "Sutton's predictions v Mr Blobby & The Wild Things",
-    "excerpt": "BBC Sport football expert Chris Sutton takes on Mr Blobby and rock band The Wild Things, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
-    "time": "2 days ago",
-    "date": "2026-12-17T17:35:39.000Z",
-    "readTime": "2 min read",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78ae/live/1f0aba90-f976-11f1-857b-116d6e26972c.jpg",
-    "source": "BBC Football",
-    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/ck9870ey46d1o?at_medium=RSS&at_campaign=rss",
-    "content": [
-      "BBC Sport football expert Chris Sutton takes on Mr Blobby and rock band The Wild Things, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: BBC Football."
-    ]
-  },
-  {
-    "id": "28",
-    "category": "Football",
-    "title": "Fan protests, relegation fears - Lazio are Serie A's surprise leaders",
-    "excerpt": "With fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000.",
-    "time": "2 days ago",
-    "date": "2026-12-17T16:29:22.000Z",
-    "readTime": "2 min read",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/05fd/live/8044ea30-f89d-11f1-bf9a-b5a2f62eb40e.jpg",
-    "source": "BBC Football",
-    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss",
-    "content": [
-      "With fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000.",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: BBC Football."
-    ]
-  },
-  {
-    "id": "29",
-    "category": "Football",
-    "title": "England's World Cup group stage TV picks revealed",
-    "excerpt": "The BBC will show England's final two group-stage matches at next summer's Women's World Cup in Brazil.",
-    "time": "2 days ago",
-    "date": "2026-12-17T13:00:10.000Z",
-    "readTime": "2 min read",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0782/live/e9bce6a0-fa43-11f1-9e1b-4d8e13ed65dd.jpg",
-    "source": "BBC Football",
-    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cq4gnnez1928o?at_medium=RSS&at_campaign=rss",
-    "content": [
-      "The BBC will show England's final two group-stage matches at next summer's Women's World Cup in Brazil.",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: BBC Football."
-    ]
-  },
-  {
     "id": "30",
     "category": "Football",
-    "title": "Russo scores hat-trick as Arsenal thrash Inter",
-    "excerpt": "Alessia Russo scores a hat-trick as Arsenal thrash Inter Milan in Italy - but they still have to settle for a place in the Women's Champions League knockout play-offs.",
-    "time": "2 days ago",
-    "date": "2026-12-17T11:53:02.000Z",
+    "title": "Diaz and Upamecano earn Bayern win over Werder Bremen",
+    "excerpt": "Watch highlights as Bayern Munich end 2026 with a comfortable home win over Werder Bremen in the Bundesliga.",
+    "time": "1 day ago",
+    "date": "2026-12-18T21:46:09.000Z",
     "readTime": "2 min read",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a7c/live/f082dbf0-fa0e-11f1-857b-116d6e26972c.jpg",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b474/live/02d348d0-fb2c-11f1-b462-6bbda1ac84cb.jpg",
     "source": "BBC Football",
-    "sourceUrl": "https://www.bbc.co.uk/sport/articles/ck7822nvnxq8o?at_medium=RSS&at_campaign=rss",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/cr4gngwy0l24o?at_medium=RSS&at_campaign=rss",
     "content": [
-      "Alessia Russo scores a hat-trick as Arsenal thrash Inter Milan in Italy - but they still have to settle for a place in the Women's Champions League knockout play-offs.",
+      "Watch highlights as Bayern Munich end 2026 with a comfortable home win over Werder Bremen in the Bundesliga.",
       "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
       "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
       "Source feed: BBC Football."
