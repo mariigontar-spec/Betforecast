@@ -1,80 +1,244 @@
 [
   {
-    "id": "bf-inter-lazio-guide-dec22",
-    "category": "Football",
-    "title": "Inter and Lazio arrive at the Super Cup final after emphatic league wins",
-    "excerpt": "Inter’s official guide confirms the final at San Siro at 21:00 CET. Inter beat Lecce 5–1, Lazio beat Frosinone 6–2 and neither side has a player suspended.",
-    "time": "22 Dec 2026",
-    "date": "2026-12-21T18:00:00.000Z",
-    "readTime": "4 min read",
-    "image": "assets/bet-logo.png?v=2",
-    "source": "Inter",
-    "sourceUrl": "https://www.inter.it/en/news/inter-lazio-previous-supercoppa-italiana-2026",
-    "content": [
-      "Inter host Lazio in the EA Sports FC Supercup final at San Siro on Tuesday 22 December, kick-off 21:00 CET / 22:00 EET.",
-      "Both teams arrive after emphatic Serie A wins: Inter 5–1 at Lecce and Lazio 6–2 at Frosinone. The official guide lists no suspended players.",
-      "Why it matters: the recent attacking form makes transition control and penalty-area defending central to the final.",
-      "Source: Inter official match guide."
-    ]
-  },
-  {
-    "id": "bf-sporting-estoril-dec22",
-    "category": "Football",
-    "title": "Sporting close their home year against a more confident Estoril",
-    "excerpt": "Sporting host Estoril at 20:45 WET. Estoril’s coach says the league’s bottom side is more confident after its first win, while Sporting arrive after two heavy cup and league victories.",
-    "time": "22 Dec 2026",
-    "date": "2026-12-21T15:00:00.000Z",
-    "readTime": "3 min read",
-    "image": "assets/bet-logo.png?v=2",
-    "source": "Sporting CP / Liga Portugal",
-    "sourceUrl": "https://www.sporting.pt/",
-    "content": [
-      "Liga Portugal confirms Sporting CP versus Estoril Praia for Tuesday 22 December at 20:45 WET / 22:45 EET.",
-      "Sporting are third with 30 points after 14 matches. Estoril are 18th with six points and arrive after their first league win.",
-      "Why it matters: Estoril’s intention to keep playing through pressure will test whether Sporting can turn territorial dominance into clean recoveries.",
-      "Sources: Sporting CP and Liga Portugal official match material."
-    ]
-  },
-  {
-    "id": "bf-chelsea-villa-result-dec21",
-    "category": "Football",
-    "title": "Villa complete Matchweek 16 with a 2–0 win at Chelsea",
-    "excerpt": "Aston Villa’s 2–0 victory at Stamford Bridge moves them to 25 points. Chelsea remain on 23; Results, Recent and the Premier League table have been synchronized.",
-    "time": "21 Dec 2026",
-    "date": "2026-12-21T21:55:00.000Z",
-    "readTime": "3 min read",
-    "image": "assets/bet-logo.png?v=2",
-    "source": "The Guardian / Premier League",
-    "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/21/chelsea-v-aston-villa-premier-league-live-score-updates",
-    "content": [
-      "Chelsea 0–2 Aston Villa is recorded as the final result from 21 December.",
-      "The table now shows Villa on 25 points and Chelsea on 23 after 16 matches each.",
-      "Source: live match report and official Premier League fixture record."
-    ]
-  },
-  {
-    "id": "bf-athletic-betis-result-dec21",
-    "category": "Football",
-    "title": "Athletic Club beat Real Betis 2–1 at San Mamés",
-    "excerpt": "Athletic Club’s 2–1 home win is archived across the match schedule and Results page; the previous preview remains available in AI Insights.",
-    "time": "21 Dec 2026",
-    "date": "2026-12-21T21:50:00.000Z",
-    "readTime": "2 min read",
-    "image": "assets/bet-logo.png?v=2",
-    "source": "Athletic Club / La Liga",
-    "sourceUrl": "https://www.athletic-club.eus/en/teams/athletic-club/2026-27/liga/matches/athletic-club-vs-real-betis/1_8588/live/",
-    "content": [
-      "Athletic Club 2–1 Real Betis is recorded as the final result from 21 December.",
-      "The finished match is removed from current previews and retained in the archive.",
-      "Source: Athletic Club match centre."
-    ]
-  },
-  {
     "id": "1",
+    "category": "Football",
+    "title": "'Resilient' and 'cool' - Emery praises Villa spirit after Chelsea win",
+    "excerpt": "Premier League: Chelsea 0-2 Aston Villa - Unai Emery interview",
+    "time": "26 min ago",
+    "date": "2026-12-21T23:30:04.000Z",
+    "readTime": "2 min read",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e93/live/ced2b010-fd93-11f1-857b-116d6e26972c.jpg",
+    "source": "BBC Football",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/c8n55r5nv70zo?at_medium=RSS&at_campaign=rss",
+    "content": [
+      "Premier League: Chelsea 0-2 Aston Villa - Unai Emery interview",
+      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
+      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
+      "Source feed: BBC Football."
+    ]
+  },
+  {
+    "id": "2",
+    "category": "Football",
+    "title": "'We could have done better' - Alonso on Chelsea defeat to Villa",
+    "excerpt": "Chelsea manager Xabi Alonso believes his side \"could have done better\" in their 2-0 loss to Aston Villa, after second-half goals from Danny Welbeck and Joao Pedro were both ruled out for offside against Unai Emery's ten-man team.",
+    "time": "44 min ago",
+    "date": "2026-12-21T23:11:28.000Z",
+    "readTime": "2 min read",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d9f/live/b283fbd0-fd93-11f1-b462-6bbda1ac84cb.jpg",
+    "source": "BBC Football",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/cmy00njgy3n5o?at_medium=RSS&at_campaign=rss",
+    "content": [
+      "Chelsea manager Xabi Alonso believes his side \"could have done better\" in their 2-0 loss to Aston Villa, after second-half goals from Danny Welbeck and Joao Pedro were both ruled out for offside against Unai Emery's ten-man team.",
+      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
+      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
+      "Source feed: BBC Football."
+    ]
+  },
+  {
+    "id": "3",
+    "category": "Football",
+    "title": "Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
+    "excerpt": "Alysson scores twice as 10-man Aston Villa extend their unbeaten run to 12 Premier League games with victory over Chelsea in a dramatic match at Stamford Bridge.",
+    "time": "1 hr ago",
+    "date": "2026-12-21T22:52:40.000Z",
+    "readTime": "2 min read",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d2e/live/3f08df20-fd90-11f1-857b-116d6e26972c.jpg",
+    "source": "BBC Football",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o?at_medium=RSS&at_campaign=rss",
+    "content": [
+      "Alysson scores twice as 10-man Aston Villa extend their unbeaten run to 12 Premier League games with victory over Chelsea in a dramatic match at Stamford Bridge.",
+      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
+      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
+      "Source feed: BBC Football."
+    ]
+  },
+  {
+    "id": "4",
+    "category": "Football",
+    "title": "Football Daily",
+    "excerpt": "Are United improving or were Arsenal just bad? And does bottom at Christmas matter?",
+    "time": "3 hrs ago",
+    "date": "2026-12-21T21:12:00.000Z",
+    "readTime": "2 min read",
+    "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pvhhkn.jpg",
+    "source": "BBC Football",
+    "sourceUrl": "https://www.bbc.co.uk/sounds/play/p0pvhhhd?at_medium=RSS&at_campaign=rss",
+    "content": [
+      "Are United improving or were Arsenal just bad? And does bottom at Christmas matter?",
+      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
+      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
+      "Source feed: BBC Football."
+    ]
+  },
+  {
+    "id": "5",
+    "category": "Football",
+    "title": "Man City appeal hearing concludes with outcome expected in January",
+    "excerpt": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.",
+    "time": "3 hrs ago",
+    "date": "2026-12-21T21:09:37.000Z",
+    "readTime": "2 min read",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/217b/live/79565be0-fd80-11f1-b2e6-7709823a694a.jpg",
+    "source": "BBC Football",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss",
+    "content": [
+      "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.",
+      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
+      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
+      "Source feed: BBC Football."
+    ]
+  },
+  {
+    "id": "6",
+    "category": "Football",
+    "title": "Man Utd want Espanyol's Fernandez - Tuesday's gossip",
+    "excerpt": "Manchester United are interested in Espanyol striker Roberto Fernandez, Liverpool will not sell Rio Ngumoha and Arsenal want Danish midfielder Victor Froholdt.",
+    "time": "3 hrs ago",
+    "date": "2026-12-21T20:47:06.000Z",
+    "readTime": "2 min read",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8783/live/4b296000-fd80-11f1-b462-6bbda1ac84cb.png",
+    "source": "BBC Football",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cm7885gnddp0o?at_medium=RSS&at_campaign=rss",
+    "content": [
+      "Manchester United are interested in Espanyol striker Roberto Fernandez, Liverpool will not sell Rio Ngumoha and Arsenal want Danish midfielder Victor Froholdt.",
+      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
+      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
+      "Source feed: BBC Football."
+    ]
+  },
+  {
+    "id": "7",
+    "category": "Football",
+    "title": "Burnley under transfer embargo for late accounts",
+    "excerpt": "Burnley are placed under a transfer embargo for filing their annual accounts late.",
+    "time": "5 hrs ago",
+    "date": "2026-12-21T19:03:41.000Z",
+    "readTime": "2 min read",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e704/live/774cfc80-fd6e-11f1-9a65-0bf1ce1069b4.jpg",
+    "source": "BBC Football",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c9m22n6kzz5do?at_medium=RSS&at_campaign=rss",
+    "content": [
+      "Burnley are placed under a transfer embargo for filing their annual accounts late.",
+      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
+      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
+      "Source feed: BBC Football."
+    ]
+  },
+  {
+    "id": "8",
+    "category": "Football",
+    "title": "BBC Women's Football Weekly",
+    "excerpt": "Why did Arsenal spend £850k to make Nick Cushing their new head coach?",
+    "time": "5 hrs ago",
+    "date": "2026-12-21T18:34:00.000Z",
+    "readTime": "2 min read",
+    "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pvh81w.jpg",
+    "source": "BBC Football",
+    "sourceUrl": "https://www.bbc.co.uk/sounds/play/p0pvh2t7?at_medium=RSS&at_campaign=rss",
+    "content": [
+      "Why did Arsenal spend £850k to make Nick Cushing their new head coach?",
+      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
+      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
+      "Source feed: BBC Football."
+    ]
+  },
+  {
+    "id": "9",
+    "category": "Football",
+    "title": "Swansea agree fee for winger Ronald's Mexico move",
+    "excerpt": "The Brazilian bids farewell on social media to Swansea City ahead of move to Mexican side Club Necaxa.",
+    "time": "6 hrs ago",
+    "date": "2026-12-21T18:02:51.000Z",
+    "readTime": "2 min read",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2764/live/b35e1cb0-fd26-11f1-adc9-23e6e114da34.jpg",
+    "source": "BBC Football",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c6wyyjvw18lyo?at_medium=RSS&at_campaign=rss",
+    "content": [
+      "The Brazilian bids farewell on social media to Swansea City ahead of move to Mexican side Club Necaxa.",
+      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
+      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
+      "Source feed: BBC Football."
+    ]
+  },
+  {
+    "id": "10",
+    "category": "Football",
+    "title": "Watch: Partick, County & Clyde stay top of SPFL divisions",
+    "excerpt": "Watch the best of the action from the weekend's action in the Scottish Championship, League 1 and League 2.",
+    "time": "9 hrs ago",
+    "date": "2026-12-21T15:18:02.000Z",
+    "readTime": "2 min read",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb02/live/99001ce0-eb5e-11f0-b5f7-49f0357294ff.jpg",
+    "source": "BBC Football",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/cmd773l8zg39o?at_medium=RSS&at_campaign=rss",
+    "content": [
+      "Watch the best of the action from the weekend's action in the Scottish Championship, League 1 and League 2.",
+      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
+      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
+      "Source feed: BBC Football."
+    ]
+  },
+  {
+    "id": "11",
+    "category": "Football",
+    "title": "No doubt Celtic still need McGregor, says Jackson",
+    "excerpt": "Celtic still need captain Callum McGregor, says former player Darren Jackson.",
+    "time": "9 hrs ago",
+    "date": "2026-12-21T15:06:43.000Z",
+    "readTime": "2 min read",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e08f/live/f71da3e0-fd4d-11f1-846a-eb263a05727a.jpg",
+    "source": "BBC Football",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cqzrrgj3m4k1o?at_medium=RSS&at_campaign=rss",
+    "content": [
+      "Celtic still need captain Callum McGregor, says former player Darren Jackson.",
+      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
+      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
+      "Source feed: BBC Football."
+    ]
+  },
+  {
+    "id": "12",
+    "category": "Football",
+    "title": "Martinez confirmed as new USA manager",
+    "excerpt": "Former Portugal boss Roberto Martinez confirmed as the new USA national team manager.",
+    "time": "9 hrs ago",
+    "date": "2026-12-21T14:52:15.000Z",
+    "readTime": "2 min read",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ff5/live/25a703e0-fb1a-11f1-ba4c-1bc97b323afe.jpg",
+    "source": "BBC Football",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cvp86877252eo?at_medium=RSS&at_campaign=rss",
+    "content": [
+      "Former Portugal boss Roberto Martinez confirmed as the new USA national team manager.",
+      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
+      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
+      "Source feed: BBC Football."
+    ]
+  },
+  {
+    "id": "13",
+    "category": "Football",
+    "title": "Striker, centre-back and left-back - rock-bottom Man Utd's January transfer plan",
+    "excerpt": "Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy",
+    "time": "10 hrs ago",
+    "date": "2026-12-21T14:14:15.000Z",
+    "readTime": "2 min read",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/999a/live/c6452d80-fd41-11f1-857b-116d6e26972c.jpg",
+    "source": "BBC Football",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss",
+    "content": [
+      "Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy",
+      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
+      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
+      "Source feed: BBC Football."
+    ]
+  },
+  {
+    "id": "14",
     "category": "Football",
     "title": "Buzz off! Swarm of bees stops game in Benin",
     "excerpt": "Watch the moment a swarm of bees forced a top-flight game in Benin to be briefly suspended as the players were forced to take evasive action.",
-    "time": "41 min ago",
+    "time": "11 hrs ago",
     "date": "2026-12-21T13:11:29.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5a5/live/70cea7e0-fd3d-11f1-b462-6bbda1ac84cb.jpg",
@@ -88,14 +252,14 @@
     ]
   },
   {
-    "id": "2",
+    "id": "15",
     "category": "Football",
     "title": "England assistant Barry on Ipswich job shortlist",
     "excerpt": "England assistant manager Anthony Barry is among the names shortlisted by Ipswich Town as they seek a successor to Gary O'Neil, the BBC understands.",
-    "time": "1 hr ago",
+    "time": "11 hrs ago",
     "date": "2026-12-21T12:35:27.000Z",
     "readTime": "2 min read",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/093d/live/21d85b30-fd34-11f1-83aa-1be806eb3ef7.png",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d74e/live/91fb3510-fd4b-11f1-846a-eb263a05727a.jpg",
     "source": "BBC Football",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo?at_medium=RSS&at_campaign=rss",
     "content": [
@@ -106,11 +270,11 @@
     ]
   },
   {
-    "id": "3",
+    "id": "16",
     "category": "Football",
     "title": "I block critics on social media - Kerkez",
     "excerpt": "Liverpool's Milos Kerkez on dealing with social media criticism, how he is improving as a defender, and life under Andoni Iraola.",
-    "time": "2 hrs ago",
+    "time": "12 hrs ago",
     "date": "2026-12-21T12:01:07.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f8e2/live/cb4d1090-fd37-11f1-bbf3-2f61110603a9.jpg",
@@ -124,173 +288,11 @@
     ]
   },
   {
-    "id": "4",
-    "category": "Football",
-    "title": "Pochettino: Bottom three a 'disaster' but Man United will survive",
-    "excerpt": "Mauricio Pochettino said it is a \"disaster\" for Manchester United to be in the Premier League relegation zone.",
-    "time": "3 hrs ago",
-    "date": "2026-12-21T11:04:24.000Z",
-    "readTime": "2 min read",
-    "image": "assets/news/default-1.jpg",
-    "source": "ESPN Soccer",
-    "sourceUrl": "https://www.espn.com/soccer/story/_/id/50839496/mauricio-pochettino-man-united-relegation",
-    "content": [
-      "Mauricio Pochettino said it is a \"disaster\" for Manchester United to be in the Premier League relegation zone.",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: ESPN Soccer."
-    ]
-  },
-  {
-    "id": "5",
-    "category": "Football",
-    "title": "U.S. star Pulisic scores 50th goal for Milan in draw with Como",
-    "excerpt": "Christian Pulisic scored his 50th goal for AC Milan in a 1-1 draw with Como at home on Saturday.",
-    "time": "3 hrs ago",
-    "date": "2026-12-21T11:04:24.000Z",
-    "readTime": "2 min read",
-    "image": "assets/news/default-1.jpg",
-    "source": "ESPN Soccer",
-    "sourceUrl": "https://www.espn.com/soccer/story/_/id/50828608/christian-pulisic-milan-usmnt-como",
-    "content": [
-      "Christian Pulisic scored his 50th goal for AC Milan in a 1-1 draw with Como at home on Saturday.",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: ESPN Soccer."
-    ]
-  },
-  {
-    "id": "6",
-    "category": "Football",
-    "title": "Arteta: 'Never a penalty' on Maguire in Arsenal win",
-    "excerpt": "Mikel Arteta has said the foul on Harry Maguire was \"never a penalty\" in Arsenal's 3-2 win against Manchester United at the Emirates on Sunday.",
-    "time": "3 hrs ago",
-    "date": "2026-12-21T11:04:24.000Z",
-    "readTime": "2 min read",
-    "image": "assets/news/arsenal.jpg",
-    "source": "ESPN Soccer",
-    "sourceUrl": "https://www.espn.com/soccer/story/_/id/50839608/arteta-gabriel-foul-maguire-never-penalty",
-    "content": [
-      "Mikel Arteta has said the foul on Harry Maguire was \"never a penalty\" in Arsenal's 3-2 win against Manchester United at the Emirates on Sunday.",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: ESPN Soccer."
-    ]
-  },
-  {
-    "id": "7",
-    "category": "Football",
-    "title": "'It hurts my heart': Mourinho defends Vinícius Jr. benching in Madrid's win",
-    "excerpt": "Birthday brace from Kylian Mbappé lifts Real Madrid to 2026 finale win as Vinícius Júnior starts on the bench again.",
-    "time": "3 hrs ago",
-    "date": "2026-12-21T11:04:24.000Z",
-    "readTime": "2 min read",
-    "image": "assets/news/default-1.jpg",
-    "source": "ESPN Soccer",
-    "sourceUrl": "https://www.espn.com/soccer/story/_/id/50842722/mourinho-defends-vinicius-junior-benching-madrid-win",
-    "content": [
-      "Birthday brace from Kylian Mbappé lifts Real Madrid to 2026 finale win as Vinícius Júnior starts on the bench again.",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: ESPN Soccer."
-    ]
-  },
-  {
-    "id": "8",
-    "category": "Football",
-    "title": "Ronaldo fails to edge closer to 1,000 goals, but notches crucial assist",
-    "excerpt": "Cristiano Ronaldo failed to add to his goal tally as he approaches number 1,000 for his career, but he still notched an assist in Al Nassr's 2-0 victory over Al Kholood.",
-    "time": "3 hrs ago",
-    "date": "2026-12-21T11:04:24.000Z",
-    "readTime": "2 min read",
-    "image": "assets/news/default-1.jpg",
-    "source": "ESPN Soccer",
-    "sourceUrl": "https://www.espn.com/soccer/story/_/id/50839529/cristiano-ronaldo-goals-assist-al-nassr-1000",
-    "content": [
-      "Cristiano Ronaldo failed to add to his goal tally as he approaches number 1,000 for his career, but he still notched an assist in Al Nassr's 2-0 victory over Al Kholood.",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: ESPN Soccer."
-    ]
-  },
-  {
-    "id": "9",
-    "category": "Football",
-    "title": "📈The 50 best women's soccer players in the world for 2026, ranked!",
-    "excerpt": "With just six months until the Women's World Cup, we rank the world's best players with help from an expert voting panel of renowned coaches, sporting directors and analysts.",
-    "time": "3 hrs ago",
-    "date": "2026-12-21T11:04:24.000Z",
-    "readTime": "2 min read",
-    "image": "assets/news/default-1.jpg",
-    "source": "ESPN Soccer",
-    "sourceUrl": "https://www.espn.com/soccer/story/_/id/50650340/rank-best-50-women-soccer-players-world-cup-2026",
-    "content": [
-      "With just six months until the Women's World Cup, we rank the world's best players with help from an expert voting panel of renowned coaches, sporting directors and analysts.",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: ESPN Soccer."
-    ]
-  },
-  {
-    "id": "10",
-    "category": "Football",
-    "title": "Man United bottom of Premier League at Christmas, relegation fear intensifies",
-    "excerpt": "Manchester United will suffer the ignominy of being at the bottom of the Premier League table on Christmas Day after losing at Arsenal on Sunday.",
-    "time": "3 hrs ago",
-    "date": "2026-12-21T11:04:23.000Z",
-    "readTime": "2 min read",
-    "image": "assets/news/default-1.jpg",
-    "source": "ESPN Soccer",
-    "sourceUrl": "https://www.espn.com/soccer/story/_/id/50838438/manchester-united-premier-league-bottom-christmas",
-    "content": [
-      "Manchester United will suffer the ignominy of being at the bottom of the Premier League table on Christmas Day after losing at Arsenal on Sunday.",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: ESPN Soccer."
-    ]
-  },
-  {
-    "id": "11",
-    "category": "Football",
-    "title": "USMNT midfielder Berhalter suffers gruesome finger injury",
-    "excerpt": "United States men's national team international Sebastian Berhalter suffered a nasty finger injury during Middlesbrough's win against Portsmouth.",
-    "time": "3 hrs ago",
-    "date": "2026-12-21T11:04:23.000Z",
-    "readTime": "2 min read",
-    "image": "assets/news/injury.jpg",
-    "source": "ESPN Soccer",
-    "sourceUrl": "https://www.espn.com/soccer/story/_/id/50846856/usmnt-sebastian-berhalter-suffers-gruesome-finger-injury",
-    "content": [
-      "United States men's national team international Sebastian Berhalter suffered a nasty finger injury during Middlesbrough's win against Portsmouth.",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: ESPN Soccer."
-    ]
-  },
-  {
-    "id": "12",
-    "category": "Football",
-    "title": "FIFPRO flags workload, fixture congestion concerns ahead of Women's World Cup",
-    "excerpt": "A new report from FIFPRO has highlighted concerns over player workload, recovery time and fixture congestion ahead of the 2027 Women's World Cup in Brazil.",
-    "time": "3 hrs ago",
-    "date": "2026-12-21T11:04:23.000Z",
-    "readTime": "2 min read",
-    "image": "assets/news/default-1.jpg",
-    "source": "ESPN Soccer",
-    "sourceUrl": "https://www.espn.com/soccer/story/_/id/50841514/fifpro-report-flags-concerns-ahead-womens-world-cup",
-    "content": [
-      "A new report from FIFPRO has highlighted concerns over player workload, recovery time and fixture congestion ahead of the 2027 Women's World Cup in Brazil.",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: ESPN Soccer."
-    ]
-  },
-  {
-    "id": "13",
+    "id": "17",
     "category": "Football",
     "title": "Winning bears & Donkey Derbies - how Burton warmed up for Blackpool win",
     "excerpt": "Burton boss Gary Bowyer explains why winning at the seaside fair in Blackpool helped set his side up for victory.",
-    "time": "3 hrs ago",
+    "time": "13 hrs ago",
     "date": "2026-12-21T10:56:58.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/af1f/live/58ca7e50-fd2c-11f1-bbf3-2f61110603a9.jpg",
@@ -304,11 +306,11 @@
     ]
   },
   {
-    "id": "14",
+    "id": "18",
     "category": "Football",
     "title": "Tottenham agree to sell Richarlison to Trabzonspor",
     "excerpt": "Tottenham agree to sell Brazil forward Richarlison to Trabzonspor in a deal worth about £10m.",
-    "time": "3 hrs ago",
+    "time": "13 hrs ago",
     "date": "2026-12-21T10:44:59.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/4520d770-fd2a-11f1-92be-130b135e015a.jpg",
@@ -322,47 +324,11 @@
     ]
   },
   {
-    "id": "15",
-    "category": "Football",
-    "title": "Recap Tevez's farewell as Messi leads star-studded tribute at La Bombonera",
-    "excerpt": "Carlos Tevez brought the curtain down on his long and incredibly successful professional career with a star-studded farewell game staged in Buenos Aires on Sunday evening.",
-    "time": "3 hrs ago",
-    "date": "2026-12-21T10:44:10.000Z",
-    "readTime": "2 min read",
-    "image": "assets/news/default-1.jpg",
-    "source": "ESPN Soccer",
-    "sourceUrl": "https://www.espn.com/soccer/story/_/id/50847186/carlos-tevez-farewell-leo-messi-boca-juniors-bombonera",
-    "content": [
-      "Carlos Tevez brought the curtain down on his long and incredibly successful professional career with a star-studded farewell game staged in Buenos Aires on Sunday evening.",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: ESPN Soccer."
-    ]
-  },
-  {
-    "id": "16",
-    "category": "Football",
-    "title": "Ratcliffe's Man United dream has become a nightmare, and it could get worse",
-    "excerpt": "For all Sir Jim Ratcliffe's big talk and early ambition, he only has three years of decline, misery and acrimony to show for his time at Old Trafford. And it could get worse.",
-    "time": "4 hrs ago",
-    "date": "2026-12-21T10:19:29.000Z",
-    "readTime": "2 min read",
-    "image": "assets/news/default-1.jpg",
-    "source": "ESPN Soccer",
-    "sourceUrl": "https://www.espn.com/soccer/story/_/id/50847012/manchester-united-ratcliffe-relegation-premier-league",
-    "content": [
-      "For all Sir Jim Ratcliffe's big talk and early ambition, he only has three years of decline, misery and acrimony to show for his time at Old Trafford. And it could get worse.",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: ESPN Soccer."
-    ]
-  },
-  {
-    "id": "17",
+    "id": "19",
     "category": "Football",
     "title": "Pocognoli - from humble beginnings to Scotland job",
     "excerpt": "Scotland head coach Sebastien Pocognoli comes across as a man who utterly believes in what he's doing, writes Tom English.",
-    "time": "5 hrs ago",
+    "time": "15 hrs ago",
     "date": "2026-12-21T09:20:06.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/623a/live/f3f3d170-fd1c-11f1-adc9-23e6e114da34.jpg",
@@ -373,176 +339,32 @@
       "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
       "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
       "Source feed: BBC Football."
-    ]
-  },
-  {
-    "id": "18",
-    "category": "Football",
-    "title": "Pocognoli on love for 'a good project' and not being 'rigid' with tactics",
-    "excerpt": "Scotland head coach Sebastien Pocognoli comes across as a man who utterly believes in what he's doing, writes Tom English.",
-    "time": "5 hrs ago",
-    "date": "2026-12-21T09:20:06.000Z",
-    "readTime": "2 min read",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/623a/live/f3f3d170-fd1c-11f1-adc9-23e6e114da34.jpg",
-    "source": "BBC Football",
-    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cm9wwjne728qo?at_medium=RSS&at_campaign=rss",
-    "content": [
-      "Scotland head coach Sebastien Pocognoli comes across as a man who utterly believes in what he's doing, writes Tom English.",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: BBC Football."
-    ]
-  },
-  {
-    "id": "19",
-    "category": "Football",
-    "title": "LaLiga 2026-27 midseason awards: Mourinho, Yamal stars of season so far",
-    "excerpt": "As we enter LaLiga's winter break Barcelona are top, Real Madrid are second and Atlético Madrid are third. So far, so normal, right? Wrong.",
-    "time": "5 hrs ago",
-    "date": "2026-12-21T08:44:28.000Z",
-    "readTime": "2 min read",
-    "image": "assets/news/default-1.jpg",
-    "source": "ESPN Soccer",
-    "sourceUrl": "https://www.espn.com/soccer/story/_/id/50820474/laliga-awards-mourinho-yamal-real-madrid-barcelona",
-    "content": [
-      "As we enter LaLiga's winter break Barcelona are top, Real Madrid are second and Atlético Madrid are third. So far, so normal, right? Wrong.",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: ESPN Soccer."
     ]
   },
   {
     "id": "20",
     "category": "Football",
-    "title": "Man United are bottom, but was loss at Arsenal the beginning of a turnaround?",
-    "excerpt": "Man United will spend Christmas bottom of the table for the first time since 1936, but Sunday's loss at Arsenal suggests relegation is no certainty.",
-    "time": "5 hrs ago",
-    "date": "2026-12-21T08:44:12.000Z",
+    "title": "Pocognoli on love for 'good project' and not being 'rigid' with tactics",
+    "excerpt": "Scotland head coach Sebastien Pocognoli comes across as a man who utterly believes in what he's doing, writes Tom English.",
+    "time": "15 hrs ago",
+    "date": "2026-12-21T09:20:06.000Z",
     "readTime": "2 min read",
-    "image": "assets/news/arsenal.jpg",
-    "source": "ESPN Soccer",
-    "sourceUrl": "https://www.espn.com/soccer/story/_/id/50839437/manchester-united-lose-arsenal-bottom-table",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/623a/live/f3f3d170-fd1c-11f1-adc9-23e6e114da34.jpg",
+    "source": "BBC Football",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cm9wwjne728qo?at_medium=RSS&at_campaign=rss",
     "content": [
-      "Man United will spend Christmas bottom of the table for the first time since 1936, but Sunday's loss at Arsenal suggests relegation is no certainty.",
+      "Scotland head coach Sebastien Pocognoli comes across as a man who utterly believes in what he's doing, writes Tom English.",
       "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
       "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: ESPN Soccer."
+      "Source feed: BBC Football."
     ]
   },
   {
     "id": "21",
     "category": "Football",
-    "title": "VAR review: Man United fortunate to get penalty decision",
-    "excerpt": "null",
-    "time": "5 hrs ago",
-    "date": "2026-12-21T08:44:12.000Z",
-    "readTime": "2 min read",
-    "image": "assets/news/default-1.jpg",
-    "source": "ESPN Soccer",
-    "sourceUrl": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
-    "content": [
-      "null",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: ESPN Soccer."
-    ]
-  },
-  {
-    "id": "22",
-    "category": "Football",
-    "title": "The MLS season is over. Now what? Inside the first days of the offseason",
-    "excerpt": "The 2026 MLS season just ended, but there's plenty of roster building to do before teams' front offices can leave for offseason vacations.",
-    "time": "5 hrs ago",
-    "date": "2026-12-21T08:39:57.000Z",
-    "readTime": "2 min read",
-    "image": "assets/news/default-1.jpg",
-    "source": "ESPN Soccer",
-    "sourceUrl": "https://www.espn.com/soccer/story/_/id/50840544/mls-cup-championship-offseason",
-    "content": [
-      "The 2026 MLS season just ended, but there's plenty of roster building to do before teams' front offices can leave for offseason vacations.",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: ESPN Soccer."
-    ]
-  },
-  {
-    "id": "23",
-    "category": "Football",
-    "title": "Amid relocation threat, Whitecaps win Vancouver an emotional MLS Cup",
-    "excerpt": "There's no guarantee the Whitecaps will stay in Vancouver, but on Friday, that didn't matter: They beat the New England Revolution to lift MLS Cup.",
-    "time": "5 hrs ago",
-    "date": "2026-12-21T08:39:57.000Z",
-    "readTime": "2 min read",
-    "image": "assets/news/default-1.jpg",
-    "source": "ESPN Soccer",
-    "sourceUrl": "https://www.espn.com/soccer/story/_/id/50823420/relocation-vancouver-whitecaps-win-mls-cup",
-    "content": [
-      "There's no guarantee the Whitecaps will stay in Vancouver, but on Friday, that didn't matter: They beat the New England Revolution to lift MLS Cup.",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: ESPN Soccer."
-    ]
-  },
-  {
-    "id": "24",
-    "category": "Football",
-    "title": "Transfer rumors, news: Bayern eye shock move for Man United's Zirkzee to replace Kane",
-    "excerpt": "Manchester United forward Joshua Zirkzee is an option to replace injured Bayern Munich striker Harry Kane. Transfer Talk has the latest.",
-    "time": "5 hrs ago",
-    "date": "2026-12-21T08:36:51.000Z",
-    "readTime": "2 min read",
-    "image": "assets/news/transfer.jpg",
-    "source": "ESPN Soccer",
-    "sourceUrl": "https://www.espn.com/soccer/story/_/id/50846543/transfer-rumors-news-bayern-man-united-zirkzee-kane",
-    "content": [
-      "Manchester United forward Joshua Zirkzee is an option to replace injured Bayern Munich striker Harry Kane. Transfer Talk has the latest.",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: ESPN Soccer."
-    ]
-  },
-  {
-    "id": "25",
-    "category": "Football",
-    "title": "What does new Arsenal head coach Nick Cushing need to fix?",
-    "excerpt": "After a torrid first half of the season, Arsenal have hired WSL-winning manager Nick Cushing to turn things around. What should be on his to-do list?",
-    "time": "6 hrs ago",
-    "date": "2026-12-21T08:07:24.000Z",
-    "readTime": "2 min read",
-    "image": "assets/news/arsenal.jpg",
-    "source": "ESPN Soccer",
-    "sourceUrl": "https://www.espn.com/soccer/story/_/id/50837544/arsenal-manager-nick-cushing-wsl",
-    "content": [
-      "After a torrid first half of the season, Arsenal have hired WSL-winning manager Nick Cushing to turn things around. What should be on his to-do list?",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: ESPN Soccer."
-    ]
-  },
-  {
-    "id": "26",
-    "category": "Football",
-    "title": "The USMNT wanted another big-name coach. Is Roberto Martinez the right pick?",
-    "excerpt": "After Mauricio Pochettino left for Man United, the sense inside the U.S. Soccer Federation was that they would go for another big name. But will Roberto Martinez prove to be the right choice?",
-    "time": "6 hrs ago",
-    "date": "2026-12-21T08:07:18.000Z",
-    "readTime": "2 min read",
-    "image": "assets/news/default-1.jpg",
-    "source": "ESPN Soccer",
-    "sourceUrl": "https://www.espn.com/soccer/story/_/id/50819788/usmnt-roberto-martinez-new-manager-reasons",
-    "content": [
-      "After Mauricio Pochettino left for Man United, the sense inside the U.S. Soccer Federation was that they would go for another big name. But will Roberto Martinez prove to be the right choice?",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: ESPN Soccer."
-    ]
-  },
-  {
-    "id": "27",
-    "category": "Football",
-    "title": "Podcast: Weekend debrief - Rangers run riot, Celtic sharpen up & Hibs’ late collapse",
+    "title": "Podcast: Rangers run riot, Celtic sharpen up & Hibs' late collapse",
     "excerpt": "Celtic ease past Aberdeen, Rangers rip through Hearts, and what happened to Hibs?",
-    "time": "6 hrs ago",
+    "time": "16 hrs ago",
     "date": "2026-12-21T08:00:00.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pv9psh.jpg",
@@ -556,11 +378,11 @@
     ]
   },
   {
-    "id": "28",
+    "id": "22",
     "category": "Football",
     "title": "O'Neill plays down McGregor injury fears - gossip",
     "excerpt": "Celtic manager plays down injury fears over captain as Dinamo Bucharest winger retains Scotland hopes.",
-    "time": "6 hrs ago",
+    "time": "16 hrs ago",
     "date": "2026-12-21T07:51:59.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b61f/live/2b037990-fd13-11f1-857b-116d6e26972c.png",
@@ -574,11 +396,11 @@
     ]
   },
   {
-    "id": "29",
+    "id": "23",
     "category": "Football",
     "title": "Who am I? Plus today's other quizzes",
     "excerpt": "Test your ball knowledge with today's Who Am I?, Five in Five and Brainteaser.",
-    "time": "7 hrs ago",
+    "time": "17 hrs ago",
     "date": "2026-12-21T07:18:55.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
@@ -592,11 +414,11 @@
     ]
   },
   {
-    "id": "30",
+    "id": "24",
     "category": "Football",
     "title": "'I felt I was representing all girls' - life as a female Premier League official",
     "excerpt": "Natalie Aspinall opens up about family life, the challenges she faced in football and the legacy she hopes to leave.",
-    "time": "7 hrs ago",
+    "time": "17 hrs ago",
     "date": "2026-12-21T06:49:31.000Z",
     "readTime": "2 min read",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca25/live/804d6270-fa0d-11f1-9bd3-41cc38a77406.jpg",
@@ -604,6 +426,114 @@
     "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o?at_medium=RSS&at_campaign=rss",
     "content": [
       "Natalie Aspinall opens up about family life, the challenges she faced in football and the legacy she hopes to leave.",
+      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
+      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
+      "Source feed: BBC Football."
+    ]
+  },
+  {
+    "id": "25",
+    "category": "Football",
+    "title": "Gardening, walking, choirs - Colwill enjoys 'slow' life",
+    "excerpt": "Rubin Colwill is different to most footballers - from his throwback playing style to his \"old people\" interests off the field.",
+    "time": "20 hrs ago",
+    "date": "2026-12-21T04:24:23.000Z",
+    "readTime": "2 min read",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2773/live/310adec0-fafa-11f1-80c4-a99833a66197.jpg",
+    "source": "BBC Football",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cv1j6jde5gk9o?at_medium=RSS&at_campaign=rss",
+    "content": [
+      "Rubin Colwill is different to most footballers - from his throwback playing style to his \"old people\" interests off the field.",
+      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
+      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
+      "Source feed: BBC Football."
+    ]
+  },
+  {
+    "id": "26",
+    "category": "Football",
+    "title": "'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision",
+    "excerpt": "Match of the Day pundits Alan Shearer and Wayne Rooney disagree with VAR for upholding the referee's on-field decision to award a penalty for Gabriel's grab on Harry Maguire, as the Manchester United defender was looking to go to ground in...",
+    "time": "1 day ago",
+    "date": "2026-12-21T00:00:44.000Z",
+    "readTime": "2 min read",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85b0/live/fbb73200-fcc5-11f1-83aa-1be806eb3ef7.jpg",
+    "source": "BBC Football",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/cvgll2n49dwyo?at_medium=RSS&at_campaign=rss",
+    "content": [
+      "Match of the Day pundits Alan Shearer and Wayne Rooney disagree with VAR for upholding the referee's on-field decision to award a penalty for Gabriel's grab on Harry Maguire, as the Manchester United defender was looking to go to ground in...",
+      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
+      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
+      "Source feed: BBC Football."
+    ]
+  },
+  {
+    "id": "27",
+    "category": "Football",
+    "title": "Man Utd players need to acknowledge relegation battle - Rooney",
+    "excerpt": "Match of the Day pundits Alan Shearer and Wayne Rooney believe Manchester United's players need to accept they are at risk of being relegated from the Premier League before they can start to turn things around under Mauricio Pochettino at O...",
+    "time": "1 day ago",
+    "date": "2026-12-20T23:17:20.000Z",
+    "readTime": "2 min read",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1736/live/00df1b00-fcce-11f1-b462-6bbda1ac84cb.jpg",
+    "source": "BBC Football",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do?at_medium=RSS&at_campaign=rss",
+    "content": [
+      "Match of the Day pundits Alan Shearer and Wayne Rooney believe Manchester United's players need to accept they are at risk of being relegated from the Premier League before they can start to turn things around under Mauricio Pochettino at O...",
+      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
+      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
+      "Source feed: BBC Football."
+    ]
+  },
+  {
+    "id": "28",
+    "category": "Football",
+    "title": "Ipswich sack manager O'Neil after just six months",
+    "excerpt": "Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.",
+    "time": "1 day ago",
+    "date": "2026-12-20T22:54:58.000Z",
+    "readTime": "2 min read",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2927/live/85424d60-fcae-11f1-83aa-1be806eb3ef7.jpg",
+    "source": "BBC Football",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
+    "content": [
+      "Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.",
+      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
+      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
+      "Source feed: BBC Football."
+    ]
+  },
+  {
+    "id": "29",
+    "category": "Football",
+    "title": "'Beautifully made, calmly finished' - all the goals from WSL matchweek 13",
+    "excerpt": "Manchester City's Beth Mead and Arsenal's Alessia Russo are among the goalscorers in matchweek 13, as the Women's Super League signs off for the winter break.",
+    "time": "1 day ago",
+    "date": "2026-12-20T22:21:59.000Z",
+    "readTime": "2 min read",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/723d/live/7affde80-fcc2-11f1-b462-6bbda1ac84cb.jpg",
+    "source": "BBC Football",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/cqlyyn8k2v4go?at_medium=RSS&at_campaign=rss",
+    "content": [
+      "Manchester City's Beth Mead and Arsenal's Alessia Russo are among the goalscorers in matchweek 13, as the Women's Super League signs off for the winter break.",
+      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
+      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
+      "Source feed: BBC Football."
+    ]
+  },
+  {
+    "id": "30",
+    "category": "Football",
+    "title": "State of play as European football enters winter break",
+    "excerpt": "As many of Europe's top leagues pause for a winter break, BBC Sport looks at the state of play across the continent.",
+    "time": "1 day ago",
+    "date": "2026-12-20T22:18:55.000Z",
+    "readTime": "2 min read",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d2f/live/d0d80390-fcaf-11f1-be28-a1b0fc90eb15.jpg",
+    "source": "BBC Football",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c6800ekrn2j1o?at_medium=RSS&at_campaign=rss",
+    "content": [
+      "As many of Europe's top leagues pause for a winter break, BBC Sport looks at the state of play across the continent.",
       "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
       "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
       "Source feed: BBC Football."
