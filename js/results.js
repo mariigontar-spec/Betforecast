@@ -6020,7 +6020,7 @@
   function render(items) {
     grid.className = "wc-results-grid";
     grid.innerHTML = items.map((item) => `<a class="wc-result-card" href="${esc(item.href || "news.html")}"><div class="wc-result-round"><span>${esc(item.round)}</span><strong class="wc-status-pill">${esc(item.status)}</strong></div><div class="wc-score-stack">${team(item.homeName, item.homeGoals)}${team(item.awayName, item.awayGoals)}</div><div class="wc-result-meta"><span>${esc(item.venue)}</span><span>${esc(item.date)}</span></div></a>`).join("");
-    setStatus("World sports results · checked 20 Dec 2026");
+    setStatus("World sports results · checked 22 Dec 2026");
   }
   function copy() {
     const badge = document.querySelector(".results-hero .hero-ai-badge");
@@ -6030,7 +6030,7 @@
     document.title = "World Sports Results | Betforecast.ai";
     if (badge) badge.textContent = "World sports results";
     if (title) title.textContent = "Latest verified results.";
-    if (intro) intro.textContent = "Seventeen confirmed football results from 19 December are archived, including Liverpool 2–1 Tottenham, Manchester City 2–1 Hull and Barcelona 3–0 Real Sociedad.";
+    if (intro) intro.textContent = "Chelsea 0–2 Aston Villa and Athletic Club 2–1 Real Betis are the latest confirmed finals from 21 December; earlier verified results remain in the archive.";
     if (heading) heading.textContent = "Global Sports Result Board";
   }
   function run() { copy(); render(GLOBAL_RESULTS); }
