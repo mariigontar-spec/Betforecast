@@ -6,8 +6,8 @@
       "country": "England",
       "name": "Premier League",
       "season": "2026/27 season",
-      "insightTitle": "Matchweek 16 · one match remaining · updated 21 Dec",
-      "insightText": "Nine Premier League matches from 19–20 December are included. Positions, played, wins, draws, losses, goals, goal difference and points are recalculated; Chelsea–Aston Villa closes the round on Monday.",
+      "insightTitle": "Matchweek 16 complete · updated 22 Dec",
+      "insightText": "All ten Premier League matches are included. Chelsea 0–2 Aston Villa completes the round; positions, played, wins, draws, losses, goals, goal difference and points are synchronized.",
       "table": [
         {
           "pos": 1,
@@ -137,6 +137,27 @@
         },
         {
           "pos": 7,
+          "team": "Aston Villa",
+          "played": 16,
+          "wins": 6,
+          "draws": 7,
+          "losses": 3,
+          "gf": 29,
+          "ga": 23,
+          "points": 25,
+          "form": [
+            "D",
+            "D",
+            "D",
+            "D",
+            "W"
+          ],
+          "zone": "safe",
+          "gd": 6,
+          "r": "W"
+        },
+        {
+          "pos": 8,
           "team": "Newcastle",
           "played": 16,
           "wins": 7,
@@ -157,7 +178,7 @@
           "r": "W"
         },
         {
-          "pos": 8,
+          "pos": 9,
           "team": "Hull City",
           "played": 16,
           "wins": 6,
@@ -178,27 +199,28 @@
           "r": "L"
         },
         {
-          "pos": 9,
+          "pos": 10,
           "team": "Chelsea",
-          "played": 15,
+          "played": 16,
           "wins": 7,
           "draws": 2,
-          "losses": 6,
+          "losses": 7,
           "gf": 30,
-          "ga": 27,
+          "ga": 29,
           "points": 23,
           "form": [
-            "W",
             "L",
             "L",
             "L",
-            "D"
+            "D",
+            "L"
           ],
           "zone": "safe",
-          "gd": 3
+          "gd": 1,
+          "r": "L"
         },
         {
-          "pos": 10,
+          "pos": 11,
           "team": "Bournemouth",
           "played": 16,
           "wins": 6,
@@ -217,27 +239,6 @@
           "zone": "safe",
           "gd": 0,
           "r": "D"
-        },
-        {
-          "pos": 11,
-          "team": "Aston Villa",
-          "played": 15,
-          "wins": 5,
-          "draws": 7,
-          "losses": 3,
-          "gf": 27,
-          "ga": 23,
-          "points": 22,
-          "form": [
-            "W",
-            "D",
-            "D",
-            "D",
-            "D"
-          ],
-          "zone": "safe",
-          "gd": 4,
-          "r": "W"
         },
         {
           "pos": 12,
@@ -431,6 +432,12 @@
       ],
       "lastMatches": [
         {
+          "time": "21 Dec",
+          "match": "Chelsea vs Aston Villa",
+          "score": "0:2",
+          "status": "finished"
+        },
+        {
           "time": "20 Dec",
           "match": "Arsenal vs Man United",
           "score": "3:2",
@@ -559,8 +566,62 @@
       ],
       "upcomingMatches": [
         {
-          "time": "21 Dec · 22:00 EET",
-          "match": "Chelsea vs Aston Villa",
+          "time": "26 Dec · 14:30 EET",
+          "match": "Aston Villa vs Leeds United",
+          "score": "—",
+          "status": "upcoming"
+        },
+        {
+          "time": "26 Dec · 17:00 EET",
+          "match": "Everton vs Sunderland",
+          "score": "—",
+          "status": "upcoming"
+        },
+        {
+          "time": "26 Dec · 17:00 EET",
+          "match": "Fulham vs Brighton",
+          "score": "—",
+          "status": "upcoming"
+        },
+        {
+          "time": "26 Dec · 17:00 EET",
+          "match": "Ipswich Town vs Brentford",
+          "score": "—",
+          "status": "upcoming"
+        },
+        {
+          "time": "26 Dec · 17:00 EET",
+          "match": "Tottenham vs Bournemouth",
+          "score": "—",
+          "status": "upcoming"
+        },
+        {
+          "time": "26 Dec · 19:30 EET",
+          "match": "Hull City vs Liverpool",
+          "score": "—",
+          "status": "upcoming"
+        },
+        {
+          "time": "26 Dec · 22:00 EET",
+          "match": "Newcastle vs Man City",
+          "score": "—",
+          "status": "upcoming"
+        },
+        {
+          "time": "27 Dec · 16:00 EET",
+          "match": "Coventry City vs Chelsea",
+          "score": "—",
+          "status": "upcoming"
+        },
+        {
+          "time": "27 Dec · 18:30 EET",
+          "match": "Man United vs Nottm Forest",
+          "score": "—",
+          "status": "upcoming"
+        },
+        {
+          "time": "27 Dec · 21:00 EET",
+          "match": "Crystal Palace vs Arsenal",
           "score": "—",
           "status": "upcoming"
         }
@@ -743,5 +804,5 @@
       "upcomingMatches": []
     }
   ],
-  "updatedAt": "2026-12-21T00:01:00+02:00"
+  "updatedAt": "2026-12-22T00:01:00+02:00"
 }

@@ -1,46 +1,105 @@
 {
-  "updatedAt": "2026-12-21T00:01:00+02:00",
-  "featuredId": "chelsea-aston-villa-dec21",
+  "updatedAt": "2026-12-22T00:01:00+02:00",
+  "featuredId": "inter-lazio-dec22",
   "events": [
     {
-      "id": "chelsea-aston-villa-dec21",
-      "home": "Chelsea",
-      "away": "Aston Villa",
+      "id": "inter-lazio-dec22",
+      "home": "Inter",
+      "away": "Lazio",
       "time": "22:00 EET",
-      "date": "21 Dec",
-      "competition": "Premier League",
-      "stage": "Matchweek 16",
+      "date": "22 Dec",
+      "competition": "EA Sports FC Supercup",
+      "stage": "Final",
       "status": "Featured",
       "featured": true,
       "type": "event",
       "sport": "Football",
+      "title": "Inter vs Lazio",
+      "signals": [
+        "Official Italian Super Cup final",
+        "Kick-off 22:00 EET (21:00 CET) at San Siro",
+        "Inter won 5–1 at Lecce; Lazio won 6–2 at Frosinone",
+        "Official final line-ups remain pending"
+      ]
+    },
+    {
+      "id": "braga-academico-dec22",
+      "home": "SC Braga",
+      "away": "Académico",
+      "time": "20:45 EET",
+      "date": "22 Dec",
+      "competition": "Liga Portugal",
+      "stage": "Matchweek 15",
+      "status": "Upcoming",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "SC Braga vs Académico",
+      "signals": [
+        "Official Liga Portugal fixture",
+        "Kick-off 20:45 EET (18:45 WET)",
+        "Estádio Municipal de Braga"
+      ]
+    },
+    {
+      "id": "sporting-estoril-dec22",
+      "home": "Sporting CP",
+      "away": "Estoril Praia",
+      "time": "22:45 EET",
+      "date": "22 Dec",
+      "competition": "Liga Portugal",
+      "stage": "Matchweek 15",
+      "status": "Preview",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
+      "title": "Sporting CP vs Estoril Praia",
+      "signals": [
+        "Official Liga Portugal fixture",
+        "Kick-off 22:45 EET (20:45 WET) at Estádio José Alvalade",
+        "Sporting are third with 30 points; Estoril are 18th with six",
+        "Estoril arrive after their first league win of the season"
+      ]
+    },
+    {
+      "id": "chelsea-aston-villa-dec21",
+      "home": "Chelsea",
+      "away": "Aston Villa",
+      "time": "FT",
+      "date": "21 Dec",
+      "competition": "Premier League",
+      "stage": "Matchweek 16",
+      "status": "Result",
+      "featured": false,
+      "type": "event",
+      "sport": "Football",
       "title": "Chelsea vs Aston Villa",
       "signals": [
-        "Official Premier League fixture",
-        "Kick-off 22:00 EET (20:00 GMT)",
-        "Chelsea assess João Pedro after his return to training",
-        "Villa seek a 12th unbeaten league match; Lindelöf, Goretzka and Onana are unavailable"
-      ]
+        "Confirmed final score: Chelsea 0–2 Aston Villa",
+        "Archived 21 December result"
+      ],
+      "homeScore": "0",
+      "awayScore": "2"
     },
     {
       "id": "athletic-betis-dec21",
       "home": "Athletic Club",
       "away": "Real Betis",
-      "time": "22:00 EET",
+      "time": "FT",
       "date": "21 Dec",
       "competition": "La Liga",
       "stage": "Matchday 17",
-      "status": "Preview",
+      "status": "Result",
       "featured": false,
       "type": "event",
       "sport": "Football",
       "title": "Athletic Club vs Real Betis",
       "signals": [
-        "Official La Liga fixture at San Mamés",
-        "Kick-off 22:00 EET (21:00 CET)",
-        "Betis are unbeaten in all competitions in December",
-        "Betis squad omits Antony, Fornals, Valentín Gómez, Lo Celso and Ceballos"
-      ]
+        "Confirmed final score: Athletic Club 2–1 Real Betis",
+        "Archived 21 December result"
+      ],
+      "homeScore": "2",
+      "awayScore": "1"
     },
     {
       "id": "arsenal-man-united-dec20",

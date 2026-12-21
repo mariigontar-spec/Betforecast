@@ -35,15 +35,15 @@
   }
 
   function updateHomepageCopy() {
-    const lead=document.querySelector(".hero-lead"); if(lead) lead.textContent="Monday’s verified schedule centres on Chelsea–Aston Villa and Athletic Club–Real Betis. Sunday’s 17 confirmed finals are archived, and the Premier League table is recalculated. All times use Europe/Tallinn.";
-    const radar=document.querySelector(".hero-radar"); if(radar) radar.innerHTML=`<div><strong>Featured</strong><span>Chelsea–Aston Villa · 21 Dec · 22:00 EET</span></div><div><strong>Latest results</strong><span>Arsenal 3–2 Man United · Real Madrid win 3–0</span></div><div><strong>Also today</strong><span>Athletic Club–Real Betis · 22:00 EET</span></div>`;
-    const input=document.getElementById("home-search-input"); if(input) input.placeholder="Try: Chelsea, Aston Villa, Athletic Club";
-    const chips=document.querySelector(".search-chips"); if(chips) chips.innerHTML=`<button type="button" data-query="Chelsea Aston Villa">Chelsea–Aston Villa</button><button type="button" data-query="Athletic Club Real Betis">Athletic–Betis</button><button type="button" data-query="Arsenal Manchester United">Arsenal 3–2 Man United</button>`;
+    const lead=document.querySelector(".hero-lead"); if(lead) lead.textContent="Tuesday’s verified schedule is led by the Italian Super Cup final, with two Liga Portugal fixtures also confirmed. All times use Europe/Tallinn.";
+    const radar=document.querySelector(".hero-radar"); if(radar) radar.innerHTML=`<div><strong>Featured</strong><span>Inter–Lazio · 22 Dec · 22:00 EET</span></div><div><strong>Latest results</strong><span>Villa win 2–0 · Athletic win 2–1</span></div><div><strong>Also today</strong><span>Sporting–Estoril · 22:45 EET</span></div>`;
+    const input=document.getElementById("home-search-input"); if(input) input.placeholder="Try: Inter, Lazio, Sporting CP";
+    const chips=document.querySelector(".search-chips"); if(chips) chips.innerHTML=`<button type="button" data-query="Inter Lazio">Inter–Lazio</button><button type="button" data-query="Sporting Estoril">Sporting–Estoril</button><button type="button" data-query="Braga Academico">Braga–Académico</button>`;
     const lines=document.querySelectorAll(".competition-line"); const content=[
-      {href:"match.html?id=chelsea-aston-villa-dec21",title:"Chelsea vs Aston Villa",detail:"21 Dec · Premier League · 22:00 EET",tag:"Featured"},
-      {href:"results.html",title:"Sunday finals verified",detail:"17 confirmed results archived",tag:"Results"},
-      {href:"ai-insights.html#preview-chelsea-villa",title:"Chelsea vs Aston Villa preview",detail:"Availability, form and central control",tag:"Analysis"},
-      {href:"standings.html",title:"Premier League · Matchweek 16",detail:"Nine results included; one match remains",tag:"Table"}];
+      {href:"match.html?id=inter-lazio-dec22",title:"Inter vs Lazio",detail:"22 Dec · Italian Super Cup final · 22:00 EET",tag:"Featured"},
+      {href:"results.html",title:"Monday finals verified",detail:"Chelsea 0–2 Villa · Athletic 2–1 Betis",tag:"Results"},
+      {href:"ai-insights.html#preview-inter-lazio",title:"Inter vs Lazio preview",detail:"Final context, form and tactical routes",tag:"Analysis"},
+      {href:"standings.html",title:"Premier League · Matchweek 16",detail:"Matchweek 16 complete; Matchweek 17 listed",tag:"Table"}];
     lines.forEach((line,index)=>{const item=content[index];if(!item)return;line.href=item.href;const strong=line.querySelector("strong"),small=line.querySelector("small"),tag=line.querySelector(".competition-tag");if(strong)strong.textContent=item.title;if(small)small.textContent=item.detail;if(tag)tag.textContent=item.tag;});
   }
   function renderFeatured(event) {
