@@ -5,6 +5,28 @@
   if (!grid) return;
   const GLOBAL_RESULTS = [
   {
+    "round": "Football · Italian Super Cup Final",
+    "status": "FINAL",
+    "homeName": "Inter",
+    "awayName": "Lazio",
+    "homeGoals": "1",
+    "awayGoals": "2",
+    "venue": "San Siro",
+    "date": "22 Dec",
+    "href": "match.html?id=inter-lazio-dec22"
+  },
+  {
+    "round": "Football · Liga Portugal Matchweek 15",
+    "status": "FINAL",
+    "homeName": "SC Braga",
+    "awayName": "Académico",
+    "homeGoals": "3",
+    "awayGoals": "2",
+    "venue": "Estádio Municipal de Braga",
+    "date": "22 Dec",
+    "href": "match.html?id=braga-academico-dec22"
+  },
+  {
     "round": "Football · Premier League Matchweek 16",
     "status": "FINAL",
     "homeName": "Chelsea",
@@ -25,8 +47,7 @@
     "venue": "San Mamés",
     "date": "21 Dec",
     "href": "match.html?id=athletic-betis-dec21"
-  }
-,
+  },
   {
     "round": "Football · Premier League Matchweek 16",
     "status": "FINAL",
@@ -213,8 +234,7 @@
     "venue": "Estadio de Riazor",
     "date": "20 Dec",
     "href": "match.html?id=deportivo-real-madrid-dec20"
-  }
-,
+  },
   {
     "round": "Football · Premier League Matchweek 16",
     "status": "FINAL",
@@ -6020,7 +6040,7 @@
   function render(items) {
     grid.className = "wc-results-grid";
     grid.innerHTML = items.map((item) => `<a class="wc-result-card" href="${esc(item.href || "news.html")}"><div class="wc-result-round"><span>${esc(item.round)}</span><strong class="wc-status-pill">${esc(item.status)}</strong></div><div class="wc-score-stack">${team(item.homeName, item.homeGoals)}${team(item.awayName, item.awayGoals)}</div><div class="wc-result-meta"><span>${esc(item.venue)}</span><span>${esc(item.date)}</span></div></a>`).join("");
-    setStatus("World sports results · checked 22 Dec 2026");
+    setStatus("World sports results · checked 23 Dec 2026");
   }
   function copy() {
     const badge = document.querySelector(".results-hero .hero-ai-badge");
@@ -6030,7 +6050,7 @@
     document.title = "World Sports Results | Betforecast.ai";
     if (badge) badge.textContent = "World sports results";
     if (title) title.textContent = "Latest verified results.";
-    if (intro) intro.textContent = "Chelsea 0–2 Aston Villa and Athletic Club 2–1 Real Betis are the latest confirmed finals from 21 December; earlier verified results remain in the archive.";
+    if (intro) intro.textContent = "Lazio’s 2–1 Super Cup win and Braga’s 3–2 league victory are the latest confirmed finals from 22 December; Sporting–Estoril remains outside Results until full-time confirmation.";
     if (heading) heading.textContent = "Global Sports Result Board";
   }
   function run() { copy(); render(GLOBAL_RESULTS); }

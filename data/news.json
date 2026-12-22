@@ -1,5 +1,71 @@
 [
   {
+    "id": "bf-20261223-oly-aek",
+    "category": "Football",
+    "title": "Olympiacos host AEK in the final Greek Super League fixture before Christmas",
+    "excerpt": "Olympiacos confirm a 20:00 EET kick-off at Karaiskakis. The hosts arrive from a 4–0 win over Panetolikos; final team sheets are still pending.",
+    "time": "",
+    "date": "2026-12-22T00:00:00.000Z",
+    "readTime": "4 min read",
+    "image": "https://flagcdn.com/w640/gr.png",
+    "source": "Olympiacos FC",
+    "sourceUrl": "https://www.olympiacos.org/en/",
+    "content": [
+      "Olympiacos host AEK Athens on 23 December at 20:00 EET in a postponed Matchday 13 fixture.",
+      "Olympiacos beat Panetolikos 4–0 on 20 December after winning 2–1 away at Atromitos on 13 December.",
+      "Final line-ups remain pending. The match-impact question is whether Olympiacos can turn early territorial pressure into chances before AEK settle into a compact block."
+    ]
+  },
+  {
+    "id": "bf-20261223-saudi-final",
+    "category": "Football",
+    "title": "Al-Ahli and Al-Nassr meet in the Saudi Super Cup final",
+    "excerpt": "The Saudi federation confirms the final for 18:00 EET in Kuwait. Both finalists reached the match with 2–0 semi-final wins.",
+    "time": "",
+    "date": "2026-12-22T00:00:00.000Z",
+    "readTime": "4 min read",
+    "image": "assets/stadium-dark.jpg",
+    "source": "Saudi Arabian Football Federation",
+    "sourceUrl": "https://www.saff.com.sa/Championships/372",
+    "content": [
+      "Al-Ahli face Al-Nassr at Jaber International Stadium in Kuwait on 23 December, kick-off 18:00 EET.",
+      "Al-Ahli beat Al-Qadsiah 2–0 on 19 December and Al-Nassr beat Al-Kholood 2–0 on 20 December.",
+      "Official line-ups were not published at the update cut-off, so no projected selection is presented as confirmed."
+    ]
+  },
+  {
+    "id": "bf-20261223-lazio-winner",
+    "category": "Football",
+    "title": "Lazio beat Inter 2–1 to win the Italian Super Cup",
+    "excerpt": "The confirmed final result has been moved from the main preview blocks into Results and the archive.",
+    "time": "",
+    "date": "2026-12-22T21:56:09.000Z",
+    "readTime": "2 min read",
+    "image": "https://flagcdn.com/w640/it.png",
+    "source": "Sportbladet",
+    "sourceUrl": "https://www.aftonbladet.se/sportbladet/fotboll/a/lMzWl7/lazio-vinner-supercupfinalen-2026-efter-gustav-isaksens-succe",
+    "content": [
+      "Lazio defeated Inter 2–1 in the Italian Super Cup final on 22 December.",
+      "The completed fixture now appears in Results rather than the current match-preview blocks."
+    ]
+  },
+  {
+    "id": "bf-20261223-braga-result",
+    "category": "Football",
+    "title": "Braga edge Académico 3–2 in Matchweek 15",
+    "excerpt": "Ricardo Horta’s stoppage-time penalty completed Braga’s 3–2 home victory.",
+    "time": "",
+    "date": "2026-12-22T20:42:00.000Z",
+    "readTime": "2 min read",
+    "image": "https://flagcdn.com/w640/pt.png",
+    "source": "Sky Sports",
+    "sourceUrl": "https://www.skysports.com/football/braga-vs-academico-de-viseu/live/9064106553748559232",
+    "content": [
+      "SC Braga beat Académico 3–2 on 22 December.",
+      "The final score is archived; Sporting–Estoril remains marked without a final score until reliable confirmation."
+    ]
+  },
+  {
     "id": "1",
     "category": "Football",
     "title": "Legia Warsaw fans sentenced over Villa clashes",
@@ -372,24 +438,6 @@
     "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o?at_medium=RSS&at_campaign=rss",
     "content": [
       "Alysson scores twice as 10-man Aston Villa extend their unbeaten run to 12 Premier League games with victory over Chelsea in a dramatic match at Stamford Bridge.",
-      "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
-      "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
-      "Source feed: BBC Football."
-    ]
-  },
-  {
-    "id": "22",
-    "category": "Football",
-    "title": "Discover the magic behind Wallace & Gromit and Shaun the Sheep",
-    "excerpt": "50 years of making a scene. Celebrating the creativity, characters and craft of Aardman",
-    "time": "15 hrs ago",
-    "date": "2026-12-21T22:01:00.000Z",
-    "readTime": "2 min read",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/39e3/live/e299ac30-fa22-11f1-83aa-1be806eb3ef7.jpg",
-    "source": "BBC Football",
-    "sourceUrl": "https://www.bbc.co.uk/iplayer/episodes/m0033hjn?at_mid=jQKGOajVA1&at_campaign=Cracking_Job_Gromit_Aardman_at_50&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033hjn&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Cracking_Job_Gromit_Aardman_at_50&at_bbc_team=BBC",
-    "content": [
-      "50 years of making a scene. Celebrating the creativity, characters and craft of Aardman",
       "This cached summary is stored locally so the website can load news quickly without asking every visitor to call an external API.",
       "For forecasting context, stories like this may affect squad availability, team momentum, tactical expectations, and market volatility.",
       "Source feed: BBC Football."

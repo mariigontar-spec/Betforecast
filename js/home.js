@@ -35,15 +35,15 @@
   }
 
   function updateHomepageCopy() {
-    const lead=document.querySelector(".hero-lead"); if(lead) lead.textContent="Tuesday’s verified schedule is led by the Italian Super Cup final, with two Liga Portugal fixtures also confirmed. All times use Europe/Tallinn.";
-    const radar=document.querySelector(".hero-radar"); if(radar) radar.innerHTML=`<div><strong>Featured</strong><span>Inter–Lazio · 22 Dec · 22:00 EET</span></div><div><strong>Latest results</strong><span>Villa win 2–0 · Athletic win 2–1</span></div><div><strong>Also today</strong><span>Sporting–Estoril · 22:45 EET</span></div>`;
-    const input=document.getElementById("home-search-input"); if(input) input.placeholder="Try: Inter, Lazio, Sporting CP";
-    const chips=document.querySelector(".search-chips"); if(chips) chips.innerHTML=`<button type="button" data-query="Inter Lazio">Inter–Lazio</button><button type="button" data-query="Sporting Estoril">Sporting–Estoril</button><button type="button" data-query="Braga Academico">Braga–Académico</button>`;
+    const lead=document.querySelector(".hero-lead"); if(lead) lead.textContent="Wednesday’s verified schedule is led by Olympiacos–AEK and the Saudi Super Cup final. All times use Europe/Tallinn; no men’s Champions League fixture is scheduled today.";
+    const radar=document.querySelector(".hero-radar"); if(radar) radar.innerHTML=`<div><strong>Featured</strong><span>Olympiacos–AEK · 23 Dec · 20:00 EET</span></div><div><strong>Final</strong><span>Al-Ahli–Al-Nassr · 18:00 EET</span></div><div><strong>Latest results</strong><span>Lazio win 2–1 · Braga win 3–2</span></div>`;
+    const input=document.getElementById("home-search-input"); if(input) input.placeholder="Try: Olympiacos, AEK, Al-Nassr";
+    const chips=document.querySelector(".search-chips"); if(chips) chips.innerHTML=`<button type="button" data-query="Olympiacos AEK">Olympiacos–AEK</button><button type="button" data-query="Al Ahli Al Nassr">Al-Ahli–Al-Nassr</button><button type="button" data-query="Lazio">Lazio</button>`;
     const lines=document.querySelectorAll(".competition-line"); const content=[
-      {href:"match.html?id=inter-lazio-dec22",title:"Inter vs Lazio",detail:"22 Dec · Italian Super Cup final · 22:00 EET",tag:"Featured"},
-      {href:"results.html",title:"Monday finals verified",detail:"Chelsea 0–2 Villa · Athletic 2–1 Betis",tag:"Results"},
-      {href:"ai-insights.html#preview-inter-lazio",title:"Inter vs Lazio preview",detail:"Final context, form and tactical routes",tag:"Analysis"},
-      {href:"standings.html",title:"Premier League · Matchweek 16",detail:"Matchweek 16 complete; Matchweek 17 listed",tag:"Table"}];
+      {href:"match.html?id=olympiacos-aek-dec23",title:"Olympiacos vs AEK Athens",detail:"23 Dec · Greek Super League · 20:00 EET",tag:"Featured"},
+      {href:"match.html?id=al-ahli-al-nassr-dec23",title:"Al-Ahli vs Al-Nassr",detail:"23 Dec · Saudi Super Cup final · 18:00 EET",tag:"Final"},
+      {href:"ai-insights.html#preview-olympiacos-aek",title:"Two original previews",detail:"Verified form, availability and tactical routes",tag:"Analysis"},
+      {href:"results.html",title:"Tuesday’s verified finals",detail:"Inter 1–2 Lazio · Braga 3–2 Académico",tag:"Results"}];
     lines.forEach((line,index)=>{const item=content[index];if(!item)return;line.href=item.href;const strong=line.querySelector("strong"),small=line.querySelector("small"),tag=line.querySelector(".competition-tag");if(strong)strong.textContent=item.title;if(small)small.textContent=item.detail;if(tag)tag.textContent=item.tag;});
   }
   function renderFeatured(event) {

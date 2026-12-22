@@ -6,8 +6,8 @@
       "country": "England",
       "name": "Premier League",
       "season": "2026/27 season",
-      "insightTitle": "Matchweek 16 complete · updated 22 Dec",
-      "insightText": "All ten Premier League matches are included. Chelsea 0–2 Aston Villa completes the round; positions, played, wins, draws, losses, goals, goal difference and points are synchronized.",
+      "insightTitle": "Matchweek 16 complete · checked 23 Dec",
+      "insightText": "No Premier League match was played on 22 December. Table values remain at the last verified Matchweek 16 state; Recent and the official Matchweek 17 schedule remain synchronized.",
       "table": [
         {
           "pos": 1,
@@ -804,5 +804,5 @@
       "upcomingMatches": []
     }
   ],
-  "updatedAt": "2026-12-22T00:01:00+02:00"
+  "updatedAt": "2026-12-23T00:01:00+02:00"
 }
