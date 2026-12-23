@@ -35,16 +35,12 @@
   }
 
   function updateHomepageCopy() {
-    const lead=document.querySelector(".hero-lead"); if(lead) lead.textContent="Wednesday’s verified schedule is led by Olympiacos–AEK and the Saudi Super Cup final. All times use Europe/Tallinn; no men’s Champions League fixture is scheduled today.";
-    const radar=document.querySelector(".hero-radar"); if(radar) radar.innerHTML=`<div><strong>Featured</strong><span>Olympiacos–AEK · 23 Dec · 20:00 EET</span></div><div><strong>Final</strong><span>Al-Ahli–Al-Nassr · 18:00 EET</span></div><div><strong>Latest results</strong><span>Lazio win 2–1 · Braga win 3–2</span></div>`;
-    const input=document.getElementById("home-search-input"); if(input) input.placeholder="Try: Olympiacos, AEK, Al-Nassr";
-    const chips=document.querySelector(".search-chips"); if(chips) chips.innerHTML=`<button type="button" data-query="Olympiacos AEK">Olympiacos–AEK</button><button type="button" data-query="Al Ahli Al Nassr">Al-Ahli–Al-Nassr</button><button type="button" data-query="Lazio">Lazio</button>`;
-    const lines=document.querySelectorAll(".competition-line"); const content=[
-      {href:"match.html?id=olympiacos-aek-dec23",title:"Olympiacos vs AEK Athens",detail:"23 Dec · Greek Super League · 20:00 EET",tag:"Featured"},
-      {href:"match.html?id=al-ahli-al-nassr-dec23",title:"Al-Ahli vs Al-Nassr",detail:"23 Dec · Saudi Super Cup final · 18:00 EET",tag:"Final"},
-      {href:"ai-insights.html#preview-olympiacos-aek",title:"Two original previews",detail:"Verified form, availability and tactical routes",tag:"Analysis"},
-      {href:"results.html",title:"Tuesday’s verified finals",detail:"Inter 1–2 Lazio · Braga 3–2 Académico",tag:"Results"}];
-    lines.forEach((line,index)=>{const item=content[index];if(!item)return;line.href=item.href;const strong=line.querySelector("strong"),small=line.querySelector("small"),tag=line.querySelector(".competition-tag");if(strong)strong.textContent=item.title;if(small)small.textContent=item.detail;if(tag)tag.textContent=item.tag;});
+    const lead=document.querySelector(".hero-lead"); if(lead) lead.textContent="Christmas Eve’s football schedule features the Casablanca derby, Turkish Cup ties and Ceramica Cleopatra–Al Ahly. No men’s Champions League match is scheduled. Times are Europe/Tallinn.";
+    const radar=document.querySelector(".hero-radar"); if(radar) radar.innerHTML="<div><strong>Featured</strong><span>Raja–Wydad · 24 Dec · 20:00 EET</span></div><div><strong>Turkish Cup</strong><span>Trabzonspor · 18:00 · Beşiktaş · 19:30 EET</span></div><div><strong>Latest results</strong><span>Al-Nassr lift the Super Cup · Olympiacos 1–1 AEK</span></div>";
+    const input=document.getElementById("home-search-input"); if(input) input.placeholder="Try: Raja, Wydad, Turkish Cup";
+    const chips=document.querySelector(".search-chips"); if(chips) chips.innerHTML="<button type=\"button\" data-query=\"Raja Wydad\">Raja–Wydad</button><button type=\"button\" data-query=\"Turkish Cup\">Turkish Cup</button><button type=\"button\" data-query=\"Aston Villa Leeds\">Villa–Leeds</button>";
+    const cards=[["match.html?id=raja-wydad-dec24","Raja Casablanca vs Wydad","24 Dec · Botola Pro · 20:00 EET","Featured"],["results.html","Wednesday’s verified finals","Al-Ahli 1–3 Al-Nassr · Olympiacos 1–1 AEK","Results"],["ai-insights.html#preview-raja-wydad","Two original match previews","Casablanca derby and Villa–Leeds","Analysis"],["standings.html","Premier League · Matchweek 16","26–27 Dec fixtures · Table checked","Table"]];
+    document.querySelectorAll(".competition-line").forEach((line,i)=>{if(!cards[i])return;const [url,title,detail,tag]=cards[i];line.href=url;line.querySelector("strong").textContent=title;line.querySelector("small").textContent=detail;line.querySelector(".competition-tag").textContent=tag;});
   }
   function renderFeatured(event) {
     const container = document.getElementById("featured-match");
@@ -290,20 +286,23 @@
     const tbody = document.getElementById("home-epl-table");
     const news = document.getElementById("home-epl-news");
     try {
-      const [standingsResponse, newsResponse] = await Promise.all([
+      const [standingsResponse, newsResponse, editorialResponse] = await Promise.all([
         fetch(`${standingsUrl}?v=3`, { cache: "no-store" }),
         fetch(`${newsUrl}?v=3`, { cache: "no-store" }),
+        fetch("data/editorial-news.json?v=20261224a", { cache: "no-store" }).catch(() => null),
       ]);
       if (!standingsResponse.ok || !newsResponse.ok)
         throw new Error("Premier League data request failed");
       const standingsData = await standingsResponse.json();
       const newsData = await newsResponse.json();
+      const editorial = editorialResponse?.ok ? await editorialResponse.json().catch(() => []) : [];
+      const keys = new Set();
       const league = (standingsData.leagues || []).find(
         (item) => item.id === "epl",
       );
       renderPremierLeague(league);
       renderPremierLeagueNews(
-        Array.isArray(newsData) ? newsData : newsData.articles || [],
+        [...editorial, ...(Array.isArray(newsData) ? newsData : newsData.articles || [])].filter(item => { const key = String(item?.sourceUrl || item?.title || "").split(/[?#]/)[0].toLowerCase(); if (!key || keys.has(key)) return false; keys.add(key); return true; }),
       );
     } catch (error) {
       console.error("Premier League home block failed:", error);

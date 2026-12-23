@@ -4,6 +4,10 @@
   const statusEl = document.getElementById("results-status");
   if (!grid) return;
   const GLOBAL_RESULTS = [
+{"round":"Football · Greek Super League · Matchday 13","status":"FINAL","homeName":"Olympiacos","awayName":"AEK Athens","homeGoals":"1","awayGoals":"1","venue":"Georgios Karaiskakis Stadium","date":"23 Dec","href":"match.html?id=olympiacos-aek-dec23"},
+{"round":"Football · Saudi Super Cup · Final","status":"FINAL","homeName":"Al-Ahli","awayName":"Al-Nassr","homeGoals":"1","awayGoals":"3","venue":"Jaber Al-Ahmad International Stadium","date":"23 Dec","href":"match.html?id=al-ahli-al-nassr-dec23"},
+{"round":"Football · Turkish Cup · Fifth round","status":"FINAL","homeName":"Galatasaray","awayName":"Muş Spor","homeGoals":"7","awayGoals":"0","venue":"Rams Esenler Erokspor Stadium","date":"23 Dec","href":"match.html?id=galatasaray-mus-dec23"},
+{"round":"Football · Liga Portugal · Matchweek 15","status":"FINAL","homeName":"Sporting CP","awayName":"Estoril Praia","homeGoals":"3","awayGoals":"1","venue":"Estádio José Alvalade","date":"22 Dec","href":"match.html?id=sporting-estoril-dec22"},
   {
     "round": "Football · Italian Super Cup Final",
     "status": "FINAL",
@@ -6040,7 +6044,7 @@
   function render(items) {
     grid.className = "wc-results-grid";
     grid.innerHTML = items.map((item) => `<a class="wc-result-card" href="${esc(item.href || "news.html")}"><div class="wc-result-round"><span>${esc(item.round)}</span><strong class="wc-status-pill">${esc(item.status)}</strong></div><div class="wc-score-stack">${team(item.homeName, item.homeGoals)}${team(item.awayName, item.awayGoals)}</div><div class="wc-result-meta"><span>${esc(item.venue)}</span><span>${esc(item.date)}</span></div></a>`).join("");
-    setStatus("World sports results · checked 23 Dec 2026");
+    setStatus("World sports results · checked 24 Dec 2026");
   }
   function copy() {
     const badge = document.querySelector(".results-hero .hero-ai-badge");
@@ -6050,7 +6054,7 @@
     document.title = "World Sports Results | Betforecast.ai";
     if (badge) badge.textContent = "World sports results";
     if (title) title.textContent = "Latest verified results.";
-    if (intro) intro.textContent = "Lazio’s 2–1 Super Cup win and Braga’s 3–2 league victory are the latest confirmed finals from 22 December; Sporting–Estoril remains outside Results until full-time confirmation.";
+    if (intro) intro.textContent = "Al-Nassr won the Saudi Super Cup, Olympiacos and AEK drew, and Sporting’s comeback is now confirmed. The previous results remain in the archive.";
     if (heading) heading.textContent = "Global Sports Result Board";
   }
   function run() { copy(); render(GLOBAL_RESULTS); }

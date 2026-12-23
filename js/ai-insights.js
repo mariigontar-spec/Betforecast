@@ -2,30 +2,44 @@ ensureSiteSkinManager();
 function ensureSiteSkinManager(){if(document.querySelector('script[src^="/js/site-skin-manager.js"], script[src^="js/site-skin-manager.js"]'))return;const s=document.createElement("script");s.src="/js/site-skin-manager.js?v=38";s.defer=true;document.head.appendChild(s)}
 const insightsMatches=[
   {
-    "league": "Greek Super League · 23 Dec",
-    "match": "Olympiacos vs AEK Athens",
-    "summary": "Olympiacos bring a 4–0 home win into a postponed derby where AEK’s compactness can change the rhythm.",
+    "league": "Botola Pro · 24 Dec",
+    "match": "Raja Casablanca vs Wydad Casablanca",
+    "summary": "One stadium, one set of supporters, and a selection problem in Raja’s first line of build-up.",
     "tip": "Original preview",
     "score": "20:00 EET"
   },
   {
-    "league": "Saudi Super Cup · 23 Dec",
-    "match": "Al-Ahli vs Al-Nassr",
-    "summary": "Both finalists advanced with 2–0 semi-final wins; the neutral venue puts transition control at the centre.",
+    "league": "Premier League · 26 Dec",
+    "match": "Aston Villa vs Leeds United",
+    "summary": "Leeds have a strong home record, but Villa Park asks a different question: can they sustain pressure away from Elland Road?",
     "tip": "Original preview",
-    "score": "18:00 EET"
+    "score": "14:30 EET"
   },
   {
-    "league": "Italian Super Cup · 22 Dec",
-    "match": "Inter 1–2 Lazio",
-    "summary": "Lazio’s confirmed final victory is now archived in Results.",
+    "league": "Greek Super League · 23 Dec",
+    "match": "Olympiacos 1–1 AEK Athens",
+    "summary": "Lazaros Rota equalised in the seventh minute of second-half stoppage time.",
+    "tip": "Verified result",
+    "score": "FT"
+  },
+  {
+    "league": "Saudi Super Cup · 23 Dec",
+    "match": "Al-Ahli 1–3 Al-Nassr",
+    "summary": "Cristiano Ronaldo’s penalty restored the lead before Sadio Mané sealed the win.",
+    "tip": "Verified result",
+    "score": "FT"
+  },
+  {
+    "league": "Turkish Cup · 23 Dec",
+    "match": "Galatasaray 7–0 Muş Spor",
+    "summary": "Galatasaray advanced to the next round.",
     "tip": "Verified result",
     "score": "FT"
   },
   {
     "league": "Liga Portugal · 22 Dec",
-    "match": "SC Braga 3–2 Académico",
-    "summary": "Braga’s stoppage-time winner is recorded; Sporting–Estoril awaits final confirmation.",
+    "match": "Sporting CP 3–1 Estoril Praia",
+    "summary": "Sporting turned a half-time deficit into a 3–1 win.",
     "tip": "Verified result",
     "score": "FT"
   }
@@ -33,7 +47,7 @@ const insightsMatches=[
 function previewSection(id,title,time,body){const section=document.createElement("section");section.className="panel";section.id=id;section.innerHTML=`<div class="panel-head"><div><span class="section-kicker">Betforecast original preview</span><h2>${title}</h2></div><span class="confidence-pill">${time}</span></div><div style="padding:0 24px 24px;display:grid;gap:18px;line-height:1.65">${body}</div>`;return section}
 
 
-function addEditorialPreviews(){
+function addArchivedDec23Previews(){
  if(document.getElementById("preview-olympiacos-aek"))return;
  const first=previewSection("preview-olympiacos-aek","Olympiacos vs AEK Athens: the first press against the compact block","23 Dec · 20:00 EET",`
  <div><h3>Confirmed facts and recent form</h3><p>Olympiacos host AEK Athens at Georgios Karaiskakis Stadium on Wednesday 23 December, kick-off 20:00 EET, in a postponed Greek Super League Matchday 13 fixture. The official Olympiacos match centre records a 2–1 away win at Atromitos on 13 December and a 4–0 home win over Panetolikos on 20 December. AEK’s most recent reported league match was a 0–0 draw away to Aris, so the visitors arrive with a recent clean sheet but without the same attacking momentum.</p></div>
@@ -105,5 +119,25 @@ function addArchivedPreviews(){
  const anchor=document.getElementById("featured-insight");anchor?.insertAdjacentElement("afterend",second);second.insertAdjacentElement("beforebegin",first);
  const note=document.createElement("p");note.style.margin="0 24px 24px";note.textContent="MatchInsider’s 19 December edition was checked. Its lead angle is the Premier League festive race and Arsenal–Manchester United; these previews use different competitions, match-specific tactical questions and original wording.";second.appendChild(note);
 }
-function updateStaticInsightBlocks(){document.title="AI Sports Insights | Betforecast.ai";const set=(q,v)=>{const e=document.querySelector(q);if(e)e.textContent=v};set(".insights-hero-left .hero-badge","AI Sports Insights · 23 Dec 2026");set(".insights-hero-left h1","Two original previews built from verified match information");set(".insights-hero-left p","Facts, form, availability uncertainty and tactical scenarios are separated from prediction. Missing metrics stay unavailable.");set(".insights-hero-card h3","Olympiacos vs AEK Athens");set(".insights-hero-card .ai-text","Greek Super League · 23 December · 20:00 EET.");set(".insights-hero-card .mini-label","Next featured match");set(".insights-hero-card .mini-tag","Verified fixture");set("#featured-insight .panel-head h2","Featured verified match context");set(".featured-main-card .insight-kicker","Greek Super League · Matchday 13");set(".featured-main-card h3","Olympiacos vs AEK Athens");set(".featured-main-card .featured-meta","23 December 2026 · 20:00 EET");set(".confidence-pill","Verified");set(".insight-summary h4","What is confirmed");set(".insight-summary p","Official date, venue and kick-off are confirmed. Olympiacos arrive from a 4–0 home win; final line-ups remain pending.");[".insights-hero-card .probabilities",".insights-hero-card .probability-bar",".featured-prob-grid",".featured-long-bar"].forEach(q=>{const e=document.querySelector(q);if(e)e.style.display="none"});const tags=document.querySelector(".factor-tags");if(tags)tags.innerHTML="<span>Greek derby</span><span>Karaiskakis</span><span>20:00 EET</span><span>No invented odds</span>";const stats=document.querySelectorAll(".mini-stat-card"),vals=[["Status","Upcoming"],["Kick-off","20:00 EET"],["Source","Olympiacos / league"]];stats.forEach((card,i)=>{if(!vals[i])return;const a=card.querySelector("span"),b=card.querySelector("strong");if(a)a.textContent=vals[i][0];if(b)b.textContent=vals[i][1]})}
-document.addEventListener("DOMContentLoaded",()=>{updateStaticInsightBlocks();addArchivedPreviews();addArchivedDec21Previews();addArchivedDec22Previews();addEditorialPreviews();const c=document.getElementById("insights-cards");if(!c)return;c.innerHTML="";insightsMatches.forEach(item=>{const card=document.createElement("article");card.className="insight-card";card.innerHTML=`<div class="insight-card-cover"></div><div class="insight-card-body"><div class="league">${item.league}</div><h3>${item.match}</h3><p>${item.summary}</p><div class="insight-card-bottom"><span class="insight-small-pill">${item.tip}</span><span class="insight-small-score">${item.score}</span></div></div>`;c.appendChild(card)})});
+function addEditorialPreviews(){
+ if(document.getElementById("preview-raja-wydad"))return;
+ const first=previewSection("preview-raja-wydad","Raja vs Wydad: the first pass under derby pressure","24 Dec · 20:00 EET",`
+ <div><h3>Confirmed facts and recent form</h3><p>The Botola Pro derby takes place at Stade Mohammed V. In December league play, Raja lost 3–2 to CODM Meknès on 12 December. Wydad won 3–1 at Zemamra on 6 December and drew 0–0 with Maghreb Fès on 13 December. That away win shows they can produce chances away from their designated home end, but both sides had a player sent off in that match, so it is a poor template for eleven against eleven.</p></div>
+ <div><h3>Availability and venue</h3><p>Morocco World News reports that Raja defender Bouchaib Arrasi will serve a suspension after his dismissal following the CODM match. The exact replacement and both starting elevens remain unconfirmed. Radio Mars reports that admission is restricted to Raja supporters for this meeting. The venue is familiar to both clubs, so the crowd is a more meaningful distinction than travel or familiarity with the pitch.</p></div>
+ <div><h3>Tactical matchup</h3><p>Watch the pass immediately after a Raja centre-back receives facing his own goal. If Wydad can close the inside outlet while still covering the flank, Raja may be forced long into contested second balls. If the replacement defender can instead find a midfielder on the half-turn, Wydad’s first line is suddenly behind the play and Raja can attack before the defence is set. The opening few possessions should show which route is available.</p></div>
+ <div><h3>Likely scenario</h3><p>A Raja side backed by the crowd may try to play quickly early on. Wydad have reason to press selectively rather than give up the space behind their midfield on every possession. A first goal, an early booking for a defender, or a switch to an extra midfielder would change the balance.</p></div>
+ <div><h3>Editorial prediction</h3><p>A tight game looks more plausible than either side dominating for long spells. The draw is a credible baseline; the key exception is if one team repeatedly wins the second ball near the other’s box.</p></div>
+ <p><strong>Sources:</strong> <a href="https://prod-media.frmf.ma/media/DEC-14-20-D%C3%A9signation-Globale-6b251b32c5f72549265563.pdf">FRMF match appointments</a> · <a href="https://www.fotmob.com/en-GB/matches/raja-casablanca-vs-wydad-casablanca/9kgp05k">FotMob match centre</a> · <a href="https://darbah.com/en/match/cr-khemis-zemamra-vs-wydad-ac-1651750/">December results</a> · <a href="https://www.moroccoworldnews.com/2026/12/352389/botola-pro-raja-lose-arrasi-for-casablanca-derby-against-wydad/">Arrasi report</a> · <a href="https://radiomars.ma/fr/?p=9445">Radio Mars</a>.</p>`);
+ const second=previewSection("preview-villa-leeds","Aston Villa vs Leeds: can Leeds take their second-ball game on the road?","26 Dec · 14:30 EET",`
+ <div><h3>Confirmed facts and recent form</h3><p>Aston Villa host Leeds at Villa Park on Boxing Day at 12:30 GMT / 14:30 EET. Between 12 and 21 December, Villa won 6–0 away at Coventry and 2–0 away at Chelsea; the latter took their unbeaten league run to 12. Leeds drew 0–0 away at Liverpool on 12 December and beat Fulham 3–0 at Elland Road on 19 December. That was Leeds’ fourth straight home league win, but Fulham’s red card shortly before half-time limits what the score tells us about this away trip.</p></div>
+ <div><h3>Availability and selection</h3><p>Villa’s report confirms João Gomes was dismissed for a second booking at Chelsea; he is expected to miss this league match under the standard suspension. Alysson’s separate straight red was overturned during that game. The clubs’ final elevens and a complete fresh availability list were not confirmed at publication.</p></div>
+ <div><h3>Tactical matchup</h3><p>Villa’s two goals at Chelsea came before the dismissal, each with Johan Manzambi supplying Alysson. That partnership makes a useful reference for how Villa can punish a disorganised midfield. For Leeds, Dominic Calvert-Lewin gives the first forward pass an obvious target, but the next touch is the bigger question: if Leeds’ midfield win the knock-downs, their away attack will be able to stay high. If Villa take those second balls, Manzambi can receive before Leeds reset.</p></div>
+ <div><h3>Likely scenario</h3><p>Villa should have longer spells with the ball at home. Leeds’ draw at Anfield is a reminder that they can stay in a game without needing a shootout. Villa’s midfield pairing, Leeds’ support around Calvert-Lewin and the first goal can all move the match away from that script.</p></div>
+ <div><h3>Editorial prediction</h3><p>A narrow lean to Villa on home advantage, not a call for a comfortable win. If Leeds win the second-ball battle, a draw is a credible outcome.</p></div>
+ <p><strong>Sources:</strong> <a href="https://www.premierleague.com/en/news/4713230">Premier League festive schedule</a> · <a href="https://www.avfc.co.uk/news/2026/december/21/report-chelsea-0-2-aston-villa">Villa at Chelsea</a> · <a href="https://www.avfc.co.uk/news/2026/december/13/report-coventry-city-0-6-aston-villa/">Villa at Coventry</a> · <a href="https://www.premierleague.com/en/news/4798163/matchweek-16-saturday-what-we-learned/">Leeds–Fulham analysis</a> · <a href="https://www.premierleague.com/en/news/4790953/key-talking-points-from-saturdays-matches/">Matchweek 15 coverage</a>.</p>`);
+ const anchor=document.getElementById("featured-insight");
+ if(anchor){anchor.insertAdjacentElement("afterend",second);second.insertAdjacentElement("beforebegin",first);}
+}
+
+function updateStaticInsightBlocks(){document.title="AI Sports Insights | Betforecast.ai";const set=(q,v)=>{const e=document.querySelector(q);if(e)e.textContent=v};set(".insights-hero-left .hero-badge","AI Sports Insights · 24 Dec 2026");set(".insights-hero-left h1","Two original previews built from verified match information");set(".insights-hero-left p","Facts, form, availability uncertainty and tactical scenarios are separated from prediction. Missing metrics stay unavailable.");set(".insights-hero-card h3","Raja Casablanca vs Wydad Casablanca");set(".insights-hero-card .ai-text","Botola Pro · 24 December · 20:00 EET.");set(".insights-hero-card .mini-label","Next featured match");set(".insights-hero-card .mini-tag","Verified fixture");set("#featured-insight .panel-head h2","Featured verified match context");set(".featured-main-card .insight-kicker","Botola Pro · Matchday 11");set(".featured-main-card h3","Raja Casablanca vs Wydad Casablanca");set(".featured-main-card .featured-meta","24 December 2026 · 20:00 EET");set(".confidence-pill","Verified");set(".insight-summary h4","What is confirmed");set(".insight-summary p","The derby is scheduled at Stade Mohammed V. Raja defender Bouchaib Arrasi is reported suspended; official line-ups remain pending.");[".insights-hero-card .probabilities",".insights-hero-card .probability-bar",".featured-prob-grid",".featured-long-bar"].forEach(q=>{const e=document.querySelector(q);if(e)e.style.display="none"});const tags=document.querySelector(".factor-tags");if(tags)tags.innerHTML="<span>Casablanca derby</span><span>Stade Mohammed V</span><span>20:00 EET</span><span>No invented odds</span>";const stats=document.querySelectorAll(".mini-stat-card"),vals=[["Status","Upcoming"],["Kick-off","20:00 EET"],["Source","FRMF / match centre"]];stats.forEach((card,i)=>{if(!vals[i])return;const a=card.querySelector("span"),b=card.querySelector("strong");if(a)a.textContent=vals[i][0];if(b)b.textContent=vals[i][1]})}
+document.addEventListener("DOMContentLoaded",()=>{updateStaticInsightBlocks();addArchivedPreviews();addArchivedDec21Previews();addArchivedDec22Previews();addArchivedDec23Previews();addEditorialPreviews();const c=document.getElementById("insights-cards");if(!c)return;c.innerHTML="";insightsMatches.forEach(item=>{const card=document.createElement("article");card.className="insight-card";card.innerHTML=`<div class="insight-card-cover"></div><div class="insight-card-body"><div class="league">${item.league}</div><h3>${item.match}</h3><p>${item.summary}</p><div class="insight-card-bottom"><span class="insight-small-pill">${item.tip}</span><span class="insight-small-score">${item.score}</span></div></div>`;c.appendChild(card)})});

@@ -29,7 +29,7 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   });
 
-  fetch("/data/standings.json?v=20261223a", { cache: "no-store" })
+  fetch("/data/standings.json?v=20261224a", { cache: "no-store" })
     .then(function (response) { if (!response.ok) throw new Error("Standings unavailable"); return response.json(); })
     .then(function (payload) {
       leagues = Array.isArray(payload) ? payload : (payload.leagues || []);
@@ -63,9 +63,9 @@ document.addEventListener("DOMContentLoaded", function () {
   }
   function renderTable(rows) {
     if (!rows.length) { tableWrap.innerHTML = '<div class="standings-empty">This league table is being refreshed.</div>'; return; }
-    tableWrap.innerHTML = '<div class="standings-table-head"><div>#</div><div>Team</div><div>P</div><div>W</div><div>D</div><div>L</div><div>GF-GA</div><div>Pts</div><div>Form</div></div>' + rows.map(function (row) {
+    tableWrap.innerHTML = '<div class="standings-table-head"><div>#</div><div>Team</div><div>P</div><div>W</div><div>D</div><div>L</div><div>GD</div><div>Pts</div><div>Form</div></div>' + rows.map(function (row) {
       const form = (row.form || []).map(function (value) { const cls = value === "W" ? "form-win" : value === "D" ? "form-draw" : "form-loss"; return '<span class="'+cls+'">'+value+'</span>'; }).join("");
-      return '<div class="standings-row zone-'+(row.zone || "safe")+'"><div class="standings-cell standings-pos">'+row.pos+'</div><div class="standings-cell standings-team"><span class="standings-zone-line"></span><span class="standings-team-name">'+row.team+'</span></div><div class="standings-cell">'+row.played+'</div><div class="standings-cell">'+row.wins+'</div><div class="standings-cell">'+row.draws+'</div><div class="standings-cell">'+row.losses+'</div><div class="standings-cell">'+row.gf+'-'+row.ga+'</div><div class="standings-cell standings-points">'+row.points+'</div><div class="standings-cell standings-form">'+form+'</div></div>';
+      return '<div class="standings-row zone-'+(row.zone || "safe")+'"><div class="standings-cell standings-pos">'+row.pos+'</div><div class="standings-cell standings-team"><span class="standings-zone-line"></span><span class="standings-team-name">'+row.team+'</span></div><div class="standings-cell">'+row.played+'</div><div class="standings-cell">'+row.wins+'</div><div class="standings-cell">'+row.draws+'</div><div class="standings-cell">'+row.losses+'</div><div class="standings-cell">'+(row.gd ?? (row.gf - row.ga))+'</div><div class="standings-cell standings-points">'+row.points+'</div><div class="standings-cell standings-form">'+form+'</div></div>';
     }).join("");
   }
   function renderMatches(wrap, matches, empty) {

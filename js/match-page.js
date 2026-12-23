@@ -1,61 +1,300 @@
 const GLOBAL_MATCH_RADAR = [
   {
+    "id": "raja-wydad-dec24",
+    "home": "Raja Casablanca",
+    "away": "Wydad Casablanca",
+    "competition": "Botola Pro",
+    "stage": "Matchday 11 · Casablanca derby",
+    "date": "24 Dec",
+    "sourceUrl": "https://www.fotmob.com/en-GB/matches/raja-casablanca-vs-wydad-casablanca/9kgp05k",
+    "stadium": "Stade Mohammed V",
+    "type": "event",
+    "sport": "Football",
+    "title": "Raja Casablanca vs Wydad Casablanca",
+    "time": "20:00 EET",
+    "kickoff": "2026-12-24T20:00:00+02:00",
+    "status": "Featured",
+    "featured": true,
+    "signals": [
+      "Matchday 11 · Casablanca derby · 20:00 EET",
+      "Stade Mohammed V",
+      "Starting line-ups not yet confirmed"
+    ]
+  },
+  {
+    "id": "gaziantep-balikesir-dec24",
+    "home": "Gaziantep FK",
+    "away": "Balıkesirspor",
+    "competition": "Turkish Cup",
+    "stage": "Fifth round",
+    "date": "24 Dec",
+    "sourceUrl": "https://www.tff.org/default.aspx?pageID=598",
+    "stadium": "Fifth round",
+    "type": "event",
+    "sport": "Football",
+    "title": "Gaziantep FK vs Balıkesirspor",
+    "time": "12:00 EET",
+    "kickoff": "2026-12-24T12:00:00+02:00",
+    "status": "Upcoming",
+    "featured": false,
+    "signals": [
+      "Fifth round · 12:00 EET",
+      "Federation schedule",
+      "Starting line-ups not yet confirmed"
+    ]
+  },
+  {
+    "id": "keciorengucu-kocaeli-dec24",
+    "home": "Keçiörengücü",
+    "away": "Kocaelispor",
+    "competition": "Turkish Cup",
+    "stage": "Fifth round",
+    "date": "24 Dec",
+    "sourceUrl": "https://www.tff.org/default.aspx?pageID=598",
+    "stadium": "Fifth round",
+    "type": "event",
+    "sport": "Football",
+    "title": "Keçiörengücü vs Kocaelispor",
+    "time": "14:00 EET",
+    "kickoff": "2026-12-24T14:00:00+02:00",
+    "status": "Upcoming",
+    "featured": false,
+    "signals": [
+      "Fifth round · 14:00 EET",
+      "Federation schedule",
+      "Starting line-ups not yet confirmed"
+    ]
+  },
+  {
+    "id": "goztepe-corum-dec24",
+    "home": "Göztepe",
+    "away": "Çorum FK",
+    "competition": "Turkish Cup",
+    "stage": "Fifth round",
+    "date": "24 Dec",
+    "sourceUrl": "https://www.tff.org/default.aspx?pageID=598",
+    "stadium": "Fifth round",
+    "type": "event",
+    "sport": "Football",
+    "title": "Göztepe vs Çorum FK",
+    "time": "16:00 EET",
+    "kickoff": "2026-12-24T16:00:00+02:00",
+    "status": "Upcoming",
+    "featured": false,
+    "signals": [
+      "Fifth round · 16:00 EET",
+      "Federation schedule",
+      "Starting line-ups not yet confirmed"
+    ]
+  },
+  {
+    "id": "trabzonspor-sebat-dec24",
+    "home": "Trabzonspor",
+    "away": "Sebat Spor",
+    "competition": "Turkish Cup",
+    "stage": "Fifth round",
+    "date": "24 Dec",
+    "sourceUrl": "https://www.tff.org/default.aspx?pageID=598",
+    "stadium": "Papara Park",
+    "type": "event",
+    "sport": "Football",
+    "title": "Trabzonspor vs Sebat Spor",
+    "time": "18:00 EET",
+    "kickoff": "2026-12-24T18:00:00+02:00",
+    "status": "Upcoming",
+    "featured": false,
+    "signals": [
+      "Fifth round · 18:00 EET",
+      "Papara Park",
+      "Starting line-ups not yet confirmed"
+    ]
+  },
+  {
+    "id": "besiktas-eskisehir-dec24",
+    "home": "Beşiktaş",
+    "away": "Eskişehirspor",
+    "competition": "Turkish Cup",
+    "stage": "Fifth round",
+    "date": "24 Dec",
+    "sourceUrl": "https://www.tff.org/default.aspx?pageID=598",
+    "stadium": "Tüpraş Stadyumu",
+    "type": "event",
+    "sport": "Football",
+    "title": "Beşiktaş vs Eskişehirspor",
+    "time": "19:30 EET",
+    "kickoff": "2026-12-24T19:30:00+02:00",
+    "status": "Upcoming",
+    "featured": false,
+    "signals": [
+      "Fifth round · 19:30 EET",
+      "Tüpraş Stadyumu",
+      "Starting line-ups not yet confirmed"
+    ]
+  },
+  {
+    "id": "ceramica-al-ahly-dec24",
+    "home": "Ceramica Cleopatra",
+    "away": "Al Ahly",
+    "competition": "Egyptian Premier League",
+    "stage": "Matchday 12",
+    "date": "24 Dec",
+    "sourceUrl": "https://www.tntsports.co.uk/football/nile-league/2026-2027/ceramica-cleopatra-fc-al-ahly_mtc21932826/live.shtml",
+    "stadium": "Osman Ahmed Osman Stadium",
+    "type": "event",
+    "sport": "Football",
+    "title": "Ceramica Cleopatra vs Al Ahly",
+    "time": "20:00 EET",
+    "kickoff": "2026-12-24T20:00:00+02:00",
+    "status": "Upcoming",
+    "featured": false,
+    "signals": [
+      "Matchday 12 · 20:00 EET",
+      "Osman Ahmed Osman Stadium",
+      "Starting line-ups not yet confirmed"
+    ]
+  },
+  {
+    "id": "villa-leeds-dec26",
+    "home": "Aston Villa",
+    "away": "Leeds United",
+    "competition": "Premier League",
+    "stage": "Matchweek 17",
+    "date": "26 Dec",
+    "sourceUrl": "https://www.premierleague.com/en/news/4713230",
+    "stadium": "Villa Park",
+    "type": "event",
+    "sport": "Football",
+    "title": "Aston Villa vs Leeds United",
+    "time": "14:30 EET",
+    "kickoff": "2026-12-26T14:30:00+02:00",
+    "status": "Upcoming",
+    "featured": false,
+    "signals": [
+      "Matchweek 17 · 14:30 EET",
+      "Villa Park",
+      "Starting line-ups not yet confirmed"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t7.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t2.png"
+  },
+  {
+    "id": "newcastle-man-city-dec26",
+    "home": "Newcastle United",
+    "away": "Manchester City",
+    "competition": "Premier League",
+    "stage": "Matchweek 17",
+    "date": "26 Dec",
+    "sourceUrl": "https://www.premierleague.com/en/news/4713230",
+    "stadium": "St. James’ Park",
+    "type": "event",
+    "sport": "Football",
+    "title": "Newcastle United vs Manchester City",
+    "time": "22:00 EET",
+    "kickoff": "2026-12-26T22:00:00+02:00",
+    "status": "Upcoming",
+    "featured": false,
+    "signals": [
+      "Matchweek 17 · 22:00 EET",
+      "St. James’ Park",
+      "Starting line-ups not yet confirmed"
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t4.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t43.png"
+  },
+  {
     "id": "olympiacos-aek-dec23",
     "home": "Olympiacos",
     "away": "AEK Athens",
-    "time": "20:00 EET",
-    "date": "23 Dec",
     "competition": "Greek Super League",
-    "stage": "Postponed Matchday 13 fixture",
-    "status": "Featured",
-    "featured": true,
+    "stage": "Matchday 13",
+    "date": "23 Dec",
+    "sourceUrl": "https://www.sofascore.com/football/match/aek-athens-olympiacos-fc/Vobsapb",
+    "stadium": "Georgios Karaiskakis Stadium",
     "type": "event",
     "sport": "Football",
     "title": "Olympiacos vs AEK Athens",
+    "time": "FT",
+    "status": "Result",
+    "featured": false,
+    "homeScore": "1",
+    "awayScore": "1",
+    "projectedScore": "1–1",
+    "confidenceLabel": "Full time",
+    "btts": "Full time",
     "signals": [
-      "Official Olympiacos fixture",
-      "Kick-off 20:00 EET at Georgios Karaiskakis Stadium",
-      "Olympiacos beat Panetolikos 4–0 on 20 December",
-      "Official final line-ups remain pending"
+      "Lazaros Rota equalised in the seventh minute of second-half stoppage time."
     ]
   },
   {
     "id": "al-ahli-al-nassr-dec23",
     "home": "Al-Ahli",
     "away": "Al-Nassr",
-    "time": "18:00 EET",
-    "date": "23 Dec",
     "competition": "Saudi Super Cup",
     "stage": "Final",
-    "status": "Preview",
-    "featured": false,
+    "date": "23 Dec",
+    "sourceUrl": "https://www.reuters.com/sports/soccer/ronaldo-strikes-al-nassr-win-saudi-super-cup-2026-12-23/",
+    "stadium": "Jaber Al-Ahmad International Stadium",
     "type": "event",
     "sport": "Football",
     "title": "Al-Ahli vs Al-Nassr",
+    "time": "FT",
+    "status": "Result",
+    "featured": false,
+    "homeScore": "1",
+    "awayScore": "3",
+    "projectedScore": "1–3",
+    "confidenceLabel": "Full time",
+    "btts": "Full time",
     "signals": [
-      "Official Saudi Super Cup final",
-      "Kick-off 18:00 EET (19:00 local) at Jaber International Stadium, Kuwait",
-      "Al-Ahli beat Al-Qadsiah 2–0; Al-Nassr beat Al-Kholood 2–0",
-      "Official final line-ups remain pending"
+      "Cristiano Ronaldo’s penalty restored the lead before Sadio Mané sealed the win."
+    ]
+  },
+  {
+    "id": "galatasaray-mus-dec23",
+    "home": "Galatasaray",
+    "away": "Muş Spor",
+    "competition": "Turkish Cup",
+    "stage": "Fifth round",
+    "date": "23 Dec",
+    "sourceUrl": "https://www.galatasaray.org/haber/futbol/turkiye-kupasi/galatasaray-7-0-mus-spor/61710",
+    "stadium": "Rams Esenler Erokspor Stadium",
+    "type": "event",
+    "sport": "Football",
+    "title": "Galatasaray vs Muş Spor",
+    "time": "FT",
+    "status": "Result",
+    "featured": false,
+    "homeScore": "7",
+    "awayScore": "0",
+    "projectedScore": "7–0",
+    "confidenceLabel": "Full time",
+    "btts": "Full time",
+    "signals": [
+      "Galatasaray advanced to the next round."
     ]
   },
   {
     "id": "sporting-estoril-dec22",
     "home": "Sporting CP",
     "away": "Estoril Praia",
-    "time": "In progress",
-    "date": "22 Dec",
     "competition": "Liga Portugal",
     "stage": "Matchweek 15",
-    "status": "Live",
-    "featured": false,
+    "date": "22 Dec",
+    "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/portuguese-primeira-liga/sporting-cp/estoril-praia/597229",
+    "stadium": "Estádio José Alvalade",
     "type": "event",
     "sport": "Football",
     "title": "Sporting CP vs Estoril Praia",
+    "time": "FT",
+    "status": "Result",
+    "featured": false,
+    "homeScore": "3",
+    "awayScore": "1",
+    "projectedScore": "3–1",
+    "confidenceLabel": "Full time",
+    "btts": "Full time",
     "signals": [
-      "Match started at 22:45 EET",
-      "Final score was not yet confirmed at the update cut-off",
-      "Result will move to the archive only after reliable confirmation"
+      "Sporting turned a half-time deficit into a 3–1 win."
     ]
   },
   {
@@ -11102,7 +11341,7 @@ function renderEvent(event){
 }
 async function findArchivedEvent(matchId) {
   try {
-    const response = await fetch("/data/home-schedule.json");
+    const response = await fetch("/data/home-schedule.json?v=20261224a", { cache: "no-store" });
     if (!response.ok) return;
     const { events } = await response.json();
     return events.find((event) => (
@@ -11149,7 +11388,7 @@ async function loadMatchPage() {
     ? GLOBAL_MATCH_RADAR.find((item) => normalizeAlias(item.id) === matchId)
     : GLOBAL_MATCH_RADAR[0];
 
-  if (event) {
+  if (event && !/^(?:olympiacos-aek-dec23|al-ahli-al-nassr-dec23|galatasaray-mus-dec23|sporting-estoril-dec22)$/.test(event.id)) {
     renderEvent(event);
     document.title = `${event.home} vs ${event.away} | Betforecast.ai`;
     return;
@@ -11158,6 +11397,6 @@ async function loadMatchPage() {
   const main = document.querySelector("main");
   main.setAttribute("aria-busy", "true");
   main.replaceChildren();
-  renderArchivePage(main, matchId ? await findArchivedEvent(matchId) : undefined);
+  renderArchivePage(main, event || (matchId ? await findArchivedEvent(matchId) : undefined));
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",loadMatchPage);else loadMatchPage();
