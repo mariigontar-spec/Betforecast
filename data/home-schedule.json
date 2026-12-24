@@ -1,7 +1,253 @@
 {
-  "updatedAt": "2026-12-24T00:01:00+02:00",
-  "featuredId": "raja-wydad-dec24",
+  "updatedAt": "2026-12-25T00:01:00+02:00",
+  "featuredId": "shabab-al-wahda-dec25",
   "events": [
+    {
+      "id": "shabab-al-wahda-dec25",
+      "home": "Shabab Al Ahli",
+      "away": "Al Wahda",
+      "date": "25 Dec",
+      "kickoff": "2026-12-25T17:35:00+02:00",
+      "time": "17:35 EET",
+      "competition": "UAE Pro League",
+      "sport": "Football",
+      "sourceUrl": "https://www.uaeproleague.ae/en/fixtures",
+      "stadium": "Rashid Stadium",
+      "type": "event",
+      "title": "Shabab Al Ahli vs Al Wahda",
+      "stage": "Matchweek 12",
+      "status": "Featured",
+      "featured": true,
+      "signals": [
+        "Official UAE Pro League schedule",
+        "Rashid Stadium",
+        "25 December · 17:35 EET"
+      ]
+    },
+    {
+      "id": "eagles-texans-dec25",
+      "home": "Philadelphia Eagles",
+      "away": "Houston Texans",
+      "date": "25 Dec",
+      "kickoff": "2026-12-25T03:15:00+02:00",
+      "time": "03:15 EET",
+      "competition": "NFL",
+      "sport": "American football",
+      "sourceUrl": "https://www.nfl.com/schedules/2026/by-week/week-16",
+      "type": "event",
+      "title": "Philadelphia Eagles vs Houston Texans",
+      "stage": "Week 16",
+      "status": "Upcoming",
+      "featured": false,
+      "signals": [
+        "Official NFL schedule",
+        "25 December · 03:15 EET"
+      ]
+    },
+    {
+      "id": "al-jazira-al-dhafra-dec25",
+      "home": "Al Jazira",
+      "away": "Al Dhafra",
+      "date": "25 Dec",
+      "kickoff": "2026-12-25T14:50:00+02:00",
+      "time": "14:50 EET",
+      "competition": "UAE Pro League",
+      "sport": "Football",
+      "sourceUrl": "https://www.uaeproleague.ae/en/fixtures",
+      "stadium": "Mohammad bin Zayed Stadium",
+      "type": "event",
+      "title": "Al Jazira vs Al Dhafra",
+      "stage": "Matchweek 12",
+      "status": "Upcoming",
+      "featured": false,
+      "signals": [
+        "Official UAE Pro League schedule",
+        "Mohammad bin Zayed Stadium",
+        "25 December · 14:50 EET"
+      ]
+    },
+    {
+      "id": "knicks-spurs-dec25",
+      "home": "New York Knicks",
+      "away": "San Antonio Spurs",
+      "date": "25 Dec",
+      "kickoff": "2026-12-25T19:00:00+02:00",
+      "time": "19:00 EET",
+      "competition": "NBA",
+      "sport": "Basketball",
+      "sourceUrl": "https://www.nba.com/christmas/schedule",
+      "type": "event",
+      "title": "New York Knicks vs San Antonio Spurs",
+      "stage": "Christmas Day schedule",
+      "status": "Upcoming",
+      "featured": false,
+      "signals": [
+        "Official NBA schedule",
+        "25 December · 19:00 EET"
+      ]
+    },
+    {
+      "id": "bears-packers-dec25",
+      "home": "Chicago Bears",
+      "away": "Green Bay Packers",
+      "date": "25 Dec",
+      "kickoff": "2026-12-25T20:00:00+02:00",
+      "time": "20:00 EET",
+      "competition": "NFL",
+      "sport": "American football",
+      "sourceUrl": "https://www.nfl.com/schedules/2026/by-week/week-16",
+      "type": "event",
+      "title": "Chicago Bears vs Green Bay Packers",
+      "stage": "Week 16",
+      "status": "Upcoming",
+      "featured": false,
+      "signals": [
+        "Official NFL schedule",
+        "25 December · 20:00 EET"
+      ]
+    },
+    {
+      "id": "celtics-heat-dec25",
+      "home": "Boston Celtics",
+      "away": "Miami Heat",
+      "date": "25 Dec",
+      "kickoff": "2026-12-25T21:30:00+02:00",
+      "time": "21:30 EET",
+      "competition": "NBA",
+      "sport": "Basketball",
+      "sourceUrl": "https://www.nba.com/christmas/schedule",
+      "type": "event",
+      "title": "Boston Celtics vs Miami Heat",
+      "stage": "Christmas Day schedule",
+      "status": "Upcoming",
+      "featured": false,
+      "signals": [
+        "Official NBA schedule",
+        "25 December · 21:30 EET"
+      ]
+    },
+    {
+      "id": "broncos-bills-dec25",
+      "home": "Denver Broncos",
+      "away": "Buffalo Bills",
+      "date": "25 Dec",
+      "kickoff": "2026-12-25T23:30:00+02:00",
+      "time": "23:30 EET",
+      "competition": "NFL",
+      "sport": "American football",
+      "sourceUrl": "https://www.nfl.com/schedules/2026/by-week/week-16",
+      "type": "event",
+      "title": "Denver Broncos vs Buffalo Bills",
+      "stage": "Week 16",
+      "status": "Upcoming",
+      "featured": false,
+      "signals": [
+        "Official NFL schedule",
+        "25 December · 23:30 EET"
+      ]
+    },
+    {
+      "id": "lakers-sixers-dec26",
+      "home": "Los Angeles Lakers",
+      "away": "Philadelphia 76ers",
+      "date": "26 Dec",
+      "kickoff": "2026-12-26T00:00:00+02:00",
+      "time": "00:00 EET",
+      "competition": "NBA",
+      "sport": "Basketball",
+      "sourceUrl": "https://www.nba.com/christmas/schedule",
+      "type": "event",
+      "title": "Los Angeles Lakers vs Philadelphia 76ers",
+      "stage": "Christmas Day schedule",
+      "status": "Upcoming",
+      "featured": false,
+      "signals": [
+        "Official NBA schedule",
+        "26 December · 00:00 EET"
+      ]
+    },
+    {
+      "id": "timberwolves-thunder-dec26",
+      "home": "Minnesota Timberwolves",
+      "away": "Oklahoma City Thunder",
+      "date": "26 Dec",
+      "kickoff": "2026-12-26T03:00:00+02:00",
+      "time": "03:00 EET",
+      "competition": "NBA",
+      "sport": "Basketball",
+      "sourceUrl": "https://www.nba.com/christmas/schedule",
+      "type": "event",
+      "title": "Minnesota Timberwolves vs Oklahoma City Thunder",
+      "stage": "Christmas Day schedule",
+      "status": "Upcoming",
+      "featured": false,
+      "signals": [
+        "Official NBA schedule",
+        "26 December · 03:00 EET"
+      ]
+    },
+    {
+      "id": "seahawks-rams-dec26",
+      "home": "Seattle Seahawks",
+      "away": "Los Angeles Rams",
+      "date": "26 Dec",
+      "kickoff": "2026-12-26T03:15:00+02:00",
+      "time": "03:15 EET",
+      "competition": "NFL",
+      "sport": "American football",
+      "sourceUrl": "https://www.nfl.com/schedules/2026/by-week/week-16",
+      "type": "event",
+      "title": "Seattle Seahawks vs Los Angeles Rams",
+      "stage": "Week 16",
+      "status": "Upcoming",
+      "featured": false,
+      "signals": [
+        "Official NFL schedule",
+        "26 December · 03:15 EET"
+      ]
+    },
+    {
+      "id": "warriors-nuggets-dec26",
+      "home": "Golden State Warriors",
+      "away": "Denver Nuggets",
+      "date": "26 Dec",
+      "kickoff": "2026-12-26T05:30:00+02:00",
+      "time": "05:30 EET",
+      "competition": "NBA",
+      "sport": "Basketball",
+      "sourceUrl": "https://www.nba.com/christmas/schedule",
+      "type": "event",
+      "title": "Golden State Warriors vs Denver Nuggets",
+      "stage": "Christmas Day schedule",
+      "status": "Upcoming",
+      "featured": false,
+      "signals": [
+        "Official NBA schedule",
+        "26 December · 05:30 EET"
+      ]
+    },
+    {
+      "id": "hull-liverpool-dec26",
+      "home": "Hull City",
+      "away": "Liverpool",
+      "date": "26 Dec",
+      "kickoff": "2026-12-26T19:30:00+02:00",
+      "time": "19:30 EET",
+      "competition": "Premier League",
+      "sport": "Football",
+      "sourceUrl": "https://www.premierleague.com/en/news/4713230",
+      "stadium": "MKM Stadium",
+      "type": "event",
+      "title": "Hull City vs Liverpool",
+      "stage": "Matchweek 17",
+      "status": "Upcoming",
+      "featured": false,
+      "signals": [
+        "Official Premier League schedule",
+        "MKM Stadium",
+        "26 December · 19:30 EET"
+      ]
+    },
     {
       "id": "raja-wydad-dec24",
       "home": "Raja Casablanca",
@@ -9,130 +255,20 @@
       "competition": "Botola Pro",
       "stage": "Matchday 11 · Casablanca derby",
       "date": "24 Dec",
-      "sourceUrl": "https://www.fotmob.com/en-GB/matches/raja-casablanca-vs-wydad-casablanca/9kgp05k",
+      "sourceUrl": "https://lematin.ma/sports/botola-le-raja-arrache-une-precieuse-victoire-face-au-wydad/382929",
       "stadium": "Stade Mohammed V",
       "type": "event",
       "sport": "Football",
       "title": "Raja Casablanca vs Wydad Casablanca",
-      "time": "20:00 EET",
+      "time": "FT",
       "kickoff": "2026-12-24T20:00:00+02:00",
-      "status": "Featured",
-      "featured": true,
-      "signals": [
-        "Matchday 11 · Casablanca derby · 20:00 EET",
-        "Stade Mohammed V",
-        "Starting line-ups not yet confirmed"
-      ]
-    },
-    {
-      "id": "gaziantep-balikesir-dec24",
-      "home": "Gaziantep FK",
-      "away": "Balıkesirspor",
-      "competition": "Turkish Cup",
-      "stage": "Fifth round",
-      "date": "24 Dec",
-      "sourceUrl": "https://www.tff.org/default.aspx?pageID=598",
-      "stadium": "Fifth round",
-      "type": "event",
-      "sport": "Football",
-      "title": "Gaziantep FK vs Balıkesirspor",
-      "time": "12:00 EET",
-      "kickoff": "2026-12-24T12:00:00+02:00",
-      "status": "Upcoming",
+      "status": "Result",
       "featured": false,
       "signals": [
-        "Fifth round · 12:00 EET",
-        "Federation schedule",
-        "Starting line-ups not yet confirmed"
-      ]
-    },
-    {
-      "id": "keciorengucu-kocaeli-dec24",
-      "home": "Keçiörengücü",
-      "away": "Kocaelispor",
-      "competition": "Turkish Cup",
-      "stage": "Fifth round",
-      "date": "24 Dec",
-      "sourceUrl": "https://www.tff.org/default.aspx?pageID=598",
-      "stadium": "Fifth round",
-      "type": "event",
-      "sport": "Football",
-      "title": "Keçiörengücü vs Kocaelispor",
-      "time": "14:00 EET",
-      "kickoff": "2026-12-24T14:00:00+02:00",
-      "status": "Upcoming",
-      "featured": false,
-      "signals": [
-        "Fifth round · 14:00 EET",
-        "Federation schedule",
-        "Starting line-ups not yet confirmed"
-      ]
-    },
-    {
-      "id": "goztepe-corum-dec24",
-      "home": "Göztepe",
-      "away": "Çorum FK",
-      "competition": "Turkish Cup",
-      "stage": "Fifth round",
-      "date": "24 Dec",
-      "sourceUrl": "https://www.tff.org/default.aspx?pageID=598",
-      "stadium": "Fifth round",
-      "type": "event",
-      "sport": "Football",
-      "title": "Göztepe vs Çorum FK",
-      "time": "16:00 EET",
-      "kickoff": "2026-12-24T16:00:00+02:00",
-      "status": "Upcoming",
-      "featured": false,
-      "signals": [
-        "Fifth round · 16:00 EET",
-        "Federation schedule",
-        "Starting line-ups not yet confirmed"
-      ]
-    },
-    {
-      "id": "trabzonspor-sebat-dec24",
-      "home": "Trabzonspor",
-      "away": "Sebat Spor",
-      "competition": "Turkish Cup",
-      "stage": "Fifth round",
-      "date": "24 Dec",
-      "sourceUrl": "https://www.tff.org/default.aspx?pageID=598",
-      "stadium": "Papara Park",
-      "type": "event",
-      "sport": "Football",
-      "title": "Trabzonspor vs Sebat Spor",
-      "time": "18:00 EET",
-      "kickoff": "2026-12-24T18:00:00+02:00",
-      "status": "Upcoming",
-      "featured": false,
-      "signals": [
-        "Fifth round · 18:00 EET",
-        "Papara Park",
-        "Starting line-ups not yet confirmed"
-      ]
-    },
-    {
-      "id": "besiktas-eskisehir-dec24",
-      "home": "Beşiktaş",
-      "away": "Eskişehirspor",
-      "competition": "Turkish Cup",
-      "stage": "Fifth round",
-      "date": "24 Dec",
-      "sourceUrl": "https://www.tff.org/default.aspx?pageID=598",
-      "stadium": "Tüpraş Stadyumu",
-      "type": "event",
-      "sport": "Football",
-      "title": "Beşiktaş vs Eskişehirspor",
-      "time": "19:30 EET",
-      "kickoff": "2026-12-24T19:30:00+02:00",
-      "status": "Upcoming",
-      "featured": false,
-      "signals": [
-        "Fifth round · 19:30 EET",
-        "Tüpraş Stadyumu",
-        "Starting line-ups not yet confirmed"
-      ]
+        "Ayoub El Amloud scored the winner from the penalty spot in stoppage time."
+      ],
+      "homeScore": "3",
+      "awayScore": "2"
     },
     {
       "id": "ceramica-al-ahly-dec24",
@@ -141,20 +277,130 @@
       "competition": "Egyptian Premier League",
       "stage": "Matchday 12",
       "date": "24 Dec",
-      "sourceUrl": "https://www.tntsports.co.uk/football/nile-league/2026-2027/ceramica-cleopatra-fc-al-ahly_mtc21932826/live.shtml",
+      "sourceUrl": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=586627",
       "stadium": "Osman Ahmed Osman Stadium",
       "type": "event",
       "sport": "Football",
       "title": "Ceramica Cleopatra vs Al Ahly",
-      "time": "20:00 EET",
+      "time": "FT",
       "kickoff": "2026-12-24T20:00:00+02:00",
-      "status": "Upcoming",
+      "status": "Result",
       "featured": false,
       "signals": [
-        "Matchday 12 · 20:00 EET",
-        "Osman Ahmed Osman Stadium",
-        "Starting line-ups not yet confirmed"
-      ]
+        "Achraf Bencharki scored twice after the break to bring Al Ahly level."
+      ],
+      "homeScore": "2",
+      "awayScore": "2"
+    },
+    {
+      "id": "besiktas-eskisehir-dec24",
+      "home": "Beşiktaş",
+      "away": "Eskişehirspor",
+      "competition": "Turkish Cup",
+      "stage": "Fifth round",
+      "date": "24 Dec",
+      "sourceUrl": "https://www.tff.org/default.aspx?pageID=458",
+      "stadium": "Tüpraş Stadyumu",
+      "type": "event",
+      "sport": "Football",
+      "title": "Beşiktaş vs Eskişehirspor",
+      "time": "FT",
+      "kickoff": "2026-12-24T19:30:00+02:00",
+      "status": "Result",
+      "featured": false,
+      "signals": [
+        "Full-time score confirmed by the Turkish Football Federation."
+      ],
+      "homeScore": "5",
+      "awayScore": "0"
+    },
+    {
+      "id": "trabzonspor-sebat-dec24",
+      "home": "Trabzonspor",
+      "away": "Sebat Spor",
+      "competition": "Turkish Cup",
+      "stage": "Fifth round",
+      "date": "24 Dec",
+      "sourceUrl": "https://www.tff.org/default.aspx?pageID=458",
+      "stadium": "Papara Park",
+      "type": "event",
+      "sport": "Football",
+      "title": "Trabzonspor vs Sebat Spor",
+      "time": "FT",
+      "kickoff": "2026-12-24T18:00:00+02:00",
+      "status": "Result",
+      "featured": false,
+      "signals": [
+        "Full-time score confirmed by the Turkish Football Federation."
+      ],
+      "homeScore": "4",
+      "awayScore": "1"
+    },
+    {
+      "id": "goztepe-corum-dec24",
+      "home": "Göztepe",
+      "away": "Çorum FK",
+      "competition": "Turkish Cup",
+      "stage": "Fifth round",
+      "date": "24 Dec",
+      "sourceUrl": "https://www.tff.org/default.aspx?pageID=458",
+      "stadium": "Fifth round",
+      "type": "event",
+      "sport": "Football",
+      "title": "Göztepe vs Çorum FK",
+      "time": "FT",
+      "kickoff": "2026-12-24T16:00:00+02:00",
+      "status": "Result",
+      "featured": false,
+      "signals": [
+        "Full-time score confirmed by the Turkish Football Federation."
+      ],
+      "homeScore": "0",
+      "awayScore": "1"
+    },
+    {
+      "id": "keciorengucu-kocaeli-dec24",
+      "home": "Keçiörengücü",
+      "away": "Kocaelispor",
+      "competition": "Turkish Cup",
+      "stage": "Fifth round",
+      "date": "24 Dec",
+      "sourceUrl": "https://www.tff.org/default.aspx?pageID=458",
+      "stadium": "Fifth round",
+      "type": "event",
+      "sport": "Football",
+      "title": "Keçiörengücü vs Kocaelispor",
+      "time": "FT",
+      "kickoff": "2026-12-24T14:00:00+02:00",
+      "status": "Result",
+      "featured": false,
+      "signals": [
+        "Full-time score confirmed by the Turkish Football Federation."
+      ],
+      "homeScore": "2",
+      "awayScore": "4"
+    },
+    {
+      "id": "gaziantep-balikesir-dec24",
+      "home": "Gaziantep FK",
+      "away": "Balıkesirspor",
+      "competition": "Turkish Cup",
+      "stage": "Fifth round",
+      "date": "24 Dec",
+      "sourceUrl": "https://www.tff.org/default.aspx?pageID=458",
+      "stadium": "Fifth round",
+      "type": "event",
+      "sport": "Football",
+      "title": "Gaziantep FK vs Balıkesirspor",
+      "time": "FT",
+      "kickoff": "2026-12-24T12:00:00+02:00",
+      "status": "Result",
+      "featured": false,
+      "signals": [
+        "Full-time score confirmed by the Turkish Football Federation."
+      ],
+      "homeScore": "5",
+      "awayScore": "0"
     },
     {
       "id": "villa-leeds-dec26",

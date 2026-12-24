@@ -6,8 +6,8 @@
       "country": "England",
       "name": "Premier League",
       "season": "2026/27 season",
-      "insightTitle": "Matchweek 16 complete · checked 24 Dec",
-      "insightText": "No Premier League matches were scheduled for 22–24 December. Matchweek 16 is unchanged; Matchweek 17 returns on 26–27 December.",
+      "insightTitle": "Matchweek 16 complete · checked 25 Dec",
+      "insightText": "No Premier League matches were scheduled for 22–25 December. Matchweek 16 is unchanged; Matchweek 17 returns on 26–27 December.",
       "table": [
         {
           "pos": 1,
@@ -632,7 +632,7 @@
       "country": "Spain",
       "name": "La Liga",
       "season": "2026/27 season",
-      "insightTitle": "La Liga winter break · checked 24 Dec",
+      "insightTitle": "La Liga winter break · checked 25 Dec",
       "insightText": "Official table and Matchday 17 results; the remaining Matchday 18 fixtures are on 2–4 January. Times are Europe/Tallinn.",
       "table": [
         {
@@ -1046,7 +1046,7 @@
       "country": "Italy",
       "name": "Serie A",
       "season": "2026/27 season",
-      "insightTitle": "Serie A winter break · checked 24 Dec",
+      "insightTitle": "Serie A winter break · checked 25 Dec",
       "insightText": "Official Matchday 16 table and results. The Italian Super Cup does not change league points. Matchday 17 returns on 2–3 January.",
       "table": [
         {
@@ -1456,5 +1456,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-24T00:01:00+02:00"
+  "updatedAt": "2026-12-25T00:01:00+02:00"
 }

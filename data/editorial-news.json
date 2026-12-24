@@ -1,5 +1,44 @@
 [
   {
+    "id": "editorial-20261225-city",
+    "category": "Football",
+    "title": "City will be without Kovačić for Boxing Day",
+    "excerpt": "Manchester City confirmed that Mateo Kovačić will miss the festive run as he recovers from injury.",
+    "date": "2026-12-23",
+    "source": "Manchester City",
+    "sourceUrl": "https://www.mancity.com/news/mens/newcastle-united-v-manchester-city-enzo-maresca-injury-update-and-team-news-63933620",
+    "content": [
+      "Manchester City confirmed that Mateo Kovačić will miss the festive run as he recovers from injury.",
+      "At Newcastle, City’s other midfielders will need reliable passing angles when the hosts close the middle."
+    ]
+  },
+  {
+    "id": "editorial-20261225-hull",
+    "category": "Football",
+    "title": "Hull lose McBurnie as Liverpool monitor Van Dijk",
+    "excerpt": "Hull’s coach says Oli McBurnie remains out, while Liverpool have yet to make a decision on Virgil van Dijk.",
+    "date": "2026-12-24",
+    "source": "Liverpool FC",
+    "sourceUrl": "https://www.liverpoolfc.com/news/hull-city-v-liverpool-team-news-boxing-day",
+    "content": [
+      "Hull’s coach says Oli McBurnie remains out, while Liverpool have yet to make a decision on Virgil van Dijk.",
+      "A different Hull outlet could change how often the hosts can hold up the ball and give their midfield time to push out."
+    ]
+  },
+  {
+    "id": "editorial-20261225-raja",
+    "category": "Football",
+    "title": "Raja win the Casablanca derby at the last",
+    "excerpt": "Ayoub El Amloud converted a stoppage-time penalty to give Raja a 3–2 victory over Wydad.",
+    "date": "2026-12-24",
+    "source": "Le Matin",
+    "sourceUrl": "https://lematin.ma/sports/botola-le-raja-arrache-une-precieuse-victoire-face-au-wydad/382929",
+    "content": [
+      "Ayoub El Amloud converted a stoppage-time penalty to give Raja a 3–2 victory over Wydad.",
+      "The match has moved to Results; the pre-match analysis remains in the archive."
+    ]
+  },
+  {
     "id": "editorial-20261224-raja",
     "category": "Football",
     "title": "Raja’s derby back line faces an enforced change",

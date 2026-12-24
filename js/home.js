@@ -35,11 +35,11 @@
   }
 
   function updateHomepageCopy() {
-    const lead=document.querySelector(".hero-lead"); if(lead) lead.textContent="Christmas Eve’s football schedule features the Casablanca derby, Turkish Cup ties and Ceramica Cleopatra–Al Ahly. No men’s Champions League match is scheduled. Times are Europe/Tallinn.";
-    const radar=document.querySelector(".hero-radar"); if(radar) radar.innerHTML="<div><strong>Featured</strong><span>Raja–Wydad · 24 Dec · 20:00 EET</span></div><div><strong>Turkish Cup</strong><span>Trabzonspor · 18:00 · Beşiktaş · 19:30 EET</span></div><div><strong>Latest results</strong><span>Al-Nassr lift the Super Cup · Olympiacos 1–1 AEK</span></div>";
-    const input=document.getElementById("home-search-input"); if(input) input.placeholder="Try: Raja, Wydad, Turkish Cup";
-    const chips=document.querySelector(".search-chips"); if(chips) chips.innerHTML="<button type=\"button\" data-query=\"Raja Wydad\">Raja–Wydad</button><button type=\"button\" data-query=\"Turkish Cup\">Turkish Cup</button><button type=\"button\" data-query=\"Aston Villa Leeds\">Villa–Leeds</button>";
-    const cards=[["match.html?id=raja-wydad-dec24","Raja Casablanca vs Wydad","24 Dec · Botola Pro · 20:00 EET","Featured"],["results.html","Wednesday’s verified finals","Al-Ahli 1–3 Al-Nassr · Olympiacos 1–1 AEK","Results"],["ai-insights.html#preview-raja-wydad","Two original match previews","Casablanca derby and Villa–Leeds","Analysis"],["standings.html","Premier League · Matchweek 16","26–27 Dec fixtures · Table checked","Table"]];
+    const lead=document.querySelector(".hero-lead"); if(lead) lead.textContent="Christmas Day brings UAE Pro League football, NBA basketball and NFL games. The Premier League returns on Boxing Day; no men’s Champions League fixture is scheduled today. Times are Europe/Tallinn.";
+    const radar=document.querySelector(".hero-radar"); if(radar) radar.innerHTML="<div><strong>Featured</strong><span>Shabab Al Ahli–Al Wahda · 17:35 EET</span></div><div><strong>Christmas games</strong><span>Spurs at Knicks · 19:00 · Packers at Bears · 20:00 EET</span></div><div><strong>Latest results</strong><span>Raja 3–2 Wydad · Beşiktaş 5–0 Eskişehirspor</span></div>";
+    const input=document.getElementById("home-search-input"); if(input) input.placeholder="Try: Shabab Al Ahli, NBA, Liverpool";
+    const chips=document.querySelector(".search-chips"); if(chips) chips.innerHTML="<button type=\"button\" data-query=\"Shabab Al Ahli\">Shabab Al Ahli</button><button type=\"button\" data-query=\"NBA\">NBA Christmas</button><button type=\"button\" data-query=\"Liverpool\">Liverpool</button>";
+    const cards=[["match.html?id=shabab-al-wahda-dec25","Shabab Al Ahli vs Al Wahda","25 Dec · UAE Pro League · 17:35 EET","Featured"],["results.html","Christmas Eve finals","Raja 3–2 Wydad · Ceramica Cleopatra 2–2 Al Ahly","Results"],["ai-insights.html#preview-newcastle-city-dec26","Two Boxing Day previews","Newcastle–Man City and Hull–Liverpool","Analysis"],["standings.html","Premier League · Matchweek 16","26–27 Dec fixtures · Table checked","Table"]];
     document.querySelectorAll(".competition-line").forEach((line,i)=>{if(!cards[i])return;const [url,title,detail,tag]=cards[i];line.href=url;line.querySelector("strong").textContent=title;line.querySelector("small").textContent=detail;line.querySelector(".competition-tag").textContent=tag;});
   }
   function renderFeatured(event) {
@@ -163,7 +163,7 @@
     }
 
     container.innerHTML = events
-      .slice(0, 7)
+      .slice(0, 12)
       .map(
         (event) => `
       <div class="schedule-row" role="row" data-event-id="${escapeHtml(event.id)}">
@@ -289,7 +289,7 @@
       const [standingsResponse, newsResponse, editorialResponse] = await Promise.all([
         fetch(`${standingsUrl}?v=3`, { cache: "no-store" }),
         fetch(`${newsUrl}?v=3`, { cache: "no-store" }),
-        fetch("data/editorial-news.json?v=20261224a", { cache: "no-store" }).catch(() => null),
+        fetch("data/editorial-news.json?v=20261225a", { cache: "no-store" }).catch(() => null),
       ]);
       if (!standingsResponse.ok || !newsResponse.ok)
         throw new Error("Premier League data request failed");

@@ -36,12 +36,12 @@ document.addEventListener("DOMContentLoaded", () => {
 function updateNewsPageLabels() {
   document.title = "World Sports News | Betforecast.ai";
   const k=document.querySelector(".news-title-strip span"),t=document.querySelector(".news-title-strip h1");
-  if(k)k.textContent="World Sports News · 24 Dec 2026";
+  if(k)k.textContent="World Sports News · 25 Dec 2026";
   if(t)t.textContent="Match-impacting football news · verified updates";
   const heads=document.querySelectorAll(".news-sidebar-v2 .panel-head h2");if(heads[0])heads[0].textContent="Top Categories";if(heads[1])heads[1].textContent="Trending Now";if(heads[2])heads[2].textContent="News Focus";
   const c=document.querySelector(".league-list");if(c)c.innerHTML=`<a class="sidebar-link-card" href="news.html#football">Football</a><a class="sidebar-link-card" href="news.html#transfers">Transfers</a><a class="sidebar-link-card" href="news.html#ai-sports">AI Sports</a>`;
-  const tr=document.querySelector(".trending-list");if(tr)tr.innerHTML=`<a class="sidebar-link-card" href="match.html?id=raja-wydad-dec24">Raja–Wydad · 20:00 EET</a><a class="sidebar-link-card" href="match.html?id=besiktas-eskisehir-dec24">Turkish Cup · Beşiktaş at 19:30 EET</a><a class="sidebar-link-card" href="ai-insights.html#preview-raja-wydad">Two original match previews</a><a class="sidebar-link-card" href="results.html">Latest verified finals</a><a class="sidebar-link-card" href="standings.html">Three league tables checked</a>`;
-  const f=document.querySelector(".news-focus-box");if(f)f.innerHTML=`<strong>The derby starts with a selection question</strong><p>Raja’s reported defensive suspension changes the build-up question against Wydad. Villa’s midfield selection is another point to watch before Boxing Day.</p>`;
+  const tr=document.querySelector(".trending-list");if(tr)tr.innerHTML=`<a class="sidebar-link-card" href="match.html?id=shabab-al-wahda-dec25">Shabab Al Ahli–Al Wahda · 17:35 EET</a><a class="sidebar-link-card" href="matches/#christmas-sports">Christmas NBA and NFL schedule</a><a class="sidebar-link-card" href="ai-insights.html#preview-newcastle-city-dec26">Two Boxing Day previews</a><a class="sidebar-link-card" href="results.html">Christmas Eve results</a><a class="sidebar-link-card" href="standings.html">League tables</a>`;
+  const f=document.querySelector(".news-focus-box");if(f)f.innerHTML=`<strong>Boxing Day selection changes</strong><p>City will be without Kovačić. Liverpool are monitoring Van Dijk, while Hull’s manager says McBurnie will miss out. The match previews explain why those absences matter.</p>`;
 }
 async function loadCachedNews() {
   const f = document.getElementById("featured-story"),
@@ -52,7 +52,7 @@ async function loadCachedNews() {
   try {
     const [r, editorialResponse] = await Promise.all([
       fetch(`/data/news.json?v=${Date.now()}`, { cache: "no-store" }),
-      fetch("/data/editorial-news.json?v=20261224a", { cache: "no-store" }).catch(() => null),
+      fetch("/data/editorial-news.json?v=20261225a", { cache: "no-store" }).catch(() => null),
     ]);
     if (!r.ok) throw new Error(`news.json failed: ${r.status}`);
     const x = await r.json();

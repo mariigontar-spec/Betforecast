@@ -2,44 +2,44 @@ ensureSiteSkinManager();
 function ensureSiteSkinManager(){if(document.querySelector('script[src^="/js/site-skin-manager.js"], script[src^="js/site-skin-manager.js"]'))return;const s=document.createElement("script");s.src="/js/site-skin-manager.js?v=38";s.defer=true;document.head.appendChild(s)}
 const insightsMatches=[
   {
-    "league": "Botola Pro · 24 Dec",
-    "match": "Raja Casablanca vs Wydad Casablanca",
-    "summary": "One stadium, one set of supporters, and a selection problem in Raja’s first line of build-up.",
+    "league": "Premier League · 26 Dec",
+    "match": "Newcastle United vs Manchester City",
+    "summary": "With Wissa suspended and Kovačić out, Newcastle’s pressing outlets and City’s cover after turnovers matter more than the possession split.",
     "tip": "Original preview",
-    "score": "20:00 EET"
+    "score": "22:00 EET"
   },
   {
     "league": "Premier League · 26 Dec",
-    "match": "Aston Villa vs Leeds United",
-    "summary": "Leeds have a strong home record, but Villa Park asks a different question: can they sustain pressure away from Elland Road?",
+    "match": "Hull City vs Liverpool",
+    "summary": "Hull’s first pass after a recovery is harder to make stick without McBurnie; Liverpool’s centre-back selection could change how aggressively they press.",
     "tip": "Original preview",
-    "score": "14:30 EET"
+    "score": "19:30 EET"
   },
   {
-    "league": "Greek Super League · 23 Dec",
-    "match": "Olympiacos 1–1 AEK Athens",
-    "summary": "Lazaros Rota equalised in the seventh minute of second-half stoppage time.",
+    "league": "Botola Pro · 24 Dec",
+    "match": "Raja Casablanca 3–2 Wydad Casablanca",
+    "summary": "Ayoub El Amloud scored the winner from the penalty spot in stoppage time.",
     "tip": "Verified result",
     "score": "FT"
   },
   {
-    "league": "Saudi Super Cup · 23 Dec",
-    "match": "Al-Ahli 1–3 Al-Nassr",
-    "summary": "Cristiano Ronaldo’s penalty restored the lead before Sadio Mané sealed the win.",
+    "league": "Egyptian Premier League · 24 Dec",
+    "match": "Ceramica Cleopatra 2–2 Al Ahly",
+    "summary": "Achraf Bencharki scored twice after the break to bring Al Ahly level.",
     "tip": "Verified result",
     "score": "FT"
   },
   {
-    "league": "Turkish Cup · 23 Dec",
-    "match": "Galatasaray 7–0 Muş Spor",
-    "summary": "Galatasaray advanced to the next round.",
+    "league": "Turkish Cup · 24 Dec",
+    "match": "Beşiktaş 5–0 Eskişehirspor",
+    "summary": "Full-time score confirmed by the Turkish Football Federation.",
     "tip": "Verified result",
     "score": "FT"
   },
   {
-    "league": "Liga Portugal · 22 Dec",
-    "match": "Sporting CP 3–1 Estoril Praia",
-    "summary": "Sporting turned a half-time deficit into a 3–1 win.",
+    "league": "Turkish Cup · 24 Dec",
+    "match": "Trabzonspor 4–1 Sebat Spor",
+    "summary": "Full-time score confirmed by the Turkish Football Federation.",
     "tip": "Verified result",
     "score": "FT"
   }
@@ -119,7 +119,7 @@ function addArchivedPreviews(){
  const anchor=document.getElementById("featured-insight");anchor?.insertAdjacentElement("afterend",second);second.insertAdjacentElement("beforebegin",first);
  const note=document.createElement("p");note.style.margin="0 24px 24px";note.textContent="MatchInsider’s 19 December edition was checked. Its lead angle is the Premier League festive race and Arsenal–Manchester United; these previews use different competitions, match-specific tactical questions and original wording.";second.appendChild(note);
 }
-function addEditorialPreviews(){
+function addArchivedDec24Previews(){
  if(document.getElementById("preview-raja-wydad"))return;
  const first=previewSection("preview-raja-wydad","Raja vs Wydad: the first pass under derby pressure","24 Dec · 20:00 EET",`
  <div><h3>Confirmed facts and recent form</h3><p>The Botola Pro derby takes place at Stade Mohammed V. In December league play, Raja lost 3–2 to CODM Meknès on 12 December. Wydad won 3–1 at Zemamra on 6 December and drew 0–0 with Maghreb Fès on 13 December. That away win shows they can produce chances away from their designated home end, but both sides had a player sent off in that match, so it is a poor template for eleven against eleven.</p></div>
@@ -139,5 +139,23 @@ function addEditorialPreviews(){
  if(anchor){anchor.insertAdjacentElement("afterend",second);second.insertAdjacentElement("beforebegin",first);}
 }
 
-function updateStaticInsightBlocks(){document.title="AI Sports Insights | Betforecast.ai";const set=(q,v)=>{const e=document.querySelector(q);if(e)e.textContent=v};set(".insights-hero-left .hero-badge","AI Sports Insights · 24 Dec 2026");set(".insights-hero-left h1","Two original previews built from verified match information");set(".insights-hero-left p","Facts, form, availability uncertainty and tactical scenarios are separated from prediction. Missing metrics stay unavailable.");set(".insights-hero-card h3","Raja Casablanca vs Wydad Casablanca");set(".insights-hero-card .ai-text","Botola Pro · 24 December · 20:00 EET.");set(".insights-hero-card .mini-label","Next featured match");set(".insights-hero-card .mini-tag","Verified fixture");set("#featured-insight .panel-head h2","Featured verified match context");set(".featured-main-card .insight-kicker","Botola Pro · Matchday 11");set(".featured-main-card h3","Raja Casablanca vs Wydad Casablanca");set(".featured-main-card .featured-meta","24 December 2026 · 20:00 EET");set(".confidence-pill","Verified");set(".insight-summary h4","What is confirmed");set(".insight-summary p","The derby is scheduled at Stade Mohammed V. Raja defender Bouchaib Arrasi is reported suspended; official line-ups remain pending.");[".insights-hero-card .probabilities",".insights-hero-card .probability-bar",".featured-prob-grid",".featured-long-bar"].forEach(q=>{const e=document.querySelector(q);if(e)e.style.display="none"});const tags=document.querySelector(".factor-tags");if(tags)tags.innerHTML="<span>Casablanca derby</span><span>Stade Mohammed V</span><span>20:00 EET</span><span>No invented odds</span>";const stats=document.querySelectorAll(".mini-stat-card"),vals=[["Status","Upcoming"],["Kick-off","20:00 EET"],["Source","FRMF / match centre"]];stats.forEach((card,i)=>{if(!vals[i])return;const a=card.querySelector("span"),b=card.querySelector("strong");if(a)a.textContent=vals[i][0];if(b)b.textContent=vals[i][1]})}
-document.addEventListener("DOMContentLoaded",()=>{updateStaticInsightBlocks();addArchivedPreviews();addArchivedDec21Previews();addArchivedDec22Previews();addArchivedDec23Previews();addEditorialPreviews();const c=document.getElementById("insights-cards");if(!c)return;c.innerHTML="";insightsMatches.forEach(item=>{const card=document.createElement("article");card.className="insight-card";card.innerHTML=`<div class="insight-card-cover"></div><div class="insight-card-body"><div class="league">${item.league}</div><h3>${item.match}</h3><p>${item.summary}</p><div class="insight-card-bottom"><span class="insight-small-pill">${item.tip}</span><span class="insight-small-score">${item.score}</span></div></div>`;c.appendChild(card)})});
+function addEditorialPreviews(){
+ if(document.getElementById("preview-newcastle-city-dec26"))return;
+ const first=previewSection("preview-newcastle-city-dec26","Newcastle vs Man City: who covers the space behind the press?","26 Dec · 22:00 EET",`
+ <div><h3>Facts and recent form</h3><p>Newcastle host Manchester City at St. James’ Park at 20:00 GMT / 22:00 EET. Newcastle won two December league away games, 3–0 at Ipswich on 12 December and 4–1 at Brentford on 19 December. City followed a 3–3 home draw with Chelsea with a 2–1 home win against Hull, in which Erling Haaland scored both City goals. The two samples come at different venues from Saturday’s game, so neither should be read as a direct home-away comparison.</p></div>
+ <div><h3>Availability</h3><p>City confirm Mateo Kovačić is out. Manchester Evening News reports that Yoane Wissa is suspended after collecting his fifth booking at Brentford and that Dan Burn is a doubt. Starting elevens are not confirmed. How Newcastle replace Wissa matters both for their press and for the first pass forward after a turnover.</p></div>
+ <div><h3>Tactical matchup</h3><p>If Newcastle send a midfielder to help close City’s first receiver, the reward is a turnover close to goal; the cost is the gap that opens behind that midfielder if City play through him. Losing Kovačić does not force City into one shape, but it makes the choice of a second passing outlet important. Watch which midfielder is still goal-side of the ball when a City full-back goes forward, and whether Newcastle’s central striker can keep the first clearance in play long enough for support to arrive.</p></div>
+ <div><h3>Scenario and editorial prediction</h3><p>City can control territory without controlling every transition. An early Newcastle goal would make more selective pressing attractive; an early City goal could force Newcastle to take bigger risks. The editorial lean is a narrow City edge if they protect the middle after losing possession. If Newcastle regularly turn recoveries into sustained attacks rather than isolated runs, a draw is credible. No exact score or model odds are offered.</p></div>
+ <p><strong>Sources:</strong> <a href="https://www.premierleague.com/en/news/4713230">Premier League festive schedule</a> · <a href="https://www.premierleague.com/en/news/4790953/key-talking-points-from-saturdays-matches/">Matchweek 15 reports</a> · <a href="https://www.premierleague.com/en/news/4798163/matchweek-16-saturday-what-we-learned/">Matchweek 16 reports</a> · <a href="https://www.mancity.com/news/mens/newcastle-united-v-manchester-city-enzo-maresca-injury-update-and-team-news-63933620">Manchester City team news</a> · <a href="https://uk.sports.yahoo.com/news/six-players-could-miss-newcastle-102200315.html">Manchester Evening News team report</a>.</p>`);
+ const second=previewSection("preview-hull-liverpool-dec26","Hull vs Liverpool: can Hull make the first outlet stick?","26 Dec · 19:30 EET",`
+ <div><h3>Facts and recent form</h3><p>Hull host Liverpool at the MKM Stadium at 17:30 GMT / 19:30 EET on Boxing Day. Hull beat Tottenham 2–0 at home on 14 December and then lost 2–1 away to Manchester City on 19 December. Liverpool’s two league games over the same period were at Anfield: a 0–0 draw with Leeds on 12 December and a 2–1 win against Spurs on 19 December. There is no away match in that two-game Liverpool sample.</p></div>
+ <div><h3>Availability</h3><p>Liverpool say Virgil van Dijk is being monitored and Ryan Gravenberch is unlikely to be ready. Hull’s coach says top scorer Oli McBurnie remains out; full-back options are also affected by the injuries to Matt Targett and Elliott Stroud. The starting teams and the exact way either coach will cover those absences remain open.</p></div>
+ <div><h3>Tactical matchup</h3><p>The most useful test comes immediately after Hull win the ball. Without McBurnie, a straight clearance to the striker may be harder to retain. A pass into the outside channel, with a second runner already moving to support it, gives Hull another way to escape Liverpool’s pressure. Liverpool can shut that route by keeping the nearest midfielder close enough to recycle the second ball, but committing too many players at once exposes their defenders to an open-field chase.</p></div>
+ <div><h3>Scenario and editorial prediction</h3><p>Liverpool have a narrow edge if they can keep Hull defending successive attacks. Hull’s home win over Spurs warns against treating that as inevitable. A makeshift Liverpool centre-back pairing, a successful Hull outlet, or a home goal from a set piece would make a draw more plausible. No line-up projection or model probability is presented as fact.</p></div>
+ <p><strong>Sources:</strong> <a href="https://www.premierleague.com/en/news/4713230">Premier League festive schedule</a> · <a href="https://www.premierleague.com/en/news/4790953/key-talking-points-from-saturdays-matches/">Matchweek 15 reports</a> · <a href="https://www.premierleague.com/en/news/4798163/matchweek-16-saturday-what-we-learned/">Matchweek 16 reports</a> · <a href="https://www.liverpoolfc.com/news/hull-city-v-liverpool-team-news-boxing-day">Liverpool’s joint team-news round-up</a>.</p>`);
+ const anchor=document.getElementById("featured-insight");
+ if(anchor){anchor.insertAdjacentElement("afterend",second);second.insertAdjacentElement("beforebegin",first);}
+}
+
+function updateStaticInsightBlocks(){document.title="AI Sports Insights | Betforecast.ai";const set=(q,v)=>{const e=document.querySelector(q);if(e)e.textContent=v};set(".insights-hero-left .hero-badge","AI Sports Insights · 25 Dec 2026");set(".insights-hero-left h1","Two original previews built from verified match information");set(".insights-hero-left p","Facts, form, availability uncertainty and tactical scenarios are separated from prediction. Missing metrics stay unavailable.");set(".insights-hero-card h3","Newcastle United vs Manchester City");set(".insights-hero-card .ai-text","Premier League · 26 December · 22:00 EET.");set(".insights-hero-card .mini-label","Featured football preview");set(".insights-hero-card .mini-tag","Verified fixture");set("#featured-insight .panel-head h2","Featured verified match context");set(".featured-main-card .insight-kicker","Premier League · Matchweek 17");set(".featured-main-card h3","Newcastle United vs Manchester City");set(".featured-main-card .featured-meta","26 December 2026 · 22:00 EET");set(".confidence-pill","Verified");set(".insight-summary h4","What is confirmed");set(".insight-summary p","City confirm Kovačić is out. Wissa is reported suspended for the hosts; starting line-ups remain pending.");[".insights-hero-card .probabilities",".insights-hero-card .probability-bar",".featured-prob-grid",".featured-long-bar"].forEach(q=>{const e=document.querySelector(q);if(e)e.style.display="none"});const tags=document.querySelector(".factor-tags");if(tags)tags.innerHTML="<span>Boxing Day</span><span>St. James’ Park</span><span>22:00 EET</span><span>No invented odds</span>";const stats=document.querySelectorAll(".mini-stat-card"),vals=[["Status","Upcoming"],["Kick-off","22:00 EET"],["Source","Premier League / club"]];stats.forEach((card,i)=>{if(!vals[i])return;const a=card.querySelector("span"),b=card.querySelector("strong");if(a)a.textContent=vals[i][0];if(b)b.textContent=vals[i][1]})}
+document.addEventListener("DOMContentLoaded",()=>{updateStaticInsightBlocks();addArchivedPreviews();addArchivedDec21Previews();addArchivedDec22Previews();addArchivedDec23Previews();addArchivedDec24Previews();addEditorialPreviews();const c=document.getElementById("insights-cards");if(!c)return;c.innerHTML="";insightsMatches.forEach(item=>{const card=document.createElement("article");card.className="insight-card";card.innerHTML=`<div class="insight-card-cover"></div><div class="insight-card-body"><div class="league">${item.league}</div><h3>${item.match}</h3><p>${item.summary}</p><div class="insight-card-bottom"><span class="insight-small-pill">${item.tip}</span><span class="insight-small-score">${item.score}</span></div></div>`;c.appendChild(card)})});

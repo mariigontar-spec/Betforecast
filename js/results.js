@@ -4,6 +4,13 @@
   const statusEl = document.getElementById("results-status");
   if (!grid) return;
   const GLOBAL_RESULTS = [
+{"round":"Football · Botola Pro · Matchday 11 · Casablanca derby","status":"FINAL","homeName":"Raja Casablanca","awayName":"Wydad Casablanca","homeGoals":"3","awayGoals":"2","venue":"Stade Mohammed V","date":"24 Dec","href":"match.html?id=raja-wydad-dec24"},
+{"round":"Football · Egyptian Premier League · Matchday 12","status":"FINAL","homeName":"Ceramica Cleopatra","awayName":"Al Ahly","homeGoals":"2","awayGoals":"2","venue":"Osman Ahmed Osman Stadium","date":"24 Dec","href":"match.html?id=ceramica-al-ahly-dec24"},
+{"round":"Football · Turkish Cup · Fifth round","status":"FINAL","homeName":"Beşiktaş","awayName":"Eskişehirspor","homeGoals":"5","awayGoals":"0","venue":"Tüpraş Stadyumu","date":"24 Dec","href":"match.html?id=besiktas-eskisehir-dec24"},
+{"round":"Football · Turkish Cup · Fifth round","status":"FINAL","homeName":"Trabzonspor","awayName":"Sebat Spor","homeGoals":"4","awayGoals":"1","venue":"Papara Park","date":"24 Dec","href":"match.html?id=trabzonspor-sebat-dec24"},
+{"round":"Football · Turkish Cup · Fifth round","status":"FINAL","homeName":"Göztepe","awayName":"Çorum FK","homeGoals":"0","awayGoals":"1","venue":"Turkish Cup","date":"24 Dec","href":"match.html?id=goztepe-corum-dec24"},
+{"round":"Football · Turkish Cup · Fifth round","status":"FINAL","homeName":"Keçiörengücü","awayName":"Kocaelispor","homeGoals":"2","awayGoals":"4","venue":"Turkish Cup","date":"24 Dec","href":"match.html?id=keciorengucu-kocaeli-dec24"},
+{"round":"Football · Turkish Cup · Fifth round","status":"FINAL","homeName":"Gaziantep FK","awayName":"Balıkesirspor","homeGoals":"5","awayGoals":"0","venue":"Turkish Cup","date":"24 Dec","href":"match.html?id=gaziantep-balikesir-dec24"},
 {"round":"Football · Greek Super League · Matchday 13","status":"FINAL","homeName":"Olympiacos","awayName":"AEK Athens","homeGoals":"1","awayGoals":"1","venue":"Georgios Karaiskakis Stadium","date":"23 Dec","href":"match.html?id=olympiacos-aek-dec23"},
 {"round":"Football · Saudi Super Cup · Final","status":"FINAL","homeName":"Al-Ahli","awayName":"Al-Nassr","homeGoals":"1","awayGoals":"3","venue":"Jaber Al-Ahmad International Stadium","date":"23 Dec","href":"match.html?id=al-ahli-al-nassr-dec23"},
 {"round":"Football · Turkish Cup · Fifth round","status":"FINAL","homeName":"Galatasaray","awayName":"Muş Spor","homeGoals":"7","awayGoals":"0","venue":"Rams Esenler Erokspor Stadium","date":"23 Dec","href":"match.html?id=galatasaray-mus-dec23"},
@@ -6044,7 +6051,7 @@
   function render(items) {
     grid.className = "wc-results-grid";
     grid.innerHTML = items.map((item) => `<a class="wc-result-card" href="${esc(item.href || "news.html")}"><div class="wc-result-round"><span>${esc(item.round)}</span><strong class="wc-status-pill">${esc(item.status)}</strong></div><div class="wc-score-stack">${team(item.homeName, item.homeGoals)}${team(item.awayName, item.awayGoals)}</div><div class="wc-result-meta"><span>${esc(item.venue)}</span><span>${esc(item.date)}</span></div></a>`).join("");
-    setStatus("World sports results · checked 24 Dec 2026");
+    setStatus("World sports results · checked 25 Dec 2026");
   }
   function copy() {
     const badge = document.querySelector(".results-hero .hero-ai-badge");
@@ -6054,7 +6061,7 @@
     document.title = "World Sports Results | Betforecast.ai";
     if (badge) badge.textContent = "World sports results";
     if (title) title.textContent = "Latest verified results.";
-    if (intro) intro.textContent = "Al-Nassr won the Saudi Super Cup, Olympiacos and AEK drew, and Sporting’s comeback is now confirmed. The previous results remain in the archive.";
+    if (intro) intro.textContent = "Raja won the Casablanca derby 3–2, Ceramica Cleopatra and Al Ahly drew 2–2, and all five Thursday Turkish Cup ties are confirmed.";
     if (heading) heading.textContent = "Global Sports Result Board";
   }
   function run() { copy(); render(GLOBAL_RESULTS); }
