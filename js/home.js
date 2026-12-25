@@ -35,11 +35,11 @@
   }
 
   function updateHomepageCopy() {
-    const lead=document.querySelector(".hero-lead"); if(lead) lead.textContent="Christmas Day brings UAE Pro League football, NBA basketball and NFL games. The Premier League returns on Boxing Day; no men’s Champions League fixture is scheduled today. Times are Europe/Tallinn.";
-    const radar=document.querySelector(".hero-radar"); if(radar) radar.innerHTML="<div><strong>Featured</strong><span>Shabab Al Ahli–Al Wahda · 17:35 EET</span></div><div><strong>Christmas games</strong><span>Spurs at Knicks · 19:00 · Packers at Bears · 20:00 EET</span></div><div><strong>Latest results</strong><span>Raja 3–2 Wydad · Beşiktaş 5–0 Eskişehirspor</span></div>";
-    const input=document.getElementById("home-search-input"); if(input) input.placeholder="Try: Shabab Al Ahli, NBA, Liverpool";
-    const chips=document.querySelector(".search-chips"); if(chips) chips.innerHTML="<button type=\"button\" data-query=\"Shabab Al Ahli\">Shabab Al Ahli</button><button type=\"button\" data-query=\"NBA\">NBA Christmas</button><button type=\"button\" data-query=\"Liverpool\">Liverpool</button>";
-    const cards=[["match.html?id=shabab-al-wahda-dec25","Shabab Al Ahli vs Al Wahda","25 Dec · UAE Pro League · 17:35 EET","Featured"],["results.html","Christmas Eve finals","Raja 3–2 Wydad · Ceramica Cleopatra 2–2 Al Ahly","Results"],["ai-insights.html#preview-newcastle-city-dec26","Two Boxing Day previews","Newcastle–Man City and Hull–Liverpool","Analysis"],["standings.html","Premier League · Matchweek 16","26–27 Dec fixtures · Table checked","Table"]];
+    const lead=document.querySelector(".hero-lead"); if(lead) lead.textContent="Boxing Day brings seven Premier League matches, led by Newcastle–Manchester City, plus Scottish Premiership fixtures and the late NBA and NFL holiday games. All times are Europe/Tallinn.";
+    const radar=document.querySelector(".hero-radar"); if(radar) radar.innerHTML="<div><strong>Featured</strong><span>Newcastle–Man City · 22:00 EET</span></div><div><strong>Boxing Day opener</strong><span>Aston Villa–Leeds · 14:30 EET</span></div><div><strong>Latest results</strong><span>Spurs beat Knicks 93–91 · Bears beat Packers 21–19</span></div>";
+    const input=document.getElementById("home-search-input"); if(input) input.placeholder="Try: Newcastle, Liverpool, Scottish Premiership";
+    const chips=document.querySelector(".search-chips"); if(chips) chips.innerHTML="<button type=\"button\" data-query=\"Newcastle\">Newcastle</button><button type=\"button\" data-query=\"Liverpool\">Liverpool</button><button type=\"button\" data-query=\"Scottish Premiership\">Scottish Premiership</button>";
+    const cards=[["match.html?id=newcastle-man-city-dec26","Newcastle vs Manchester City","26 Dec · Premier League · 22:00 EET","Featured"],["results.html","Christmas Day results","UAE Pro League · NBA · NFL","Results"],["ai-insights.html#preview-newcastle-city-dec26","Boxing Day and Sunday previews","Selection questions and tactical analysis","Analysis"],["standings.html","Premier League · Matchweek 17","Seven Saturday games · Three Sunday games","Table"]];
     document.querySelectorAll(".competition-line").forEach((line,i)=>{if(!cards[i])return;const [url,title,detail,tag]=cards[i];line.href=url;line.querySelector("strong").textContent=title;line.querySelector("small").textContent=detail;line.querySelector(".competition-tag").textContent=tag;});
   }
   function renderFeatured(event) {
@@ -289,7 +289,7 @@
       const [standingsResponse, newsResponse, editorialResponse] = await Promise.all([
         fetch(`${standingsUrl}?v=3`, { cache: "no-store" }),
         fetch(`${newsUrl}?v=3`, { cache: "no-store" }),
-        fetch("data/editorial-news.json?v=20261225a", { cache: "no-store" }).catch(() => null),
+        fetch("data/editorial-news.json?v=20261226a", { cache: "no-store" }).catch(() => null),
       ]);
       if (!standingsResponse.ok || !newsResponse.ok)
         throw new Error("Premier League data request failed");

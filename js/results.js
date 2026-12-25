@@ -4,6 +4,11 @@
   const statusEl = document.getElementById("results-status");
   if (!grid) return;
   const GLOBAL_RESULTS = [
+{"round":"Football · UAE Pro League","status":"FINAL","homeName":"Shabab Al Ahli","awayName":"Al Wahda","homeGoals":"1","awayGoals":"2","venue":"Rashid Stadium","date":"25 Dec","href":"match.html?id=shabab-al-wahda-dec25"},
+{"round":"Football · UAE Pro League","status":"FINAL","homeName":"Al Jazira","awayName":"Al Dhafra","homeGoals":"2","awayGoals":"0","venue":"Mohammad bin Zayed Stadium","date":"25 Dec","href":"match.html?id=al-jazira-al-dhafra-dec25"},
+{"round":"Basketball · NBA","status":"FINAL","homeName":"New York Knicks","awayName":"San Antonio Spurs","homeGoals":"91","awayGoals":"93","venue":"Christmas Day schedule","date":"25 Dec","href":"match.html?id=knicks-spurs-dec25"},
+{"round":"American football · NFL","status":"FINAL","homeName":"Chicago Bears","awayName":"Green Bay Packers","homeGoals":"21","awayGoals":"19","venue":"Week 16","date":"25 Dec","href":"match.html?id=bears-packers-dec25"},
+{"round":"American football · NFL","status":"FINAL","homeName":"Philadelphia Eagles","awayName":"Houston Texans","homeGoals":"13","awayGoals":"17","venue":"Week 16","date":"25 Dec","href":"match.html?id=eagles-texans-dec25"},
 {"round":"Football · Botola Pro · Matchday 11 · Casablanca derby","status":"FINAL","homeName":"Raja Casablanca","awayName":"Wydad Casablanca","homeGoals":"3","awayGoals":"2","venue":"Stade Mohammed V","date":"24 Dec","href":"match.html?id=raja-wydad-dec24"},
 {"round":"Football · Egyptian Premier League · Matchday 12","status":"FINAL","homeName":"Ceramica Cleopatra","awayName":"Al Ahly","homeGoals":"2","awayGoals":"2","venue":"Osman Ahmed Osman Stadium","date":"24 Dec","href":"match.html?id=ceramica-al-ahly-dec24"},
 {"round":"Football · Turkish Cup · Fifth round","status":"FINAL","homeName":"Beşiktaş","awayName":"Eskişehirspor","homeGoals":"5","awayGoals":"0","venue":"Tüpraş Stadyumu","date":"24 Dec","href":"match.html?id=besiktas-eskisehir-dec24"},
@@ -6051,7 +6056,7 @@
   function render(items) {
     grid.className = "wc-results-grid";
     grid.innerHTML = items.map((item) => `<a class="wc-result-card" href="${esc(item.href || "news.html")}"><div class="wc-result-round"><span>${esc(item.round)}</span><strong class="wc-status-pill">${esc(item.status)}</strong></div><div class="wc-score-stack">${team(item.homeName, item.homeGoals)}${team(item.awayName, item.awayGoals)}</div><div class="wc-result-meta"><span>${esc(item.venue)}</span><span>${esc(item.date)}</span></div></a>`).join("");
-    setStatus("World sports results · checked 25 Dec 2026");
+    setStatus("World sports results · checked 26 Dec 2026");
   }
   function copy() {
     const badge = document.querySelector(".results-hero .hero-ai-badge");
@@ -6061,7 +6066,7 @@
     document.title = "World Sports Results | Betforecast.ai";
     if (badge) badge.textContent = "World sports results";
     if (title) title.textContent = "Latest verified results.";
-    if (intro) intro.textContent = "Raja won the Casablanca derby 3–2, Ceramica Cleopatra and Al Ahly drew 2–2, and all five Thursday Turkish Cup ties are confirmed.";
+    if (intro) intro.textContent = "Confirmed Christmas results from the UAE Pro League, NBA and NFL. Games without a verified final score stay out of Results.";
     if (heading) heading.textContent = "Global Sports Result Board";
   }
   function run() { copy(); render(GLOBAL_RESULTS); }

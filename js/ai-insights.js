@@ -16,32 +16,39 @@ const insightsMatches=[
     "score": "19:30 EET"
   },
   {
-    "league": "Botola Pro · 24 Dec",
-    "match": "Raja Casablanca 3–2 Wydad Casablanca",
-    "summary": "Ayoub El Amloud scored the winner from the penalty spot in stoppage time.",
-    "tip": "Verified result",
-    "score": "FT"
+    "league": "Premier League · 27 Dec",
+    "match": "Crystal Palace vs Arsenal",
+    "summary": "How Palace can play forward without Mateta.",
+    "tip": "Original preview",
+    "score": "21:00 EET"
   },
   {
-    "league": "Egyptian Premier League · 24 Dec",
-    "match": "Ceramica Cleopatra 2–2 Al Ahly",
-    "summary": "Achraf Bencharki scored twice after the break to bring Al Ahly level.",
-    "tip": "Verified result",
-    "score": "FT"
+    "league": "Premier League · 27 Dec",
+    "match": "Coventry City vs Chelsea",
+    "summary": "Chelsea’s ability to play through the first line may depend on João Pedro’s role.",
+    "tip": "Original preview",
+    "score": "16:00 EET"
   },
   {
-    "league": "Turkish Cup · 24 Dec",
-    "match": "Beşiktaş 5–0 Eskişehirspor",
-    "summary": "Full-time score confirmed by the Turkish Football Federation.",
+    "league": "UAE Pro League · 25 Dec",
+    "match": "Shabab Al Ahli 1–2 Al Wahda",
+    "summary": "Al Wahda took three points at Rashid Stadium.",
     "tip": "Verified result",
-    "score": "FT"
+    "score": "Final"
   },
   {
-    "league": "Turkish Cup · 24 Dec",
-    "match": "Trabzonspor 4–1 Sebat Spor",
-    "summary": "Full-time score confirmed by the Turkish Football Federation.",
+    "league": "UAE Pro League · 25 Dec",
+    "match": "Al Jazira 2–0 Al Dhafra",
+    "summary": "Al Jazira won without conceding.",
     "tip": "Verified result",
-    "score": "FT"
+    "score": "Final"
+  },
+  {
+    "league": "NBA · 25 Dec",
+    "match": "New York Knicks 91–93 San Antonio Spurs",
+    "summary": "Victor Wembanyama scored 41 points.",
+    "tip": "Verified result",
+    "score": "Final"
   }
 ];
 function previewSection(id,title,time,body){const section=document.createElement("section");section.className="panel";section.id=id;section.innerHTML=`<div class="panel-head"><div><span class="section-kicker">Betforecast original preview</span><h2>${title}</h2></div><span class="confidence-pill">${time}</span></div><div style="padding:0 24px 24px;display:grid;gap:18px;line-height:1.65">${body}</div>`;return section}
@@ -157,5 +164,23 @@ function addEditorialPreviews(){
  if(anchor){anchor.insertAdjacentElement("afterend",second);second.insertAdjacentElement("beforebegin",first);}
 }
 
-function updateStaticInsightBlocks(){document.title="AI Sports Insights | Betforecast.ai";const set=(q,v)=>{const e=document.querySelector(q);if(e)e.textContent=v};set(".insights-hero-left .hero-badge","AI Sports Insights · 25 Dec 2026");set(".insights-hero-left h1","Two original previews built from verified match information");set(".insights-hero-left p","Facts, form, availability uncertainty and tactical scenarios are separated from prediction. Missing metrics stay unavailable.");set(".insights-hero-card h3","Newcastle United vs Manchester City");set(".insights-hero-card .ai-text","Premier League · 26 December · 22:00 EET.");set(".insights-hero-card .mini-label","Featured football preview");set(".insights-hero-card .mini-tag","Verified fixture");set("#featured-insight .panel-head h2","Featured verified match context");set(".featured-main-card .insight-kicker","Premier League · Matchweek 17");set(".featured-main-card h3","Newcastle United vs Manchester City");set(".featured-main-card .featured-meta","26 December 2026 · 22:00 EET");set(".confidence-pill","Verified");set(".insight-summary h4","What is confirmed");set(".insight-summary p","City confirm Kovačić is out. Wissa is reported suspended for the hosts; starting line-ups remain pending.");[".insights-hero-card .probabilities",".insights-hero-card .probability-bar",".featured-prob-grid",".featured-long-bar"].forEach(q=>{const e=document.querySelector(q);if(e)e.style.display="none"});const tags=document.querySelector(".factor-tags");if(tags)tags.innerHTML="<span>Boxing Day</span><span>St. James’ Park</span><span>22:00 EET</span><span>No invented odds</span>";const stats=document.querySelectorAll(".mini-stat-card"),vals=[["Status","Upcoming"],["Kick-off","22:00 EET"],["Source","Premier League / club"]];stats.forEach((card,i)=>{if(!vals[i])return;const a=card.querySelector("span"),b=card.querySelector("strong");if(a)a.textContent=vals[i][0];if(b)b.textContent=vals[i][1]})}
-document.addEventListener("DOMContentLoaded",()=>{updateStaticInsightBlocks();addArchivedPreviews();addArchivedDec21Previews();addArchivedDec22Previews();addArchivedDec23Previews();addArchivedDec24Previews();addEditorialPreviews();const c=document.getElementById("insights-cards");if(!c)return;c.innerHTML="";insightsMatches.forEach(item=>{const card=document.createElement("article");card.className="insight-card";card.innerHTML=`<div class="insight-card-cover"></div><div class="insight-card-body"><div class="league">${item.league}</div><h3>${item.match}</h3><p>${item.summary}</p><div class="insight-card-bottom"><span class="insight-small-pill">${item.tip}</span><span class="insight-small-score">${item.score}</span></div></div>`;c.appendChild(card)})});
+function addSundayDec27Previews(){
+ if(document.getElementById("preview-palace-arsenal-dec27"))return;
+ const first=previewSection("preview-palace-arsenal-dec27","Crystal Palace vs Arsenal: can Palace escape without a central outlet?","27 Dec · 21:00 EET",`
+ <div><h3>Facts and recent form</h3><p>Palace host Arsenal at Selhurst Park at 19:00 GMT / 21:00 EET. Palace beat Manchester United 2–1 at home on 13 December and drew 2–2 at Sunderland on 20 December, where they led by two. Arsenal beat Bournemouth 4–1 and Manchester United 3–2 over the same period, both at home. Those wins show scoring form, but not how Arsenal will handle this away game.</p></div>
+ <div><h3>Availability</h3><p>Thomas Frank confirmed Jean-Philippe Mateta is out with a hamstring injury. Tyrick Mitchell is a possibility rather than a confirmed starter. Reports from Mikel Arteta’s media briefing say Bukayo Saka will not be available on Sunday. The starting teams and Palace’s replacement for Mateta were not confirmed at publication.</p></div>
+ <div><h3>Tactical matchup</h3><p>Palace’s first forward pass is the useful test. Without Mateta, a long ball into the middle may come straight back if the striker cannot hold it. At Sunderland, Palace showed a different route: Yéremy Pino created from the left and Darío Osorio attacked the far post. If Arsenal leave their far-side defender isolated when squeezing toward the ball, Palace can use that route again. If Arsenal keep a spare player behind their first press, they can force Palace to clear before their runners arrive.</p></div>
+ <div><h3>Scenario and editorial prediction</h3><p>Arsenal have the edge if their pressure keeps Palace’s wide runners deep. A Palace goal from a quick switch or a set piece would reverse that dynamic and let the hosts protect space rather than chase possession. The forecast leans Arsenal, but the replacement striker’s ability to keep the ball and the first goal are stronger guides than the recent scorelines alone.</p></div>
+ <p><strong>Sources:</strong> <a href="https://www.premierleague.com/en/matches/premier-league/2026-27/matchweek-17">Premier League fixtures</a> · <a href="https://www.premierleague.com/en/news/4803922/team-news-frank-on-mitchell-and-mateta-ahead-of-arsenal">Palace team news</a> · <a href="https://www.cpfc.co.uk/news/match-reports/report-highlights-palace-sunderland-december-2026/">Palace at Sunderland</a> · <a href="https://www.premierleague.com/en/news/4790953/key-talking-points-from-saturdays-matches/">Matchweek 15 reports</a> · <a href="https://www.premierleague.com/en/news/4790053/festive-fixtures-are-here-enjoy-40-matches-in-16-days/">Festive results</a> · <a href="https://www.sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-training-update-arsenal-injury-suspension-list-vs-crystal-palace_611727.html">Arsenal availability report</a>.</p>`);
+ const second=previewSection("preview-coventry-chelsea-dec27","Coventry vs Chelsea: the next pass matters more than possession","27 Dec · 16:00 EET",`
+ <div><h3>Facts and recent form</h3><p>Chelsea visit the Coventry Building Society Arena at 14:00 GMT / 16:00 EET. Coventry lost 6–0 at home to Aston Villa on 13 December before drawing 1–1 away at Bournemouth on 19 December. Chelsea drew 3–3 away at Manchester City on 12 December and lost 2–0 at home to Villa on 21 December. The scores show how different the recent games have been; they do not establish that one venue or style will dictate Sunday.</p></div>
+ <div><h3>Availability</h3><p>Xabi Alonso said Chelsea would assess whether João Pedro is ready to start after he returned as a substitute against Villa. Reece James and Jorrel Hato are still recovering and are expected back after the festive period. Coventry’s selection and Chelsea’s starting front line had not been confirmed at publication.</p></div>
+ <div><h3>Tactical matchup</h3><p>If Coventry defend in a compact block, Chelsea’s possession can stay outside it unless a receiver takes the next pass behind the first line. João Pedro could offer that link if fit enough to start; the important detail is whether a second runner moves beyond him as he receives. Without that run, Coventry can stay compact and attack the space Chelsea leave when a pass is intercepted. If Coventry press higher instead, Chelsea can look for a direct pass behind the pressing midfielder rather than forcing a crowded central combination.</p></div>
+ <div><h3>Scenario and editorial prediction</h3><p>Chelsea have a tentative edge if they can turn central receptions into chances. Coventry’s chances improve if they keep those passes facing away from goal and make the visitors defend second balls. A Coventry lead, an early set-piece chance, or João Pedro being limited to substitute minutes could shift the balance. No exact score or model odds are offered.</p></div>
+ <p><strong>Sources:</strong> <a href="https://www.premierleague.com/en/matches/premier-league/2026-27/matchweek-17">Premier League fixtures</a> · <a href="https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-coventry">Chelsea team news</a> · <a href="https://www.premierleague.com/en/news/4790953/key-talking-points-from-saturdays-matches/">Matchweek 15 reports</a> · <a href="https://www.premierleague.com/en/news/4790053/festive-fixtures-are-here-enjoy-40-matches-in-16-days/">Festive results</a> · <a href="https://www.avfc.co.uk/news/2026/december/13/report-coventry-city-0-6-aston-villa/">Villa’s report from Coventry</a>.</p>`);
+ const anchor=document.getElementById("preview-hull-liverpool-dec26")||document.getElementById("featured-insight");
+ if(anchor){anchor.insertAdjacentElement("afterend",second);second.insertAdjacentElement("beforebegin",first);}
+}
+
+function updateStaticInsightBlocks(){document.title="AI Sports Insights | Betforecast.ai";const set=(q,v)=>{const e=document.querySelector(q);if(e)e.textContent=v};set(".insights-hero-left .hero-badge","AI Sports Insights · 26 Dec 2026");set(".insights-hero-left h1","Boxing Day and Sunday football previews");set(".insights-hero-left p","Facts, form, availability uncertainty and tactical scenarios are separated from prediction. Missing metrics stay unavailable.");set(".insights-hero-card h3","Newcastle United vs Manchester City");set(".insights-hero-card .ai-text","Premier League · 26 December · 22:00 EET.");set(".insights-hero-card .mini-label","Featured football preview");set(".insights-hero-card .mini-tag","Verified fixture");set("#featured-insight .panel-head h2","Featured verified match context");set(".featured-main-card .insight-kicker","Premier League · Matchweek 17");set(".featured-main-card h3","Newcastle United vs Manchester City");set(".featured-main-card .featured-meta","26 December 2026 · 22:00 EET");set(".confidence-pill","Verified");set(".insight-summary h4","What is confirmed");set(".insight-summary p","City confirm Kovačić is out. Wissa is reported suspended for the hosts; starting line-ups remain pending.");[".insights-hero-card .probabilities",".insights-hero-card .probability-bar",".featured-prob-grid",".featured-long-bar"].forEach(q=>{const e=document.querySelector(q);if(e)e.style.display="none"});const tags=document.querySelector(".factor-tags");if(tags)tags.innerHTML="<span>Boxing Day</span><span>St. James’ Park</span><span>22:00 EET</span><span>No invented odds</span>";const stats=document.querySelectorAll(".mini-stat-card"),vals=[["Status","Upcoming"],["Kick-off","22:00 EET"],["Source","Premier League / club"]];stats.forEach((card,i)=>{if(!vals[i])return;const a=card.querySelector("span"),b=card.querySelector("strong");if(a)a.textContent=vals[i][0];if(b)b.textContent=vals[i][1]})}
+document.addEventListener("DOMContentLoaded",()=>{updateStaticInsightBlocks();addArchivedPreviews();addArchivedDec21Previews();addArchivedDec22Previews();addArchivedDec23Previews();addArchivedDec24Previews();addEditorialPreviews();addSundayDec27Previews();const c=document.getElementById("insights-cards");if(!c)return;c.innerHTML="";insightsMatches.forEach(item=>{const card=document.createElement("article");card.className="insight-card";card.innerHTML=`<div class="insight-card-cover"></div><div class="insight-card-body"><div class="league">${item.league}</div><h3>${item.match}</h3><p>${item.summary}</p><div class="insight-card-bottom"><span class="insight-small-pill">${item.tip}</span><span class="insight-small-score">${item.score}</span></div></div>`;c.appendChild(card)})});

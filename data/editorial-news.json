@@ -1,5 +1,44 @@
 [
   {
+    "id": "editorial-20261226-palace",
+    "category": "Football",
+    "title": "Palace lose Mateta before Arsenal visit",
+    "excerpt": "Thomas Frank confirmed Jean-Philippe Mateta will miss Sunday’s game with a hamstring injury.",
+    "date": "2026-12-23",
+    "source": "Premier League",
+    "sourceUrl": "https://www.premierleague.com/en/news/4803922/team-news-frank-on-mitchell-and-mateta-ahead-of-arsenal",
+    "content": [
+      "Thomas Frank confirmed Jean-Philippe Mateta will miss Sunday’s game with a hamstring injury.",
+      "Palace may need to play their first forward pass into a channel rather than into a central target under pressure."
+    ]
+  },
+  {
+    "id": "editorial-20261226-chelsea",
+    "category": "Football",
+    "title": "Chelsea to assess João Pedro before Coventry",
+    "excerpt": "Xabi Alonso said the staff would decide whether João Pedro is ready to start after his return from injury.",
+    "date": "2026-12-23",
+    "source": "Chelsea FC",
+    "sourceUrl": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-coventry",
+    "content": [
+      "Xabi Alonso said the staff would decide whether João Pedro is ready to start after his return from injury.",
+      "His selection could affect how often Chelsea receive between Coventry’s lines rather than going around their block."
+    ]
+  },
+  {
+    "id": "editorial-20261226-uae",
+    "category": "Football",
+    "title": "Al Wahda edge Shabab Al Ahli at Rashid Stadium",
+    "excerpt": "Al Wahda won 2–1 away on 25 December, while Al Jazira beat Al Dhafra 2–0.",
+    "date": "2026-12-25",
+    "source": "UAE Pro League",
+    "sourceUrl": "https://www.uaepl.ae/en/clubs/shabab-alahli",
+    "content": [
+      "Al Wahda won 2–1 away on 25 December, while Al Jazira beat Al Dhafra 2–0.",
+      "Both games have moved from the schedule to Results."
+    ]
+  },
+  {
     "id": "editorial-20261225-city",
     "category": "Football",
     "title": "City will be without Kovačić for Boxing Day",
