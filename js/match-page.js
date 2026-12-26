@@ -1,160 +1,45 @@
 const GLOBAL_MATCH_RADAR = [
   {
-    "id": "newcastle-man-city-dec26",
-    "home": "Newcastle United",
-    "away": "Manchester City",
-    "competition": "Premier League",
+    "id": "palace-arsenal-dec27",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "title": "Crystal Palace vs Arsenal",
+    "date": "27 Dec",
+    "kickoff": "2026-12-27T21:00:00+02:00",
+    "time": "21:00 EET",
     "stage": "Matchweek 17",
-    "date": "26 Dec",
-    "sourceUrl": "https://www.premierleague.com/en/matches/premier-league/2026-27/matchweek-17",
-    "stadium": "St. James’ Park",
-    "type": "event",
+    "competition": "Premier League",
+    "stadium": "Selhurst Park",
     "sport": "Football",
-    "title": "Newcastle United vs Manchester City",
-    "time": "22:00 EET",
-    "kickoff": "2026-12-26T22:00:00+02:00",
-    "status": "Featured",
+    "type": "event",
+    "sourceUrl": "https://www.premierleague.com/en/matches/premier-league/2026-27/matchweek-17",
     "featured": true,
+    "status": "Featured",
     "signals": [
-      "Official league schedule · 22:00 EET",
-      "St. James’ Park",
-      "Starting elevens not confirmed"
-    ],
-    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t4.png",
-    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t43.png"
-  },
-  {
-    "id": "villa-leeds-dec26",
-    "home": "Aston Villa",
-    "away": "Leeds United",
-    "competition": "Premier League",
-    "stage": "Matchweek 17",
-    "date": "26 Dec",
-    "sourceUrl": "https://www.premierleague.com/en/matches/premier-league/2026-27/matchweek-17",
-    "stadium": "Villa Park",
-    "type": "event",
-    "sport": "Football",
-    "title": "Aston Villa vs Leeds United",
-    "time": "14:30 EET",
-    "kickoff": "2026-12-26T14:30:00+02:00",
-    "status": "Upcoming",
-    "featured": false,
-    "signals": [
-      "Official league schedule · 14:30 EET",
-      "Villa Park",
-      "Starting elevens not confirmed"
-    ],
-    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t7.png",
-    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t2.png"
-  },
-  {
-    "id": "everton-sunderland-dec26",
-    "home": "Everton",
-    "away": "Sunderland",
-    "title": "Everton vs Sunderland",
-    "date": "26 Dec",
-    "kickoff": "2026-12-26T17:00:00+02:00",
-    "time": "17:00 EET",
-    "stage": "Matchweek 17",
-    "competition": "Premier League",
-    "stadium": "Hill Dickinson Stadium",
-    "sport": "Football",
-    "type": "event",
-    "sourceUrl": "https://www.premierleague.com/en/matches/premier-league/2026-27/matchweek-17",
-    "featured": false,
-    "status": "Upcoming",
-    "signals": [
-      "Official league schedule · 17:00 EET",
-      "Hill Dickinson Stadium",
+      "Official league schedule · 21:00 EET",
+      "Selhurst Park",
       "Starting elevens not confirmed"
     ]
   },
   {
-    "id": "fulham-brighton-dec26",
-    "home": "Fulham",
-    "away": "Brighton",
-    "title": "Fulham vs Brighton",
-    "date": "26 Dec",
-    "kickoff": "2026-12-26T17:00:00+02:00",
-    "time": "17:00 EET",
-    "stage": "Matchweek 17",
-    "competition": "Premier League",
-    "stadium": "Craven Cottage",
+    "id": "hearts-hibs-dec27",
+    "home": "Heart of Midlothian",
+    "away": "Hibernian",
+    "title": "Heart of Midlothian vs Hibernian",
+    "date": "27 Dec",
+    "kickoff": "2026-12-27T14:00:00+02:00",
+    "time": "14:00 EET",
     "sport": "Football",
     "type": "event",
-    "sourceUrl": "https://www.premierleague.com/en/matches/premier-league/2026-27/matchweek-17",
-    "featured": false,
-    "status": "Upcoming",
-    "signals": [
-      "Official league schedule · 17:00 EET",
-      "Craven Cottage",
-      "Starting elevens not confirmed"
-    ]
-  },
-  {
-    "id": "ipswich-brentford-dec26",
-    "home": "Ipswich Town",
-    "away": "Brentford",
-    "title": "Ipswich Town vs Brentford",
-    "date": "26 Dec",
-    "kickoff": "2026-12-26T17:00:00+02:00",
-    "time": "17:00 EET",
-    "stage": "Matchweek 17",
-    "competition": "Premier League",
-    "stadium": "Portman Road",
-    "sport": "Football",
-    "type": "event",
-    "sourceUrl": "https://www.premierleague.com/en/matches/premier-league/2026-27/matchweek-17",
-    "featured": false,
-    "status": "Upcoming",
-    "signals": [
-      "Official league schedule · 17:00 EET",
-      "Portman Road",
-      "Starting elevens not confirmed"
-    ]
-  },
-  {
-    "id": "spurs-bournemouth-dec26",
-    "home": "Tottenham Hotspur",
-    "away": "Bournemouth",
-    "title": "Tottenham Hotspur vs Bournemouth",
-    "date": "26 Dec",
-    "kickoff": "2026-12-26T17:00:00+02:00",
-    "time": "17:00 EET",
-    "stage": "Matchweek 17",
-    "competition": "Premier League",
-    "stadium": "Tottenham Hotspur Stadium",
-    "sport": "Football",
-    "type": "event",
-    "sourceUrl": "https://www.premierleague.com/en/matches/premier-league/2026-27/matchweek-17",
-    "featured": false,
-    "status": "Upcoming",
-    "signals": [
-      "Official league schedule · 17:00 EET",
-      "Tottenham Hotspur Stadium",
-      "Starting elevens not confirmed"
-    ]
-  },
-  {
-    "id": "hull-liverpool-dec26",
-    "home": "Hull City",
-    "away": "Liverpool",
-    "date": "26 Dec",
-    "kickoff": "2026-12-26T19:30:00+02:00",
-    "time": "19:30 EET",
-    "competition": "Premier League",
-    "sport": "Football",
-    "sourceUrl": "https://www.premierleague.com/en/matches/premier-league/2026-27/matchweek-17",
-    "stadium": "MKM Stadium",
-    "type": "event",
-    "title": "Hull City vs Liverpool",
-    "stage": "Matchweek 17",
+    "competition": "Scottish Premiership",
+    "stage": "Edinburgh derby",
+    "sourceUrl": "https://spfl.co.uk/league/premiership/fixtures",
+    "stadium": "Tynecastle Park",
     "status": "Upcoming",
     "featured": false,
     "signals": [
-      "Official league schedule · 19:30 EET",
-      "MKM Stadium",
-      "Starting elevens not confirmed"
+      "Official league schedule · 14:00 EET",
+      "Tynecastle Park"
     ]
   },
   {
@@ -202,48 +87,225 @@ const GLOBAL_MATCH_RADAR = [
     ]
   },
   {
-    "id": "palace-arsenal-dec27",
-    "home": "Crystal Palace",
-    "away": "Arsenal",
-    "title": "Crystal Palace vs Arsenal",
-    "date": "27 Dec",
-    "kickoff": "2026-12-27T21:00:00+02:00",
-    "time": "21:00 EET",
+    "id": "everton-man-city-dec29",
+    "home": "Everton",
+    "away": "Manchester City",
+    "title": "Everton vs Manchester City",
+    "date": "29 Dec",
+    "kickoff": "2026-12-29T22:15:00+02:00",
+    "time": "22:15 EET",
+    "sport": "Football",
+    "type": "event",
+    "competition": "Premier League",
+    "stage": "Matchweek 18",
+    "sourceUrl": "https://www.premierleague.com/en/news/4713230",
+    "stadium": "Hill Dickinson Stadium",
+    "status": "Upcoming",
+    "featured": false,
+    "signals": [
+      "Official league schedule · 22:15 EET",
+      "Hill Dickinson Stadium"
+    ]
+  },
+  {
+    "id": "hull-leeds-dec29",
+    "home": "Hull City",
+    "away": "Leeds United",
+    "title": "Hull City vs Leeds United",
+    "date": "29 Dec",
+    "kickoff": "2026-12-29T21:30:00+02:00",
+    "time": "21:30 EET",
+    "sport": "Football",
+    "type": "event",
+    "competition": "Premier League",
+    "stage": "Matchweek 18",
+    "sourceUrl": "https://www.premierleague.com/en/news/4713230",
+    "stadium": "MKM Stadium",
+    "status": "Upcoming",
+    "featured": false,
+    "signals": [
+      "Official league schedule · 21:30 EET",
+      "MKM Stadium"
+    ]
+  },
+  {
+    "id": "spurs-brighton-dec29",
+    "home": "Tottenham Hotspur",
+    "away": "Brighton",
+    "title": "Tottenham Hotspur vs Brighton",
+    "date": "29 Dec",
+    "kickoff": "2026-12-29T21:30:00+02:00",
+    "time": "21:30 EET",
+    "sport": "Football",
+    "type": "event",
+    "competition": "Premier League",
+    "stage": "Matchweek 18",
+    "sourceUrl": "https://www.premierleague.com/en/news/4713230",
+    "stadium": "Tottenham Hotspur Stadium",
+    "status": "Upcoming",
+    "featured": false,
+    "signals": [
+      "Official league schedule · 21:30 EET",
+      "Tottenham Hotspur Stadium"
+    ]
+  },
+  {
+    "id": "newcastle-man-city-dec26",
+    "home": "Newcastle United",
+    "away": "Manchester City",
+    "competition": "Premier League",
+    "stage": "Matchweek 17",
+    "date": "26 Dec",
+    "sourceUrl": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/table/8399565158750403232",
+    "stadium": "St. James’ Park",
+    "type": "event",
+    "sport": "Football",
+    "title": "Newcastle United vs Manchester City",
+    "time": "FT",
+    "kickoff": "2026-12-26T22:00:00+02:00",
+    "status": "Result",
+    "featured": false,
+    "signals": [
+      "City held on after Doku put them ahead."
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t4.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t43.png",
+    "homeScore": "1",
+    "awayScore": "2"
+  },
+  {
+    "id": "hull-liverpool-dec26",
+    "home": "Hull City",
+    "away": "Liverpool",
+    "date": "26 Dec",
+    "kickoff": "2026-12-26T19:30:00+02:00",
+    "time": "FT",
+    "competition": "Premier League",
+    "sport": "Football",
+    "sourceUrl": "https://www.skysports.com/football/hull-city-vs-liverpool/report/8435814897537915232",
+    "stadium": "MKM Stadium",
+    "type": "event",
+    "title": "Hull City vs Liverpool",
+    "stage": "Matchweek 17",
+    "status": "Result",
+    "featured": false,
+    "signals": [
+      "Hull recovered to draw and remain unbeaten at home in the league."
+    ],
+    "homeScore": "1",
+    "awayScore": "1"
+  },
+  {
+    "id": "spurs-bournemouth-dec26",
+    "home": "Tottenham Hotspur",
+    "away": "Bournemouth",
+    "title": "Tottenham Hotspur vs Bournemouth",
+    "date": "26 Dec",
+    "kickoff": "2026-12-26T17:00:00+02:00",
+    "time": "FT",
     "stage": "Matchweek 17",
     "competition": "Premier League",
-    "stadium": "Selhurst Park",
+    "stadium": "Tottenham Hotspur Stadium",
     "sport": "Football",
     "type": "event",
     "sourceUrl": "https://www.premierleague.com/en/matches/premier-league/2026-27/matchweek-17",
     "featured": false,
-    "status": "Upcoming",
+    "status": "Result",
     "signals": [
-      "Official league schedule · 21:00 EET",
-      "Selhurst Park",
-      "Starting elevens not confirmed"
-    ]
+      "Final score confirmed."
+    ],
+    "homeScore": "1",
+    "awayScore": "0"
   },
   {
-    "id": "celtic-motherwell-dec26",
-    "home": "Celtic",
-    "away": "Motherwell",
-    "title": "Celtic vs Motherwell",
+    "id": "ipswich-brentford-dec26",
+    "home": "Ipswich Town",
+    "away": "Brentford",
+    "title": "Ipswich Town vs Brentford",
     "date": "26 Dec",
     "kickoff": "2026-12-26T17:00:00+02:00",
-    "time": "17:00 EET",
-    "stage": "Boxing Day",
-    "competition": "Scottish Premiership",
-    "stadium": "Celtic Park",
+    "time": "FT",
+    "stage": "Matchweek 17",
+    "competition": "Premier League",
+    "stadium": "Portman Road",
     "sport": "Football",
     "type": "event",
-    "sourceUrl": "https://spfl.co.uk/league/premiership/fixtures",
+    "sourceUrl": "https://www.premierleague.com/en/matches/premier-league/2026-27/matchweek-17",
     "featured": false,
-    "status": "Upcoming",
+    "status": "Result",
     "signals": [
-      "Official league schedule · 17:00 EET",
-      "Celtic Park",
-      "Starting elevens not confirmed"
-    ]
+      "Final score confirmed."
+    ],
+    "homeScore": "0",
+    "awayScore": "0"
+  },
+  {
+    "id": "fulham-brighton-dec26",
+    "home": "Fulham",
+    "away": "Brighton",
+    "title": "Fulham vs Brighton",
+    "date": "26 Dec",
+    "kickoff": "2026-12-26T17:00:00+02:00",
+    "time": "FT",
+    "stage": "Matchweek 17",
+    "competition": "Premier League",
+    "stadium": "Craven Cottage",
+    "sport": "Football",
+    "type": "event",
+    "sourceUrl": "https://www.premierleague.com/en/matches/premier-league/2026-27/matchweek-17",
+    "featured": false,
+    "status": "Result",
+    "signals": [
+      "Final score confirmed."
+    ],
+    "homeScore": "0",
+    "awayScore": "4"
+  },
+  {
+    "id": "everton-sunderland-dec26",
+    "home": "Everton",
+    "away": "Sunderland",
+    "title": "Everton vs Sunderland",
+    "date": "26 Dec",
+    "kickoff": "2026-12-26T17:00:00+02:00",
+    "time": "FT",
+    "stage": "Matchweek 17",
+    "competition": "Premier League",
+    "stadium": "Hill Dickinson Stadium",
+    "sport": "Football",
+    "type": "event",
+    "sourceUrl": "https://www.premierleague.com/en/matches/premier-league/2026-27/matchweek-17",
+    "featured": false,
+    "status": "Result",
+    "signals": [
+      "Final score confirmed."
+    ],
+    "homeScore": "0",
+    "awayScore": "2"
+  },
+  {
+    "id": "villa-leeds-dec26",
+    "home": "Aston Villa",
+    "away": "Leeds United",
+    "competition": "Premier League",
+    "stage": "Matchweek 17",
+    "date": "26 Dec",
+    "sourceUrl": "https://www.premierleague.com/en/news/4805205/aston-villa-2-0-leeds-united",
+    "stadium": "Villa Park",
+    "type": "event",
+    "sport": "Football",
+    "title": "Aston Villa vs Leeds United",
+    "time": "FT",
+    "kickoff": "2026-12-26T14:30:00+02:00",
+    "status": "Result",
+    "featured": false,
+    "signals": [
+      "Villa extended their unbeaten league run to 13 matches."
+    ],
+    "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t7.png",
+    "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t2.png",
+    "homeScore": "2",
+    "awayScore": "0"
   },
   {
     "id": "kilmarnock-rangers-dec26",
@@ -252,58 +314,105 @@ const GLOBAL_MATCH_RADAR = [
     "title": "Kilmarnock vs Rangers",
     "date": "26 Dec",
     "kickoff": "2026-12-26T19:45:00+02:00",
-    "time": "19:45 EET",
+    "time": "FT",
     "stage": "Boxing Day",
     "competition": "Scottish Premiership",
     "stadium": "Rugby Park",
     "sport": "Football",
     "type": "event",
-    "sourceUrl": "https://spfl.co.uk/league/premiership/fixtures",
+    "sourceUrl": "https://spfl.co.uk/league/premiership/results/2643882",
     "featured": false,
-    "status": "Upcoming",
+    "status": "Result",
     "signals": [
-      "Official league schedule · 19:45 EET",
-      "Rugby Park",
-      "Starting elevens not confirmed"
-    ]
+      "Final score confirmed."
+    ],
+    "homeScore": "1",
+    "awayScore": "4"
   },
   {
-    "id": "celtics-heat-dec25",
-    "home": "Boston Celtics",
-    "away": "Miami Heat",
-    "date": "25 Dec",
-    "kickoff": "2026-12-25T21:30:00+02:00",
-    "time": "21:30 EET",
+    "id": "celtic-motherwell-dec26",
+    "home": "Celtic",
+    "away": "Motherwell",
+    "title": "Celtic vs Motherwell",
+    "date": "26 Dec",
+    "kickoff": "2026-12-26T17:00:00+02:00",
+    "time": "FT",
+    "stage": "Boxing Day",
+    "competition": "Scottish Premiership",
+    "stadium": "Celtic Park",
+    "sport": "Football",
+    "type": "event",
+    "sourceUrl": "https://spfl.co.uk/league/premiership/results/2643882",
+    "featured": false,
+    "status": "Result",
+    "signals": [
+      "Final score confirmed."
+    ],
+    "homeScore": "1",
+    "awayScore": "1"
+  },
+  {
+    "id": "warriors-nuggets-dec26",
+    "home": "Golden State Warriors",
+    "away": "Denver Nuggets",
+    "date": "26 Dec",
+    "kickoff": "2026-12-26T05:30:00+02:00",
+    "time": "FT",
     "competition": "NBA",
     "sport": "Basketball",
-    "sourceUrl": "https://www.nba.com/christmas/schedule",
+    "sourceUrl": "https://www.nba.com/watch/list/collection/2026-27-game-recaps",
     "type": "event",
-    "title": "Boston Celtics vs Miami Heat",
+    "title": "Golden State Warriors vs Denver Nuggets",
     "stage": "Christmas Day schedule",
-    "status": "Result pending",
+    "status": "Result",
     "featured": false,
     "signals": [
-      "Kickoff time reached; no verified final score at publication."
-    ]
+      "Final score confirmed."
+    ],
+    "homeScore": "108",
+    "awayScore": "116"
   },
   {
-    "id": "broncos-bills-dec25",
-    "home": "Denver Broncos",
-    "away": "Buffalo Bills",
-    "date": "25 Dec",
-    "kickoff": "2026-12-25T23:30:00+02:00",
-    "time": "23:30 EET",
+    "id": "seahawks-rams-dec26",
+    "home": "Seattle Seahawks",
+    "away": "Los Angeles Rams",
+    "date": "26 Dec",
+    "kickoff": "2026-12-26T03:15:00+02:00",
+    "time": "FT",
     "competition": "NFL",
     "sport": "American football",
-    "sourceUrl": "https://www.nfl.com/schedules/2026/by-week/week-16",
+    "sourceUrl": "https://www.nfl.com/news/christmas-tripleheader-what-we-learned-from-packers-bears-bills-broncos-rams-seahawks",
     "type": "event",
-    "title": "Denver Broncos vs Buffalo Bills",
+    "title": "Seattle Seahawks vs Los Angeles Rams",
     "stage": "Week 16",
-    "status": "Result pending",
+    "status": "Result",
     "featured": false,
     "signals": [
-      "Kickoff time reached; no verified final score at publication."
-    ]
+      "Final score confirmed."
+    ],
+    "homeScore": "20",
+    "awayScore": "13"
+  },
+  {
+    "id": "timberwolves-thunder-dec26",
+    "home": "Minnesota Timberwolves",
+    "away": "Oklahoma City Thunder",
+    "date": "26 Dec",
+    "kickoff": "2026-12-26T03:00:00+02:00",
+    "time": "FT",
+    "competition": "NBA",
+    "sport": "Basketball",
+    "sourceUrl": "https://www.nba.com/watch/list/collection/2026-27-game-recaps",
+    "type": "event",
+    "title": "Minnesota Timberwolves vs Oklahoma City Thunder",
+    "stage": "Christmas Day schedule",
+    "status": "Result",
+    "featured": false,
+    "signals": [
+      "Final score confirmed."
+    ],
+    "homeScore": "107",
+    "awayScore": "114"
   },
   {
     "id": "lakers-sixers-dec26",
@@ -311,18 +420,62 @@ const GLOBAL_MATCH_RADAR = [
     "away": "Philadelphia 76ers",
     "date": "26 Dec",
     "kickoff": "2026-12-26T00:00:00+02:00",
-    "time": "00:00 EET",
+    "time": "FT",
     "competition": "NBA",
     "sport": "Basketball",
-    "sourceUrl": "https://www.nba.com/christmas/schedule",
+    "sourceUrl": "https://www.nba.com/watch/list/collection/2026-27-game-recaps",
     "type": "event",
     "title": "Los Angeles Lakers vs Philadelphia 76ers",
     "stage": "Christmas Day schedule",
-    "status": "Result pending",
+    "status": "Result",
     "featured": false,
     "signals": [
-      "Kickoff time reached; no verified final score at publication."
-    ]
+      "Final score confirmed."
+    ],
+    "homeScore": "104",
+    "awayScore": "126"
+  },
+  {
+    "id": "broncos-bills-dec25",
+    "home": "Denver Broncos",
+    "away": "Buffalo Bills",
+    "date": "25 Dec",
+    "kickoff": "2026-12-25T23:30:00+02:00",
+    "time": "FT",
+    "competition": "NFL",
+    "sport": "American football",
+    "sourceUrl": "https://www.nfl.com/news/christmas-tripleheader-what-we-learned-from-packers-bears-bills-broncos-rams-seahawks",
+    "type": "event",
+    "title": "Denver Broncos vs Buffalo Bills",
+    "stage": "Week 16",
+    "status": "Result",
+    "featured": false,
+    "signals": [
+      "Final score confirmed."
+    ],
+    "homeScore": "20",
+    "awayScore": "24"
+  },
+  {
+    "id": "celtics-heat-dec25",
+    "home": "Boston Celtics",
+    "away": "Miami Heat",
+    "date": "25 Dec",
+    "kickoff": "2026-12-25T21:30:00+02:00",
+    "time": "FT",
+    "competition": "NBA",
+    "sport": "Basketball",
+    "sourceUrl": "https://www.nba.com/watch/list/collection/2026-27-game-recaps",
+    "type": "event",
+    "title": "Boston Celtics vs Miami Heat",
+    "stage": "Christmas Day schedule",
+    "status": "Result",
+    "featured": false,
+    "signals": [
+      "Final score confirmed."
+    ],
+    "homeScore": "131",
+    "awayScore": "85"
   },
   {
     "id": "shabab-al-wahda-dec25",
@@ -430,66 +583,6 @@ const GLOBAL_MATCH_RADAR = [
     ],
     "homeScore": "13",
     "awayScore": "17"
-  },
-  {
-    "id": "timberwolves-thunder-dec26",
-    "home": "Minnesota Timberwolves",
-    "away": "Oklahoma City Thunder",
-    "date": "26 Dec",
-    "kickoff": "2026-12-26T03:00:00+02:00",
-    "time": "03:00 EET",
-    "competition": "NBA",
-    "sport": "Basketball",
-    "sourceUrl": "https://www.nba.com/christmas/schedule",
-    "type": "event",
-    "title": "Minnesota Timberwolves vs Oklahoma City Thunder",
-    "stage": "Christmas Day schedule",
-    "status": "Upcoming",
-    "featured": false,
-    "signals": [
-      "Official NBA schedule",
-      "26 December · 03:00 EET"
-    ]
-  },
-  {
-    "id": "seahawks-rams-dec26",
-    "home": "Seattle Seahawks",
-    "away": "Los Angeles Rams",
-    "date": "26 Dec",
-    "kickoff": "2026-12-26T03:15:00+02:00",
-    "time": "03:15 EET",
-    "competition": "NFL",
-    "sport": "American football",
-    "sourceUrl": "https://www.nfl.com/schedules/2026/by-week/week-16",
-    "type": "event",
-    "title": "Seattle Seahawks vs Los Angeles Rams",
-    "stage": "Week 16",
-    "status": "Upcoming",
-    "featured": false,
-    "signals": [
-      "Official NFL schedule",
-      "26 December · 03:15 EET"
-    ]
-  },
-  {
-    "id": "warriors-nuggets-dec26",
-    "home": "Golden State Warriors",
-    "away": "Denver Nuggets",
-    "date": "26 Dec",
-    "kickoff": "2026-12-26T05:30:00+02:00",
-    "time": "05:30 EET",
-    "competition": "NBA",
-    "sport": "Basketball",
-    "sourceUrl": "https://www.nba.com/christmas/schedule",
-    "type": "event",
-    "title": "Golden State Warriors vs Denver Nuggets",
-    "stage": "Christmas Day schedule",
-    "status": "Upcoming",
-    "featured": false,
-    "signals": [
-      "Official NBA schedule",
-      "26 December · 05:30 EET"
-    ]
   },
   {
     "id": "raja-wydad-dec24",
@@ -11785,7 +11878,7 @@ function renderEvent(event){
 }
 async function findArchivedEvent(matchId) {
   try {
-    const response = await fetch("/data/home-schedule.json?v=20261226a", { cache: "no-store" });
+    const response = await fetch("/data/home-schedule.json?v=20261227a", { cache: "no-store" });
     if (!response.ok) return;
     const { events } = await response.json();
     return events.find((event) => (
@@ -11832,7 +11925,7 @@ async function loadMatchPage() {
     ? GLOBAL_MATCH_RADAR.find((item) => normalizeAlias(item.id) === matchId)
     : GLOBAL_MATCH_RADAR[0];
 
-  if (event && !["raja-wydad-dec24","ceramica-al-ahly-dec24","besiktas-eskisehir-dec24","trabzonspor-sebat-dec24","goztepe-corum-dec24","keciorengucu-kocaeli-dec24","gaziantep-balikesir-dec24","olympiacos-aek-dec23","al-ahli-al-nassr-dec23","galatasaray-mus-dec23","sporting-estoril-dec22","shabab-al-wahda-dec25","al-jazira-al-dhafra-dec25","knicks-spurs-dec25","bears-packers-dec25","eagles-texans-dec25"].includes(event.id)) {
+  if (event && !["raja-wydad-dec24","ceramica-al-ahly-dec24","besiktas-eskisehir-dec24","trabzonspor-sebat-dec24","goztepe-corum-dec24","keciorengucu-kocaeli-dec24","gaziantep-balikesir-dec24","olympiacos-aek-dec23","al-ahli-al-nassr-dec23","galatasaray-mus-dec23","sporting-estoril-dec22","shabab-al-wahda-dec25","al-jazira-al-dhafra-dec25","knicks-spurs-dec25","bears-packers-dec25","eagles-texans-dec25","newcastle-man-city-dec26","hull-liverpool-dec26","spurs-bournemouth-dec26","ipswich-brentford-dec26","fulham-brighton-dec26","everton-sunderland-dec26","villa-leeds-dec26","kilmarnock-rangers-dec26","celtic-motherwell-dec26","warriors-nuggets-dec26","seahawks-rams-dec26","timberwolves-thunder-dec26","lakers-sixers-dec26","broncos-bills-dec25","celtics-heat-dec25"].includes(event.id)) {
     renderEvent(event);
     document.title = `${event.home} vs ${event.away} | Betforecast.ai`;
     return;

@@ -1,5 +1,44 @@
 [
   {
+    "id": "editorial-20261227-hearts",
+    "category": "Football",
+    "title": "Hearts and Hibs weigh returns for the Edinburgh derby",
+    "excerpt": "Hearts are assessing Blair Spittal and Stephen Kingsley; Hibs captain Felix Passlack could return.",
+    "date": "2026-12-26T12:13:00Z",
+    "source": "BBC Sport via Yahoo",
+    "sourceUrl": "https://ca.sports.yahoo.com/news/hearts-v-hibernian-team-news-121347441.html",
+    "content": [
+      "Hearts are assessing Blair Spittal and Stephen Kingsley; Hibs captain Felix Passlack could return.",
+      "Full-back selection could affect which team can play out along the touchline."
+    ]
+  },
+  {
+    "id": "editorial-20261227-villa",
+    "category": "Football",
+    "title": "Villa carry a 13-match unbeaten run into the Liverpool game",
+    "excerpt": "Villa beat Leeds 2–0 on Boxing Day, keeping a third consecutive league clean sheet.",
+    "date": "2026-12-26",
+    "source": "Premier League",
+    "sourceUrl": "https://www.premierleague.com/en/news/4805205/aston-villa-2-0-leeds-united",
+    "content": [
+      "Villa beat Leeds 2–0 on Boxing Day, keeping a third consecutive league clean sheet.",
+      "Their next opponents Liverpool drew at Hull; Villa’s ability to attack down the left is one matchup to monitor."
+    ]
+  },
+  {
+    "id": "editorial-20261227-everton",
+    "category": "Football",
+    "title": "Everton’s next test follows a home defeat to Sunderland",
+    "excerpt": "Sunderland won 2–0 at Everton on Boxing Day, scoring through Nilson Angulo and Noah Sadiki.",
+    "date": "2026-12-26T17:46:00Z",
+    "source": "Sky Sports",
+    "sourceUrl": "https://www.skysports.com/football/everton-vs-sunderland/report/5870779451477524232",
+    "content": [
+      "Sunderland won 2–0 at Everton on Boxing Day, scoring through Nilson Angulo and Noah Sadiki.",
+      "Manchester City are next at the same ground, making Everton’s choice of when to press especially important."
+    ]
+  },
+  {
     "id": "editorial-20261226-palace",
     "category": "Football",
     "title": "Palace lose Mateta before Arsenal visit",

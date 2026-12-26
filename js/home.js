@@ -35,11 +35,11 @@
   }
 
   function updateHomepageCopy() {
-    const lead=document.querySelector(".hero-lead"); if(lead) lead.textContent="Boxing Day brings seven Premier League matches, led by Newcastle–Manchester City, plus Scottish Premiership fixtures and the late NBA and NFL holiday games. All times are Europe/Tallinn.";
-    const radar=document.querySelector(".hero-radar"); if(radar) radar.innerHTML="<div><strong>Featured</strong><span>Newcastle–Man City · 22:00 EET</span></div><div><strong>Boxing Day opener</strong><span>Aston Villa–Leeds · 14:30 EET</span></div><div><strong>Latest results</strong><span>Spurs beat Knicks 93–91 · Bears beat Packers 21–19</span></div>";
-    const input=document.getElementById("home-search-input"); if(input) input.placeholder="Try: Newcastle, Liverpool, Scottish Premiership";
-    const chips=document.querySelector(".search-chips"); if(chips) chips.innerHTML="<button type=\"button\" data-query=\"Newcastle\">Newcastle</button><button type=\"button\" data-query=\"Liverpool\">Liverpool</button><button type=\"button\" data-query=\"Scottish Premiership\">Scottish Premiership</button>";
-    const cards=[["match.html?id=newcastle-man-city-dec26","Newcastle vs Manchester City","26 Dec · Premier League · 22:00 EET","Featured"],["results.html","Christmas Day results","UAE Pro League · NBA · NFL","Results"],["ai-insights.html#preview-newcastle-city-dec26","Boxing Day and Sunday previews","Selection questions and tactical analysis","Analysis"],["standings.html","Premier League · Matchweek 17","Seven Saturday games · Three Sunday games","Table"]];
+    const lead=document.querySelector(".hero-lead"); if(lead) lead.textContent="Sunday’s football schedule includes three Premier League games and the Edinburgh derby. Crystal Palace–Arsenal is the late fixture. Times are Europe/Tallinn.";
+    const radar=document.querySelector(".hero-radar"); if(radar) radar.innerHTML="<div><strong>Featured</strong><span>Crystal Palace–Arsenal · 21:00 EET</span></div><div><strong>Sunday opener</strong><span>Hearts–Hibernian · 14:00 EET</span></div><div><strong>Boxing Day results</strong><span>Newcastle 1–2 Man City · Hull 1–1 Liverpool</span></div>";
+    const input=document.getElementById("home-search-input"); if(input) input.placeholder="Try: Arsenal, Coventry, Hibernian";
+    const chips=document.querySelector(".search-chips"); if(chips) chips.innerHTML="<button type=\"button\" data-query=\"Arsenal\">Arsenal</button><button type=\"button\" data-query=\"Coventry\">Coventry</button><button type=\"button\" data-query=\"Hibernian\">Hibernian</button>";
+    const cards=[["match.html?id=palace-arsenal-dec27","Crystal Palace vs Arsenal","27 Dec · Premier League · 21:00 EET","Featured"],["results.html","Boxing Day results","Seven Premier League finals · Christmas NBA and NFL","Results"],["ai-insights.html#preview-hearts-hibs-dec27","Sunday and Tuesday previews","Edinburgh derby · Everton–Man City","Analysis"],["standings.html","Premier League · Matchweek 17","Table updated after seven Saturday games","Table"]];
     document.querySelectorAll(".competition-line").forEach((line,i)=>{if(!cards[i])return;const [url,title,detail,tag]=cards[i];line.href=url;line.querySelector("strong").textContent=title;line.querySelector("small").textContent=detail;line.querySelector(".competition-tag").textContent=tag;});
   }
   function renderFeatured(event) {
@@ -289,7 +289,7 @@
       const [standingsResponse, newsResponse, editorialResponse] = await Promise.all([
         fetch(`${standingsUrl}?v=3`, { cache: "no-store" }),
         fetch(`${newsUrl}?v=3`, { cache: "no-store" }),
-        fetch("data/editorial-news.json?v=20261226a", { cache: "no-store" }).catch(() => null),
+        fetch("data/editorial-news.json?v=20261227a", { cache: "no-store" }).catch(() => null),
       ]);
       if (!standingsResponse.ok || !newsResponse.ok)
         throw new Error("Premier League data request failed");

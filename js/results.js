@@ -4,6 +4,21 @@
   const statusEl = document.getElementById("results-status");
   if (!grid) return;
   const GLOBAL_RESULTS = [
+{"round":"Football · Premier League","status":"FINAL","homeName":"Newcastle United","awayName":"Manchester City","homeGoals":"1","awayGoals":"2","venue":"St. James’ Park","date":"26 Dec","href":"match.html?id=newcastle-man-city-dec26"},
+{"round":"Football · Premier League","status":"FINAL","homeName":"Hull City","awayName":"Liverpool","homeGoals":"1","awayGoals":"1","venue":"MKM Stadium","date":"26 Dec","href":"match.html?id=hull-liverpool-dec26"},
+{"round":"Football · Premier League","status":"FINAL","homeName":"Tottenham Hotspur","awayName":"Bournemouth","homeGoals":"1","awayGoals":"0","venue":"Tottenham Hotspur Stadium","date":"26 Dec","href":"match.html?id=spurs-bournemouth-dec26"},
+{"round":"Football · Premier League","status":"FINAL","homeName":"Ipswich Town","awayName":"Brentford","homeGoals":"0","awayGoals":"0","venue":"Portman Road","date":"26 Dec","href":"match.html?id=ipswich-brentford-dec26"},
+{"round":"Football · Premier League","status":"FINAL","homeName":"Fulham","awayName":"Brighton","homeGoals":"0","awayGoals":"4","venue":"Craven Cottage","date":"26 Dec","href":"match.html?id=fulham-brighton-dec26"},
+{"round":"Football · Premier League","status":"FINAL","homeName":"Everton","awayName":"Sunderland","homeGoals":"0","awayGoals":"2","venue":"Hill Dickinson Stadium","date":"26 Dec","href":"match.html?id=everton-sunderland-dec26"},
+{"round":"Football · Premier League","status":"FINAL","homeName":"Aston Villa","awayName":"Leeds United","homeGoals":"2","awayGoals":"0","venue":"Villa Park","date":"26 Dec","href":"match.html?id=villa-leeds-dec26"},
+{"round":"Football · Scottish Premiership","status":"FINAL","homeName":"Kilmarnock","awayName":"Rangers","homeGoals":"1","awayGoals":"4","venue":"Rugby Park","date":"26 Dec","href":"match.html?id=kilmarnock-rangers-dec26"},
+{"round":"Football · Scottish Premiership","status":"FINAL","homeName":"Celtic","awayName":"Motherwell","homeGoals":"1","awayGoals":"1","venue":"Celtic Park","date":"26 Dec","href":"match.html?id=celtic-motherwell-dec26"},
+{"round":"Basketball · NBA","status":"FINAL","homeName":"Golden State Warriors","awayName":"Denver Nuggets","homeGoals":"108","awayGoals":"116","venue":"Christmas Day schedule","date":"26 Dec","href":"match.html?id=warriors-nuggets-dec26"},
+{"round":"American football · NFL","status":"FINAL","homeName":"Seattle Seahawks","awayName":"Los Angeles Rams","homeGoals":"20","awayGoals":"13","venue":"Week 16","date":"26 Dec","href":"match.html?id=seahawks-rams-dec26"},
+{"round":"Basketball · NBA","status":"FINAL","homeName":"Minnesota Timberwolves","awayName":"Oklahoma City Thunder","homeGoals":"107","awayGoals":"114","venue":"Christmas Day schedule","date":"26 Dec","href":"match.html?id=timberwolves-thunder-dec26"},
+{"round":"Basketball · NBA","status":"FINAL","homeName":"Los Angeles Lakers","awayName":"Philadelphia 76ers","homeGoals":"104","awayGoals":"126","venue":"Christmas Day schedule","date":"26 Dec","href":"match.html?id=lakers-sixers-dec26"},
+{"round":"American football · NFL","status":"FINAL","homeName":"Denver Broncos","awayName":"Buffalo Bills","homeGoals":"20","awayGoals":"24","venue":"Week 16","date":"25 Dec","href":"match.html?id=broncos-bills-dec25"},
+{"round":"Basketball · NBA","status":"FINAL","homeName":"Boston Celtics","awayName":"Miami Heat","homeGoals":"131","awayGoals":"85","venue":"Christmas Day schedule","date":"25 Dec","href":"match.html?id=celtics-heat-dec25"},
 {"round":"Football · UAE Pro League","status":"FINAL","homeName":"Shabab Al Ahli","awayName":"Al Wahda","homeGoals":"1","awayGoals":"2","venue":"Rashid Stadium","date":"25 Dec","href":"match.html?id=shabab-al-wahda-dec25"},
 {"round":"Football · UAE Pro League","status":"FINAL","homeName":"Al Jazira","awayName":"Al Dhafra","homeGoals":"2","awayGoals":"0","venue":"Mohammad bin Zayed Stadium","date":"25 Dec","href":"match.html?id=al-jazira-al-dhafra-dec25"},
 {"round":"Basketball · NBA","status":"FINAL","homeName":"New York Knicks","awayName":"San Antonio Spurs","homeGoals":"91","awayGoals":"93","venue":"Christmas Day schedule","date":"25 Dec","href":"match.html?id=knicks-spurs-dec25"},
@@ -6056,7 +6071,7 @@
   function render(items) {
     grid.className = "wc-results-grid";
     grid.innerHTML = items.map((item) => `<a class="wc-result-card" href="${esc(item.href || "news.html")}"><div class="wc-result-round"><span>${esc(item.round)}</span><strong class="wc-status-pill">${esc(item.status)}</strong></div><div class="wc-score-stack">${team(item.homeName, item.homeGoals)}${team(item.awayName, item.awayGoals)}</div><div class="wc-result-meta"><span>${esc(item.venue)}</span><span>${esc(item.date)}</span></div></a>`).join("");
-    setStatus("World sports results · checked 26 Dec 2026");
+    setStatus("World sports results · checked 27 Dec 2026");
   }
   function copy() {
     const badge = document.querySelector(".results-hero .hero-ai-badge");
@@ -6066,7 +6081,7 @@
     document.title = "World Sports Results | Betforecast.ai";
     if (badge) badge.textContent = "World sports results";
     if (title) title.textContent = "Latest verified results.";
-    if (intro) intro.textContent = "Confirmed Christmas results from the UAE Pro League, NBA and NFL. Games without a verified final score stay out of Results.";
+    if (intro) intro.textContent = "Verified Boxing Day football results and the remaining Christmas NBA and NFL finals.";
     if (heading) heading.textContent = "Global Sports Result Board";
   }
   function run() { copy(); render(GLOBAL_RESULTS); }

@@ -6,8 +6,8 @@
       "country": "England",
       "name": "Premier League",
       "season": "2026/27 season",
-      "insightTitle": "Matchweek 16 complete · checked 26 Dec",
-      "insightText": "Matchweek 16 remains the latest completed round. Matchweek 17 opens on Boxing Day, with seven fixtures on 26 December and three on 27 December.",
+      "insightTitle": "Matchweek 17 · checked 27 Dec",
+      "insightText": "Includes all seven completed Boxing Day league matches. Three Matchweek 17 games remain on Sunday.",
       "table": [
         {
           "pos": 1,
@@ -33,169 +33,169 @@
         {
           "pos": 2,
           "team": "Man City",
-          "played": 16,
-          "wins": 9,
+          "played": 17,
+          "wins": 10,
           "draws": 4,
           "losses": 3,
-          "gf": 32,
-          "ga": 21,
-          "points": 31,
+          "gf": 34,
+          "ga": 22,
+          "points": 34,
           "form": [
-            "L",
             "D",
             "D",
             "D",
+            "W",
             "W"
           ],
           "zone": "cl",
-          "gd": 11,
+          "gd": 12,
           "r": "W"
         },
         {
           "pos": 3,
           "team": "Brighton",
-          "played": 16,
-          "wins": 9,
+          "played": 17,
+          "wins": 10,
           "draws": 3,
           "losses": 4,
-          "gf": 32,
+          "gf": 36,
           "ga": 11,
-          "points": 30,
+          "points": 33,
           "form": [
-            "D",
             "W",
             "W",
             "L",
+            "W",
             "W"
           ],
           "zone": "cl",
-          "gd": 21,
+          "gd": 25,
           "r": "W"
         },
         {
           "pos": 4,
           "team": "Liverpool",
-          "played": 16,
+          "played": 17,
           "wins": 8,
-          "draws": 5,
+          "draws": 6,
           "losses": 3,
-          "gf": 23,
-          "ga": 16,
-          "points": 29,
+          "gf": 24,
+          "ga": 17,
+          "points": 30,
           "form": [
             "W",
+            "D",
+            "D",
             "W",
-            "D",
-            "D",
-            "W"
+            "D"
           ],
           "zone": "cl",
           "gd": 7,
-          "r": "W"
+          "r": "D"
         },
         {
           "pos": 5,
-          "team": "Leeds United",
-          "played": 16,
+          "team": "Aston Villa",
+          "played": 17,
           "wins": 7,
-          "draws": 6,
+          "draws": 7,
           "losses": 3,
-          "gf": 22,
-          "ga": 12,
-          "points": 27,
+          "gf": 31,
+          "ga": 23,
+          "points": 28,
           "form": [
-            "W",
-            "W",
-            "W",
             "D",
+            "D",
+            "D",
+            "W",
             "W"
           ],
           "zone": "safe",
-          "gd": 10,
+          "gd": 8,
           "r": "W"
         },
         {
           "pos": 6,
-          "team": "Brentford",
-          "played": 16,
-          "wins": 6,
-          "draws": 7,
-          "losses": 3,
-          "gf": 29,
-          "ga": 17,
-          "points": 25,
+          "team": "Leeds United",
+          "played": 17,
+          "wins": 7,
+          "draws": 6,
+          "losses": 4,
+          "gf": 22,
+          "ga": 14,
+          "points": 27,
           "form": [
-            "L",
             "W",
             "W",
+            "D",
             "W",
             "L"
           ],
           "zone": "safe",
-          "gd": 12,
+          "gd": 8,
           "r": "L"
         },
         {
           "pos": 7,
-          "team": "Aston Villa",
-          "played": 16,
+          "team": "Brentford",
+          "played": 17,
           "wins": 6,
-          "draws": 7,
+          "draws": 8,
           "losses": 3,
           "gf": 29,
+          "ga": 17,
+          "points": 26,
+          "form": [
+            "W",
+            "W",
+            "W",
+            "L",
+            "D"
+          ],
+          "zone": "safe",
+          "gd": 12,
+          "r": "D"
+        },
+        {
+          "pos": 8,
+          "team": "Hull City",
+          "played": 17,
+          "wins": 6,
+          "draws": 7,
+          "losses": 4,
+          "gf": 23,
+          "ga": 17,
+          "points": 25,
+          "form": [
+            "D",
+            "L",
+            "W",
+            "L",
+            "D"
+          ],
+          "zone": "safe",
+          "gd": 6,
+          "r": "D"
+        },
+        {
+          "pos": 9,
+          "team": "Newcastle",
+          "played": 17,
+          "wins": 7,
+          "draws": 4,
+          "losses": 6,
+          "gf": 26,
           "ga": 23,
           "points": 25,
           "form": [
             "D",
-            "D",
-            "D",
-            "D",
-            "W"
-          ],
-          "zone": "safe",
-          "gd": 6,
-          "r": "W"
-        },
-        {
-          "pos": 8,
-          "team": "Newcastle",
-          "played": 16,
-          "wins": 7,
-          "draws": 4,
-          "losses": 5,
-          "gf": 25,
-          "ga": 21,
-          "points": 25,
-          "form": [
-            "D",
-            "D",
             "W",
             "W",
-            "W"
-          ],
-          "zone": "safe",
-          "gd": 4,
-          "r": "W"
-        },
-        {
-          "pos": 9,
-          "team": "Hull City",
-          "played": 16,
-          "wins": 6,
-          "draws": 6,
-          "losses": 4,
-          "gf": 22,
-          "ga": 16,
-          "points": 24,
-          "form": [
-            "W",
-            "D",
-            "L",
             "W",
             "L"
           ],
           "zone": "safe",
-          "gd": 6,
+          "gd": 3,
           "r": "L"
         },
         {
@@ -221,44 +221,44 @@
         },
         {
           "pos": 11,
-          "team": "Bournemouth",
-          "played": 16,
+          "team": "Tottenham",
+          "played": 17,
           "wins": 6,
           "draws": 5,
-          "losses": 5,
-          "gf": 22,
-          "ga": 22,
+          "losses": 6,
+          "gf": 18,
+          "ga": 17,
           "points": 23,
           "form": [
+            "W",
+            "W",
+            "W",
             "L",
-            "W",
-            "W",
-            "W",
-            "D"
+            "W"
           ],
           "zone": "safe",
-          "gd": 0,
-          "r": "D"
+          "gd": 1,
+          "r": "W"
         },
         {
           "pos": 12,
-          "team": "Tottenham",
-          "played": 16,
-          "wins": 5,
+          "team": "Bournemouth",
+          "played": 17,
+          "wins": 6,
           "draws": 5,
           "losses": 6,
-          "gf": 17,
-          "ga": 17,
-          "points": 20,
+          "gf": 22,
+          "ga": 23,
+          "points": 23,
           "form": [
+            "W",
+            "W",
+            "W",
             "D",
-            "W",
-            "W",
-            "W",
             "L"
           ],
           "zone": "safe",
-          "gd": 0,
+          "gd": -1,
           "r": "L"
         },
         {
@@ -285,26 +285,47 @@
         {
           "pos": 14,
           "team": "Everton",
-          "played": 16,
+          "played": 17,
           "wins": 4,
           "draws": 6,
-          "losses": 6,
+          "losses": 7,
           "gf": 18,
-          "ga": 23,
+          "ga": 25,
           "points": 18,
           "form": [
-            "D",
             "W",
             "W",
+            "L",
             "L",
             "L"
           ],
           "zone": "safe",
-          "gd": -5,
+          "gd": -7,
           "r": "L"
         },
         {
           "pos": 15,
+          "team": "Sunderland",
+          "played": 17,
+          "wins": 4,
+          "draws": 5,
+          "losses": 8,
+          "gf": 16,
+          "ga": 25,
+          "points": 17,
+          "form": [
+            "L",
+            "W",
+            "D",
+            "D",
+            "W"
+          ],
+          "zone": "safe",
+          "gd": -9,
+          "r": "W"
+        },
+        {
+          "pos": 16,
           "team": "Coventry City",
           "played": 16,
           "wins": 5,
@@ -325,49 +346,49 @@
           "r": "D"
         },
         {
-          "pos": 16,
-          "team": "Sunderland",
-          "played": 16,
-          "wins": 3,
-          "draws": 5,
-          "losses": 8,
-          "gf": 14,
-          "ga": 25,
-          "points": 14,
-          "form": [
-            "W",
-            "L",
-            "W",
-            "D",
-            "D"
-          ],
-          "zone": "safe",
-          "gd": -11,
-          "r": "D"
-        },
-        {
           "pos": 17,
           "team": "Fulham",
-          "played": 16,
+          "played": 17,
           "wins": 2,
           "draws": 7,
-          "losses": 7,
+          "losses": 8,
           "gf": 15,
-          "ga": 23,
+          "ga": 27,
           "points": 13,
           "form": [
             "D",
-            "D",
+            "L",
             "L",
             "L",
             "L"
           ],
           "zone": "safe",
-          "gd": -8,
+          "gd": -12,
           "r": "L"
         },
         {
           "pos": 18,
+          "team": "Ipswich Town",
+          "played": 17,
+          "wins": 3,
+          "draws": 4,
+          "losses": 10,
+          "gf": 18,
+          "ga": 35,
+          "points": 13,
+          "form": [
+            "L",
+            "D",
+            "L",
+            "L",
+            "D"
+          ],
+          "zone": "relegation",
+          "gd": -17,
+          "r": "D"
+        },
+        {
+          "pos": 19,
           "team": "Crystal Palace",
           "played": 16,
           "wins": 3,
@@ -386,27 +407,6 @@
           "zone": "relegation",
           "gd": -16,
           "r": "D"
-        },
-        {
-          "pos": 19,
-          "team": "Ipswich Town",
-          "played": 16,
-          "wins": 3,
-          "draws": 3,
-          "losses": 10,
-          "gf": 18,
-          "ga": 35,
-          "points": 12,
-          "form": [
-            "L",
-            "L",
-            "D",
-            "L",
-            "L"
-          ],
-          "zone": "relegation",
-          "gd": -17,
-          "r": "L"
         },
         {
           "pos": 20,
@@ -431,6 +431,48 @@
         }
       ],
       "lastMatches": [
+        {
+          "time": "26 Dec",
+          "match": "Newcastle United vs Manchester City",
+          "score": "1:2",
+          "status": "finished"
+        },
+        {
+          "time": "26 Dec",
+          "match": "Hull City vs Liverpool",
+          "score": "1:1",
+          "status": "finished"
+        },
+        {
+          "time": "26 Dec",
+          "match": "Tottenham Hotspur vs Bournemouth",
+          "score": "1:0",
+          "status": "finished"
+        },
+        {
+          "time": "26 Dec",
+          "match": "Ipswich Town vs Brentford",
+          "score": "0:0",
+          "status": "finished"
+        },
+        {
+          "time": "26 Dec",
+          "match": "Fulham vs Brighton",
+          "score": "0:4",
+          "status": "finished"
+        },
+        {
+          "time": "26 Dec",
+          "match": "Everton vs Sunderland",
+          "score": "0:2",
+          "status": "finished"
+        },
+        {
+          "time": "26 Dec",
+          "match": "Aston Villa vs Leeds United",
+          "score": "2:0",
+          "status": "finished"
+        },
         {
           "time": "21 Dec",
           "match": "Chelsea vs Aston Villa",
@@ -566,48 +608,6 @@
       ],
       "upcomingMatches": [
         {
-          "time": "26 Dec · 14:30 EET",
-          "match": "Aston Villa vs Leeds United",
-          "score": "—",
-          "status": "upcoming"
-        },
-        {
-          "time": "26 Dec · 17:00 EET",
-          "match": "Everton vs Sunderland",
-          "score": "—",
-          "status": "upcoming"
-        },
-        {
-          "time": "26 Dec · 17:00 EET",
-          "match": "Fulham vs Brighton",
-          "score": "—",
-          "status": "upcoming"
-        },
-        {
-          "time": "26 Dec · 17:00 EET",
-          "match": "Ipswich Town vs Brentford",
-          "score": "—",
-          "status": "upcoming"
-        },
-        {
-          "time": "26 Dec · 17:00 EET",
-          "match": "Tottenham vs Bournemouth",
-          "score": "—",
-          "status": "upcoming"
-        },
-        {
-          "time": "26 Dec · 19:30 EET",
-          "match": "Hull City vs Liverpool",
-          "score": "—",
-          "status": "upcoming"
-        },
-        {
-          "time": "26 Dec · 22:00 EET",
-          "match": "Newcastle vs Man City",
-          "score": "—",
-          "status": "upcoming"
-        },
-        {
           "time": "27 Dec · 16:00 EET",
           "match": "Coventry City vs Chelsea",
           "score": "—",
@@ -624,6 +624,24 @@
           "match": "Crystal Palace vs Arsenal",
           "score": "—",
           "status": "upcoming"
+        },
+        {
+          "time": "29 Dec · 21:30 EET",
+          "match": "Hull City vs Leeds United",
+          "score": "—",
+          "status": "upcoming"
+        },
+        {
+          "time": "29 Dec · 21:30 EET",
+          "match": "Tottenham Hotspur vs Brighton",
+          "score": "—",
+          "status": "upcoming"
+        },
+        {
+          "time": "29 Dec · 22:15 EET",
+          "match": "Everton vs Manchester City",
+          "score": "—",
+          "status": "upcoming"
         }
       ]
     },
@@ -632,7 +650,7 @@
       "country": "Spain",
       "name": "La Liga",
       "season": "2026/27 season",
-      "insightTitle": "La Liga winter break · checked 26 Dec",
+      "insightTitle": "La Liga winter break · checked 27 Dec",
       "insightText": "Official table and Matchday 17 results; the remaining Matchday 18 fixtures are on 2–4 January. Times are Europe/Tallinn.",
       "table": [
         {
@@ -1046,7 +1064,7 @@
       "country": "Italy",
       "name": "Serie A",
       "season": "2026/27 season",
-      "insightTitle": "Serie A winter break · checked 26 Dec",
+      "insightTitle": "Serie A winter break · checked 27 Dec",
       "insightText": "Official Matchday 16 table and results. The Italian Super Cup does not change league points. Matchday 17 returns on 2–3 January.",
       "table": [
         {
@@ -1456,5 +1474,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-26T00:01:00+02:00"
+  "updatedAt": "2026-12-27T00:01:00+02:00"
 }

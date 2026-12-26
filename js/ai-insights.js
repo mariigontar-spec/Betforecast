@@ -2,20 +2,6 @@ ensureSiteSkinManager();
 function ensureSiteSkinManager(){if(document.querySelector('script[src^="/js/site-skin-manager.js"], script[src^="js/site-skin-manager.js"]'))return;const s=document.createElement("script");s.src="/js/site-skin-manager.js?v=38";s.defer=true;document.head.appendChild(s)}
 const insightsMatches=[
   {
-    "league": "Premier League · 26 Dec",
-    "match": "Newcastle United vs Manchester City",
-    "summary": "With Wissa suspended and Kovačić out, Newcastle’s pressing outlets and City’s cover after turnovers matter more than the possession split.",
-    "tip": "Original preview",
-    "score": "22:00 EET"
-  },
-  {
-    "league": "Premier League · 26 Dec",
-    "match": "Hull City vs Liverpool",
-    "summary": "Hull’s first pass after a recovery is harder to make stick without McBurnie; Liverpool’s centre-back selection could change how aggressively they press.",
-    "tip": "Original preview",
-    "score": "19:30 EET"
-  },
-  {
     "league": "Premier League · 27 Dec",
     "match": "Crystal Palace vs Arsenal",
     "summary": "How Palace can play forward without Mateta.",
@@ -30,23 +16,37 @@ const insightsMatches=[
     "score": "16:00 EET"
   },
   {
-    "league": "UAE Pro League · 25 Dec",
-    "match": "Shabab Al Ahli 1–2 Al Wahda",
-    "summary": "Al Wahda took three points at Rashid Stadium.",
+    "league": "Scottish Premiership · 27 Dec",
+    "match": "Hearts vs Hibernian",
+    "summary": "How the first forward pass after a recovery can decide who controls the next phase.",
+    "tip": "Original preview",
+    "score": "14:00 EET"
+  },
+  {
+    "league": "Premier League · 29 Dec",
+    "match": "Everton vs Manchester City",
+    "summary": "The moment to press, and the passing lane Everton cannot leave open.",
+    "tip": "Original preview",
+    "score": "22:15 EET"
+  },
+  {
+    "league": "Premier League · 26 Dec",
+    "match": "Newcastle United 1–2 Manchester City",
+    "summary": "City held on after Doku put them ahead.",
     "tip": "Verified result",
     "score": "Final"
   },
   {
-    "league": "UAE Pro League · 25 Dec",
-    "match": "Al Jazira 2–0 Al Dhafra",
-    "summary": "Al Jazira won without conceding.",
+    "league": "Premier League · 26 Dec",
+    "match": "Hull City 1–1 Liverpool",
+    "summary": "Hull recovered to draw and remain unbeaten at home in the league.",
     "tip": "Verified result",
     "score": "Final"
   },
   {
-    "league": "NBA · 25 Dec",
-    "match": "New York Knicks 91–93 San Antonio Spurs",
-    "summary": "Victor Wembanyama scored 41 points.",
+    "league": "Premier League · 26 Dec",
+    "match": "Tottenham Hotspur 1–0 Bournemouth",
+    "summary": "Final score confirmed.",
     "tip": "Verified result",
     "score": "Final"
   }
@@ -182,5 +182,23 @@ function addSundayDec27Previews(){
  if(anchor){anchor.insertAdjacentElement("afterend",second);second.insertAdjacentElement("beforebegin",first);}
 }
 
-function updateStaticInsightBlocks(){document.title="AI Sports Insights | Betforecast.ai";const set=(q,v)=>{const e=document.querySelector(q);if(e)e.textContent=v};set(".insights-hero-left .hero-badge","AI Sports Insights · 26 Dec 2026");set(".insights-hero-left h1","Boxing Day and Sunday football previews");set(".insights-hero-left p","Facts, form, availability uncertainty and tactical scenarios are separated from prediction. Missing metrics stay unavailable.");set(".insights-hero-card h3","Newcastle United vs Manchester City");set(".insights-hero-card .ai-text","Premier League · 26 December · 22:00 EET.");set(".insights-hero-card .mini-label","Featured football preview");set(".insights-hero-card .mini-tag","Verified fixture");set("#featured-insight .panel-head h2","Featured verified match context");set(".featured-main-card .insight-kicker","Premier League · Matchweek 17");set(".featured-main-card h3","Newcastle United vs Manchester City");set(".featured-main-card .featured-meta","26 December 2026 · 22:00 EET");set(".confidence-pill","Verified");set(".insight-summary h4","What is confirmed");set(".insight-summary p","City confirm Kovačić is out. Wissa is reported suspended for the hosts; starting line-ups remain pending.");[".insights-hero-card .probabilities",".insights-hero-card .probability-bar",".featured-prob-grid",".featured-long-bar"].forEach(q=>{const e=document.querySelector(q);if(e)e.style.display="none"});const tags=document.querySelector(".factor-tags");if(tags)tags.innerHTML="<span>Boxing Day</span><span>St. James’ Park</span><span>22:00 EET</span><span>No invented odds</span>";const stats=document.querySelectorAll(".mini-stat-card"),vals=[["Status","Upcoming"],["Kick-off","22:00 EET"],["Source","Premier League / club"]];stats.forEach((card,i)=>{if(!vals[i])return;const a=card.querySelector("span"),b=card.querySelector("strong");if(a)a.textContent=vals[i][0];if(b)b.textContent=vals[i][1]})}
-document.addEventListener("DOMContentLoaded",()=>{updateStaticInsightBlocks();addArchivedPreviews();addArchivedDec21Previews();addArchivedDec22Previews();addArchivedDec23Previews();addArchivedDec24Previews();addEditorialPreviews();addSundayDec27Previews();const c=document.getElementById("insights-cards");if(!c)return;c.innerHTML="";insightsMatches.forEach(item=>{const card=document.createElement("article");card.className="insight-card";card.innerHTML=`<div class="insight-card-cover"></div><div class="insight-card-body"><div class="league">${item.league}</div><h3>${item.match}</h3><p>${item.summary}</p><div class="insight-card-bottom"><span class="insight-small-pill">${item.tip}</span><span class="insight-small-score">${item.score}</span></div></div>`;c.appendChild(card)})});
+function addEdition27Previews(){
+ if(document.getElementById("preview-hearts-hibs-dec27"))return;
+ const first=previewSection("preview-hearts-hibs-dec27","Hearts vs Hibernian: winning the ball is only half the derby","27 Dec · 14:00 EET",`
+ <div><h3>Facts and recent form</h3><p>Hearts host Hibernian at Tynecastle at noon GMT. Hearts lost 4–1 away to Rangers on 20 December; Hibs drew 2–2 at home to St Johnstone after leading by two. The last two derbies offer different settings: Hearts won 3–1 at Easter Road in the league before Hibs came from behind to win 2–1 at neutral Hampden in the League Cup semi-final. Neither result was at Tynecastle.</p></div>
+ <div><h3>Availability</h3><p>BBC Sport reports that Hearts are assessing Blair Spittal and Stephen Kingsley, with Craig Halkett and Harry Milne among those out. Hibs captain Felix Passlack could return, but Rocky Bushiri and Kanayo Megwa remain unavailable. Those are reported squad updates, not a confirmed starting eleven.</p></div>
+ <div><h3>Tactical matchup</h3><p>Hibs’ point against St Johnstone shows why winning an early lead and controlling the next phase are different jobs. Watch where the visitors put the first pass after recovery: a clearance straight back to Hearts would let the home side keep their wide players high, while a pass into the channel could leave Hearts defending with a full-back ahead of the ball. For Hearts, keeping a midfielder close enough to claim the second ball would allow them to press without sending both wide players forward at once.</p></div>
+ <div><h3>Scenario and editorial prediction</h3><p>Hearts have a narrow home edge if they can make Hibs defend repeat attacks. That edge shrinks if Hibs can bring a second runner into the channel before the ball is played. An early Hibs goal, a defensive change forced by fitness, or set-piece delivery can change the balance; a draw is credible. There is no exact score or model percentage.</p></div>
+ <p><strong>Sources:</strong> <a href="https://www.hibernianfc.co.uk/news/2026/december/24/preview--hearts--a-/">Hibernian match preview</a> · <a href="https://spfl.co.uk/clubs/heart-of-midlothian/fixtures">SPFL fixture and Hearts results</a> · <a href="https://ca.sports.yahoo.com/news/hearts-v-hibernian-team-news-121347441.html">BBC Sport team news</a>.</p>`);
+ const second=previewSection("preview-everton-city-dec29","Everton vs Manchester City: when is it worth stepping out?","29 Dec · 22:15 EET",`
+ <div><h3>Facts and recent form</h3><p>Everton host Manchester City at Hill Dickinson Stadium at 20:15 GMT on Tuesday. Everton lost 2–1 away to Nottingham Forest on 19 December and then 2–0 at home to Sunderland on Boxing Day. City beat Hull 2–1 at home on 19 December and Newcastle 2–1 away on Boxing Day. Everton stay at the same ground; City face a second away fixture in four days.</p></div>
+ <div><h3>Availability</h3><p>City’s pre-Christmas update said Mateo Kovačić would miss the festive run. It is not a new team sheet for Everton, and there is no confirmed selection for either side. City’s choice of holding midfielder and Everton’s options up front still matter to the match plan.</p></div>
+ <div><h3>Tactical matchup</h3><p>Everton do not need to chase every pass to disrupt City. A more useful trigger is a pass into a wide player facing his own goal: Everton can step up from the flank while the nearest midfielder screens the inside return. If the second presser leaves that return open, City can move the ball through the middle and attack the space Everton have just vacated. Everton also need a first forward pass that survives contact; otherwise the next City attack starts before their own forwards have moved up.</p></div>
+ <div><h3>Scenario and editorial prediction</h3><p>City have the edge if they can switch play before Everton’s block resets. Everton have a better chance of a point if they can turn those wide pressing moments into sustained attacks or earn set pieces. Home advantage, rotation and the first goal can all change how often Everton are able to step out. No price, exact score or model probability is implied.</p></div>
+ <p><strong>Sources:</strong> <a href="https://www.premierleague.com/en/match/2645368/everton-vs-manchester-city">Premier League match centre</a> · <a href="https://www.skysports.com/football/everton-vs-sunderland/report/5870779451477524232">Everton–Sunderland report</a> · <a href="https://www.premierleague.com/en/news/4790053/festive-fixtures-are-here-enjoy-40-matches-in-16-days/">Previous league results</a> · <a href="https://www.skysports.com/football/newcastle-united-vs-manchester-city/table/8399565158750403232">Newcastle–City result</a> · <a href="https://www.mancity.com/news/mens/newcastle-united-v-manchester-city-enzo-maresca-injury-update-and-team-news-63933620">City availability update</a>.</p>`);
+ const anchor=document.getElementById("preview-coventry-chelsea-dec27")||document.getElementById("featured-insight");
+ if(anchor){anchor.insertAdjacentElement("afterend",second);second.insertAdjacentElement("beforebegin",first);}
+}
+
+function updateStaticInsightBlocks(){document.title="AI Sports Insights | Betforecast.ai";const set=(q,v)=>{const e=document.querySelector(q);if(e)e.textContent=v};set(".insights-hero-left .hero-badge","AI Sports Insights · 27 Dec 2026");set(".insights-hero-left h1","Sunday and Tuesday football previews");set(".insights-hero-left p","Facts, form, availability uncertainty and tactical scenarios are separated from prediction. Missing metrics stay unavailable.");set(".insights-hero-card h3","Crystal Palace vs Arsenal");set(".insights-hero-card .ai-text","Premier League · 27 December · 21:00 EET.");set(".insights-hero-card .mini-label","Featured football preview");set(".insights-hero-card .mini-tag","Verified fixture");set("#featured-insight .panel-head h2","Featured verified match context");set(".featured-main-card .insight-kicker","Premier League · Matchweek 17");set(".featured-main-card h3","Crystal Palace vs Arsenal");set(".featured-main-card .featured-meta","27 December 2026 · 21:00 EET");set(".confidence-pill","Verified");set(".insight-summary h4","What is confirmed");set(".insight-summary p","Crystal Palace have confirmed Mateta is unavailable; starting line-ups remain pending.");[".insights-hero-card .probabilities",".insights-hero-card .probability-bar",".featured-prob-grid",".featured-long-bar"].forEach(q=>{const e=document.querySelector(q);if(e)e.style.display="none"});const tags=document.querySelector(".factor-tags");if(tags)tags.innerHTML="<span>Sunday</span><span>Selhurst Park</span><span>21:00 EET</span><span>No invented odds</span>";const stats=document.querySelectorAll(".mini-stat-card"),vals=[["Status","Upcoming"],["Kick-off","21:00 EET"],["Source","Premier League / club"]];stats.forEach((card,i)=>{if(!vals[i])return;const a=card.querySelector("span"),b=card.querySelector("strong");if(a)a.textContent=vals[i][0];if(b)b.textContent=vals[i][1]})}
+document.addEventListener("DOMContentLoaded",()=>{updateStaticInsightBlocks();addArchivedPreviews();addArchivedDec21Previews();addArchivedDec22Previews();addArchivedDec23Previews();addArchivedDec24Previews();addEditorialPreviews();addSundayDec27Previews();addEdition27Previews();const c=document.getElementById("insights-cards");if(!c)return;c.innerHTML="";insightsMatches.forEach(item=>{const card=document.createElement("article");card.className="insight-card";card.innerHTML=`<div class="insight-card-cover"></div><div class="insight-card-body"><div class="league">${item.league}</div><h3>${item.match}</h3><p>${item.summary}</p><div class="insight-card-bottom"><span class="insight-small-pill">${item.tip}</span><span class="insight-small-score">${item.score}</span></div></div>`;c.appendChild(card)})});
