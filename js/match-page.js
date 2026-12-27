@@ -1,110 +1,63 @@
 const GLOBAL_MATCH_RADAR = [
   {
-    "id": "palace-arsenal-dec27",
-    "home": "Crystal Palace",
-    "away": "Arsenal",
-    "title": "Crystal Palace vs Arsenal",
-    "date": "27 Dec",
-    "kickoff": "2026-12-27T21:00:00+02:00",
-    "time": "21:00 EET",
-    "stage": "Matchweek 17",
-    "competition": "Premier League",
-    "stadium": "Selhurst Park",
+    "id": "porto-nacional-dec28",
+    "home": "FC Porto",
+    "away": "CD Nacional",
+    "title": "FC Porto vs CD Nacional",
+    "date": "28 Dec",
+    "kickoff": "2026-12-28T22:45:00+02:00",
+    "time": "22:45 EET",
     "sport": "Football",
     "type": "event",
-    "sourceUrl": "https://www.premierleague.com/en/matches/premier-league/2026-27/matchweek-17",
-    "featured": true,
+    "competition": "Primeira Liga",
+    "stage": "Matchweek 16",
+    "sourceUrl": "https://www.ligaportugal.pt/backoffice/assets/Comunicado_Oficial_n_129_Marcacao_de_jogos_das_Jornadas_15_a_18_da_Liga_Portugal_Betclic_a62896679c.pdf",
+    "stadium": "Estádio do Dragão",
     "status": "Featured",
+    "featured": true,
     "signals": [
-      "Official league schedule · 21:00 EET",
-      "Selhurst Park",
-      "Starting elevens not confirmed"
+      "Official league schedule · 22:45 EET",
+      "Estádio do Dragão"
     ]
   },
   {
-    "id": "hearts-hibs-dec27",
-    "home": "Heart of Midlothian",
-    "away": "Hibernian",
-    "title": "Heart of Midlothian vs Hibernian",
-    "date": "27 Dec",
-    "kickoff": "2026-12-27T14:00:00+02:00",
-    "time": "14:00 EET",
+    "id": "maritimo-braga-dec28",
+    "home": "Marítimo",
+    "away": "SC Braga",
+    "title": "Marítimo vs SC Braga",
+    "date": "28 Dec",
+    "kickoff": "2026-12-28T20:00:00+02:00",
+    "time": "20:00 EET",
     "sport": "Football",
     "type": "event",
-    "competition": "Scottish Premiership",
-    "stage": "Edinburgh derby",
-    "sourceUrl": "https://spfl.co.uk/league/premiership/fixtures",
-    "stadium": "Tynecastle Park",
+    "competition": "Primeira Liga",
+    "stage": "Matchweek 16",
+    "sourceUrl": "https://www.ligaportugal.pt/backoffice/assets/Comunicado_Oficial_n_129_Marcacao_de_jogos_das_Jornadas_15_a_18_da_Liga_Portugal_Betclic_a62896679c.pdf",
+    "stadium": "",
     "status": "Upcoming",
     "featured": false,
     "signals": [
-      "Official league schedule · 14:00 EET",
-      "Tynecastle Park"
+      "Official league schedule · 20:00 EET"
     ]
   },
   {
-    "id": "coventry-chelsea-dec27",
-    "home": "Coventry City",
-    "away": "Chelsea",
-    "title": "Coventry City vs Chelsea",
-    "date": "27 Dec",
-    "kickoff": "2026-12-27T16:00:00+02:00",
-    "time": "16:00 EET",
-    "stage": "Matchweek 17",
-    "competition": "Premier League",
-    "stadium": "Coventry Building Society Arena",
+    "id": "gil-vicente-arouca-dec28",
+    "home": "Gil Vicente",
+    "away": "Arouca",
+    "title": "Gil Vicente vs Arouca",
+    "date": "28 Dec",
+    "kickoff": "2026-12-28T20:45:00+02:00",
+    "time": "20:45 EET",
     "sport": "Football",
     "type": "event",
-    "sourceUrl": "https://www.premierleague.com/en/matches/premier-league/2026-27/matchweek-17",
-    "featured": false,
-    "status": "Upcoming",
-    "signals": [
-      "Official league schedule · 16:00 EET",
-      "Coventry Building Society Arena",
-      "Starting elevens not confirmed"
-    ]
-  },
-  {
-    "id": "man-united-forest-dec27",
-    "home": "Manchester United",
-    "away": "Nottingham Forest",
-    "title": "Manchester United vs Nottingham Forest",
-    "date": "27 Dec",
-    "kickoff": "2026-12-27T18:30:00+02:00",
-    "time": "18:30 EET",
-    "stage": "Matchweek 17",
-    "competition": "Premier League",
-    "stadium": "Old Trafford",
-    "sport": "Football",
-    "type": "event",
-    "sourceUrl": "https://www.premierleague.com/en/matches/premier-league/2026-27/matchweek-17",
-    "featured": false,
-    "status": "Upcoming",
-    "signals": [
-      "Official league schedule · 18:30 EET",
-      "Old Trafford",
-      "Starting elevens not confirmed"
-    ]
-  },
-  {
-    "id": "everton-man-city-dec29",
-    "home": "Everton",
-    "away": "Manchester City",
-    "title": "Everton vs Manchester City",
-    "date": "29 Dec",
-    "kickoff": "2026-12-29T22:15:00+02:00",
-    "time": "22:15 EET",
-    "sport": "Football",
-    "type": "event",
-    "competition": "Premier League",
-    "stage": "Matchweek 18",
-    "sourceUrl": "https://www.premierleague.com/en/news/4713230",
-    "stadium": "Hill Dickinson Stadium",
+    "competition": "Primeira Liga",
+    "stage": "Matchweek 16",
+    "sourceUrl": "https://www.ligaportugal.pt/backoffice/assets/Comunicado_Oficial_n_129_Marcacao_de_jogos_das_Jornadas_15_a_18_da_Liga_Portugal_Betclic_a62896679c.pdf",
+    "stadium": "",
     "status": "Upcoming",
     "featured": false,
     "signals": [
-      "Official league schedule · 22:15 EET",
-      "Hill Dickinson Stadium"
+      "Official league schedule · 20:45 EET"
     ]
   },
   {
@@ -148,6 +101,305 @@ const GLOBAL_MATCH_RADAR = [
       "Official league schedule · 21:30 EET",
       "Tottenham Hotspur Stadium"
     ]
+  },
+  {
+    "id": "everton-man-city-dec29",
+    "home": "Everton",
+    "away": "Manchester City",
+    "title": "Everton vs Manchester City",
+    "date": "29 Dec",
+    "kickoff": "2026-12-29T22:15:00+02:00",
+    "time": "22:15 EET",
+    "sport": "Football",
+    "type": "event",
+    "competition": "Premier League",
+    "stage": "Matchweek 18",
+    "sourceUrl": "https://www.premierleague.com/en/news/4713230",
+    "stadium": "Hill Dickinson Stadium",
+    "status": "Upcoming",
+    "featured": false,
+    "signals": [
+      "Official league schedule · 22:15 EET",
+      "Hill Dickinson Stadium"
+    ]
+  },
+  {
+    "id": "benfica-sporting-dec29",
+    "home": "Benfica",
+    "away": "Sporting CP",
+    "title": "Benfica vs Sporting CP",
+    "date": "29 Dec",
+    "kickoff": "2026-12-29T22:45:00+02:00",
+    "time": "22:45 EET",
+    "sport": "Football",
+    "type": "event",
+    "competition": "Primeira Liga",
+    "stage": "Matchweek 16",
+    "sourceUrl": "https://www.ligaportugal.pt/backoffice/assets/Comunicado_Oficial_n_129_Marcacao_de_jogos_das_Jornadas_15_a_18_da_Liga_Portugal_Betclic_a62896679c.pdf",
+    "stadium": "Estádio da Luz",
+    "status": "Upcoming",
+    "featured": false,
+    "signals": [
+      "Official league schedule · 22:45 EET",
+      "Estádio da Luz"
+    ]
+  },
+  {
+    "id": "coventry-brentford-dec30",
+    "home": "Coventry City",
+    "away": "Brentford",
+    "title": "Coventry City vs Brentford",
+    "date": "30 Dec",
+    "kickoff": "2026-12-30T21:30:00+02:00",
+    "time": "21:30 EET",
+    "sport": "Football",
+    "type": "event",
+    "competition": "Premier League",
+    "stage": "Matchweek 18",
+    "sourceUrl": "https://www.premierleague.com/en/news/4713230",
+    "stadium": "Coventry Building Society Arena",
+    "status": "Upcoming",
+    "featured": false,
+    "signals": [
+      "Official league schedule · 21:30 EET",
+      "Coventry Building Society Arena"
+    ]
+  },
+  {
+    "id": "palace-bournemouth-dec30",
+    "home": "Crystal Palace",
+    "away": "Bournemouth",
+    "title": "Crystal Palace vs Bournemouth",
+    "date": "30 Dec",
+    "kickoff": "2026-12-30T21:30:00+02:00",
+    "time": "21:30 EET",
+    "sport": "Football",
+    "type": "event",
+    "competition": "Premier League",
+    "stage": "Matchweek 18",
+    "sourceUrl": "https://www.premierleague.com/en/news/4713230",
+    "stadium": "Selhurst Park",
+    "status": "Upcoming",
+    "featured": false,
+    "signals": [
+      "Official league schedule · 21:30 EET",
+      "Selhurst Park"
+    ]
+  },
+  {
+    "id": "fulham-arsenal-dec30",
+    "home": "Fulham",
+    "away": "Arsenal",
+    "title": "Fulham vs Arsenal",
+    "date": "30 Dec",
+    "kickoff": "2026-12-30T21:30:00+02:00",
+    "time": "21:30 EET",
+    "sport": "Football",
+    "type": "event",
+    "competition": "Premier League",
+    "stage": "Matchweek 18",
+    "sourceUrl": "https://www.premierleague.com/en/news/4713230",
+    "stadium": "Craven Cottage",
+    "status": "Upcoming",
+    "featured": false,
+    "signals": [
+      "Official league schedule · 21:30 EET",
+      "Craven Cottage"
+    ]
+  },
+  {
+    "id": "man-united-sunderland-dec30",
+    "home": "Manchester United",
+    "away": "Sunderland",
+    "title": "Manchester United vs Sunderland",
+    "date": "30 Dec",
+    "kickoff": "2026-12-30T21:30:00+02:00",
+    "time": "21:30 EET",
+    "sport": "Football",
+    "type": "event",
+    "competition": "Premier League",
+    "stage": "Matchweek 18",
+    "sourceUrl": "https://www.premierleague.com/en/news/4713230",
+    "stadium": "Old Trafford",
+    "status": "Upcoming",
+    "featured": false,
+    "signals": [
+      "Official league schedule · 21:30 EET",
+      "Old Trafford"
+    ]
+  },
+  {
+    "id": "newcastle-forest-dec30",
+    "home": "Newcastle United",
+    "away": "Nottingham Forest",
+    "title": "Newcastle United vs Nottingham Forest",
+    "date": "30 Dec",
+    "kickoff": "2026-12-30T21:30:00+02:00",
+    "time": "21:30 EET",
+    "sport": "Football",
+    "type": "event",
+    "competition": "Premier League",
+    "stage": "Matchweek 18",
+    "sourceUrl": "https://www.premierleague.com/en/news/4713230",
+    "stadium": "St. James’ Park",
+    "status": "Upcoming",
+    "featured": false,
+    "signals": [
+      "Official league schedule · 21:30 EET",
+      "St. James’ Park"
+    ]
+  },
+  {
+    "id": "villa-liverpool-dec30",
+    "home": "Aston Villa",
+    "away": "Liverpool",
+    "title": "Aston Villa vs Liverpool",
+    "date": "30 Dec",
+    "kickoff": "2026-12-30T22:15:00+02:00",
+    "time": "22:15 EET",
+    "sport": "Football",
+    "type": "event",
+    "competition": "Premier League",
+    "stage": "Matchweek 18",
+    "sourceUrl": "https://www.premierleague.com/en/news/4713230",
+    "stadium": "Villa Park",
+    "status": "Upcoming",
+    "featured": false,
+    "signals": [
+      "Official league schedule · 22:15 EET",
+      "Villa Park"
+    ]
+  },
+  {
+    "id": "ipswich-chelsea-dec30",
+    "home": "Ipswich Town",
+    "away": "Chelsea",
+    "title": "Ipswich Town vs Chelsea",
+    "date": "30 Dec",
+    "kickoff": "2026-12-30T22:15:00+02:00",
+    "time": "22:15 EET",
+    "sport": "Football",
+    "type": "event",
+    "competition": "Premier League",
+    "stage": "Matchweek 18",
+    "sourceUrl": "https://www.premierleague.com/en/news/4713230",
+    "stadium": "Portman Road",
+    "status": "Upcoming",
+    "featured": false,
+    "signals": [
+      "Official league schedule · 22:15 EET",
+      "Portman Road"
+    ]
+  },
+  {
+    "id": "palace-arsenal-dec27",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "title": "Crystal Palace vs Arsenal",
+    "date": "27 Dec",
+    "kickoff": "2026-12-27T21:00:00+02:00",
+    "time": "FT",
+    "stage": "Matchweek 17",
+    "competition": "Premier League",
+    "stadium": "Selhurst Park",
+    "sport": "Football",
+    "type": "event",
+    "sourceUrl": "https://www.reuters.com/sports/soccer/rashford-helps-fire-man-utd-out-drop-zone-joao-pedro-treble-lifts-chelsea-2026-12-27/",
+    "featured": false,
+    "status": "Result",
+    "signals": [
+      "Axel Disasi cancelled out Kai Havertz’s opener."
+    ],
+    "homeScore": "1",
+    "awayScore": "1"
+  },
+  {
+    "id": "man-united-forest-dec27",
+    "home": "Manchester United",
+    "away": "Nottingham Forest",
+    "title": "Manchester United vs Nottingham Forest",
+    "date": "27 Dec",
+    "kickoff": "2026-12-27T18:30:00+02:00",
+    "time": "FT",
+    "stage": "Matchweek 17",
+    "competition": "Premier League",
+    "stadium": "Old Trafford",
+    "sport": "Football",
+    "type": "event",
+    "sourceUrl": "https://www.reuters.com/sports/soccer/rashford-helps-fire-man-utd-out-drop-zone-joao-pedro-treble-lifts-chelsea-2026-12-27/",
+    "featured": false,
+    "status": "Result",
+    "signals": [
+      "Youri Tielemans and Marcus Rashford scored."
+    ],
+    "homeScore": "2",
+    "awayScore": "0"
+  },
+  {
+    "id": "coventry-chelsea-dec27",
+    "home": "Coventry City",
+    "away": "Chelsea",
+    "title": "Coventry City vs Chelsea",
+    "date": "27 Dec",
+    "kickoff": "2026-12-27T16:00:00+02:00",
+    "time": "FT",
+    "stage": "Matchweek 17",
+    "competition": "Premier League",
+    "stadium": "Coventry Building Society Arena",
+    "sport": "Football",
+    "type": "event",
+    "sourceUrl": "https://www.reuters.com/sports/soccer/rashford-helps-fire-man-utd-out-drop-zone-joao-pedro-treble-lifts-chelsea-2026-12-27/",
+    "featured": false,
+    "status": "Result",
+    "signals": [
+      "João Pedro scored a hat-trick on his return to the starting XI."
+    ],
+    "homeScore": "1",
+    "awayScore": "3"
+  },
+  {
+    "id": "hearts-hibs-dec27",
+    "home": "Heart of Midlothian",
+    "away": "Hibernian",
+    "title": "Heart of Midlothian vs Hibernian",
+    "date": "27 Dec",
+    "kickoff": "2026-12-27T14:00:00+02:00",
+    "time": "FT",
+    "sport": "Football",
+    "type": "event",
+    "competition": "Scottish Premiership",
+    "stage": "Edinburgh derby",
+    "sourceUrl": "https://spfl.co.uk/news/hearts-win-edinburgh-derby-51599",
+    "stadium": "Tynecastle Park",
+    "status": "Result",
+    "featured": false,
+    "signals": [
+      "Jordi Altena settled the derby with a free kick."
+    ],
+    "homeScore": "1",
+    "awayScore": "0"
+  },
+  {
+    "id": "santa-clara-estrela-dec27",
+    "home": "Santa Clara",
+    "away": "Estrela Amadora",
+    "title": "Santa Clara vs Estrela Amadora",
+    "date": "27 Dec",
+    "kickoff": "2026-12-27T17:30:00+02:00",
+    "time": "FT",
+    "sport": "Football",
+    "type": "event",
+    "competition": "Primeira Liga",
+    "stage": "Matchweek 16",
+    "sourceUrl": "https://estrelamadora.pt/en/",
+    "stadium": "Estádio de São Miguel",
+    "status": "Result",
+    "featured": false,
+    "signals": [
+      "Santa Clara recorded a clean-sheet home win."
+    ],
+    "homeScore": "4",
+    "awayScore": "0"
   },
   {
     "id": "newcastle-man-city-dec26",
@@ -11878,7 +12130,7 @@ function renderEvent(event){
 }
 async function findArchivedEvent(matchId) {
   try {
-    const response = await fetch("/data/home-schedule.json?v=20261227a", { cache: "no-store" });
+    const response = await fetch("/data/home-schedule.json?v=20261228a", { cache: "no-store" });
     if (!response.ok) return;
     const { events } = await response.json();
     return events.find((event) => (
@@ -11925,7 +12177,7 @@ async function loadMatchPage() {
     ? GLOBAL_MATCH_RADAR.find((item) => normalizeAlias(item.id) === matchId)
     : GLOBAL_MATCH_RADAR[0];
 
-  if (event && !["raja-wydad-dec24","ceramica-al-ahly-dec24","besiktas-eskisehir-dec24","trabzonspor-sebat-dec24","goztepe-corum-dec24","keciorengucu-kocaeli-dec24","gaziantep-balikesir-dec24","olympiacos-aek-dec23","al-ahli-al-nassr-dec23","galatasaray-mus-dec23","sporting-estoril-dec22","shabab-al-wahda-dec25","al-jazira-al-dhafra-dec25","knicks-spurs-dec25","bears-packers-dec25","eagles-texans-dec25","newcastle-man-city-dec26","hull-liverpool-dec26","spurs-bournemouth-dec26","ipswich-brentford-dec26","fulham-brighton-dec26","everton-sunderland-dec26","villa-leeds-dec26","kilmarnock-rangers-dec26","celtic-motherwell-dec26","warriors-nuggets-dec26","seahawks-rams-dec26","timberwolves-thunder-dec26","lakers-sixers-dec26","broncos-bills-dec25","celtics-heat-dec25"].includes(event.id)) {
+  if (event && !["raja-wydad-dec24","ceramica-al-ahly-dec24","besiktas-eskisehir-dec24","trabzonspor-sebat-dec24","goztepe-corum-dec24","keciorengucu-kocaeli-dec24","gaziantep-balikesir-dec24","olympiacos-aek-dec23","al-ahli-al-nassr-dec23","galatasaray-mus-dec23","sporting-estoril-dec22","shabab-al-wahda-dec25","al-jazira-al-dhafra-dec25","knicks-spurs-dec25","bears-packers-dec25","eagles-texans-dec25","newcastle-man-city-dec26","hull-liverpool-dec26","spurs-bournemouth-dec26","ipswich-brentford-dec26","fulham-brighton-dec26","everton-sunderland-dec26","villa-leeds-dec26","kilmarnock-rangers-dec26","celtic-motherwell-dec26","warriors-nuggets-dec26","seahawks-rams-dec26","timberwolves-thunder-dec26","lakers-sixers-dec26","broncos-bills-dec25","celtics-heat-dec25","palace-arsenal-dec27","man-united-forest-dec27","coventry-chelsea-dec27","hearts-hibs-dec27","santa-clara-estrela-dec27"].includes(event.id)) {
     renderEvent(event);
     document.title = `${event.home} vs ${event.away} | Betforecast.ai`;
     return;

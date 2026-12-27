@@ -1,5 +1,44 @@
 [
   {
+    "id": "editorial-20261228-porto",
+    "category": "Football",
+    "title": "Porto without Santiago Giménez against Nacional",
+    "excerpt": "Francesco Farioli confirmed the forward is unavailable for Monday’s match.",
+    "date": "2026-12-27T17:24:00Z",
+    "source": "Lusa via Observador",
+    "sourceUrl": "https://observador.pt/2026/12/27/farioli-quer-recuperar-bons-habitos-defensivos-na-rececao-do-fc-porto-nacional/",
+    "content": [
+      "Francesco Farioli confirmed the forward is unavailable for Monday’s match.",
+      "The replacement’s movement will shape whether Porto attack the near post or use a late runner against Nacional’s back line."
+    ]
+  },
+  {
+    "id": "editorial-20261228-chelsea",
+    "category": "Football",
+    "title": "João Pedro marks his return with a hat-trick",
+    "excerpt": "Chelsea won 3–1 at Coventry in his first start since October.",
+    "date": "2026-12-27",
+    "source": "Reuters",
+    "sourceUrl": "https://www.reuters.com/sports/soccer/rashford-helps-fire-man-utd-out-drop-zone-joao-pedro-treble-lifts-chelsea-2026-12-27/",
+    "content": [
+      "Chelsea won 3–1 at Coventry in his first start since October.",
+      "How Chelsea manage his minutes is worth watching before the next round at Ipswich."
+    ]
+  },
+  {
+    "id": "editorial-20261228-lisbon",
+    "category": "Football",
+    "title": "Lisbon derby closes the calendar year for Benfica and Sporting",
+    "excerpt": "The league confirmed Tuesday’s 22:45 EET start at Estádio da Luz.",
+    "date": "2026-12-24",
+    "source": "Liga Portugal",
+    "sourceUrl": "https://www.ligaportugal.pt/noticias/29486/media-kits-16.a-jornada-liga-portugal-betclic",
+    "content": [
+      "The league confirmed Tuesday’s 22:45 EET start at Estádio da Luz.",
+      "Both of the last two league derbies at this venue finished level."
+    ]
+  },
+  {
     "id": "editorial-20261227-hearts",
     "category": "Football",
     "title": "Hearts and Hibs weigh returns for the Edinburgh derby",

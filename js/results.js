@@ -4,6 +4,11 @@
   const statusEl = document.getElementById("results-status");
   if (!grid) return;
   const GLOBAL_RESULTS = [
+{"round":"Football · Premier League","status":"FINAL","homeName":"Crystal Palace","awayName":"Arsenal","homeGoals":"1","awayGoals":"1","venue":"Selhurst Park","date":"27 Dec","href":"match.html?id=palace-arsenal-dec27"},
+{"round":"Football · Premier League","status":"FINAL","homeName":"Manchester United","awayName":"Nottingham Forest","homeGoals":"2","awayGoals":"0","venue":"Old Trafford","date":"27 Dec","href":"match.html?id=man-united-forest-dec27"},
+{"round":"Football · Premier League","status":"FINAL","homeName":"Coventry City","awayName":"Chelsea","homeGoals":"1","awayGoals":"3","venue":"Coventry Building Society Arena","date":"27 Dec","href":"match.html?id=coventry-chelsea-dec27"},
+{"round":"Football · Scottish Premiership","status":"FINAL","homeName":"Heart of Midlothian","awayName":"Hibernian","homeGoals":"1","awayGoals":"0","venue":"Tynecastle Park","date":"27 Dec","href":"match.html?id=hearts-hibs-dec27"},
+{"round":"Football · Primeira Liga","status":"FINAL","homeName":"Santa Clara","awayName":"Estrela Amadora","homeGoals":"4","awayGoals":"0","venue":"Estádio de São Miguel","date":"27 Dec","href":"match.html?id=santa-clara-estrela-dec27"},
 {"round":"Football · Premier League","status":"FINAL","homeName":"Newcastle United","awayName":"Manchester City","homeGoals":"1","awayGoals":"2","venue":"St. James’ Park","date":"26 Dec","href":"match.html?id=newcastle-man-city-dec26"},
 {"round":"Football · Premier League","status":"FINAL","homeName":"Hull City","awayName":"Liverpool","homeGoals":"1","awayGoals":"1","venue":"MKM Stadium","date":"26 Dec","href":"match.html?id=hull-liverpool-dec26"},
 {"round":"Football · Premier League","status":"FINAL","homeName":"Tottenham Hotspur","awayName":"Bournemouth","homeGoals":"1","awayGoals":"0","venue":"Tottenham Hotspur Stadium","date":"26 Dec","href":"match.html?id=spurs-bournemouth-dec26"},
@@ -6071,7 +6076,7 @@
   function render(items) {
     grid.className = "wc-results-grid";
     grid.innerHTML = items.map((item) => `<a class="wc-result-card" href="${esc(item.href || "news.html")}"><div class="wc-result-round"><span>${esc(item.round)}</span><strong class="wc-status-pill">${esc(item.status)}</strong></div><div class="wc-score-stack">${team(item.homeName, item.homeGoals)}${team(item.awayName, item.awayGoals)}</div><div class="wc-result-meta"><span>${esc(item.venue)}</span><span>${esc(item.date)}</span></div></a>`).join("");
-    setStatus("World sports results · checked 27 Dec 2026");
+    setStatus("World sports results · checked 28 Dec 2026");
   }
   function copy() {
     const badge = document.querySelector(".results-hero .hero-ai-badge");
@@ -6081,7 +6086,7 @@
     document.title = "World Sports Results | Betforecast.ai";
     if (badge) badge.textContent = "World sports results";
     if (title) title.textContent = "Latest verified results.";
-    if (intro) intro.textContent = "Verified Boxing Day football results and the remaining Christmas NBA and NFL finals.";
+    if (intro) intro.textContent = "Verified Sunday results from the Premier League, Scottish Premiership and Primeira Liga.";
     if (heading) heading.textContent = "Global Sports Result Board";
   }
   function run() { copy(); render(GLOBAL_RESULTS); }

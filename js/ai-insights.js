@@ -2,25 +2,18 @@ ensureSiteSkinManager();
 function ensureSiteSkinManager(){if(document.querySelector('script[src^="/js/site-skin-manager.js"], script[src^="js/site-skin-manager.js"]'))return;const s=document.createElement("script");s.src="/js/site-skin-manager.js?v=38";s.defer=true;document.head.appendChild(s)}
 const insightsMatches=[
   {
-    "league": "Premier League · 27 Dec",
-    "match": "Crystal Palace vs Arsenal",
-    "summary": "How Palace can play forward without Mateta.",
+    "league": "Primeira Liga · 28 Dec",
+    "match": "FC Porto vs CD Nacional",
+    "summary": "The first pass after a turnover is Porto’s main defensive test.",
     "tip": "Original preview",
-    "score": "21:00 EET"
+    "score": "22:45 EET"
   },
   {
-    "league": "Premier League · 27 Dec",
-    "match": "Coventry City vs Chelsea",
-    "summary": "Chelsea’s ability to play through the first line may depend on João Pedro’s role.",
+    "league": "Primeira Liga · 29 Dec",
+    "match": "Benfica vs Sporting CP",
+    "summary": "The far-side runner can decide whether a switch leads to a chance.",
     "tip": "Original preview",
-    "score": "16:00 EET"
-  },
-  {
-    "league": "Scottish Premiership · 27 Dec",
-    "match": "Hearts vs Hibernian",
-    "summary": "How the first forward pass after a recovery can decide who controls the next phase.",
-    "tip": "Original preview",
-    "score": "14:00 EET"
+    "score": "22:45 EET"
   },
   {
     "league": "Premier League · 29 Dec",
@@ -30,23 +23,23 @@ const insightsMatches=[
     "score": "22:15 EET"
   },
   {
-    "league": "Premier League · 26 Dec",
-    "match": "Newcastle United 1–2 Manchester City",
-    "summary": "City held on after Doku put them ahead.",
+    "league": "Premier League · 27 Dec",
+    "match": "Crystal Palace 1–1 Arsenal",
+    "summary": "Axel Disasi cancelled out Kai Havertz’s opener.",
     "tip": "Verified result",
     "score": "Final"
   },
   {
-    "league": "Premier League · 26 Dec",
-    "match": "Hull City 1–1 Liverpool",
-    "summary": "Hull recovered to draw and remain unbeaten at home in the league.",
+    "league": "Premier League · 27 Dec",
+    "match": "Manchester United 2–0 Nottingham Forest",
+    "summary": "Youri Tielemans and Marcus Rashford scored.",
     "tip": "Verified result",
     "score": "Final"
   },
   {
-    "league": "Premier League · 26 Dec",
-    "match": "Tottenham Hotspur 1–0 Bournemouth",
-    "summary": "Final score confirmed.",
+    "league": "Premier League · 27 Dec",
+    "match": "Coventry City 1–3 Chelsea",
+    "summary": "João Pedro scored a hat-trick on his return to the starting XI.",
     "tip": "Verified result",
     "score": "Final"
   }
@@ -200,5 +193,23 @@ function addEdition27Previews(){
  if(anchor){anchor.insertAdjacentElement("afterend",second);second.insertAdjacentElement("beforebegin",first);}
 }
 
-function updateStaticInsightBlocks(){document.title="AI Sports Insights | Betforecast.ai";const set=(q,v)=>{const e=document.querySelector(q);if(e)e.textContent=v};set(".insights-hero-left .hero-badge","AI Sports Insights · 27 Dec 2026");set(".insights-hero-left h1","Sunday and Tuesday football previews");set(".insights-hero-left p","Facts, form, availability uncertainty and tactical scenarios are separated from prediction. Missing metrics stay unavailable.");set(".insights-hero-card h3","Crystal Palace vs Arsenal");set(".insights-hero-card .ai-text","Premier League · 27 December · 21:00 EET.");set(".insights-hero-card .mini-label","Featured football preview");set(".insights-hero-card .mini-tag","Verified fixture");set("#featured-insight .panel-head h2","Featured verified match context");set(".featured-main-card .insight-kicker","Premier League · Matchweek 17");set(".featured-main-card h3","Crystal Palace vs Arsenal");set(".featured-main-card .featured-meta","27 December 2026 · 21:00 EET");set(".confidence-pill","Verified");set(".insight-summary h4","What is confirmed");set(".insight-summary p","Crystal Palace have confirmed Mateta is unavailable; starting line-ups remain pending.");[".insights-hero-card .probabilities",".insights-hero-card .probability-bar",".featured-prob-grid",".featured-long-bar"].forEach(q=>{const e=document.querySelector(q);if(e)e.style.display="none"});const tags=document.querySelector(".factor-tags");if(tags)tags.innerHTML="<span>Sunday</span><span>Selhurst Park</span><span>21:00 EET</span><span>No invented odds</span>";const stats=document.querySelectorAll(".mini-stat-card"),vals=[["Status","Upcoming"],["Kick-off","21:00 EET"],["Source","Premier League / club"]];stats.forEach((card,i)=>{if(!vals[i])return;const a=card.querySelector("span"),b=card.querySelector("strong");if(a)a.textContent=vals[i][0];if(b)b.textContent=vals[i][1]})}
-document.addEventListener("DOMContentLoaded",()=>{updateStaticInsightBlocks();addArchivedPreviews();addArchivedDec21Previews();addArchivedDec22Previews();addArchivedDec23Previews();addArchivedDec24Previews();addEditorialPreviews();addSundayDec27Previews();addEdition27Previews();const c=document.getElementById("insights-cards");if(!c)return;c.innerHTML="";insightsMatches.forEach(item=>{const card=document.createElement("article");card.className="insight-card";card.innerHTML=`<div class="insight-card-cover"></div><div class="insight-card-body"><div class="league">${item.league}</div><h3>${item.match}</h3><p>${item.summary}</p><div class="insight-card-bottom"><span class="insight-small-pill">${item.tip}</span><span class="insight-small-score">${item.score}</span></div></div>`;c.appendChild(card)})});
+function addEdition28Previews(){
+ if(document.getElementById("preview-porto-nacional-dec28"))return;
+ const first=previewSection("preview-porto-nacional-dec28","Porto vs Nacional: defending the first pass after a turnover","28 Dec · 22:45 EET",`
+ <div><h3>Facts and recent form</h3><p>Porto host Nacional at the Dragão at 20:45 Portuguese mainland time. Across Porto’s last three league games they drew 2–2 with Santa Clara and beat Estrela 3–2 and Famalicão 4–3. Nacional won 1–0 away at Casa Pia on 13 December and drew 1–1 at home to Moreirense on 20 December. Porto have won their last seven league home meetings with Nacional, but the visitors’ win at Casa Pia is a reminder that they can protect a lead away from Madeira.</p></div>
+ <div><h3>Availability</h3><p>Francesco Farioli confirmed Santiago Giménez is out. Nacional’s final squad and both starting elevens were not confirmed at publication. The choice of Porto striker matters because it can change who stays central when a wide player moves ahead of the ball.</p></div>
+ <div><h3>Tactical matchup</h3><p>Porto can overload a wing, but the near-side midfielder must be close enough to stop Nacional’s first pass after a recovery. Once that pass reaches a player facing forward, a second runner can attack the space the advanced full-back has left. Porto’s best response may be to keep one player in the channel until the cross is played rather than send everyone toward the penalty area at once.</p></div>
+ <div><h3>Scenario and editorial prediction</h3><p>Porto have the edge if they can keep Nacional defending consecutive attacks without giving up a clean counter. An early Nacional goal or repeated breaks into the same channel would narrow that edge. The home case rests on control after turnovers, not on assuming a clean sheet from the table or the head-to-head record.</p></div>
+ <p><strong>Sources:</strong> <a href="https://www.ligaportugal.pt/noticias/29486/media-kits-16.a-jornada-liga-portugal-betclic">Liga Portugal matchday notes</a> · <a href="https://observador.pt/2026/12/27/farioli-quer-recuperar-bons-habitos-defensivos-na-rececao-do-fc-porto-nacional/">Lusa’s report from Farioli’s press conference</a> · <a href="https://ligaportugal.vsports.pt/team/11/ojogo/vd67bd7449068ee7ac6c824d2499edb66">Nacional league results</a>.</p>`);
+ const second=previewSection("preview-benfica-sporting-dec29","Benfica vs Sporting: the switch is only useful if someone runs","29 Dec · 22:45 EET",`
+ <div><h3>Facts and recent form</h3><p>Benfica host Sporting at Estádio da Luz at 20:45 Portuguese mainland time. Benfica won 5–2 away at Rio Ave on 21 December after beating Braga 3–2. Sporting followed their loss at Porto with three league wins, including 4–0 away against Gil Vicente and 3–1 at home to Estoril. Liga Portugal notes that the last two league derbies at the Luz both ended 1–1. Those results are context, not a forecast.</p></div>
+ <div><h3>Availability</h3><p>FotMob lists Leandro Barreiro and Nuno Santos as injured; treat that as reported availability rather than a confirmed matchday squad. Neither side’s starting eleven was available at publication. The width and timing of Sporting’s runs depend on who starts outside their centre-backs, if they use a back three.</p></div>
+ <div><h3>Tactical matchup</h3><p>Benfica can draw Sporting toward one wing and switch, but that move gains little if the far-side receiver is standing still with a defender in front of him. A run inside that defender gives the receiver a choice: play the runner through or take the ball toward the byline. Sporting can adapt by keeping their far-side wide player deeper, but that removes an outlet for the counter. Watch the far side before the switch, not just the pass itself.</p></div>
+ <div><h3>Scenario and editorial prediction</h3><p>Benfica have a slight home edge if those switches lead to entries into the area rather than more possession outside it. Sporting can make a draw credible by holding the far side and using a quick first pass when Benfica lose the ball. The first goal and any early booking for a wide defender could change how aggressively either side steps out.</p></div>
+ <p><strong>Sources:</strong> <a href="https://www.slbenfica.pt/pt-pt/futebol/match-center/benfica-sporting-29-dezembro-2026">Benfica match centre</a> · <a href="https://www.ligaportugal.pt/noticias/29486/media-kits-16.a-jornada-liga-portugal-betclic">Liga Portugal matchday notes</a> · <a href="https://www.sportsmole.co.uk/football/benfica/preview/benfica-vs-sporting-lisbon-prediction-team-news-lineups_611907.html">Recent form report</a> · <a href="https://www.fotmob.com/en-GB/matches/sporting-cp-vs-benfica/35o6xq">Match and availability listing</a>.</p>`);
+ const anchor=document.getElementById("featured-insight");
+ if(anchor){anchor.insertAdjacentElement("afterend",second);second.insertAdjacentElement("beforebegin",first);}
+}
+
+function updateStaticInsightBlocks(){document.title="AI Sports Insights | Betforecast.ai";const set=(q,v)=>{const e=document.querySelector(q);if(e)e.textContent=v};set(".insights-hero-left .hero-badge","AI Sports Insights · 28 Dec 2026");set(".insights-hero-left h1","Porto and the Lisbon derby");set(".insights-hero-left p","Facts, form, availability uncertainty and tactical scenarios are separated from prediction. Missing metrics stay unavailable.");set(".insights-hero-card h3","FC Porto vs CD Nacional");set(".insights-hero-card .ai-text","Primeira Liga · 28 December · 22:45 EET.");set(".insights-hero-card .mini-label","Featured football preview");set(".insights-hero-card .mini-tag","Verified fixture");set("#featured-insight .panel-head h2","Featured verified match context");set(".featured-main-card .insight-kicker","Primeira Liga · Matchweek 16");set(".featured-main-card h3","FC Porto vs CD Nacional");set(".featured-main-card .featured-meta","28 December 2026 · 22:45 EET");set(".confidence-pill","Verified");set(".insight-summary h4","What is confirmed");set(".insight-summary p","Francesco Farioli confirmed Santiago Giménez is out; starting line-ups remain pending.");[".insights-hero-card .probabilities",".insights-hero-card .probability-bar",".featured-prob-grid",".featured-long-bar"].forEach(q=>{const e=document.querySelector(q);if(e)e.style.display="none"});const tags=document.querySelector(".factor-tags");if(tags)tags.innerHTML="<span>Monday</span><span>Estádio do Dragão</span><span>22:45 EET</span><span>No invented odds</span>";const stats=document.querySelectorAll(".mini-stat-card"),vals=[["Status","Upcoming"],["Kick-off","22:45 EET"],["Source","Primeira Liga / club"]];stats.forEach((card,i)=>{if(!vals[i])return;const a=card.querySelector("span"),b=card.querySelector("strong");if(a)a.textContent=vals[i][0];if(b)b.textContent=vals[i][1]})}
+document.addEventListener("DOMContentLoaded",()=>{updateStaticInsightBlocks();addArchivedPreviews();addArchivedDec21Previews();addArchivedDec22Previews();addArchivedDec23Previews();addArchivedDec24Previews();addEditorialPreviews();addSundayDec27Previews();addEdition27Previews();addEdition28Previews();const c=document.getElementById("insights-cards");if(!c)return;c.innerHTML="";insightsMatches.forEach(item=>{const card=document.createElement("article");card.className="insight-card";card.innerHTML=`<div class="insight-card-cover"></div><div class="insight-card-body"><div class="league">${item.league}</div><h3>${item.match}</h3><p>${item.summary}</p><div class="insight-card-bottom"><span class="insight-small-pill">${item.tip}</span><span class="insight-small-score">${item.score}</span></div></div>`;c.appendChild(card)})});

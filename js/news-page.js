@@ -36,12 +36,12 @@ document.addEventListener("DOMContentLoaded", () => {
 function updateNewsPageLabels() {
   document.title = "World Sports News | Betforecast.ai";
   const k=document.querySelector(".news-title-strip span"),t=document.querySelector(".news-title-strip h1");
-  if(k)k.textContent="World Sports News · 27 Dec 2026";
+  if(k)k.textContent="World Sports News · 28 Dec 2026";
   if(t)t.textContent="Match-impacting football news · verified updates";
   const heads=document.querySelectorAll(".news-sidebar-v2 .panel-head h2");if(heads[0])heads[0].textContent="Top Categories";if(heads[1])heads[1].textContent="Trending Now";if(heads[2])heads[2].textContent="News Focus";
   const c=document.querySelector(".league-list");if(c)c.innerHTML=`<a class="sidebar-link-card" href="news.html#football">Football</a><a class="sidebar-link-card" href="news.html#transfers">Transfers</a><a class="sidebar-link-card" href="news.html#ai-sports">AI Sports</a>`;
-  const tr=document.querySelector(".trending-list");if(tr)tr.innerHTML=`<a class="sidebar-link-card" href="match.html?id=palace-arsenal-dec27">Crystal Palace–Arsenal · 21:00 EET</a><a class="sidebar-link-card" href="match.html?id=hearts-hibs-dec27">Edinburgh derby · 14:00 EET</a><a class="sidebar-link-card" href="ai-insights.html#preview-hearts-hibs-dec27">New derby and Everton–City previews</a><a class="sidebar-link-card" href="results.html">Boxing Day results</a><a class="sidebar-link-card" href="standings.html">Updated league table</a>`;
-  const f=document.querySelector(".news-focus-box");if(f)f.innerHTML=`<strong>The derby team sheets are worth watching</strong><p>Felix Passlack could return for Hibernian, while Hearts are assessing Blair Spittal and Stephen Kingsley. The official elevens are still pending.</p>`;
+  const tr=document.querySelector(".trending-list");if(tr)tr.innerHTML=`<a class="sidebar-link-card" href="match.html?id=porto-nacional-dec28">Porto–Nacional · 22:45 EET</a><a class="sidebar-link-card" href="match.html?id=benfica-sporting-dec29">Lisbon derby · Tuesday 22:45 EET</a><a class="sidebar-link-card" href="ai-insights.html#preview-porto-nacional-dec28">Portuguese match previews</a><a class="sidebar-link-card" href="results.html">Sunday results</a><a class="sidebar-link-card" href="standings.html">Updated league table</a>`;
+  const f=document.querySelector(".news-focus-box");if(f)f.innerHTML=`<strong>Porto have a selection decision up front</strong><p>Santiago Giménez is unavailable against Nacional. Porto also need to protect the space behind their wide players when attacks break down.</p>`;
 }
 async function loadCachedNews() {
   const f = document.getElementById("featured-story"),
@@ -52,7 +52,7 @@ async function loadCachedNews() {
   try {
     const [r, editorialResponse] = await Promise.all([
       fetch(`/data/news.json?v=${Date.now()}`, { cache: "no-store" }),
-      fetch("/data/editorial-news.json?v=20261227a", { cache: "no-store" }).catch(() => null),
+      fetch("/data/editorial-news.json?v=20261228a", { cache: "no-store" }).catch(() => null),
     ]);
     if (!r.ok) throw new Error(`news.json failed: ${r.status}`);
     const x = await r.json();

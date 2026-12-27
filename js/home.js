@@ -35,11 +35,11 @@
   }
 
   function updateHomepageCopy() {
-    const lead=document.querySelector(".hero-lead"); if(lead) lead.textContent="Sunday’s football schedule includes three Premier League games and the Edinburgh derby. Crystal Palace–Arsenal is the late fixture. Times are Europe/Tallinn.";
-    const radar=document.querySelector(".hero-radar"); if(radar) radar.innerHTML="<div><strong>Featured</strong><span>Crystal Palace–Arsenal · 21:00 EET</span></div><div><strong>Sunday opener</strong><span>Hearts–Hibernian · 14:00 EET</span></div><div><strong>Boxing Day results</strong><span>Newcastle 1–2 Man City · Hull 1–1 Liverpool</span></div>";
-    const input=document.getElementById("home-search-input"); if(input) input.placeholder="Try: Arsenal, Coventry, Hibernian";
-    const chips=document.querySelector(".search-chips"); if(chips) chips.innerHTML="<button type=\"button\" data-query=\"Arsenal\">Arsenal</button><button type=\"button\" data-query=\"Coventry\">Coventry</button><button type=\"button\" data-query=\"Hibernian\">Hibernian</button>";
-    const cards=[["match.html?id=palace-arsenal-dec27","Crystal Palace vs Arsenal","27 Dec · Premier League · 21:00 EET","Featured"],["results.html","Boxing Day results","Seven Premier League finals · Christmas NBA and NFL","Results"],["ai-insights.html#preview-hearts-hibs-dec27","Sunday and Tuesday previews","Edinburgh derby · Everton–Man City","Analysis"],["standings.html","Premier League · Matchweek 17","Table updated after seven Saturday games","Table"]];
+    const lead=document.querySelector(".hero-lead"); if(lead) lead.textContent="Monday’s football schedule features three Primeira Liga games, with Porto hosting Nacional in the late slot. The Premier League returns on Tuesday. All times are Europe/Tallinn.";
+    const radar=document.querySelector(".hero-radar"); if(radar) radar.innerHTML="<div><strong>Featured</strong><span>Porto–Nacional · 22:45 EET</span></div><div><strong>Monday opener</strong><span>Marítimo–Braga · 20:00 EET</span></div><div><strong>Sunday results</strong><span>Palace 1–1 Arsenal · Coventry 1–3 Chelsea</span></div>";
+    const input=document.getElementById("home-search-input"); if(input) input.placeholder="Try: Porto, Braga, Benfica";
+    const chips=document.querySelector(".search-chips"); if(chips) chips.innerHTML="<button type=\"button\" data-query=\"Porto\">Porto</button><button type=\"button\" data-query=\"Braga\">Braga</button><button type=\"button\" data-query=\"Benfica\">Benfica</button>";
+    const cards=[["match.html?id=porto-nacional-dec28","FC Porto vs CD Nacional","28 Dec · Primeira Liga · 22:45 EET","Featured"],["results.html","Sunday results","Premier League · Scottish Premiership · Primeira Liga","Results"],["ai-insights.html#preview-porto-nacional-dec28","Two Portuguese football previews","Porto–Nacional · Benfica–Sporting","Analysis"],["standings.html","Premier League · Matchweek 17 complete","Matchweek 18 starts on Tuesday","Table"]];
     document.querySelectorAll(".competition-line").forEach((line,i)=>{if(!cards[i])return;const [url,title,detail,tag]=cards[i];line.href=url;line.querySelector("strong").textContent=title;line.querySelector("small").textContent=detail;line.querySelector(".competition-tag").textContent=tag;});
   }
   function renderFeatured(event) {
@@ -289,7 +289,7 @@
       const [standingsResponse, newsResponse, editorialResponse] = await Promise.all([
         fetch(`${standingsUrl}?v=3`, { cache: "no-store" }),
         fetch(`${newsUrl}?v=3`, { cache: "no-store" }),
-        fetch("data/editorial-news.json?v=20261227a", { cache: "no-store" }).catch(() => null),
+        fetch("data/editorial-news.json?v=20261228a", { cache: "no-store" }).catch(() => null),
       ]);
       if (!standingsResponse.ok || !newsResponse.ok)
         throw new Error("Premier League data request failed");
