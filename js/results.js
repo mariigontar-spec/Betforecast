@@ -4,6 +4,9 @@
   const statusEl = document.getElementById("results-status");
   if (!grid) return;
   const GLOBAL_RESULTS = [
+{"round":"Football · Primeira Liga","status":"FINAL","homeName":"Marítimo","awayName":"SC Braga","homeGoals":"0","awayGoals":"2","venue":"Estádio do Marítimo","date":"28 Dec","href":"match.html?id=maritimo-braga-dec28"},
+{"round":"Football · Primeira Liga","status":"FINAL","homeName":"Gil Vicente","awayName":"Arouca","homeGoals":"1","awayGoals":"1","venue":"Estádio Cidade de Barcelos","date":"28 Dec","href":"match.html?id=gil-vicente-arouca-dec28"},
+{"round":"Football · Primeira Liga","status":"SCORE PENDING","homeName":"FC Porto","awayName":"CD Nacional","venue":"Estádio do Dragão","date":"28 Dec","href":"match.html?id=porto-nacional-dec28"},
 {"round":"Football · Premier League","status":"FINAL","homeName":"Crystal Palace","awayName":"Arsenal","homeGoals":"1","awayGoals":"1","venue":"Selhurst Park","date":"27 Dec","href":"match.html?id=palace-arsenal-dec27"},
 {"round":"Football · Premier League","status":"FINAL","homeName":"Manchester United","awayName":"Nottingham Forest","homeGoals":"2","awayGoals":"0","venue":"Old Trafford","date":"27 Dec","href":"match.html?id=man-united-forest-dec27"},
 {"round":"Football · Premier League","status":"FINAL","homeName":"Coventry City","awayName":"Chelsea","homeGoals":"1","awayGoals":"3","venue":"Coventry Building Society Arena","date":"27 Dec","href":"match.html?id=coventry-chelsea-dec27"},
@@ -6076,7 +6079,7 @@
   function render(items) {
     grid.className = "wc-results-grid";
     grid.innerHTML = items.map((item) => `<a class="wc-result-card" href="${esc(item.href || "news.html")}"><div class="wc-result-round"><span>${esc(item.round)}</span><strong class="wc-status-pill">${esc(item.status)}</strong></div><div class="wc-score-stack">${team(item.homeName, item.homeGoals)}${team(item.awayName, item.awayGoals)}</div><div class="wc-result-meta"><span>${esc(item.venue)}</span><span>${esc(item.date)}</span></div></a>`).join("");
-    setStatus("World sports results · checked 28 Dec 2026");
+    setStatus("World sports results · checked 29 Dec 2026");
   }
   function copy() {
     const badge = document.querySelector(".results-hero .hero-ai-badge");
@@ -6086,7 +6089,7 @@
     document.title = "World Sports Results | Betforecast.ai";
     if (badge) badge.textContent = "World sports results";
     if (title) title.textContent = "Latest verified results.";
-    if (intro) intro.textContent = "Verified Sunday results from the Premier League, Scottish Premiership and Primeira Liga.";
+    if (intro) intro.textContent = "Marítimo 0–2 Braga and Gil Vicente 1–1 Arouca are final. Porto–Nacional: awaiting a verified final score.";
     if (heading) heading.textContent = "Global Sports Result Board";
   }
   function run() { copy(); render(GLOBAL_RESULTS); }

@@ -1,66 +1,25 @@
 {
-  "updatedAt": "2026-12-28T00:05:00+02:00",
-  "featuredId": "porto-nacional-dec28",
+  "updatedAt": "2026-12-29T00:04:01+02:00",
+  "featuredId": "everton-man-city-dec29",
   "events": [
     {
-      "id": "maritimo-braga-dec28",
-      "home": "Marítimo",
-      "away": "SC Braga",
-      "title": "Marítimo vs SC Braga",
-      "date": "28 Dec",
-      "kickoff": "2026-12-28T20:00:00+02:00",
-      "time": "20:00 EET",
-      "sport": "Football",
-      "type": "event",
-      "competition": "Primeira Liga",
-      "stage": "Matchweek 16",
-      "sourceUrl": "https://www.ligaportugal.pt/backoffice/assets/Comunicado_Oficial_n_129_Marcacao_de_jogos_das_Jornadas_15_a_18_da_Liga_Portugal_Betclic_a62896679c.pdf",
-      "stadium": "",
-      "status": "Upcoming",
-      "featured": false,
-      "signals": [
-        "Official league schedule · 20:00 EET"
-      ]
-    },
-    {
-      "id": "gil-vicente-arouca-dec28",
-      "home": "Gil Vicente",
-      "away": "Arouca",
-      "title": "Gil Vicente vs Arouca",
-      "date": "28 Dec",
-      "kickoff": "2026-12-28T20:45:00+02:00",
+      "id": "casa-pia-famalicao-dec29",
+      "home": "Casa Pia",
+      "away": "FC Famalicão",
+      "title": "Casa Pia vs FC Famalicão",
+      "date": "29 Dec",
+      "kickoff": "2026-12-29T20:45:00+02:00",
       "time": "20:45 EET",
       "sport": "Football",
       "type": "event",
       "competition": "Primeira Liga",
       "stage": "Matchweek 16",
-      "sourceUrl": "https://www.ligaportugal.pt/backoffice/assets/Comunicado_Oficial_n_129_Marcacao_de_jogos_das_Jornadas_15_a_18_da_Liga_Portugal_Betclic_a62896679c.pdf",
-      "stadium": "",
+      "sourceUrl": "https://www.rtp.pt/noticias/desporto/1a-liga/calendario",
+      "stadium": "Estádio Municipal de Rio Maior",
       "status": "Upcoming",
       "featured": false,
       "signals": [
         "Official league schedule · 20:45 EET"
-      ]
-    },
-    {
-      "id": "porto-nacional-dec28",
-      "home": "FC Porto",
-      "away": "CD Nacional",
-      "title": "FC Porto vs CD Nacional",
-      "date": "28 Dec",
-      "kickoff": "2026-12-28T22:45:00+02:00",
-      "time": "22:45 EET",
-      "sport": "Football",
-      "type": "event",
-      "competition": "Primeira Liga",
-      "stage": "Matchweek 16",
-      "sourceUrl": "https://www.ligaportugal.pt/backoffice/assets/Comunicado_Oficial_n_129_Marcacao_de_jogos_das_Jornadas_15_a_18_da_Liga_Portugal_Betclic_a62896679c.pdf",
-      "stadium": "Estádio do Dragão",
-      "status": "Featured",
-      "featured": true,
-      "signals": [
-        "Official league schedule · 22:45 EET",
-        "Estádio do Dragão"
       ]
     },
     {
@@ -101,8 +60,8 @@
       "status": "Upcoming",
       "featured": false,
       "signals": [
-        "Official league schedule · 21:30 EET",
-        "Tottenham Hotspur Stadium"
+        "19:30 GMT / 21:30 EET · Tottenham Hotspur Stadium",
+        "Omar Marmoush returns to the squad; starting line-ups unconfirmed"
       ]
     },
     {
@@ -119,12 +78,13 @@
       "stage": "Matchweek 18",
       "sourceUrl": "https://www.premierleague.com/en/news/4713230",
       "stadium": "Hill Dickinson Stadium",
-      "status": "Upcoming",
-      "featured": false,
+      "status": "Featured",
+      "featured": true,
       "signals": [
-        "Official league schedule · 22:15 EET",
-        "Hill Dickinson Stadium"
-      ]
+        "20:15 GMT / 22:15 EET · Hill Dickinson Stadium",
+        "James Garner available; Jack Grealish ineligible against his parent club"
+      ],
+      "summary": "City chase a third straight league win; Everton can restore James Garner after his ban."
     },
     {
       "id": "benfica-sporting-dec29",
@@ -292,6 +252,70 @@
       "signals": [
         "Official league schedule · 22:15 EET",
         "Portman Road"
+      ]
+    },
+    {
+      "id": "maritimo-braga-dec28",
+      "home": "Marítimo",
+      "away": "SC Braga",
+      "title": "Marítimo vs SC Braga",
+      "date": "28 Dec",
+      "kickoff": "2026-12-28T20:00:00+02:00",
+      "time": "FT",
+      "sport": "Football",
+      "type": "event",
+      "competition": "Primeira Liga",
+      "stage": "Matchweek 16",
+      "sourceUrl": "https://www.diariodominho.pt/noticias/desporto/2026-12-28-gil-vicente-e-arouca-empatam-e-deixam-sporting-de-braga-escapar-6b32cea95f7c2",
+      "stadium": "Estádio do Marítimo",
+      "status": "Result",
+      "featured": false,
+      "signals": [
+        "Gabriel Silva scored twice, in the 53rd and 58th minutes."
+      ],
+      "homeScore": "0",
+      "awayScore": "2"
+    },
+    {
+      "id": "gil-vicente-arouca-dec28",
+      "home": "Gil Vicente",
+      "away": "Arouca",
+      "title": "Gil Vicente vs Arouca",
+      "date": "28 Dec",
+      "kickoff": "2026-12-28T20:45:00+02:00",
+      "time": "FT",
+      "sport": "Football",
+      "type": "event",
+      "competition": "Primeira Liga",
+      "stage": "Matchweek 16",
+      "sourceUrl": "https://www.diariodominho.pt/noticias/desporto/2026-12-28-gil-vicente-e-arouca-empatam-e-deixam-sporting-de-braga-escapar-6b32cea95f7c2",
+      "stadium": "Estádio Cidade de Barcelos",
+      "status": "Result",
+      "featured": false,
+      "signals": [
+        "Andreas Lausen answered Alfonso Trezza’s opener."
+      ],
+      "homeScore": "1",
+      "awayScore": "1"
+    },
+    {
+      "id": "porto-nacional-dec28",
+      "home": "FC Porto",
+      "away": "CD Nacional",
+      "title": "FC Porto vs CD Nacional",
+      "date": "28 Dec",
+      "kickoff": "2026-12-28T22:45:00+02:00",
+      "time": "Awaiting verification",
+      "sport": "Football",
+      "type": "event",
+      "competition": "Primeira Liga",
+      "stage": "Matchweek 16",
+      "sourceUrl": "https://www.ligaportugal.pt/competicao/854/liga-portugal-betclic/20262027/calendario",
+      "stadium": "Estádio do Dragão",
+      "status": "Awaiting verified final score",
+      "featured": false,
+      "signals": [
+        "Full-time score not confirmed in checked sources."
       ]
     },
     {

@@ -1,5 +1,44 @@
 [
   {
+    "id": "editorial-20261229-everton",
+    "category": "Football",
+    "title": "Everton regain Garner but lose Grealish for Manchester City visit",
+    "excerpt": "James Garner is available after suspension; Jack Grealish cannot face his parent club.",
+    "date": "2026-12-28",
+    "source": "BBC Sport via Yahoo",
+    "sourceUrl": "https://malaysia.news.yahoo.com/moyes-finding-another-way-everton-145346489.html",
+    "content": [
+      "James Garner is available after suspension; Jack Grealish cannot face his parent club.",
+      "Grealish’s absence takes away a left-sided outlet. Garner’s return gives Moyes another passer who can help Everton get from a recovery to a forward attack."
+    ]
+  },
+  {
+    "id": "editorial-20261229-spurs",
+    "category": "Football",
+    "title": "Marmoush returns to Tottenham’s squad for Brighton",
+    "excerpt": "Roberto De Zerbi confirmed Omar Marmoush will be involved after missing the Bournemouth match.",
+    "date": "2026-12-28",
+    "source": "Tottenham Hotspur",
+    "sourceUrl": "https://www.tottenhamhotspur.com/news/1272279/team-news-roberto-confirms-marmoush-back-in-squad-for-brighton-clash",
+    "content": [
+      "Roberto De Zerbi confirmed Omar Marmoush will be involved after missing the Bournemouth match.",
+      "A place in the squad does not confirm a start. Spurs can use his pace from the bench if the shorter turnaround limits their starting attackers."
+    ]
+  },
+  {
+    "id": "editorial-20261229-city",
+    "category": "Football",
+    "title": "Manchester City take consecutive league wins into Everton trip",
+    "excerpt": "The visitors followed a 2–1 win against Hull with a 2–1 victory at Newcastle.",
+    "date": "2026-12-28",
+    "source": "Manchester City",
+    "sourceUrl": "https://live.mancity.com/news/mens/enzo-maresca-everton-man-city-press-conference-28-december-63933984",
+    "content": [
+      "The visitors followed a 2–1 win against Hull with a 2–1 victory at Newcastle.",
+      "With Arsenal playing on Wednesday, a win would close the gap to one point overnight. Everton’s deep defending could make the road game different from Newcastle."
+    ]
+  },
+  {
     "id": "editorial-20261228-porto",
     "category": "Football",
     "title": "Porto without Santiago Giménez against Nacional",

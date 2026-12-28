@@ -2,11 +2,18 @@ ensureSiteSkinManager();
 function ensureSiteSkinManager(){if(document.querySelector('script[src^="/js/site-skin-manager.js"], script[src^="js/site-skin-manager.js"]'))return;const s=document.createElement("script");s.src="/js/site-skin-manager.js?v=38";s.defer=true;document.head.appendChild(s)}
 const insightsMatches=[
   {
-    "league": "Primeira Liga · 28 Dec",
-    "match": "FC Porto vs CD Nacional",
-    "summary": "The first pass after a turnover is Porto’s main defensive test.",
+    "league": "Premier League · 29 Dec",
+    "match": "Everton vs Manchester City",
+    "summary": "Garner can return; Grealish cannot face his parent club.",
     "tip": "Original preview",
-    "score": "22:45 EET"
+    "score": "22:15 EET"
+  },
+  {
+    "league": "Premier League · 29 Dec",
+    "match": "Tottenham Hotspur vs Brighton",
+    "summary": "Marmoush returns to the squad; starting selections remain open.",
+    "tip": "Original preview",
+    "score": "21:30 EET"
   },
   {
     "league": "Primeira Liga · 29 Dec",
@@ -16,30 +23,16 @@ const insightsMatches=[
     "score": "22:45 EET"
   },
   {
-    "league": "Premier League · 29 Dec",
-    "match": "Everton vs Manchester City",
-    "summary": "The moment to press, and the passing lane Everton cannot leave open.",
-    "tip": "Original preview",
-    "score": "22:15 EET"
-  },
-  {
-    "league": "Premier League · 27 Dec",
-    "match": "Crystal Palace 1–1 Arsenal",
-    "summary": "Axel Disasi cancelled out Kai Havertz’s opener.",
+    "league": "Primeira Liga · 28 Dec",
+    "match": "Marítimo 0–2 SC Braga",
+    "summary": "Gabriel Silva scored twice after half-time.",
     "tip": "Verified result",
     "score": "Final"
   },
   {
-    "league": "Premier League · 27 Dec",
-    "match": "Manchester United 2–0 Nottingham Forest",
-    "summary": "Youri Tielemans and Marcus Rashford scored.",
-    "tip": "Verified result",
-    "score": "Final"
-  },
-  {
-    "league": "Premier League · 27 Dec",
-    "match": "Coventry City 1–3 Chelsea",
-    "summary": "João Pedro scored a hat-trick on his return to the starting XI.",
+    "league": "Primeira Liga · 28 Dec",
+    "match": "Gil Vicente 1–1 Arouca",
+    "summary": "Andreas Lausen answered Alfonso Trezza’s opener.",
     "tip": "Verified result",
     "score": "Final"
   }
@@ -211,5 +204,21 @@ function addEdition28Previews(){
  if(anchor){anchor.insertAdjacentElement("afterend",second);second.insertAdjacentElement("beforebegin",first);}
 }
 
-function updateStaticInsightBlocks(){document.title="AI Sports Insights | Betforecast.ai";const set=(q,v)=>{const e=document.querySelector(q);if(e)e.textContent=v};set(".insights-hero-left .hero-badge","AI Sports Insights · 28 Dec 2026");set(".insights-hero-left h1","Porto and the Lisbon derby");set(".insights-hero-left p","Facts, form, availability uncertainty and tactical scenarios are separated from prediction. Missing metrics stay unavailable.");set(".insights-hero-card h3","FC Porto vs CD Nacional");set(".insights-hero-card .ai-text","Primeira Liga · 28 December · 22:45 EET.");set(".insights-hero-card .mini-label","Featured football preview");set(".insights-hero-card .mini-tag","Verified fixture");set("#featured-insight .panel-head h2","Featured verified match context");set(".featured-main-card .insight-kicker","Primeira Liga · Matchweek 16");set(".featured-main-card h3","FC Porto vs CD Nacional");set(".featured-main-card .featured-meta","28 December 2026 · 22:45 EET");set(".confidence-pill","Verified");set(".insight-summary h4","What is confirmed");set(".insight-summary p","Francesco Farioli confirmed Santiago Giménez is out; starting line-ups remain pending.");[".insights-hero-card .probabilities",".insights-hero-card .probability-bar",".featured-prob-grid",".featured-long-bar"].forEach(q=>{const e=document.querySelector(q);if(e)e.style.display="none"});const tags=document.querySelector(".factor-tags");if(tags)tags.innerHTML="<span>Monday</span><span>Estádio do Dragão</span><span>22:45 EET</span><span>No invented odds</span>";const stats=document.querySelectorAll(".mini-stat-card"),vals=[["Status","Upcoming"],["Kick-off","22:45 EET"],["Source","Primeira Liga / club"]];stats.forEach((card,i)=>{if(!vals[i])return;const a=card.querySelector("span"),b=card.querySelector("strong");if(a)a.textContent=vals[i][0];if(b)b.textContent=vals[i][1]})}
-document.addEventListener("DOMContentLoaded",()=>{updateStaticInsightBlocks();addArchivedPreviews();addArchivedDec21Previews();addArchivedDec22Previews();addArchivedDec23Previews();addArchivedDec24Previews();addEditorialPreviews();addSundayDec27Previews();addEdition27Previews();addEdition28Previews();const c=document.getElementById("insights-cards");if(!c)return;c.innerHTML="";insightsMatches.forEach(item=>{const card=document.createElement("article");card.className="insight-card";card.innerHTML=`<div class="insight-card-cover"></div><div class="insight-card-body"><div class="league">${item.league}</div><h3>${item.match}</h3><p>${item.summary}</p><div class="insight-card-bottom"><span class="insight-small-pill">${item.tip}</span><span class="insight-small-score">${item.score}</span></div></div>`;c.appendChild(card)})});
+function addEdition29Previews(){
+ if(document.getElementById("preview-everton-city-edition29"))return;
+ const first=previewSection("preview-everton-city-edition29","Everton vs Manchester City: making the first forward pass stick","29 Dec · 22:15 EET",`
+ <div><h3>Confirmed form</h3><p>Everton host Manchester City at Hill Dickinson Stadium at 20:15 GMT. Everton lost 2–1 away to Nottingham Forest on 20 December and then 2–0 at home to Sunderland on Boxing Day. City won 2–1 at home to Hull and by the same score away at Newcastle. The Newcastle win says more about this road trip than the Hull result alone: City did not need home territory to take the points.</p></div>
+ <div><h3>Availability</h3><p>James Garner served his one-match ban on Boxing Day and is available. Jack Grealish cannot face his parent club. Neither fact confirms who starts on Everton’s left or where Garner plays; the starting elevens were not confirmed when this was written.</p></div>
+ <div><h3>Tactical question</h3><p>Without Grealish as an outlet, Everton need someone close enough to support their first pass out. If Garner receives with his body open and can find a runner before City recover, Everton can turn a clearance into a chance to move upfield. If the receiver is isolated, City can collect the next ball and keep their full-backs high. Watch whether Everton’s left-sided player comes toward the ball or runs beyond it: doing only one leaves City with a predictable pass to defend.</p></div>
+ <div><h3>Scenario and editorial lean</h3><p>City have the edge if Everton’s clearances return quickly and force the home side to defend repeated attacks. A first-half set-piece goal or an Everton outlet that can hold the ball would give Moyes more room to choose when to press. The lean is City, without an exact score or model odds.</p></div>
+ <p><strong>Sources:</strong> <a href="https://www.premierleague.com/en/news/4713230">Premier League fixtures</a> · <a href="https://www.evertonfc.com/news/2026/december/26/Moyes--Reaction-To-Sunderland-Loss/">Everton’s Boxing Day report</a> · <a href="https://www.premierleague.com/en/news/4804648/moyes-names-two-changes-for-boxing-day-clash">Garner’s suspension update</a> · <a href="https://malaysia.news.yahoo.com/moyes-finding-another-way-everton-145346489.html">Moyes on Grealish</a> · <a href="https://live.mancity.com/news/mens/enzo-maresca-everton-man-city-press-conference-28-december-63933984">Maresca’s pre-match briefing</a>.</p>`);
+ const second=previewSection("preview-spurs-brighton-dec29","Tottenham vs Brighton: who controls the space behind the press?","29 Dec · 21:30 EET",`
+ <div><h3>Confirmed form</h3><p>Tottenham host Brighton at 19:30 GMT. Spurs lost 2–1 away at Liverpool on 19 December and beat Bournemouth 1–0 at home on 26 December, with James Maddison scoring. Brighton beat Ipswich 4–0 at home on 20 December, then recorded the same score away at Fulham on Boxing Day. The home counterweight is that Spurs have gone six league games unbeaten at their own ground, winning four and drawing two.</p></div>
+ <div><h3>Availability</h3><p>De Zerbi confirmed Omar Marmoush will return to the squad, but did not promise a start and said selections would depend on late checks. Spurs list Xavi Simons and Wilson Odobert among the absentees. Their match guide also lists Brighton’s Kaoru Mitoma and Lewis Dunk as unavailable. The final elevens are unconfirmed.</p></div>
+ <div><h3>Tactical question</h3><p>The risk for Spurs is a broken first press. If the front line jumps while the midfield waits, Brighton can pass into the gap and give the receiver time to turn. A safer trigger is a pass back toward a touchline, when the next midfielder can close the inside angle at the same time. If Brighton spend long spells pressing in return, Spurs can test their defensive line with a runner behind it; Marmoush would give them that option if he comes on.</p></div>
+ <div><h3>Scenario and editorial lean</h3><p>Brighton have a slight edge if they can receive facing forward often enough to pull Tottenham’s midfield apart. Spurs’ home run makes a draw plausible, especially if they keep the centre compact and can get Maddison on the ball after a recovery. Early substitutions or an opening set-piece goal could change which side has to take the initiative.</p></div>
+ <p><strong>Sources:</strong> <a href="https://www.tottenhamhotspur.com/news/1272313/spurs-vs-brighton-how-to-watch-team-news-kit-colours-key-information">Official Spurs team news and kick-off</a> · <a href="https://www.tottenhamhotspur.com/news/1272309/spurs-vs-brighton-every-word-of-robertos-pre-match-press-conference">De Zerbi’s briefing</a> · <a href="https://www.reuters.com/sports/soccer/ruthless-brighton-show-they-belong-top-after-4-0-win-over-fulham-2026-12-26/">Reuters on Brighton at Fulham</a> · <a href="https://theanalyst.com/articles/tottenham-vs-brighton-prediction-premier-league-preview-12-2026">Opta’s recent home-form figures</a> · <a href="https://www.premierleague.com/en/matches/premier-league/2026-27/matchweek-16">Matchweek 16 results</a> · <a href="https://www.premierleague.com/en/news/4713230">Premier League fixtures</a>.</p>`);
+ const anchor=document.getElementById("featured-insight"); if(anchor){anchor.after(first,second);}
+}
+function updateStaticInsightBlocks(){document.title="AI Sports Insights | Betforecast.ai";const set=(q,v)=>{const e=document.querySelector(q);if(e)e.textContent=v};set(".insights-hero-left .hero-badge","AI Sports Insights · 29 Dec 2026");set(".insights-hero-left h1","Everton–City and Spurs–Brighton");set(".insights-hero-left p","Facts, form, availability uncertainty and tactical scenarios are separated from prediction. Missing metrics stay unavailable.");set(".insights-hero-card h3","Everton vs Manchester City");set(".insights-hero-card .ai-text","Premier League · 29 December · 22:15 EET.");set(".insights-hero-card .mini-label","Featured football preview");set(".insights-hero-card .mini-tag","Verified fixture");set("#featured-insight .panel-head h2","Featured verified match context");set(".featured-main-card .insight-kicker","Premier League · Matchweek 18");set(".featured-main-card h3","Everton vs Manchester City");set(".featured-main-card .featured-meta","29 December 2026 · 22:15 EET");set(".confidence-pill","Verified");set(".insight-summary h4","What is confirmed");set(".insight-summary p","James Garner is available after suspension; Jack Grealish cannot face his parent club. Starting line-ups were not confirmed at publication.");[".insights-hero-card .probabilities",".insights-hero-card .probability-bar",".featured-prob-grid",".featured-long-bar"].forEach(q=>{const e=document.querySelector(q);if(e)e.style.display="none"});const tags=document.querySelector(".factor-tags");if(tags)tags.innerHTML="<span>Tuesday</span><span>Hill Dickinson Stadium</span><span>22:15 EET</span><span>No invented odds</span>";const stats=document.querySelectorAll(".mini-stat-card"),vals=[["Status","Upcoming"],["Kick-off","22:15 EET"],["Source","Premier League / clubs"]];stats.forEach((card,i)=>{if(!vals[i])return;const a=card.querySelector("span"),b=card.querySelector("strong");if(a)a.textContent=vals[i][0];if(b)b.textContent=vals[i][1]})}
+document.addEventListener("DOMContentLoaded",()=>{updateStaticInsightBlocks();addArchivedPreviews();addArchivedDec21Previews();addArchivedDec22Previews();addArchivedDec23Previews();addArchivedDec24Previews();addEditorialPreviews();addSundayDec27Previews();addEdition27Previews();addEdition28Previews();addEdition29Previews();const c=document.getElementById("insights-cards");if(!c)return;c.innerHTML="";insightsMatches.forEach(item=>{const card=document.createElement("article");card.className="insight-card";card.innerHTML=`<div class="insight-card-cover"></div><div class="insight-card-body"><div class="league">${item.league}</div><h3>${item.match}</h3><p>${item.summary}</p><div class="insight-card-bottom"><span class="insight-small-pill">${item.tip}</span><span class="insight-small-score">${item.score}</span></div></div>`;c.appendChild(card)})});

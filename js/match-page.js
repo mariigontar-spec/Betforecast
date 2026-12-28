@@ -1,23 +1,44 @@
 const GLOBAL_MATCH_RADAR = [
   {
-    "id": "porto-nacional-dec28",
-    "home": "FC Porto",
-    "away": "CD Nacional",
-    "title": "FC Porto vs CD Nacional",
-    "date": "28 Dec",
-    "kickoff": "2026-12-28T22:45:00+02:00",
-    "time": "22:45 EET",
+    "id": "everton-man-city-dec29",
+    "home": "Everton",
+    "away": "Manchester City",
+    "title": "Everton vs Manchester City",
+    "date": "29 Dec",
+    "kickoff": "2026-12-29T22:15:00+02:00",
+    "time": "22:15 EET",
+    "sport": "Football",
+    "type": "event",
+    "competition": "Premier League",
+    "stage": "Matchweek 18",
+    "sourceUrl": "https://www.premierleague.com/en/news/4713230",
+    "stadium": "Hill Dickinson Stadium",
+    "status": "Featured",
+    "featured": true,
+    "signals": [
+      "20:15 GMT / 22:15 EET · Hill Dickinson Stadium",
+      "James Garner available; Jack Grealish ineligible against his parent club"
+    ],
+    "summary": "City chase a third straight league win; Everton can restore James Garner after his ban."
+  },
+  {
+    "id": "casa-pia-famalicao-dec29",
+    "home": "Casa Pia",
+    "away": "FC Famalicão",
+    "title": "Casa Pia vs FC Famalicão",
+    "date": "29 Dec",
+    "kickoff": "2026-12-29T20:45:00+02:00",
+    "time": "20:45 EET",
     "sport": "Football",
     "type": "event",
     "competition": "Primeira Liga",
     "stage": "Matchweek 16",
-    "sourceUrl": "https://www.ligaportugal.pt/backoffice/assets/Comunicado_Oficial_n_129_Marcacao_de_jogos_das_Jornadas_15_a_18_da_Liga_Portugal_Betclic_a62896679c.pdf",
-    "stadium": "Estádio do Dragão",
-    "status": "Featured",
-    "featured": true,
+    "sourceUrl": "https://www.rtp.pt/noticias/desporto/1a-liga/calendario",
+    "stadium": "Estádio Municipal de Rio Maior",
+    "status": "Upcoming",
+    "featured": false,
     "signals": [
-      "Official league schedule · 22:45 EET",
-      "Estádio do Dragão"
+      "Official league schedule · 20:45 EET"
     ]
   },
   {
@@ -27,18 +48,20 @@ const GLOBAL_MATCH_RADAR = [
     "title": "Marítimo vs SC Braga",
     "date": "28 Dec",
     "kickoff": "2026-12-28T20:00:00+02:00",
-    "time": "20:00 EET",
+    "time": "FT",
     "sport": "Football",
     "type": "event",
     "competition": "Primeira Liga",
     "stage": "Matchweek 16",
-    "sourceUrl": "https://www.ligaportugal.pt/backoffice/assets/Comunicado_Oficial_n_129_Marcacao_de_jogos_das_Jornadas_15_a_18_da_Liga_Portugal_Betclic_a62896679c.pdf",
-    "stadium": "",
-    "status": "Upcoming",
+    "sourceUrl": "https://www.diariodominho.pt/noticias/desporto/2026-12-28-gil-vicente-e-arouca-empatam-e-deixam-sporting-de-braga-escapar-6b32cea95f7c2",
+    "stadium": "Estádio do Marítimo",
+    "status": "Result",
     "featured": false,
     "signals": [
-      "Official league schedule · 20:00 EET"
-    ]
+      "Gabriel Silva scored twice, in the 53rd and 58th minutes."
+    ],
+    "homeScore": "0",
+    "awayScore": "2"
   },
   {
     "id": "gil-vicente-arouca-dec28",
@@ -47,17 +70,39 @@ const GLOBAL_MATCH_RADAR = [
     "title": "Gil Vicente vs Arouca",
     "date": "28 Dec",
     "kickoff": "2026-12-28T20:45:00+02:00",
-    "time": "20:45 EET",
+    "time": "FT",
     "sport": "Football",
     "type": "event",
     "competition": "Primeira Liga",
     "stage": "Matchweek 16",
-    "sourceUrl": "https://www.ligaportugal.pt/backoffice/assets/Comunicado_Oficial_n_129_Marcacao_de_jogos_das_Jornadas_15_a_18_da_Liga_Portugal_Betclic_a62896679c.pdf",
-    "stadium": "",
-    "status": "Upcoming",
+    "sourceUrl": "https://www.diariodominho.pt/noticias/desporto/2026-12-28-gil-vicente-e-arouca-empatam-e-deixam-sporting-de-braga-escapar-6b32cea95f7c2",
+    "stadium": "Estádio Cidade de Barcelos",
+    "status": "Result",
     "featured": false,
     "signals": [
-      "Official league schedule · 20:45 EET"
+      "Andreas Lausen answered Alfonso Trezza’s opener."
+    ],
+    "homeScore": "1",
+    "awayScore": "1"
+  },
+  {
+    "id": "porto-nacional-dec28",
+    "home": "FC Porto",
+    "away": "CD Nacional",
+    "title": "FC Porto vs CD Nacional",
+    "date": "28 Dec",
+    "kickoff": "2026-12-28T22:45:00+02:00",
+    "time": "Awaiting verification",
+    "sport": "Football",
+    "type": "event",
+    "competition": "Primeira Liga",
+    "stage": "Matchweek 16",
+    "sourceUrl": "https://www.ligaportugal.pt/competicao/854/liga-portugal-betclic/20262027/calendario",
+    "stadium": "Estádio do Dragão",
+    "status": "Awaiting verified final score",
+    "featured": false,
+    "signals": [
+      "Full-time score not confirmed in checked sources."
     ]
   },
   {
@@ -98,29 +143,8 @@ const GLOBAL_MATCH_RADAR = [
     "status": "Upcoming",
     "featured": false,
     "signals": [
-      "Official league schedule · 21:30 EET",
-      "Tottenham Hotspur Stadium"
-    ]
-  },
-  {
-    "id": "everton-man-city-dec29",
-    "home": "Everton",
-    "away": "Manchester City",
-    "title": "Everton vs Manchester City",
-    "date": "29 Dec",
-    "kickoff": "2026-12-29T22:15:00+02:00",
-    "time": "22:15 EET",
-    "sport": "Football",
-    "type": "event",
-    "competition": "Premier League",
-    "stage": "Matchweek 18",
-    "sourceUrl": "https://www.premierleague.com/en/news/4713230",
-    "stadium": "Hill Dickinson Stadium",
-    "status": "Upcoming",
-    "featured": false,
-    "signals": [
-      "Official league schedule · 22:15 EET",
-      "Hill Dickinson Stadium"
+      "19:30 GMT / 21:30 EET · Tottenham Hotspur Stadium",
+      "Omar Marmoush returns to the squad; starting line-ups unconfirmed"
     ]
   },
   {
@@ -12130,7 +12154,7 @@ function renderEvent(event){
 }
 async function findArchivedEvent(matchId) {
   try {
-    const response = await fetch("/data/home-schedule.json?v=20261228a", { cache: "no-store" });
+    const response = await fetch("/data/home-schedule.json?v=20261229a", { cache: "no-store" });
     if (!response.ok) return;
     const { events } = await response.json();
     return events.find((event) => (
@@ -12155,7 +12179,7 @@ function renderArchivePage(main, event) {
     const score = [event.homeScore, event.awayScore];
     const result = score.every((goals) => /^\d+$/.test(String(goals)))
       ? `Full time ${score.join("–")}`
-      : event.time;
+      : event.status || event.time;
     details.textContent = [event.date, event.stage, result].filter(Boolean).join(" · ");
   } else {
     details.textContent = "Browse the fixture list for available match pages.";
@@ -12177,7 +12201,7 @@ async function loadMatchPage() {
     ? GLOBAL_MATCH_RADAR.find((item) => normalizeAlias(item.id) === matchId)
     : GLOBAL_MATCH_RADAR[0];
 
-  if (event && !["raja-wydad-dec24","ceramica-al-ahly-dec24","besiktas-eskisehir-dec24","trabzonspor-sebat-dec24","goztepe-corum-dec24","keciorengucu-kocaeli-dec24","gaziantep-balikesir-dec24","olympiacos-aek-dec23","al-ahli-al-nassr-dec23","galatasaray-mus-dec23","sporting-estoril-dec22","shabab-al-wahda-dec25","al-jazira-al-dhafra-dec25","knicks-spurs-dec25","bears-packers-dec25","eagles-texans-dec25","newcastle-man-city-dec26","hull-liverpool-dec26","spurs-bournemouth-dec26","ipswich-brentford-dec26","fulham-brighton-dec26","everton-sunderland-dec26","villa-leeds-dec26","kilmarnock-rangers-dec26","celtic-motherwell-dec26","warriors-nuggets-dec26","seahawks-rams-dec26","timberwolves-thunder-dec26","lakers-sixers-dec26","broncos-bills-dec25","celtics-heat-dec25","palace-arsenal-dec27","man-united-forest-dec27","coventry-chelsea-dec27","hearts-hibs-dec27","santa-clara-estrela-dec27"].includes(event.id)) {
+  if (event && !["maritimo-braga-dec28","gil-vicente-arouca-dec28","porto-nacional-dec28","raja-wydad-dec24","ceramica-al-ahly-dec24","besiktas-eskisehir-dec24","trabzonspor-sebat-dec24","goztepe-corum-dec24","keciorengucu-kocaeli-dec24","gaziantep-balikesir-dec24","olympiacos-aek-dec23","al-ahli-al-nassr-dec23","galatasaray-mus-dec23","sporting-estoril-dec22","shabab-al-wahda-dec25","al-jazira-al-dhafra-dec25","knicks-spurs-dec25","bears-packers-dec25","eagles-texans-dec25","newcastle-man-city-dec26","hull-liverpool-dec26","spurs-bournemouth-dec26","ipswich-brentford-dec26","fulham-brighton-dec26","everton-sunderland-dec26","villa-leeds-dec26","kilmarnock-rangers-dec26","celtic-motherwell-dec26","warriors-nuggets-dec26","seahawks-rams-dec26","timberwolves-thunder-dec26","lakers-sixers-dec26","broncos-bills-dec25","celtics-heat-dec25","palace-arsenal-dec27","man-united-forest-dec27","coventry-chelsea-dec27","hearts-hibs-dec27","santa-clara-estrela-dec27"].includes(event.id)) {
     renderEvent(event);
     document.title = `${event.home} vs ${event.away} | Betforecast.ai`;
     return;

@@ -35,11 +35,11 @@
   }
 
   function updateHomepageCopy() {
-    const lead=document.querySelector(".hero-lead"); if(lead) lead.textContent="Monday’s football schedule features three Primeira Liga games, with Porto hosting Nacional in the late slot. The Premier League returns on Tuesday. All times are Europe/Tallinn.";
-    const radar=document.querySelector(".hero-radar"); if(radar) radar.innerHTML="<div><strong>Featured</strong><span>Porto–Nacional · 22:45 EET</span></div><div><strong>Monday opener</strong><span>Marítimo–Braga · 20:00 EET</span></div><div><strong>Sunday results</strong><span>Palace 1–1 Arsenal · Coventry 1–3 Chelsea</span></div>";
-    const input=document.getElementById("home-search-input"); if(input) input.placeholder="Try: Porto, Braga, Benfica";
-    const chips=document.querySelector(".search-chips"); if(chips) chips.innerHTML="<button type=\"button\" data-query=\"Porto\">Porto</button><button type=\"button\" data-query=\"Braga\">Braga</button><button type=\"button\" data-query=\"Benfica\">Benfica</button>";
-    const cards=[["match.html?id=porto-nacional-dec28","FC Porto vs CD Nacional","28 Dec · Primeira Liga · 22:45 EET","Featured"],["results.html","Sunday results","Premier League · Scottish Premiership · Primeira Liga","Results"],["ai-insights.html#preview-porto-nacional-dec28","Two Portuguese football previews","Porto–Nacional · Benfica–Sporting","Analysis"],["standings.html","Premier League · Matchweek 17 complete","Matchweek 18 starts on Tuesday","Table"]];
+    const lead=document.querySelector(".hero-lead"); if(lead) lead.textContent="Three Premier League fixtures and two Primeira Liga games headline Tuesday, including Everton–Manchester City and the Lisbon derby. All times are Europe/Tallinn.";
+    const radar=document.querySelector(".hero-radar"); if(radar) radar.innerHTML="<div><strong>Featured</strong><span>Everton–Man City · 22:15 EET</span></div><div><strong>Lisbon derby</strong><span>Benfica–Sporting · 22:45 EET</span></div><div><strong>Monday results</strong><span>Marítimo 0–2 Braga · Gil Vicente 1–1 Arouca</span></div>";
+    const input=document.getElementById("home-search-input"); if(input) input.placeholder="Try: Everton, Brighton, Benfica";
+    const chips=document.querySelector(".search-chips"); if(chips) chips.innerHTML="<button type=\"button\" data-query=\"Everton\">Everton</button><button type=\"button\" data-query=\"Brighton\">Brighton</button><button type=\"button\" data-query=\"Benfica\">Benfica</button>";
+    const cards=[["match.html?id=everton-man-city-dec29","Everton vs Manchester City","29 Dec · Premier League · 22:15 EET","Featured"],["results.html","Monday results","Braga win away · Gil Vicente and Arouca draw","Results"],["ai-insights.html#preview-everton-city-edition29","Two Premier League previews","Everton–Man City · Tottenham–Brighton","Analysis"],["standings.html","Premier League · Matchweek 17 complete","Matchweek 18 starts today","Table"]];
     document.querySelectorAll(".competition-line").forEach((line,i)=>{if(!cards[i])return;const [url,title,detail,tag]=cards[i];line.href=url;line.querySelector("strong").textContent=title;line.querySelector("small").textContent=detail;line.querySelector(".competition-tag").textContent=tag;});
   }
   function renderFeatured(event) {
@@ -289,7 +289,7 @@
       const [standingsResponse, newsResponse, editorialResponse] = await Promise.all([
         fetch(`${standingsUrl}?v=3`, { cache: "no-store" }),
         fetch(`${newsUrl}?v=3`, { cache: "no-store" }),
-        fetch("data/editorial-news.json?v=20261228a", { cache: "no-store" }).catch(() => null),
+        fetch("data/editorial-news.json?v=20261229a", { cache: "no-store" }).catch(() => null),
       ]);
       if (!standingsResponse.ok || !newsResponse.ok)
         throw new Error("Premier League data request failed");
@@ -419,7 +419,7 @@
         events[0];
 
       renderFeatured(featured);
-      renderSchedule(events);
+      renderSchedule(events.filter((event) => ["Featured", "Upcoming", "Scheduled"].includes(event.status)));
     } catch (error) {
       console.error("Home schedule failed:", error);
       renderFeatured(null);
