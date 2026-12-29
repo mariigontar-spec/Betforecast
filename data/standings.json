@@ -6,8 +6,8 @@
       "country": "England",
       "name": "Premier League",
       "season": "2026/27 season",
-      "insightTitle": "Matchweek 17 complete · checked 29 Dec",
-      "insightText": "Matchweek 17 is complete: no league games were played on 28 December. Matchweek 18 runs on 29 and 30 December.",
+      "insightTitle": "Matchweek 18 in progress · checked 30 Dec",
+      "insightText": "Table includes confirmed scores only. Everton–Manchester City is not counted pending confirmation. Seven Wednesday fixtures remain.",
       "table": [
         {
           "pos": 1,
@@ -32,6 +32,27 @@
         },
         {
           "pos": 2,
+          "team": "Brighton",
+          "played": 18,
+          "wins": 10,
+          "draws": 4,
+          "losses": 4,
+          "gf": 37,
+          "ga": 12,
+          "points": 34,
+          "form": [
+            "W",
+            "L",
+            "W",
+            "W",
+            "D"
+          ],
+          "zone": "cl",
+          "gd": 25,
+          "r": "D"
+        },
+        {
+          "pos": 3,
           "team": "Man City",
           "played": 17,
           "wins": 10,
@@ -52,28 +73,28 @@
           "r": "W"
         },
         {
-          "pos": 3,
-          "team": "Brighton",
-          "played": 17,
-          "wins": 10,
-          "draws": 3,
+          "pos": 4,
+          "team": "Leeds United",
+          "played": 18,
+          "wins": 8,
+          "draws": 6,
           "losses": 4,
-          "gf": 36,
-          "ga": 11,
-          "points": 33,
+          "gf": 27,
+          "ga": 14,
+          "points": 30,
           "form": [
             "W",
+            "D",
             "W",
             "L",
-            "W",
             "W"
           ],
           "zone": "cl",
-          "gd": 25,
+          "gd": 13,
           "r": "W"
         },
         {
-          "pos": 4,
+          "pos": 5,
           "team": "Liverpool",
           "played": 17,
           "wins": 8,
@@ -89,12 +110,12 @@
             "W",
             "D"
           ],
-          "zone": "cl",
+          "zone": "safe",
           "gd": 7,
           "r": "D"
         },
         {
-          "pos": 5,
+          "pos": 6,
           "team": "Aston Villa",
           "played": 17,
           "wins": 7,
@@ -113,27 +134,6 @@
           "zone": "safe",
           "gd": 8,
           "r": "W"
-        },
-        {
-          "pos": 6,
-          "team": "Leeds United",
-          "played": 17,
-          "wins": 7,
-          "draws": 6,
-          "losses": 4,
-          "gf": 22,
-          "ga": 14,
-          "points": 27,
-          "form": [
-            "W",
-            "W",
-            "D",
-            "W",
-            "L"
-          ],
-          "zone": "safe",
-          "gd": 8,
-          "r": "L"
         },
         {
           "pos": 7,
@@ -179,27 +179,6 @@
         },
         {
           "pos": 9,
-          "team": "Hull City",
-          "played": 17,
-          "wins": 6,
-          "draws": 7,
-          "losses": 4,
-          "gf": 23,
-          "ga": 17,
-          "points": 25,
-          "form": [
-            "D",
-            "L",
-            "W",
-            "L",
-            "D"
-          ],
-          "zone": "safe",
-          "gd": 6,
-          "r": "D"
-        },
-        {
-          "pos": 10,
           "team": "Newcastle",
           "played": 17,
           "wins": 7,
@@ -220,25 +199,46 @@
           "r": "L"
         },
         {
-          "pos": 11,
-          "team": "Tottenham",
-          "played": 17,
+          "pos": 10,
+          "team": "Hull City",
+          "played": 18,
           "wins": 6,
-          "draws": 5,
-          "losses": 6,
-          "gf": 18,
-          "ga": 17,
-          "points": 23,
+          "draws": 7,
+          "losses": 5,
+          "gf": 23,
+          "ga": 22,
+          "points": 25,
           "form": [
-            "W",
-            "W",
+            "L",
             "W",
             "L",
-            "W"
+            "D",
+            "L"
           ],
           "zone": "safe",
           "gd": 1,
-          "r": "W"
+          "r": "L"
+        },
+        {
+          "pos": 11,
+          "team": "Tottenham",
+          "played": 18,
+          "wins": 6,
+          "draws": 6,
+          "losses": 6,
+          "gf": 19,
+          "ga": 18,
+          "points": 24,
+          "form": [
+            "W",
+            "W",
+            "L",
+            "W",
+            "D"
+          ],
+          "zone": "safe",
+          "gd": 1,
+          "r": "D"
         },
         {
           "pos": 12,
@@ -431,6 +431,18 @@
         }
       ],
       "lastMatches": [
+        {
+          "time": "29 Dec",
+          "match": "Hull City vs Leeds United",
+          "score": "0:5",
+          "status": "finished"
+        },
+        {
+          "time": "29 Dec",
+          "match": "Tottenham Hotspur vs Brighton",
+          "score": "1:1",
+          "status": "finished"
+        },
         {
           "time": "27 Dec",
           "match": "Crystal Palace vs Arsenal",
@@ -626,24 +638,6 @@
       ],
       "upcomingMatches": [
         {
-          "time": "29 Dec · 21:30 EET",
-          "match": "Hull City vs Leeds United",
-          "score": "—",
-          "status": "upcoming"
-        },
-        {
-          "time": "29 Dec · 21:30 EET",
-          "match": "Tottenham Hotspur vs Brighton",
-          "score": "—",
-          "status": "upcoming"
-        },
-        {
-          "time": "29 Dec · 22:15 EET",
-          "match": "Everton vs Manchester City",
-          "score": "—",
-          "status": "upcoming"
-        },
-        {
           "time": "30 Dec · 21:30 EET",
           "match": "Coventry City vs Brentford",
           "score": "—",
@@ -684,6 +678,66 @@
           "match": "Ipswich Town vs Chelsea",
           "score": "—",
           "status": "upcoming"
+        },
+        {
+          "time": "1 Jan · 22:00 EET",
+          "match": "Leeds United vs Everton",
+          "score": "",
+          "status": "upcoming"
+        },
+        {
+          "time": "2 Jan · 14:30 EET",
+          "match": "Brighton vs Manchester United",
+          "score": "",
+          "status": "upcoming"
+        },
+        {
+          "time": "2 Jan · 17:00 EET",
+          "match": "Arsenal vs Ipswich Town",
+          "score": "",
+          "status": "upcoming"
+        },
+        {
+          "time": "2 Jan · 17:00 EET",
+          "match": "Brentford vs Crystal Palace",
+          "score": "",
+          "status": "upcoming"
+        },
+        {
+          "time": "2 Jan · 17:00 EET",
+          "match": "Liverpool vs Coventry City",
+          "score": "",
+          "status": "upcoming"
+        },
+        {
+          "time": "2 Jan · 17:00 EET",
+          "match": "Nottingham Forest vs Fulham",
+          "score": "",
+          "status": "upcoming"
+        },
+        {
+          "time": "2 Jan · 17:00 EET",
+          "match": "Sunderland vs Hull City",
+          "score": "",
+          "status": "upcoming"
+        },
+        {
+          "time": "2 Jan · 19:30 EET",
+          "match": "Bournemouth vs Aston Villa",
+          "score": "",
+          "status": "upcoming"
+        },
+        {
+          "time": "3 Jan · 16:00 EET",
+          "match": "Chelsea vs Newcastle United",
+          "score": "",
+          "status": "upcoming"
+        },
+        {
+          "time": "3 Jan · 18:30 EET",
+          "match": "Manchester City vs Tottenham Hotspur",
+          "score": "",
+          "status": "upcoming"
         }
       ]
     },
@@ -692,7 +746,7 @@
       "country": "Spain",
       "name": "La Liga",
       "season": "2026/27 season",
-      "insightTitle": "La Liga winter break · checked 29 Dec",
+      "insightTitle": "La Liga winter break · checked 30 Dec",
       "insightText": "Official table and Matchday 17 results; the remaining Matchday 18 fixtures are on 2–4 January. Times are Europe/Tallinn.",
       "table": [
         {
@@ -1106,7 +1160,7 @@
       "country": "Italy",
       "name": "Serie A",
       "season": "2026/27 season",
-      "insightTitle": "Serie A winter break · checked 29 Dec",
+      "insightTitle": "Serie A winter break · checked 30 Dec",
       "insightText": "Official Matchday 16 table and results. The Italian Super Cup does not change league points. Matchday 17 returns on 2–3 January.",
       "table": [
         {

@@ -35,11 +35,11 @@
   }
 
   function updateHomepageCopy() {
-    const lead=document.querySelector(".hero-lead"); if(lead) lead.textContent="Three Premier League fixtures and two Primeira Liga games headline Tuesday, including Everton–Manchester City and the Lisbon derby. All times are Europe/Tallinn.";
-    const radar=document.querySelector(".hero-radar"); if(radar) radar.innerHTML="<div><strong>Featured</strong><span>Everton–Man City · 22:15 EET</span></div><div><strong>Lisbon derby</strong><span>Benfica–Sporting · 22:45 EET</span></div><div><strong>Monday results</strong><span>Marítimo 0–2 Braga · Gil Vicente 1–1 Arouca</span></div>";
-    const input=document.getElementById("home-search-input"); if(input) input.placeholder="Try: Everton, Brighton, Benfica";
-    const chips=document.querySelector(".search-chips"); if(chips) chips.innerHTML="<button type=\"button\" data-query=\"Everton\">Everton</button><button type=\"button\" data-query=\"Brighton\">Brighton</button><button type=\"button\" data-query=\"Benfica\">Benfica</button>";
-    const cards=[["match.html?id=everton-man-city-dec29","Everton vs Manchester City","29 Dec · Premier League · 22:15 EET","Featured"],["results.html","Monday results","Braga win away · Gil Vicente and Arouca draw","Results"],["ai-insights.html#preview-everton-city-edition29","Two Premier League previews","Everton–Man City · Tottenham–Brighton","Analysis"],["standings.html","Premier League · Matchweek 17 complete","Matchweek 18 starts today","Table"]];
+    const lead=document.querySelector(".hero-lead"); if(lead) lead.textContent="Seven Premier League matches close out the round on Wednesday. Aston Villa host Liverpool, Arsenal visit Fulham, and Estoril host Alverca in Portugal. All times are Europe/Tallinn.";
+    const radar=document.querySelector(".hero-radar"); if(radar) radar.innerHTML="<div><strong>Featured</strong><span>Aston Villa–Liverpool · 22:15 EET</span></div><div><strong>London derby</strong><span>Fulham–Arsenal · 21:30 EET</span></div><div><strong>Tuesday results</strong><span>Hull 0–5 Leeds · Spurs 1–1 Brighton</span></div>";
+    const input=document.getElementById("home-search-input"); if(input) input.placeholder="Try: Liverpool, Arsenal, Chelsea";
+    const chips=document.querySelector(".search-chips"); if(chips) chips.innerHTML="<button type=\"button\" data-query=\"Liverpool\">Liverpool</button><button type=\"button\" data-query=\"Arsenal\">Arsenal</button><button type=\"button\" data-query=\"Chelsea\">Chelsea</button>";
+    const cards=[["match.html?id=villa-liverpool-dec30","Aston Villa vs Liverpool","30 Dec · Premier League · 22:15 EET","Featured"],["results.html","Latest results","Leeds win at Hull · Porto result confirmed","Results"],["ai-insights.html#preview-villa-liverpool-dec30","Two Premier League previews","Aston Villa–Liverpool · Fulham–Arsenal","Analysis"],["standings.html","Premier League · Matchweek 18 in progress","Confirmed results only","Table"]];
     document.querySelectorAll(".competition-line").forEach((line,i)=>{if(!cards[i])return;const [url,title,detail,tag]=cards[i];line.href=url;line.querySelector("strong").textContent=title;line.querySelector("small").textContent=detail;line.querySelector(".competition-tag").textContent=tag;});
   }
   function renderFeatured(event) {
@@ -289,7 +289,7 @@
       const [standingsResponse, newsResponse, editorialResponse] = await Promise.all([
         fetch(`${standingsUrl}?v=3`, { cache: "no-store" }),
         fetch(`${newsUrl}?v=3`, { cache: "no-store" }),
-        fetch("data/editorial-news.json?v=20261229a", { cache: "no-store" }).catch(() => null),
+        fetch("data/editorial-news.json?v=20261230a", { cache: "no-store" }).catch(() => null),
       ]);
       if (!standingsResponse.ok || !newsResponse.ok)
         throw new Error("Premier League data request failed");

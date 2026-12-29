@@ -2,37 +2,37 @@ ensureSiteSkinManager();
 function ensureSiteSkinManager(){if(document.querySelector('script[src^="/js/site-skin-manager.js"], script[src^="js/site-skin-manager.js"]'))return;const s=document.createElement("script");s.src="/js/site-skin-manager.js?v=38";s.defer=true;document.head.appendChild(s)}
 const insightsMatches=[
   {
-    "league": "Premier League · 29 Dec",
-    "match": "Everton vs Manchester City",
-    "summary": "Garner can return; Grealish cannot face his parent club.",
+    "league": "Premier League · 30 Dec",
+    "match": "Aston Villa vs Liverpool",
+    "summary": "Liverpool must replace Kerkez; Villa have a way to test that side.",
     "tip": "Original preview",
     "score": "22:15 EET"
   },
   {
-    "league": "Premier League · 29 Dec",
-    "match": "Tottenham Hotspur vs Brighton",
-    "summary": "Marmoush returns to the squad; starting selections remain open.",
+    "league": "Premier League · 30 Dec",
+    "match": "Fulham vs Arsenal",
+    "summary": "Robinson’s return gives Fulham an option down the left.",
     "tip": "Original preview",
     "score": "21:30 EET"
   },
   {
-    "league": "Primeira Liga · 29 Dec",
-    "match": "Benfica vs Sporting CP",
-    "summary": "The far-side runner can decide whether a switch leads to a chance.",
-    "tip": "Original preview",
-    "score": "22:45 EET"
+    "league": "Premier League · 29 Dec",
+    "match": "Hull City 0–5 Leeds United",
+    "summary": "Leeds ended Hull’s unbeaten home league run.",
+    "tip": "Verified result",
+    "score": "Final"
   },
   {
-    "league": "Primeira Liga · 28 Dec",
-    "match": "Marítimo 0–2 SC Braga",
-    "summary": "Gabriel Silva scored twice after half-time.",
+    "league": "Premier League · 29 Dec",
+    "match": "Tottenham Hotspur 1–1 Brighton",
+    "summary": "The teams shared the points in north London.",
     "tip": "Verified result",
     "score": "Final"
   },
   {
     "league": "Primeira Liga · 28 Dec",
-    "match": "Gil Vicente 1–1 Arouca",
-    "summary": "Andreas Lausen answered Alfonso Trezza’s opener.",
+    "match": "FC Porto 3–1 CD Nacional",
+    "summary": "The previously pending score is now confirmed.",
     "tip": "Verified result",
     "score": "Final"
   }
@@ -220,5 +220,21 @@ function addEdition29Previews(){
  <p><strong>Sources:</strong> <a href="https://www.tottenhamhotspur.com/news/1272313/spurs-vs-brighton-how-to-watch-team-news-kit-colours-key-information">Official Spurs team news and kick-off</a> · <a href="https://www.tottenhamhotspur.com/news/1272309/spurs-vs-brighton-every-word-of-robertos-pre-match-press-conference">De Zerbi’s briefing</a> · <a href="https://www.reuters.com/sports/soccer/ruthless-brighton-show-they-belong-top-after-4-0-win-over-fulham-2026-12-26/">Reuters on Brighton at Fulham</a> · <a href="https://theanalyst.com/articles/tottenham-vs-brighton-prediction-premier-league-preview-12-2026">Opta’s recent home-form figures</a> · <a href="https://www.premierleague.com/en/matches/premier-league/2026-27/matchweek-16">Matchweek 16 results</a> · <a href="https://www.premierleague.com/en/news/4713230">Premier League fixtures</a>.</p>`);
  const anchor=document.getElementById("featured-insight"); if(anchor){anchor.after(first,second);}
 }
-function updateStaticInsightBlocks(){document.title="AI Sports Insights | Betforecast.ai";const set=(q,v)=>{const e=document.querySelector(q);if(e)e.textContent=v};set(".insights-hero-left .hero-badge","AI Sports Insights · 29 Dec 2026");set(".insights-hero-left h1","Everton–City and Spurs–Brighton");set(".insights-hero-left p","Facts, form, availability uncertainty and tactical scenarios are separated from prediction. Missing metrics stay unavailable.");set(".insights-hero-card h3","Everton vs Manchester City");set(".insights-hero-card .ai-text","Premier League · 29 December · 22:15 EET.");set(".insights-hero-card .mini-label","Featured football preview");set(".insights-hero-card .mini-tag","Verified fixture");set("#featured-insight .panel-head h2","Featured verified match context");set(".featured-main-card .insight-kicker","Premier League · Matchweek 18");set(".featured-main-card h3","Everton vs Manchester City");set(".featured-main-card .featured-meta","29 December 2026 · 22:15 EET");set(".confidence-pill","Verified");set(".insight-summary h4","What is confirmed");set(".insight-summary p","James Garner is available after suspension; Jack Grealish cannot face his parent club. Starting line-ups were not confirmed at publication.");[".insights-hero-card .probabilities",".insights-hero-card .probability-bar",".featured-prob-grid",".featured-long-bar"].forEach(q=>{const e=document.querySelector(q);if(e)e.style.display="none"});const tags=document.querySelector(".factor-tags");if(tags)tags.innerHTML="<span>Tuesday</span><span>Hill Dickinson Stadium</span><span>22:15 EET</span><span>No invented odds</span>";const stats=document.querySelectorAll(".mini-stat-card"),vals=[["Status","Upcoming"],["Kick-off","22:15 EET"],["Source","Premier League / clubs"]];stats.forEach((card,i)=>{if(!vals[i])return;const a=card.querySelector("span"),b=card.querySelector("strong");if(a)a.textContent=vals[i][0];if(b)b.textContent=vals[i][1]})}
-document.addEventListener("DOMContentLoaded",()=>{updateStaticInsightBlocks();addArchivedPreviews();addArchivedDec21Previews();addArchivedDec22Previews();addArchivedDec23Previews();addArchivedDec24Previews();addEditorialPreviews();addSundayDec27Previews();addEdition27Previews();addEdition28Previews();addEdition29Previews();const c=document.getElementById("insights-cards");if(!c)return;c.innerHTML="";insightsMatches.forEach(item=>{const card=document.createElement("article");card.className="insight-card";card.innerHTML=`<div class="insight-card-cover"></div><div class="insight-card-body"><div class="league">${item.league}</div><h3>${item.match}</h3><p>${item.summary}</p><div class="insight-card-bottom"><span class="insight-small-pill">${item.tip}</span><span class="insight-small-score">${item.score}</span></div></div>`;c.appendChild(card)})});
+function addEdition30Previews(){
+ if(document.getElementById("preview-villa-liverpool-dec30"))return;
+ const first=previewSection("preview-villa-liverpool-dec30","Aston Villa vs Liverpool: can Villa get behind the new left-back?","30 Dec · 22:15 EET",`
+ <div><h3>Facts and recent form</h3><p>Villa host Liverpool at 20:15 GMT. They won 2–0 away at Chelsea on 21 December and 2–0 at home against Leeds on 26 December, extending their unbeaten league run to 13 games. Liverpool beat Tottenham 2–1 at Anfield on 19 December and drew 1–1 away at Hull on Boxing Day. The latter is the more useful comparison for how Liverpool might cope without controlling the territory.</p></div>
+ <div><h3>Availability</h3><p>Liverpool confirm Milos Kerkez is suspended and Ronald Araújo can return. Andoni Iraola did not confirm the availability of Virgil van Dijk, Ryan Gravenberch, Cody Gakpo or Bradley Barcola. Villa confirm João Gomes is suspended; Unai Emery will assess Victor Lindelöf and Alysson. The final elevens were not known at publication.</p></div>
+ <div><h3>Tactical question</h3><p>Against Leeds, Johan Manzambi’s low delivery found Nicolas Jackson before the defence could reset. Villa can try the same kind of timing on Liverpool’s left: keep one player wide to occupy the replacement full-back, then send another through the channel between full-back and centre-back. Liverpool can protect that gap by dropping a midfielder across early, but the cost is one fewer player available to press Villa’s first pass.</p></div>
+ <div><h3>Scenario and editorial lean</h3><p>The lean is toward Villa at home if those runs regularly reach the byline. An early Liverpool goal, or a settled left-sided pairing that can pass out under pressure, could force Villa to build more patiently and make a draw more plausible.</p></div>
+ <p><strong>Sources:</strong> <a href="https://www.premierleague.com/en/news/4675097/all-380-fixtures-2026-27">Premier League fixtures</a> · <a href="https://www.avfc.co.uk/news/2026/december/29/prematch-team-news-for-liverpool-encounter/">Villa on availability</a> · <a href="https://www.liverpoolfc.com/en-us/news/aston-villa-v-liverpool-team-news-december-2026">Liverpool on availability and Boxing Day</a> · <a href="https://www.premierleague.com/en/news/4805205/aston-villa-2-0-leeds-united">Villa’s Leeds report</a> · <a href="https://www.premierleague.com/en/matches/premier-league/2026-27/matchweek-16">Matchweek 16 results</a>.</p>`);
+ const second=previewSection("preview-fulham-arsenal-dec30","Fulham vs Arsenal: when a wide escape becomes an attack","30 Dec · 21:30 EET",`
+ <div><h3>Facts and recent form</h3><p>The match at Craven Cottage starts at 19:30 GMT. Fulham lost 3–0 at Leeds on 19 December and 4–0 at home to Brighton on Boxing Day. Arsenal beat Manchester United 3–2 at home on 20 December, but drew 1–1 away at Crystal Palace on 27 December. The Palace game is a reminder that Arsenal can control long stretches away without putting the result beyond reach.</p></div>
+ <div><h3>Availability</h3><p>Fulham say Shea Charles and Antonee Robinson are available after suspension, while Benjamin Lecomte, Ryan Sessegnon, Josh King and Oscar Bobb remain sidelined. Bukayo Saka missed the Palace game; his inclusion for this match was not confirmed in the sources checked. Neither side had announced its starting eleven.</p></div>
+ <div><h3>Tactical question</h3><p>If Robinson starts, Fulham have an outlet down the left. The important decision comes before he receives: does the nearest midfielder drop to offer a return pass, or does a winger run beyond him? Having both options on different lines can make Arsenal choose between stepping to the ball and protecting the space behind. If Fulham push forward too early and lose that first pass, the same channel becomes an opening for Arsenal.</p></div>
+ <div><h3>Scenario and editorial lean</h3><p>Arsenal have the edge if they can keep Fulham’s first receiver facing his own goal and recover the next ball. It narrows if Fulham can get Robinson or another outlet turning upfield, or if an early set piece lets Fulham defend a lead. The editorial lean is Arsenal; the exact score and line-ups are not projected.</p></div>
+ <p><strong>Sources:</strong> <a href="https://www.premierleague.com/en/news/4809517/matchday-preview-arsenal">Fulham team news</a> · <a href="https://www.premierleague.com/en/match/2645357/crystal-palace-vs-arsenal/overview">Arsenal at Palace</a> · <a href="https://www.reuters.com/sports/soccer/ruthless-brighton-show-they-belong-top-after-4-0-win-over-fulham-2026-12-26/">Fulham vs Brighton report</a> · <a href="https://www.premierleague.com/en/matches/premier-league/2026-27/matchweek-16">Matchweek 16 results</a> · <a href="https://uk.sports.yahoo.com/news/arsenal-xi-vs-fulham-confirmed-130537225.html">Saka availability report</a>.</p>`);
+ document.getElementById("featured-insight")?.after(first,second);
+}
+function updateStaticInsightBlocks(){document.title="AI Sports Insights | Betforecast.ai";const set=(q,v)=>{const e=document.querySelector(q);if(e)e.textContent=v};set(".insights-hero-left .hero-badge","AI Sports Insights · 30 Dec 2026");set(".insights-hero-left h1","Villa–Liverpool and Fulham–Arsenal");set(".insights-hero-left p","Facts, form, availability uncertainty and tactical scenarios are separated from prediction. Missing metrics stay unavailable.");set(".insights-hero-card h3","Aston Villa vs Liverpool");set(".insights-hero-card .ai-text","Premier League · 30 December · 22:15 EET.");set(".insights-hero-card .mini-label","Featured football preview");set(".insights-hero-card .mini-tag","Verified fixture");set("#featured-insight .panel-head h2","Featured verified match context");set(".featured-main-card .insight-kicker","Premier League · Matchweek 18");set(".featured-main-card h3","Aston Villa vs Liverpool");set(".featured-main-card .featured-meta","30 December 2026 · 22:15 EET");set(".confidence-pill","Verified");set(".insight-summary h4","What is confirmed");set(".insight-summary p","Liverpool can recall Ronald Araújo but lose Milos Kerkez to suspension. Villa’s João Gomes is also banned.");[".insights-hero-card .probabilities",".insights-hero-card .probability-bar",".featured-prob-grid",".featured-long-bar"].forEach(q=>{const e=document.querySelector(q);if(e)e.style.display="none"});const tags=document.querySelector(".factor-tags");if(tags)tags.innerHTML="<span>Wednesday</span><span>Villa Park</span><span>22:15 EET</span><span>No invented odds</span>";const stats=document.querySelectorAll(".mini-stat-card"),vals=[["Status","Upcoming"],["Kick-off","22:15 EET"],["Source","Premier League / clubs"]];stats.forEach((card,i)=>{if(!vals[i])return;const a=card.querySelector("span"),b=card.querySelector("strong");if(a)a.textContent=vals[i][0];if(b)b.textContent=vals[i][1]})}
+document.addEventListener("DOMContentLoaded",()=>{updateStaticInsightBlocks();addArchivedPreviews();addArchivedDec21Previews();addArchivedDec22Previews();addArchivedDec23Previews();addArchivedDec24Previews();addEditorialPreviews();addSundayDec27Previews();addEdition27Previews();addEdition28Previews();addEdition29Previews();addEdition30Previews();const c=document.getElementById("insights-cards");if(!c)return;c.innerHTML="";insightsMatches.forEach(item=>{const card=document.createElement("article");card.className="insight-card";card.innerHTML=`<div class="insight-card-cover"></div><div class="insight-card-body"><div class="league">${item.league}</div><h3>${item.match}</h3><p>${item.summary}</p><div class="insight-card-bottom"><span class="insight-small-pill">${item.tip}</span><span class="insight-small-score">${item.score}</span></div></div>`;c.appendChild(card)})});

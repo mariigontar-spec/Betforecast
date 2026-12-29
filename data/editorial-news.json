@@ -1,5 +1,44 @@
 [
   {
+    "id": "editorial-20261230-liv",
+    "category": "Football",
+    "title": "Liverpool get Araújo back but lose Kerkez at Villa Park",
+    "excerpt": "The two defenders’ suspensions changed in opposite directions after the Boxing Day match at Hull.",
+    "source": "Liverpool FC",
+    "sourceUrl": "https://www.liverpoolfc.com/en-us/news/aston-villa-v-liverpool-team-news-december-2026",
+    "date": "2026-12-29",
+    "content": [
+      "The two defenders’ suspensions changed in opposite directions after the Boxing Day match at Hull.",
+      "The return gives Iraola an extra centre-back option, but does not solve the left-back question. Van Dijk, Gravenberch, Gakpo and Barcola were not confirmed available."
+    ]
+  },
+  {
+    "id": "editorial-20261230-ful",
+    "category": "Football",
+    "title": "Fulham regain Robinson and Charles for the Arsenal derby",
+    "excerpt": "Fulham’s match preview confirms both return from suspension; four teammates are still sidelined.",
+    "source": "Fulham via Premier League",
+    "sourceUrl": "https://www.premierleague.com/en/news/4809517/matchday-preview-arsenal",
+    "date": "2026-12-29",
+    "content": [
+      "Fulham’s match preview confirms both return from suspension; four teammates are still sidelined.",
+      "Robinson’s availability gives Fulham a natural option on their left when Arsenal pin the full-back deep. Neither starting selection is confirmed."
+    ]
+  },
+  {
+    "id": "editorial-20261230-villa",
+    "category": "Football",
+    "title": "Villa wait on Lindelöf and Alysson; João Gomes still suspended",
+    "excerpt": "Unai Emery will assess the pair before Liverpool visit Villa Park.",
+    "source": "Aston Villa",
+    "sourceUrl": "https://www.avfc.co.uk/news/2026/december/29/prematch-team-news-for-liverpool-encounter/",
+    "date": "2026-12-29",
+    "content": [
+      "Unai Emery will assess the pair before Liverpool visit Villa Park.",
+      "Villa’s midfield cannot call on Gomes, which matters if Liverpool press the first ball into midfield."
+    ]
+  },
+  {
     "id": "editorial-20261229-everton",
     "category": "Football",
     "title": "Everton regain Garner but lose Grealish for Manchester City visit",

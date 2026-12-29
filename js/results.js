@@ -4,9 +4,14 @@
   const statusEl = document.getElementById("results-status");
   if (!grid) return;
   const GLOBAL_RESULTS = [
+{"round":"Football · Premier League","status":"FINAL","homeName":"Hull City","awayName":"Leeds United","homeGoals":"0","awayGoals":"5","venue":"MKM Stadium","date":"29 Dec","href":"match.html?id=hull-leeds-dec29"},
+{"round":"Football · Premier League","status":"FINAL","homeName":"Tottenham Hotspur","awayName":"Brighton","homeGoals":"1","awayGoals":"1","venue":"Tottenham Hotspur Stadium","date":"29 Dec","href":"match.html?id=spurs-brighton-dec29"},
+{"round":"Football · Premier League","status":"SCORE PENDING","homeName":"Everton","awayName":"Manchester City","venue":"Hill Dickinson Stadium","date":"29 Dec","href":"match.html?id=everton-man-city-dec29"},
+{"round":"Football · Primeira Liga","status":"FINAL","homeName":"Casa Pia","awayName":"FC Famalicão","homeGoals":"2","awayGoals":"2","venue":"Estádio Municipal de Rio Maior","date":"29 Dec","href":"match.html?id=casa-pia-famalicao-dec29"},
+{"round":"Football · Primeira Liga","status":"SCORE PENDING","homeName":"Benfica","awayName":"Sporting CP","venue":"Estádio da Luz","date":"29 Dec","href":"match.html?id=benfica-sporting-dec29"},
+{"round":"Football · Primeira Liga","status":"FINAL","homeName":"FC Porto","awayName":"CD Nacional","homeGoals":"3","awayGoals":"1","venue":"Estádio do Dragão","date":"28 Dec","href":"match.html?id=porto-nacional-dec28"},
 {"round":"Football · Primeira Liga","status":"FINAL","homeName":"Marítimo","awayName":"SC Braga","homeGoals":"0","awayGoals":"2","venue":"Estádio do Marítimo","date":"28 Dec","href":"match.html?id=maritimo-braga-dec28"},
 {"round":"Football · Primeira Liga","status":"FINAL","homeName":"Gil Vicente","awayName":"Arouca","homeGoals":"1","awayGoals":"1","venue":"Estádio Cidade de Barcelos","date":"28 Dec","href":"match.html?id=gil-vicente-arouca-dec28"},
-{"round":"Football · Primeira Liga","status":"SCORE PENDING","homeName":"FC Porto","awayName":"CD Nacional","venue":"Estádio do Dragão","date":"28 Dec","href":"match.html?id=porto-nacional-dec28"},
 {"round":"Football · Premier League","status":"FINAL","homeName":"Crystal Palace","awayName":"Arsenal","homeGoals":"1","awayGoals":"1","venue":"Selhurst Park","date":"27 Dec","href":"match.html?id=palace-arsenal-dec27"},
 {"round":"Football · Premier League","status":"FINAL","homeName":"Manchester United","awayName":"Nottingham Forest","homeGoals":"2","awayGoals":"0","venue":"Old Trafford","date":"27 Dec","href":"match.html?id=man-united-forest-dec27"},
 {"round":"Football · Premier League","status":"FINAL","homeName":"Coventry City","awayName":"Chelsea","homeGoals":"1","awayGoals":"3","venue":"Coventry Building Society Arena","date":"27 Dec","href":"match.html?id=coventry-chelsea-dec27"},
@@ -6079,7 +6084,7 @@
   function render(items) {
     grid.className = "wc-results-grid";
     grid.innerHTML = items.map((item) => `<a class="wc-result-card" href="${esc(item.href || "news.html")}"><div class="wc-result-round"><span>${esc(item.round)}</span><strong class="wc-status-pill">${esc(item.status)}</strong></div><div class="wc-score-stack">${team(item.homeName, item.homeGoals)}${team(item.awayName, item.awayGoals)}</div><div class="wc-result-meta"><span>${esc(item.venue)}</span><span>${esc(item.date)}</span></div></a>`).join("");
-    setStatus("World sports results · checked 29 Dec 2026");
+    setStatus("World sports results · checked 30 Dec 2026");
   }
   function copy() {
     const badge = document.querySelector(".results-hero .hero-ai-badge");
@@ -6089,7 +6094,7 @@
     document.title = "World Sports Results | Betforecast.ai";
     if (badge) badge.textContent = "World sports results";
     if (title) title.textContent = "Latest verified results.";
-    if (intro) intro.textContent = "Marítimo 0–2 Braga and Gil Vicente 1–1 Arouca are final. Porto–Nacional: awaiting a verified final score.";
+    if (intro) intro.textContent = "Leeds won 5–0 at Hull; Spurs and Brighton drew 1–1; Casa Pia and Famalicão drew 2–2. Porto’s 3–1 win over Nacional is confirmed. Everton–Manchester City and Benfica–Sporting: awaiting verified final scores.";
     if (heading) heading.textContent = "Global Sports Result Board";
   }
   function run() { copy(); render(GLOBAL_RESULTS); }
