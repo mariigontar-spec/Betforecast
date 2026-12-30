@@ -2,37 +2,37 @@ ensureSiteSkinManager();
 function ensureSiteSkinManager(){if(document.querySelector('script[src^="/js/site-skin-manager.js"], script[src^="js/site-skin-manager.js"]'))return;const s=document.createElement("script");s.src="/js/site-skin-manager.js?v=38";s.defer=true;document.head.appendChild(s)}
 const insightsMatches=[
   {
-    "league": "Premier League · 30 Dec",
-    "match": "Aston Villa vs Liverpool",
-    "summary": "Liverpool must replace Kerkez; Villa have a way to test that side.",
+    "league": "Saudi Pro League · 31 Dec",
+    "match": "Al Ittihad vs Al Taawoun",
+    "summary": "How Ittihad can protect against the first pass after a turnover.",
     "tip": "Original preview",
-    "score": "22:15 EET"
+    "score": "19:00 EET"
+  },
+  {
+    "league": "Premier League · 1 Jan",
+    "match": "Leeds United vs Everton",
+    "summary": "Where Leeds can find space against a compact side.",
+    "tip": "Original preview",
+    "score": "22:00 EET"
   },
   {
     "league": "Premier League · 30 Dec",
-    "match": "Fulham vs Arsenal",
-    "summary": "Robinson’s return gives Fulham an option down the left.",
-    "tip": "Original preview",
-    "score": "21:30 EET"
-  },
-  {
-    "league": "Premier League · 29 Dec",
-    "match": "Hull City 0–5 Leeds United",
-    "summary": "Leeds ended Hull’s unbeaten home league run.",
+    "match": "Fulham 1–2 Arsenal",
+    "summary": "Arsenal reach 41 points.",
     "tip": "Verified result",
     "score": "Final"
   },
   {
-    "league": "Premier League · 29 Dec",
-    "match": "Tottenham Hotspur 1–1 Brighton",
-    "summary": "The teams shared the points in north London.",
+    "league": "Premier League · 30 Dec",
+    "match": "Manchester United 2–0 Sunderland",
+    "summary": "A second consecutive home win.",
     "tip": "Verified result",
     "score": "Final"
   },
   {
-    "league": "Primeira Liga · 28 Dec",
-    "match": "FC Porto 3–1 CD Nacional",
-    "summary": "The previously pending score is now confirmed.",
+    "league": "Primeira Liga · 29 Dec",
+    "match": "Benfica 3–1 Sporting CP",
+    "summary": "The previously pending derby score is now confirmed.",
     "tip": "Verified result",
     "score": "Final"
   }
@@ -236,5 +236,21 @@ function addEdition30Previews(){
  <p><strong>Sources:</strong> <a href="https://www.premierleague.com/en/news/4809517/matchday-preview-arsenal">Fulham team news</a> · <a href="https://www.premierleague.com/en/match/2645357/crystal-palace-vs-arsenal/overview">Arsenal at Palace</a> · <a href="https://www.reuters.com/sports/soccer/ruthless-brighton-show-they-belong-top-after-4-0-win-over-fulham-2026-12-26/">Fulham vs Brighton report</a> · <a href="https://www.premierleague.com/en/matches/premier-league/2026-27/matchweek-16">Matchweek 16 results</a> · <a href="https://uk.sports.yahoo.com/news/arsenal-xi-vs-fulham-confirmed-130537225.html">Saka availability report</a>.</p>`);
  document.getElementById("featured-insight")?.after(first,second);
 }
-function updateStaticInsightBlocks(){document.title="AI Sports Insights | Betforecast.ai";const set=(q,v)=>{const e=document.querySelector(q);if(e)e.textContent=v};set(".insights-hero-left .hero-badge","AI Sports Insights · 30 Dec 2026");set(".insights-hero-left h1","Villa–Liverpool and Fulham–Arsenal");set(".insights-hero-left p","Facts, form, availability uncertainty and tactical scenarios are separated from prediction. Missing metrics stay unavailable.");set(".insights-hero-card h3","Aston Villa vs Liverpool");set(".insights-hero-card .ai-text","Premier League · 30 December · 22:15 EET.");set(".insights-hero-card .mini-label","Featured football preview");set(".insights-hero-card .mini-tag","Verified fixture");set("#featured-insight .panel-head h2","Featured verified match context");set(".featured-main-card .insight-kicker","Premier League · Matchweek 18");set(".featured-main-card h3","Aston Villa vs Liverpool");set(".featured-main-card .featured-meta","30 December 2026 · 22:15 EET");set(".confidence-pill","Verified");set(".insight-summary h4","What is confirmed");set(".insight-summary p","Liverpool can recall Ronald Araújo but lose Milos Kerkez to suspension. Villa’s João Gomes is also banned.");[".insights-hero-card .probabilities",".insights-hero-card .probability-bar",".featured-prob-grid",".featured-long-bar"].forEach(q=>{const e=document.querySelector(q);if(e)e.style.display="none"});const tags=document.querySelector(".factor-tags");if(tags)tags.innerHTML="<span>Wednesday</span><span>Villa Park</span><span>22:15 EET</span><span>No invented odds</span>";const stats=document.querySelectorAll(".mini-stat-card"),vals=[["Status","Upcoming"],["Kick-off","22:15 EET"],["Source","Premier League / clubs"]];stats.forEach((card,i)=>{if(!vals[i])return;const a=card.querySelector("span"),b=card.querySelector("strong");if(a)a.textContent=vals[i][0];if(b)b.textContent=vals[i][1]})}
-document.addEventListener("DOMContentLoaded",()=>{updateStaticInsightBlocks();addArchivedPreviews();addArchivedDec21Previews();addArchivedDec22Previews();addArchivedDec23Previews();addArchivedDec24Previews();addEditorialPreviews();addSundayDec27Previews();addEdition27Previews();addEdition28Previews();addEdition29Previews();addEdition30Previews();const c=document.getElementById("insights-cards");if(!c)return;c.innerHTML="";insightsMatches.forEach(item=>{const card=document.createElement("article");card.className="insight-card";card.innerHTML=`<div class="insight-card-cover"></div><div class="insight-card-body"><div class="league">${item.league}</div><h3>${item.match}</h3><p>${item.summary}</p><div class="insight-card-bottom"><span class="insight-small-pill">${item.tip}</span><span class="insight-small-score">${item.score}</span></div></div>`;c.appendChild(card)})});
+function addEdition31Previews(){
+ if(document.getElementById("preview-ittihad-taawoun-dec31"))return;
+const first=previewSection("preview-ittihad-taawoun-dec31","Al Ittihad vs Al Taawoun: who protects the space behind the attack?","31 Dec · 19:00 EET",`
+<div><h3>Facts and recent form</h3><p>Al Ittihad host Al Taawoun at Prince Abdullah Al-Faisal Sports City at 20:00 Saudi time. In December league play, Ittihad won away at Al Riyadh on the 17th and drew 4–4 with Al Shabab on the 21st. Taawoun beat Al Faysaly 2–0 and took seven points from their last three league matches, although their away record remains among the weakest in the division. Their recent improvement is a reason to take the matchup seriously, not to assume the same level away from home.</p></div>
+<div><h3>Availability</h3><p>Sports Mole reports Hamed Al-Ghamdi is out and Richard Ríos, Saad Al-Mousa and Mukhtar Ali need assessment. It also reports Taawoun’s Bassam Al Hurayji is suspended after a red card against Al Faysaly. The host coach’s public readiness update does not establish that any individual player is fit. Starting elevens are unconfirmed.</p></div>
+<div><h3>Tactical question</h3><p>Ittihad can increase the pressure by moving a full-back forward, but the important player may be the midfielder who stays behind the attack. If he can collect a clearance or cut out Taawoun’s first diagonal pass, the hosts can restart immediately. If he is drawn toward the ball, the visitors can use that same diagonal to run into the space behind the full-back and make the centre-backs defend while retreating.</p></div>
+<div><h3>Scenario and editorial lean</h3><p>Ittihad have the home edge if they can keep Taawoun pinned back without giving up a clean first pass out. A change to the holding midfield or an early Taawoun lead would make the contest less predictable. The lean is Ittihad, with no exact score or model odds.</p></div>
+<p><strong>Sources:</strong> <a href="https://www.saff.com.sa/Match-Calendar?date=2026-12-31">Saudi federation calendar</a> · <a href="https://www.spa.gov.sa/en/N2768540">Coach’s briefing via Saudi Press Agency</a> · <a href="https://www.sportsmole.co.uk/football/al-ittihad/preview/al-ittihad-vs-al-taawoun-prediction-team-news-lineups_612050.html">Results and reported squad availability</a>.</p>`);
+const second=previewSection("preview-leeds-everton-jan1","Leeds United vs Everton: turning territory into chances at Elland Road","1 Jan · 22:00 EET",`
+<div><h3>Facts and recent form</h3><p>Leeds host Everton on 1 January at 20:00 GMT. Leeds lost 2–0 away at Aston Villa on Boxing Day, then won 5–0 away at Hull on 29 December. Everton lost 2–0 at home to Sunderland and held Manchester City 0–0 at the same ground three days later. The Hull win shows Leeds can punish a team that opens up; it is not evidence that Everton will offer the same spaces at Elland Road.</p></div>
+<div><h3>Availability</h3><p>Daniel Farke says Brenden Aaronson remains out and that the short turnaround will require late selection decisions. Everton’s final line-up had not been announced. Who starts in Leeds’ midfield matters because the press works best when the player behind it can close the gap quickly.</p></div>
+<div><h3>Tactical question</h3><p>If Everton protect the middle, Leeds can pull their wide midfielder out with a pass toward the touchline and bring a second runner inside him. Timing matters: an early run is easy to hand over, but a run as the defender turns to face the ball can open a low cutback. Everton can break that pattern by keeping the nearest central midfielder in place and leaving a forward available for the outlet rather than sending everybody toward the ball.</p></div>
+<div><h3>Scenario and editorial lean</h3><p>Leeds have a narrow home edge if they make Everton defend attacks that arrive from different angles. A half-time stalemate, tired Leeds midfield legs or an Everton set-piece goal could favour a tighter game. The score and line-ups are not projected.</p></div>
+<p><strong>Sources:</strong> <a href="https://www.premierleague.com/en/match/2645380/leeds-united-vs-everton/info">Premier League fixture</a> · <a href="https://www.leedsunited.com/en/news/late-calls-to-be-made-admits-daniel-farke-ahead-of-everton-clash">Leeds team news</a> · <a href="https://www.reuters.com/sports/soccer/leeds-go-fourth-with-big-win-hull-brighton-draw-spurs-2026-12-29/">Tuesday’s results</a> · <a href="https://www.premierleague.com/en/matchweek/2026_18/blog">Boxing Day results</a>.</p>`);
+ document.getElementById("featured-insight")?.after(first,second);
+}
+function updateStaticInsightBlocks(){document.title="AI Sports Insights | Betforecast.ai";const set=(q,v)=>{const e=document.querySelector(q);if(e)e.textContent=v};set(".insights-hero-left .hero-badge","AI Sports Insights · 31 Dec 2026");set(".insights-hero-left h1","New Year’s Eve in Jeddah and New Year’s Day at Elland Road");set(".insights-hero-left p","Facts, form, availability uncertainty and tactical scenarios are separated from prediction. Missing metrics stay unavailable.");set(".insights-hero-card h3","Al Ittihad vs Al Taawoun");set(".insights-hero-card .ai-text","Saudi Pro League · 31 December · 19:00 EET.");set(".insights-hero-card .mini-label","Featured football preview");set(".insights-hero-card .mini-tag","Verified fixture");set("#featured-insight .panel-head h2","Featured verified match context");set(".featured-main-card .insight-kicker","Saudi Pro League · Matchweek 17");set(".featured-main-card h3","Al Ittihad vs Al Taawoun");set(".featured-main-card .featured-meta","31 December 2026 · 19:00 EET");set(".confidence-pill","Verified");set(".insight-summary h4","What is confirmed");set(".insight-summary p","The Saudi federation confirms the fixture in Jeddah. The starting teams and players undergoing fitness checks remain unconfirmed.");[".insights-hero-card .probabilities",".insights-hero-card .probability-bar",".featured-prob-grid",".featured-long-bar"].forEach(q=>{const e=document.querySelector(q);if(e)e.style.display="none"});const tags=document.querySelector(".factor-tags");if(tags)tags.innerHTML="<span>Thursday</span><span>Prince Abdullah Al-Faisal Sports City</span><span>19:00 EET</span><span>No invented odds</span>";const stats=document.querySelectorAll(".mini-stat-card"),vals=[["Status","Upcoming"],["Kick-off","19:00 EET"],["Source","Saudi Pro League / clubs"]];stats.forEach((card,i)=>{if(!vals[i])return;const a=card.querySelector("span"),b=card.querySelector("strong");if(a)a.textContent=vals[i][0];if(b)b.textContent=vals[i][1]})}
+document.addEventListener("DOMContentLoaded",()=>{updateStaticInsightBlocks();addArchivedPreviews();addArchivedDec21Previews();addArchivedDec22Previews();addArchivedDec23Previews();addArchivedDec24Previews();addEditorialPreviews();addSundayDec27Previews();addEdition27Previews();addEdition28Previews();addEdition29Previews();addEdition30Previews();addEdition31Previews();const c=document.getElementById("insights-cards");if(!c)return;c.innerHTML="";insightsMatches.forEach(item=>{const card=document.createElement("article");card.className="insight-card";card.innerHTML=`<div class="insight-card-cover"></div><div class="insight-card-body"><div class="league">${item.league}</div><h3>${item.match}</h3><p>${item.summary}</p><div class="insight-card-bottom"><span class="insight-small-pill">${item.tip}</span><span class="insight-small-score">${item.score}</span></div></div>`;c.appendChild(card)})});

@@ -36,12 +36,12 @@ document.addEventListener("DOMContentLoaded", () => {
 function updateNewsPageLabels() {
   document.title = "World Sports News | Betforecast.ai";
   const k=document.querySelector(".news-title-strip span"),t=document.querySelector(".news-title-strip h1");
-  if(k)k.textContent="World Sports News · 30 Dec 2026";
+  if(k)k.textContent="World Sports News · 31 Dec 2026";
   if(t)t.textContent="Match-impacting football news · verified updates";
   const heads=document.querySelectorAll(".news-sidebar-v2 .panel-head h2");if(heads[0])heads[0].textContent="Top Categories";if(heads[1])heads[1].textContent="Trending Now";if(heads[2])heads[2].textContent="News Focus";
   const c=document.querySelector(".league-list");if(c)c.innerHTML=`<a class="sidebar-link-card" href="news.html#football">Football</a><a class="sidebar-link-card" href="news.html#transfers">Transfers</a><a class="sidebar-link-card" href="news.html#ai-sports">AI Sports</a>`;
-  const tr=document.querySelector(".trending-list");if(tr)tr.innerHTML=`<a class="sidebar-link-card" href="match.html?id=villa-liverpool-dec30">Aston Villa–Liverpool · 22:15 EET</a><a class="sidebar-link-card" href="match.html?id=fulham-arsenal-dec30">Fulham–Arsenal · 21:30 EET</a><a class="sidebar-link-card" href="ai-insights.html#preview-villa-liverpool-dec30">Premier League match previews</a><a class="sidebar-link-card" href="results.html">Tuesday results</a><a class="sidebar-link-card" href="standings.html">Updated Premier League table</a>`;
-  const f=document.querySelector(".news-focus-box");if(f)f.innerHTML=`<strong>Liverpool must replace Kerkez at Villa Park</strong><p>Ronald Araújo can return from suspension, but Milos Kerkez is banned. Villa’s wide combinations will test how Liverpool cover the left side.</p>`;
+  const tr=document.querySelector(".trending-list");if(tr)tr.innerHTML=`<a class="sidebar-link-card" href="match.html?id=ittihad-taawoun-dec31">Al Ittihad–Al Taawoun · 19:00 EET</a><a class="sidebar-link-card" href="match.html?id=epl-mw19-1jan-0">Leeds–Everton · 1 Jan · 22:00 EET</a><a class="sidebar-link-card" href="ai-insights.html#preview-ittihad-taawoun-dec31">Original match previews</a><a class="sidebar-link-card" href="results.html">Wednesday results</a><a class="sidebar-link-card" href="standings.html">Premier League table</a>`;
+  const f=document.querySelector(".news-focus-box");if(f)f.innerHTML=`<strong>Leeds weigh late changes before Everton</strong><p>Daniel Farke will assess who can handle a third match in a week. Brenden Aaronson remains out, and the final midfield selection is open.</p>`;
 }
 async function loadCachedNews() {
   const f = document.getElementById("featured-story"),
@@ -52,7 +52,7 @@ async function loadCachedNews() {
   try {
     const [r, editorialResponse] = await Promise.all([
       fetch(`/data/news.json?v=${Date.now()}`, { cache: "no-store" }),
-      fetch("/data/editorial-news.json?v=20261230a", { cache: "no-store" }).catch(() => null),
+      fetch("/data/editorial-news.json?v=20261231a", { cache: "no-store" }).catch(() => null),
     ]);
     if (!r.ok) throw new Error(`news.json failed: ${r.status}`);
     const x = await r.json();

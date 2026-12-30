@@ -1,174 +1,68 @@
 {
-  "updatedAt": "2026-12-30T00:03:32+02:00",
-  "featuredId": "villa-liverpool-dec30",
+  "updatedAt": "2026-12-31T00:02:00+02:00",
+  "featuredId": "ittihad-taawoun-dec31",
   "events": [
     {
-      "id": "coventry-brentford-dec30",
-      "home": "Coventry City",
-      "away": "Brentford",
-      "title": "Coventry City vs Brentford",
-      "date": "30 Dec",
-      "kickoff": "2026-12-30T21:30:00+02:00",
-      "time": "21:30 EET",
+      "id": "ettifaq-fayha-dec31",
+      "home": "Al Ettifaq",
+      "away": "Al Fayha",
+      "title": "Al Ettifaq vs Al Fayha",
+      "date": "31 Dec",
+      "kickoff": "2026-12-31T15:10:00+02:00",
+      "time": "15:10 EET",
       "sport": "Football",
       "type": "event",
-      "competition": "Premier League",
-      "stage": "Matchweek 18",
-      "sourceUrl": "https://www.premierleague.com/en/news/4713230",
-      "stadium": "Coventry Building Society Arena",
-      "status": "Upcoming",
+      "competition": "Saudi Pro League",
+      "stage": "Matchweek 17",
+      "sourceUrl": "https://www.saff.com.sa/Match-Calendar?date=2026-12-31",
+      "stadium": "Prince Mohamed bin Fahd Stadium",
       "featured": false,
+      "status": "Upcoming",
       "signals": [
-        "Official league schedule · 21:30 EET",
-        "Coventry Building Society Arena"
+        "SAFF schedule · 15:10 EET"
       ]
     },
     {
-      "id": "palace-bournemouth-dec30",
-      "home": "Crystal Palace",
-      "away": "Bournemouth",
-      "title": "Crystal Palace vs Bournemouth",
-      "date": "30 Dec",
-      "kickoff": "2026-12-30T21:30:00+02:00",
-      "time": "21:30 EET",
+      "id": "kholood-hazem-dec31",
+      "home": "Al Kholood",
+      "away": "Al Hazem",
+      "title": "Al Kholood vs Al Hazem",
+      "date": "31 Dec",
+      "kickoff": "2026-12-31T17:10:00+02:00",
+      "time": "17:10 EET",
       "sport": "Football",
       "type": "event",
-      "competition": "Premier League",
-      "stage": "Matchweek 18",
-      "sourceUrl": "https://www.premierleague.com/en/news/4713230",
-      "stadium": "Selhurst Park",
-      "status": "Upcoming",
+      "competition": "Saudi Pro League",
+      "stage": "Matchweek 17",
+      "sourceUrl": "https://www.saff.com.sa/Match-Calendar?date=2026-12-31",
+      "stadium": "Al Hazm Club Stadium",
       "featured": false,
+      "status": "Upcoming",
       "signals": [
-        "Official league schedule · 21:30 EET",
-        "Selhurst Park"
+        "SAFF schedule · 17:10 EET"
       ]
     },
     {
-      "id": "fulham-arsenal-dec30",
-      "home": "Fulham",
-      "away": "Arsenal",
-      "title": "Fulham vs Arsenal",
-      "date": "30 Dec",
-      "kickoff": "2026-12-30T21:30:00+02:00",
-      "time": "21:30 EET",
+      "id": "ittihad-taawoun-dec31",
+      "home": "Al Ittihad",
+      "away": "Al Taawoun",
+      "title": "Al Ittihad vs Al Taawoun",
+      "date": "31 Dec",
+      "kickoff": "2026-12-31T19:00:00+02:00",
+      "time": "19:00 EET",
       "sport": "Football",
       "type": "event",
-      "competition": "Premier League",
-      "stage": "Matchweek 18",
-      "sourceUrl": "https://www.premierleague.com/en/news/4713230",
-      "stadium": "Craven Cottage",
-      "status": "Upcoming",
-      "featured": false,
-      "signals": [
-        "Official league schedule · 21:30 EET",
-        "Craven Cottage"
-      ]
-    },
-    {
-      "id": "man-united-sunderland-dec30",
-      "home": "Manchester United",
-      "away": "Sunderland",
-      "title": "Manchester United vs Sunderland",
-      "date": "30 Dec",
-      "kickoff": "2026-12-30T21:30:00+02:00",
-      "time": "21:30 EET",
-      "sport": "Football",
-      "type": "event",
-      "competition": "Premier League",
-      "stage": "Matchweek 18",
-      "sourceUrl": "https://www.premierleague.com/en/news/4713230",
-      "stadium": "Old Trafford",
-      "status": "Upcoming",
-      "featured": false,
-      "signals": [
-        "Official league schedule · 21:30 EET",
-        "Old Trafford"
-      ]
-    },
-    {
-      "id": "newcastle-forest-dec30",
-      "home": "Newcastle United",
-      "away": "Nottingham Forest",
-      "title": "Newcastle United vs Nottingham Forest",
-      "date": "30 Dec",
-      "kickoff": "2026-12-30T21:30:00+02:00",
-      "time": "21:30 EET",
-      "sport": "Football",
-      "type": "event",
-      "competition": "Premier League",
-      "stage": "Matchweek 18",
-      "sourceUrl": "https://www.premierleague.com/en/news/4713230",
-      "stadium": "St. James’ Park",
-      "status": "Upcoming",
-      "featured": false,
-      "signals": [
-        "Official league schedule · 21:30 EET",
-        "St. James’ Park"
-      ]
-    },
-    {
-      "id": "villa-liverpool-dec30",
-      "home": "Aston Villa",
-      "away": "Liverpool",
-      "title": "Aston Villa vs Liverpool",
-      "date": "30 Dec",
-      "kickoff": "2026-12-30T22:15:00+02:00",
-      "time": "22:15 EET",
-      "sport": "Football",
-      "type": "event",
-      "competition": "Premier League",
-      "stage": "Matchweek 18",
-      "sourceUrl": "https://www.premierleague.com/en/news/4713230",
-      "stadium": "Villa Park",
-      "status": "Featured",
+      "competition": "Saudi Pro League",
+      "stage": "Matchweek 17",
+      "sourceUrl": "https://www.saff.com.sa/Match-Calendar?date=2026-12-31",
+      "stadium": "Prince Abdullah Al-Faisal Sports City",
       "featured": true,
+      "status": "Featured",
       "signals": [
-        "20:15 GMT / 22:15 EET · Villa Park",
-        "Villa: João Gomes suspended; Liverpool: Araújo eligible, Kerkez suspended"
+        "20:00 Saudi time / 19:00 EET",
+        "Prince Abdullah Al-Faisal Sports City"
       ],
-      "summary": "Villa are 13 league games unbeaten. Liverpool can recall Ronald Araújo, but Milos Kerkez is suspended."
-    },
-    {
-      "id": "ipswich-chelsea-dec30",
-      "home": "Ipswich Town",
-      "away": "Chelsea",
-      "title": "Ipswich Town vs Chelsea",
-      "date": "30 Dec",
-      "kickoff": "2026-12-30T22:15:00+02:00",
-      "time": "22:15 EET",
-      "sport": "Football",
-      "type": "event",
-      "competition": "Premier League",
-      "stage": "Matchweek 18",
-      "sourceUrl": "https://www.premierleague.com/en/news/4713230",
-      "stadium": "Portman Road",
-      "status": "Upcoming",
-      "featured": false,
-      "signals": [
-        "Official league schedule · 22:15 EET",
-        "Portman Road"
-      ]
-    },
-    {
-      "id": "estoril-alverca-dec30",
-      "home": "Estoril Praia",
-      "away": "FC Alverca",
-      "title": "Estoril Praia vs FC Alverca",
-      "date": "30 Dec",
-      "kickoff": "2026-12-30T22:15:00+02:00",
-      "time": "22:15 EET",
-      "sport": "Football",
-      "type": "event",
-      "competition": "Primeira Liga",
-      "stage": "Matchweek 16",
-      "sourceUrl": "https://www.ligaportugal.pt/news/29177/calendario-definido-ate-a-18.a-jornada",
-      "stadium": "Estádio António Coimbra da Mota",
-      "status": "Upcoming",
-      "featured": false,
-      "signals": [
-        "Official league schedule · 22:15 EET"
-      ]
+      "summary": "Al Ittihad return to league action against Al Taawoun in Jeddah; starting teams are not yet confirmed."
     },
     {
       "id": "epl-mw19-1jan-0",
@@ -182,13 +76,14 @@
       "type": "event",
       "competition": "Premier League",
       "stage": "Matchweek 19",
-      "sourceUrl": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-2026-27",
+      "sourceUrl": "https://www.premierleague.com/en/match/2645380/leeds-united-vs-everton/info",
       "stadium": "Elland Road",
       "status": "Upcoming",
       "featured": false,
       "signals": [
         "Official league schedule · 22:00 EET"
-      ]
+      ],
+      "summary": "Leeds host Everton on New Year’s Day after a five-goal derby win."
     },
     {
       "id": "epl-mw19-2jan-1",
@@ -415,26 +310,6 @@
       "awayScore": "1"
     },
     {
-      "id": "everton-man-city-dec29",
-      "home": "Everton",
-      "away": "Manchester City",
-      "title": "Everton vs Manchester City",
-      "date": "29 Dec",
-      "kickoff": "2026-12-29T22:15:00+02:00",
-      "time": "Awaiting verification",
-      "sport": "Football",
-      "type": "event",
-      "competition": "Premier League",
-      "stage": "Matchweek 18",
-      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/29/everton-v-manchester-city-premier-league-live",
-      "stadium": "Hill Dickinson Stadium",
-      "status": "Awaiting verified final score",
-      "featured": false,
-      "signals": [
-        "Awaiting a verified final score."
-      ]
-    },
-    {
       "id": "casa-pia-famalicao-dec29",
       "home": "Casa Pia",
       "away": "FC Famalicão",
@@ -455,26 +330,6 @@
       ],
       "homeScore": "2",
       "awayScore": "2"
-    },
-    {
-      "id": "benfica-sporting-dec29",
-      "home": "Benfica",
-      "away": "Sporting CP",
-      "title": "Benfica vs Sporting CP",
-      "date": "29 Dec",
-      "kickoff": "2026-12-29T22:45:00+02:00",
-      "time": "Awaiting verification",
-      "sport": "Football",
-      "type": "event",
-      "competition": "Primeira Liga",
-      "stage": "Matchweek 16",
-      "sourceUrl": "https://www.abola.pt/futebol/jogo/benfica-sporting-11216398/liveblog",
-      "stadium": "Estádio da Luz",
-      "status": "Awaiting verified final score",
-      "featured": false,
-      "signals": [
-        "Awaiting a verified final score."
-      ]
     },
     {
       "id": "porto-nacional-dec28",
@@ -12359,6 +12214,220 @@
       ],
       "homeLogo": "https://resources.premierleague.com/premierleague/badges/50/t54.png",
       "awayLogo": "https://resources.premierleague.com/premierleague/badges/50/t1.png"
+    },
+    {
+      "id": "coventry-brentford-dec30",
+      "home": "Coventry City",
+      "away": "Brentford",
+      "title": "Coventry City vs Brentford",
+      "date": "30 Dec",
+      "kickoff": "2026-12-30T21:30:00+02:00",
+      "time": "FT",
+      "sport": "Football",
+      "type": "event",
+      "competition": "Premier League",
+      "stage": "Matchweek 18",
+      "sourceUrl": "https://www.reuters.com/sports/soccer/arsenal-go-six-points-clear-with-win-fulham-man-utd-rise-2026-12-30/",
+      "stadium": "Coventry Building Society Arena",
+      "status": "Result",
+      "featured": false,
+      "signals": [
+        "Brentford took three points away from home."
+      ],
+      "homeScore": "1",
+      "awayScore": "3"
+    },
+    {
+      "id": "palace-bournemouth-dec30",
+      "home": "Crystal Palace",
+      "away": "Bournemouth",
+      "title": "Crystal Palace vs Bournemouth",
+      "date": "30 Dec",
+      "kickoff": "2026-12-30T21:30:00+02:00",
+      "time": "FT",
+      "sport": "Football",
+      "type": "event",
+      "competition": "Premier League",
+      "stage": "Matchweek 18",
+      "sourceUrl": "https://www.reuters.com/sports/soccer/arsenal-go-six-points-clear-with-win-fulham-man-utd-rise-2026-12-30/",
+      "stadium": "Selhurst Park",
+      "status": "Result",
+      "featured": false,
+      "signals": [
+        "Bournemouth ended a five-match winless run."
+      ],
+      "homeScore": "0",
+      "awayScore": "2"
+    },
+    {
+      "id": "fulham-arsenal-dec30",
+      "home": "Fulham",
+      "away": "Arsenal",
+      "title": "Fulham vs Arsenal",
+      "date": "30 Dec",
+      "kickoff": "2026-12-30T21:30:00+02:00",
+      "time": "FT",
+      "sport": "Football",
+      "type": "event",
+      "competition": "Premier League",
+      "stage": "Matchweek 18",
+      "sourceUrl": "https://www.reuters.com/sports/soccer/arsenal-go-six-points-clear-with-win-fulham-man-utd-rise-2026-12-30/",
+      "stadium": "Craven Cottage",
+      "status": "Result",
+      "featured": false,
+      "signals": [
+        "Arsenal recovered from an early setback."
+      ],
+      "homeScore": "1",
+      "awayScore": "2"
+    },
+    {
+      "id": "man-united-sunderland-dec30",
+      "home": "Manchester United",
+      "away": "Sunderland",
+      "title": "Manchester United vs Sunderland",
+      "date": "30 Dec",
+      "kickoff": "2026-12-30T21:30:00+02:00",
+      "time": "FT",
+      "sport": "Football",
+      "type": "event",
+      "competition": "Premier League",
+      "stage": "Matchweek 18",
+      "sourceUrl": "https://www.reuters.com/sports/soccer/arsenal-go-six-points-clear-with-win-fulham-man-utd-rise-2026-12-30/",
+      "stadium": "Old Trafford",
+      "status": "Result",
+      "featured": false,
+      "signals": [
+        "United recorded a second straight home win."
+      ],
+      "homeScore": "2",
+      "awayScore": "0"
+    },
+    {
+      "id": "newcastle-forest-dec30",
+      "home": "Newcastle United",
+      "away": "Nottingham Forest",
+      "title": "Newcastle United vs Nottingham Forest",
+      "date": "30 Dec",
+      "kickoff": "2026-12-30T21:30:00+02:00",
+      "time": "FT",
+      "sport": "Football",
+      "type": "event",
+      "competition": "Premier League",
+      "stage": "Matchweek 18",
+      "sourceUrl": "https://www.reuters.com/sports/soccer/arsenal-go-six-points-clear-with-win-fulham-man-utd-rise-2026-12-30/",
+      "stadium": "St. James’ Park",
+      "status": "Result",
+      "featured": false,
+      "signals": [
+        "Forest recovered from two goals down."
+      ],
+      "homeScore": "2",
+      "awayScore": "2"
+    },
+    {
+      "id": "villa-liverpool-dec30",
+      "home": "Aston Villa",
+      "away": "Liverpool",
+      "title": "Aston Villa vs Liverpool",
+      "date": "30 Dec",
+      "kickoff": "2026-12-30T22:15:00+02:00",
+      "time": "Awaiting verification",
+      "sport": "Football",
+      "type": "event",
+      "competition": "Premier League",
+      "stage": "Matchweek 18",
+      "sourceUrl": "https://www.liverpoolfc.com/matches/mens-team/aston-villa-v-liverpool-english-premier-league-20261230",
+      "stadium": "Villa Park",
+      "status": "Awaiting verified final score",
+      "featured": false,
+      "signals": [
+        "Awaiting a verified final score."
+      ]
+    },
+    {
+      "id": "ipswich-chelsea-dec30",
+      "home": "Ipswich Town",
+      "away": "Chelsea",
+      "title": "Ipswich Town vs Chelsea",
+      "date": "30 Dec",
+      "kickoff": "2026-12-30T22:15:00+02:00",
+      "time": "Awaiting verification",
+      "sport": "Football",
+      "type": "event",
+      "competition": "Premier League",
+      "stage": "Matchweek 18",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live",
+      "stadium": "Portman Road",
+      "status": "Awaiting verified final score",
+      "featured": false,
+      "signals": [
+        "Awaiting a verified final score."
+      ]
+    },
+    {
+      "id": "estoril-alverca-dec30",
+      "home": "Estoril Praia",
+      "away": "FC Alverca",
+      "title": "Estoril Praia vs FC Alverca",
+      "date": "30 Dec",
+      "kickoff": "2026-12-30T22:15:00+02:00",
+      "time": "Awaiting verification",
+      "sport": "Football",
+      "type": "event",
+      "competition": "Primeira Liga",
+      "stage": "Matchweek 16",
+      "sourceUrl": "https://www.abola.pt/futebol/jogo/estoril-alverca-11216391/liveblog",
+      "stadium": "Estádio António Coimbra da Mota",
+      "status": "Awaiting verified final score",
+      "featured": false,
+      "signals": [
+        "Awaiting a verified final score."
+      ]
+    },
+    {
+      "id": "everton-man-city-dec29",
+      "home": "Everton",
+      "away": "Manchester City",
+      "title": "Everton vs Manchester City",
+      "date": "29 Dec",
+      "kickoff": "2026-12-29T22:15:00+02:00",
+      "time": "FT",
+      "sport": "Football",
+      "type": "event",
+      "competition": "Premier League",
+      "stage": "Matchweek 18",
+      "sourceUrl": "https://www.reuters.com/sports/soccer/leeds-go-fourth-with-big-win-hull-brighton-draw-spurs-2026-12-29/",
+      "stadium": "Hill Dickinson Stadium",
+      "status": "Result",
+      "featured": false,
+      "signals": [
+        "Everton held Manchester City to a goalless draw."
+      ],
+      "homeScore": "0",
+      "awayScore": "0"
+    },
+    {
+      "id": "benfica-sporting-dec29",
+      "home": "Benfica",
+      "away": "Sporting CP",
+      "title": "Benfica vs Sporting CP",
+      "date": "29 Dec",
+      "kickoff": "2026-12-29T22:45:00+02:00",
+      "time": "FT",
+      "sport": "Football",
+      "type": "event",
+      "competition": "Primeira Liga",
+      "stage": "Matchweek 16",
+      "sourceUrl": "https://www.slbenfica.pt/pt-pt/agora/noticias/2026/12/29/futebol-cronica-benfica-sporting-16-jornada-liga-betclic",
+      "stadium": "Estádio da Luz",
+      "status": "Result",
+      "featured": false,
+      "signals": [
+        "Pavlidis, Prestianni and Lukebakio scored as Benfica came from behind."
+      ],
+      "homeScore": "3",
+      "awayScore": "1"
     }
   ]
 }

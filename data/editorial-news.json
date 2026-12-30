@@ -1,5 +1,44 @@
 [
   {
+    "id": "editorial-20261231-leeds",
+    "category": "Football",
+    "title": "Farke will make late selection calls for Everton",
+    "excerpt": "Leeds have a third fixture in a week; Brenden Aaronson remains sidelined.",
+    "source": "Leeds United",
+    "sourceUrl": "https://www.leedsunited.com/en/news/late-calls-to-be-made-admits-daniel-farke-ahead-of-everton-clash",
+    "date": "2026-12-30",
+    "content": [
+      "Leeds have a third fixture in a week; Brenden Aaronson remains sidelined.",
+      "The short turnaround may affect which Leeds midfielders can sustain their usual pressure."
+    ]
+  },
+  {
+    "id": "editorial-20261231-ittihad",
+    "category": "Football",
+    "title": "Al Ittihad prepare for New Year’s Eve fixture in Jeddah",
+    "excerpt": "Coach Jens Wissing confirmed preparations for Al Taawoun’s visit.",
+    "source": "Saudi Press Agency",
+    "sourceUrl": "https://www.spa.gov.sa/en/N2768540",
+    "date": "2026-12-30",
+    "content": [
+      "Coach Jens Wissing confirmed preparations for Al Taawoun’s visit.",
+      "The venue and fixture are confirmed; that does not confirm individual availability or a starting eleven."
+    ]
+  },
+  {
+    "id": "editorial-20261231-arsenal",
+    "category": "Football",
+    "title": "Arsenal reach 41 points with win at Fulham",
+    "excerpt": "Arsenal came from behind to win 2–1; Manchester City are six points back.",
+    "source": "Reuters",
+    "sourceUrl": "https://www.reuters.com/sports/soccer/arsenal-go-six-points-clear-with-win-fulham-man-utd-rise-2026-12-30/",
+    "date": "2026-12-30T21:42:14Z",
+    "content": [
+      "Arsenal came from behind to win 2–1; Manchester City are six points back.",
+      "The win resets the title-race gap before Arsenal host Ipswich on 2 January."
+    ]
+  },
+  {
     "id": "editorial-20261230-liv",
     "category": "Football",
     "title": "Liverpool get Araújo back but lose Kerkez at Villa Park",

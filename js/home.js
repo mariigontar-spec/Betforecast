@@ -35,11 +35,11 @@
   }
 
   function updateHomepageCopy() {
-    const lead=document.querySelector(".hero-lead"); if(lead) lead.textContent="Seven Premier League matches close out the round on Wednesday. Aston Villa host Liverpool, Arsenal visit Fulham, and Estoril host Alverca in Portugal. All times are Europe/Tallinn.";
-    const radar=document.querySelector(".hero-radar"); if(radar) radar.innerHTML="<div><strong>Featured</strong><span>Aston Villa–Liverpool · 22:15 EET</span></div><div><strong>London derby</strong><span>Fulham–Arsenal · 21:30 EET</span></div><div><strong>Tuesday results</strong><span>Hull 0–5 Leeds · Spurs 1–1 Brighton</span></div>";
-    const input=document.getElementById("home-search-input"); if(input) input.placeholder="Try: Liverpool, Arsenal, Chelsea";
-    const chips=document.querySelector(".search-chips"); if(chips) chips.innerHTML="<button type=\"button\" data-query=\"Liverpool\">Liverpool</button><button type=\"button\" data-query=\"Arsenal\">Arsenal</button><button type=\"button\" data-query=\"Chelsea\">Chelsea</button>";
-    const cards=[["match.html?id=villa-liverpool-dec30","Aston Villa vs Liverpool","30 Dec · Premier League · 22:15 EET","Featured"],["results.html","Latest results","Leeds win at Hull · Porto result confirmed","Results"],["ai-insights.html#preview-villa-liverpool-dec30","Two Premier League previews","Aston Villa–Liverpool · Fulham–Arsenal","Analysis"],["standings.html","Premier League · Matchweek 18 in progress","Confirmed results only","Table"]];
+    const lead=document.querySelector(".hero-lead"); if(lead) lead.textContent="Three Saudi Pro League fixtures are on the New Year’s Eve schedule. Al Ittihad host Al Taawoun in Jeddah; the Premier League resumes on New Year’s Day at Elland Road. All times are Europe/Tallinn.";
+    const radar=document.querySelector(".hero-radar"); if(radar) radar.innerHTML="<div><strong>Featured</strong><span>Al Ittihad–Al Taawoun · 19:00 EET</span></div><div><strong>New Year’s Day</strong><span>Leeds–Everton · 22:00 EET</span></div><div><strong>Wednesday results</strong><span>Fulham 1–2 Arsenal · Man United 2–0 Sunderland</span></div>";
+    const input=document.getElementById("home-search-input"); if(input) input.placeholder="Try: Al Ittihad, Leeds, Arsenal";
+    const chips=document.querySelector(".search-chips"); if(chips) chips.innerHTML="<button type=\"button\" data-query=\"Al Ittihad\">Al Ittihad</button><button type=\"button\" data-query=\"Leeds\">Leeds</button><button type=\"button\" data-query=\"Arsenal\">Arsenal</button>";
+    const cards=[["match.html?id=ittihad-taawoun-dec31","Al Ittihad vs Al Taawoun","31 Dec · Saudi Pro League · 19:00 EET","Featured"],["results.html","Wednesday results","Arsenal and Man United win · Tuesday scores confirmed","Results"],["ai-insights.html#preview-ittihad-taawoun-dec31","Two original match previews","Al Ittihad–Al Taawoun · Leeds–Everton","Analysis"],["standings.html","Premier League · Matchweek 18","Arsenal lead with 41 points","Table"]];
     document.querySelectorAll(".competition-line").forEach((line,i)=>{if(!cards[i])return;const [url,title,detail,tag]=cards[i];line.href=url;line.querySelector("strong").textContent=title;line.querySelector("small").textContent=detail;line.querySelector(".competition-tag").textContent=tag;});
   }
   function renderFeatured(event) {
@@ -289,7 +289,7 @@
       const [standingsResponse, newsResponse, editorialResponse] = await Promise.all([
         fetch(`${standingsUrl}?v=3`, { cache: "no-store" }),
         fetch(`${newsUrl}?v=3`, { cache: "no-store" }),
-        fetch("data/editorial-news.json?v=20261230a", { cache: "no-store" }).catch(() => null),
+        fetch("data/editorial-news.json?v=20261231a", { cache: "no-store" }).catch(() => null),
       ]);
       if (!standingsResponse.ok || !newsResponse.ok)
         throw new Error("Premier League data request failed");
