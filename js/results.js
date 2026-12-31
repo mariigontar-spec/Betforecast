@@ -4,14 +4,17 @@
   const statusEl = document.getElementById("results-status");
   if (!grid) return;
   const GLOBAL_RESULTS = [
+{"round":"Football · Saudi Pro League","status":"FINAL","homeName":"Al Ettifaq","awayName":"Al Fayha","homeGoals":"2","awayGoals":"1","venue":"Prince Mohamed bin Fahd Stadium","date":"31 Dec","href":"match.html?id=ettifaq-fayha-dec31"},
+{"round":"Football · Saudi Pro League","status":"FINAL","homeName":"Al Kholood","awayName":"Al Hazem","homeGoals":"1","awayGoals":"3","venue":"Al Hazm Club Stadium","date":"31 Dec","href":"match.html?id=kholood-hazem-dec31"},
+{"round":"Football · Saudi Pro League","status":"FINAL","homeName":"Al Ittihad","awayName":"Al Taawoun","homeGoals":"2","awayGoals":"2","venue":"Prince Abdullah Al-Faisal Sports City","date":"31 Dec","href":"match.html?id=ittihad-taawoun-dec31"},
+{"round":"Football · Premier League","status":"FINAL","homeName":"Aston Villa","awayName":"Liverpool","homeGoals":"2","awayGoals":"5","venue":"Villa Park","date":"30 Dec","href":"match.html?id=villa-liverpool-dec30"},
+{"round":"Football · Premier League","status":"FINAL","homeName":"Ipswich Town","awayName":"Chelsea","homeGoals":"0","awayGoals":"4","venue":"Portman Road","date":"30 Dec","href":"match.html?id=ipswich-chelsea-dec30"},
+{"round":"Football · Primeira Liga","status":"FINAL","homeName":"Estoril Praia","awayName":"FC Alverca","homeGoals":"1","awayGoals":"1","venue":"Estádio António Coimbra da Mota","date":"30 Dec","href":"match.html?id=estoril-alverca-dec30"},
 {"round":"Football · Premier League","status":"FINAL","homeName":"Coventry City","awayName":"Brentford","homeGoals":"1","awayGoals":"3","venue":"Coventry Building Society Arena","date":"30 Dec","href":"match.html?id=coventry-brentford-dec30"},
 {"round":"Football · Premier League","status":"FINAL","homeName":"Crystal Palace","awayName":"Bournemouth","homeGoals":"0","awayGoals":"2","venue":"Selhurst Park","date":"30 Dec","href":"match.html?id=palace-bournemouth-dec30"},
 {"round":"Football · Premier League","status":"FINAL","homeName":"Fulham","awayName":"Arsenal","homeGoals":"1","awayGoals":"2","venue":"Craven Cottage","date":"30 Dec","href":"match.html?id=fulham-arsenal-dec30"},
 {"round":"Football · Premier League","status":"FINAL","homeName":"Manchester United","awayName":"Sunderland","homeGoals":"2","awayGoals":"0","venue":"Old Trafford","date":"30 Dec","href":"match.html?id=man-united-sunderland-dec30"},
 {"round":"Football · Premier League","status":"FINAL","homeName":"Newcastle United","awayName":"Nottingham Forest","homeGoals":"2","awayGoals":"2","venue":"St. James’ Park","date":"30 Dec","href":"match.html?id=newcastle-forest-dec30"},
-{"round":"Football · Premier League","status":"SCORE PENDING","homeName":"Aston Villa","awayName":"Liverpool","venue":"Villa Park","date":"30 Dec","href":"match.html?id=villa-liverpool-dec30"},
-{"round":"Football · Premier League","status":"SCORE PENDING","homeName":"Ipswich Town","awayName":"Chelsea","venue":"Portman Road","date":"30 Dec","href":"match.html?id=ipswich-chelsea-dec30"},
-{"round":"Football · Primeira Liga","status":"SCORE PENDING","homeName":"Estoril Praia","awayName":"FC Alverca","venue":"Estádio António Coimbra da Mota","date":"30 Dec","href":"match.html?id=estoril-alverca-dec30"},
 {"round":"Football · Premier League","status":"FINAL","homeName":"Everton","awayName":"Manchester City","homeGoals":"0","awayGoals":"0","venue":"Hill Dickinson Stadium","date":"29 Dec","href":"match.html?id=everton-man-city-dec29"},
 {"round":"Football · Primeira Liga","status":"FINAL","homeName":"Benfica","awayName":"Sporting CP","homeGoals":"3","awayGoals":"1","venue":"Estádio da Luz","date":"29 Dec","href":"match.html?id=benfica-sporting-dec29"},
 {"round":"Football · Premier League","status":"FINAL","homeName":"Hull City","awayName":"Leeds United","homeGoals":"0","awayGoals":"5","venue":"MKM Stadium","date":"29 Dec","href":"match.html?id=hull-leeds-dec29"},
@@ -6092,7 +6095,7 @@
   function render(items) {
     grid.className = "wc-results-grid";
     grid.innerHTML = items.map((item) => `<a class="wc-result-card" href="${esc(item.href || "news.html")}"><div class="wc-result-round"><span>${esc(item.round)}</span><strong class="wc-status-pill">${esc(item.status)}</strong></div><div class="wc-score-stack">${team(item.homeName, item.homeGoals)}${team(item.awayName, item.awayGoals)}</div><div class="wc-result-meta"><span>${esc(item.venue)}</span><span>${esc(item.date)}</span></div></a>`).join("");
-    setStatus("World sports results · checked 31 Dec 2026");
+    setStatus("World sports results · checked 1 Jan 2027");
   }
   function copy() {
     const badge = document.querySelector(".results-hero .hero-ai-badge");
@@ -6102,7 +6105,7 @@
     document.title = "World Sports Results | Betforecast.ai";
     if (badge) badge.textContent = "World sports results";
     if (title) title.textContent = "Latest verified results.";
-    if (intro) intro.textContent = "Arsenal won 2–1 at Fulham and Manchester United beat Sunderland 2–0. Everton–City and Benfica–Sporting are now confirmed. Villa–Liverpool, Ipswich–Chelsea and Estoril–Alverca await verified final scores.";
+    if (intro) intro.textContent = "New Year’s Eve: Al Ettifaq 2–1 Al Fayha, Al Kholood 1–3 Al Hazem and Al Ittihad 2–2 Al Taawoun. The three outstanding 30 December scores are now confirmed.";
     if (heading) heading.textContent = "Global Sports Result Board";
   }
   function run() { copy(); render(GLOBAL_RESULTS); }

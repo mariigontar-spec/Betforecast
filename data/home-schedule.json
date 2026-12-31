@@ -1,68 +1,67 @@
 {
-  "updatedAt": "2026-12-31T00:02:00+02:00",
-  "featuredId": "ittihad-taawoun-dec31",
+  "updatedAt": "2027-01-01T00:02:00+02:00",
+  "featuredId": "epl-mw19-1jan-0",
   "events": [
     {
-      "id": "ettifaq-fayha-dec31",
-      "home": "Al Ettifaq",
-      "away": "Al Fayha",
-      "title": "Al Ettifaq vs Al Fayha",
-      "date": "31 Dec",
-      "kickoff": "2026-12-31T15:10:00+02:00",
-      "time": "15:10 EET",
+      "id": "abha-fateh-jan1",
+      "home": "Abha",
+      "away": "Al Fateh",
+      "title": "Abha vs Al Fateh",
+      "date": "1 Jan",
+      "kickoff": "2027-01-01T14:50:00+02:00",
+      "time": "14:50 EET",
       "sport": "Football",
       "type": "event",
       "competition": "Saudi Pro League",
       "stage": "Matchweek 17",
-      "sourceUrl": "https://www.saff.com.sa/Match-Calendar?date=2026-12-31",
-      "stadium": "Prince Mohamed bin Fahd Stadium",
+      "sourceUrl": "https://www.saff.com.sa/Match-Calendar?date=2027-01-01",
+      "stadium": "Prince Sultan bin Abdul Aziz City Stadium",
       "featured": false,
       "status": "Upcoming",
       "signals": [
-        "SAFF schedule · 15:10 EET"
+        "SAFF schedule · 14:50 EET"
       ]
     },
     {
-      "id": "kholood-hazem-dec31",
-      "home": "Al Kholood",
-      "away": "Al Hazem",
-      "title": "Al Kholood vs Al Hazem",
-      "date": "31 Dec",
-      "kickoff": "2026-12-31T17:10:00+02:00",
-      "time": "17:10 EET",
+      "id": "neom-ahli-jan1",
+      "home": "NEOM",
+      "away": "Al Ahli",
+      "title": "NEOM vs Al Ahli",
+      "date": "1 Jan",
+      "kickoff": "2027-01-01T16:00:00+02:00",
+      "time": "16:00 EET",
       "sport": "Football",
       "type": "event",
       "competition": "Saudi Pro League",
       "stage": "Matchweek 17",
-      "sourceUrl": "https://www.saff.com.sa/Match-Calendar?date=2026-12-31",
-      "stadium": "Al Hazm Club Stadium",
+      "sourceUrl": "https://www.saff.com.sa/Match-Calendar?date=2027-01-01",
+      "stadium": "King Khalid Sport City Stadium",
       "featured": false,
       "status": "Upcoming",
       "signals": [
-        "SAFF schedule · 17:10 EET"
+        "SAFF schedule · 16:00 EET"
       ]
     },
     {
-      "id": "ittihad-taawoun-dec31",
-      "home": "Al Ittihad",
-      "away": "Al Taawoun",
-      "title": "Al Ittihad vs Al Taawoun",
-      "date": "31 Dec",
-      "kickoff": "2026-12-31T19:00:00+02:00",
-      "time": "19:00 EET",
+      "id": "nassr-hilal-jan1",
+      "home": "Al Nassr",
+      "away": "Al Hilal",
+      "title": "Al Nassr vs Al Hilal",
+      "date": "1 Jan",
+      "kickoff": "2027-01-01T18:30:00+02:00",
+      "time": "18:30 EET",
       "sport": "Football",
       "type": "event",
       "competition": "Saudi Pro League",
       "stage": "Matchweek 17",
-      "sourceUrl": "https://www.saff.com.sa/Match-Calendar?date=2026-12-31",
-      "stadium": "Prince Abdullah Al-Faisal Sports City",
-      "featured": true,
-      "status": "Featured",
+      "sourceUrl": "https://www.saff.com.sa/Match-Calendar?date=2027-01-01",
+      "stadium": "Al-Awwal Park",
+      "featured": false,
+      "status": "Upcoming",
       "signals": [
-        "20:00 Saudi time / 19:00 EET",
-        "Prince Abdullah Al-Faisal Sports City"
+        "SAFF schedule · 18:30 EET"
       ],
-      "summary": "Al Ittihad return to league action against Al Taawoun in Jeddah; starting teams are not yet confirmed."
+      "summary": "Riyadh derby at Al-Awwal Park; the final squads and elevens are unconfirmed."
     },
     {
       "id": "epl-mw19-1jan-0",
@@ -78,12 +77,13 @@
       "stage": "Matchweek 19",
       "sourceUrl": "https://www.premierleague.com/en/match/2645380/leeds-united-vs-everton/info",
       "stadium": "Elland Road",
-      "status": "Upcoming",
-      "featured": false,
+      "status": "Featured",
+      "featured": true,
       "signals": [
-        "Official league schedule · 22:00 EET"
+        "20:00 GMT / 22:00 EET · Elland Road",
+        "Armstrong available; Grealish eligible again"
       ],
-      "summary": "Leeds host Everton on New Year’s Day after a five-goal derby win."
+      "summary": "Leeds host Everton at Elland Road. David Moyes confirms Harrison Armstrong is fit and Jack Grealish returns to the squad."
     },
     {
       "id": "epl-mw19-2jan-1",
@@ -12326,66 +12326,6 @@
       "awayScore": "2"
     },
     {
-      "id": "villa-liverpool-dec30",
-      "home": "Aston Villa",
-      "away": "Liverpool",
-      "title": "Aston Villa vs Liverpool",
-      "date": "30 Dec",
-      "kickoff": "2026-12-30T22:15:00+02:00",
-      "time": "Awaiting verification",
-      "sport": "Football",
-      "type": "event",
-      "competition": "Premier League",
-      "stage": "Matchweek 18",
-      "sourceUrl": "https://www.liverpoolfc.com/matches/mens-team/aston-villa-v-liverpool-english-premier-league-20261230",
-      "stadium": "Villa Park",
-      "status": "Awaiting verified final score",
-      "featured": false,
-      "signals": [
-        "Awaiting a verified final score."
-      ]
-    },
-    {
-      "id": "ipswich-chelsea-dec30",
-      "home": "Ipswich Town",
-      "away": "Chelsea",
-      "title": "Ipswich Town vs Chelsea",
-      "date": "30 Dec",
-      "kickoff": "2026-12-30T22:15:00+02:00",
-      "time": "Awaiting verification",
-      "sport": "Football",
-      "type": "event",
-      "competition": "Premier League",
-      "stage": "Matchweek 18",
-      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live",
-      "stadium": "Portman Road",
-      "status": "Awaiting verified final score",
-      "featured": false,
-      "signals": [
-        "Awaiting a verified final score."
-      ]
-    },
-    {
-      "id": "estoril-alverca-dec30",
-      "home": "Estoril Praia",
-      "away": "FC Alverca",
-      "title": "Estoril Praia vs FC Alverca",
-      "date": "30 Dec",
-      "kickoff": "2026-12-30T22:15:00+02:00",
-      "time": "Awaiting verification",
-      "sport": "Football",
-      "type": "event",
-      "competition": "Primeira Liga",
-      "stage": "Matchweek 16",
-      "sourceUrl": "https://www.abola.pt/futebol/jogo/estoril-alverca-11216391/liveblog",
-      "stadium": "Estádio António Coimbra da Mota",
-      "status": "Awaiting verified final score",
-      "featured": false,
-      "signals": [
-        "Awaiting a verified final score."
-      ]
-    },
-    {
       "id": "everton-man-city-dec29",
       "home": "Everton",
       "away": "Manchester City",
@@ -12427,6 +12367,138 @@
         "Pavlidis, Prestianni and Lukebakio scored as Benfica came from behind."
       ],
       "homeScore": "3",
+      "awayScore": "1"
+    },
+    {
+      "id": "ettifaq-fayha-dec31",
+      "home": "Al Ettifaq",
+      "away": "Al Fayha",
+      "title": "Al Ettifaq vs Al Fayha",
+      "date": "31 Dec",
+      "kickoff": "2026-12-31T15:10:00+02:00",
+      "time": "FT",
+      "sport": "Football",
+      "type": "event",
+      "competition": "Saudi Pro League",
+      "stage": "Matchweek 17",
+      "sourceUrl": "https://en.as.com/resultados/futbol/arabia_saudi/",
+      "stadium": "Prince Mohamed bin Fahd Stadium",
+      "featured": false,
+      "status": "Result",
+      "signals": [
+        "Al Ettifaq won 2–1."
+      ],
+      "homeScore": "2",
+      "awayScore": "1"
+    },
+    {
+      "id": "kholood-hazem-dec31",
+      "home": "Al Kholood",
+      "away": "Al Hazem",
+      "title": "Al Kholood vs Al Hazem",
+      "date": "31 Dec",
+      "kickoff": "2026-12-31T17:10:00+02:00",
+      "time": "FT",
+      "sport": "Football",
+      "type": "event",
+      "competition": "Saudi Pro League",
+      "stage": "Matchweek 17",
+      "sourceUrl": "https://en.as.com/resultados/futbol/arabia_saudi/",
+      "stadium": "Al Hazm Club Stadium",
+      "featured": false,
+      "status": "Result",
+      "signals": [
+        "Al Hazem won 3–1 away."
+      ],
+      "homeScore": "1",
+      "awayScore": "3"
+    },
+    {
+      "id": "ittihad-taawoun-dec31",
+      "home": "Al Ittihad",
+      "away": "Al Taawoun",
+      "title": "Al Ittihad vs Al Taawoun",
+      "date": "31 Dec",
+      "kickoff": "2026-12-31T19:00:00+02:00",
+      "time": "FT",
+      "sport": "Football",
+      "type": "event",
+      "competition": "Saudi Pro League",
+      "stage": "Matchweek 17",
+      "sourceUrl": "https://english.ajel.sa/sports/s35p07nt6",
+      "stadium": "Prince Abdullah Al-Faisal Sports City",
+      "featured": false,
+      "status": "Result",
+      "signals": [
+        "Al Taawoun equalised late."
+      ],
+      "homeScore": "2",
+      "awayScore": "2"
+    },
+    {
+      "id": "villa-liverpool-dec30",
+      "home": "Aston Villa",
+      "away": "Liverpool",
+      "title": "Aston Villa vs Liverpool",
+      "date": "30 Dec",
+      "kickoff": "2026-12-30T22:15:00+02:00",
+      "time": "FT",
+      "sport": "Football",
+      "type": "event",
+      "competition": "Premier League",
+      "stage": "Matchweek 18",
+      "sourceUrl": "https://www.liverpoolfc.com/en-us/news/aston-villa-2-5-liverpool-premier-league-match-report",
+      "stadium": "Villa Park",
+      "status": "Result",
+      "featured": false,
+      "signals": [
+        "Liverpool came back from 2–0 down against ten-man Villa."
+      ],
+      "homeScore": "2",
+      "awayScore": "5"
+    },
+    {
+      "id": "ipswich-chelsea-dec30",
+      "home": "Ipswich Town",
+      "away": "Chelsea",
+      "title": "Ipswich Town vs Chelsea",
+      "date": "30 Dec",
+      "kickoff": "2026-12-30T22:15:00+02:00",
+      "time": "FT",
+      "sport": "Football",
+      "type": "event",
+      "competition": "Premier League",
+      "stage": "Matchweek 18",
+      "sourceUrl": "https://www.chelseafc.com/en/news/article/match-report-ipswich-town-0-4-chelsea",
+      "stadium": "Portman Road",
+      "status": "Result",
+      "featured": false,
+      "signals": [
+        "Moisés Caicedo scored twice."
+      ],
+      "homeScore": "0",
+      "awayScore": "4"
+    },
+    {
+      "id": "estoril-alverca-dec30",
+      "home": "Estoril Praia",
+      "away": "FC Alverca",
+      "title": "Estoril Praia vs FC Alverca",
+      "date": "30 Dec",
+      "kickoff": "2026-12-30T22:15:00+02:00",
+      "time": "FT",
+      "sport": "Football",
+      "type": "event",
+      "competition": "Primeira Liga",
+      "stage": "Matchweek 16",
+      "sourceUrl": "https://www.rtp.pt/noticias/desporto/estoril-alverca_e1788641",
+      "stadium": "Estádio António Coimbra da Mota",
+      "status": "Result",
+      "featured": false,
+      "signals": [
+        "Steven Baseya cancelled out Yanis Begraoui’s early opener."
+      ],
+      "homeScore": "1",
       "awayScore": "1"
     }
   ]

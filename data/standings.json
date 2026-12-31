@@ -6,8 +6,8 @@
       "country": "England",
       "name": "Premier League",
       "season": "2026/27 season",
-      "insightTitle": "Matchweek 18 · confirmed results through 30 Dec",
-      "insightText": "Arsenal have 41 points and Manchester City 35. Villa–Liverpool and Ipswich–Chelsea are not counted pending confirmed final scores.",
+      "insightTitle": "Matchweek 18 complete · checked 1 Jan",
+      "insightText": "All clubs have played 18 matches. Arsenal lead on 41 points, six ahead of Manchester City. Matchweek 19 opens at Elland Road.",
       "table": [
         {
           "pos": 1,
@@ -74,6 +74,27 @@
         },
         {
           "pos": 4,
+          "team": "Liverpool",
+          "played": 18,
+          "wins": 9,
+          "draws": 6,
+          "losses": 3,
+          "gf": 29,
+          "ga": 19,
+          "points": 33,
+          "form": [
+            "D",
+            "D",
+            "W",
+            "D",
+            "W"
+          ],
+          "zone": "cl",
+          "gd": 10,
+          "r": "W"
+        },
+        {
+          "pos": 5,
           "team": "Leeds United",
           "played": 18,
           "wins": 8,
@@ -89,30 +110,9 @@
             "L",
             "W"
           ],
-          "zone": "cl",
+          "zone": "safe",
           "gd": 13,
           "r": "W"
-        },
-        {
-          "pos": 5,
-          "team": "Liverpool",
-          "played": 17,
-          "wins": 8,
-          "draws": 6,
-          "losses": 3,
-          "gf": 24,
-          "ga": 17,
-          "points": 30,
-          "form": [
-            "W",
-            "D",
-            "D",
-            "W",
-            "D"
-          ],
-          "zone": "safe",
-          "gd": 7,
-          "r": "D"
         },
         {
           "pos": 6,
@@ -137,45 +137,45 @@
         },
         {
           "pos": 7,
-          "team": "Aston Villa",
-          "played": 17,
-          "wins": 7,
-          "draws": 7,
-          "losses": 3,
-          "gf": 31,
-          "ga": 23,
-          "points": 28,
+          "team": "Chelsea",
+          "played": 18,
+          "wins": 9,
+          "draws": 2,
+          "losses": 7,
+          "gf": 37,
+          "ga": 30,
+          "points": 29,
           "form": [
+            "L",
             "D",
-            "D",
-            "D",
+            "L",
             "W",
             "W"
           ],
           "zone": "safe",
-          "gd": 8,
+          "gd": 7,
           "r": "W"
         },
         {
           "pos": 8,
-          "team": "Chelsea",
-          "played": 17,
-          "wins": 8,
-          "draws": 2,
-          "losses": 7,
+          "team": "Aston Villa",
+          "played": 18,
+          "wins": 7,
+          "draws": 7,
+          "losses": 4,
           "gf": 33,
-          "ga": 30,
-          "points": 26,
+          "ga": 28,
+          "points": 28,
           "form": [
-            "L",
-            "L",
             "D",
-            "L",
-            "W"
+            "D",
+            "W",
+            "W",
+            "L"
           ],
           "zone": "safe",
-          "gd": 3,
-          "r": "W"
+          "gd": 5,
+          "r": "L"
         },
         {
           "pos": 9,
@@ -389,27 +389,6 @@
         },
         {
           "pos": 19,
-          "team": "Ipswich Town",
-          "played": 17,
-          "wins": 3,
-          "draws": 4,
-          "losses": 10,
-          "gf": 18,
-          "ga": 35,
-          "points": 13,
-          "form": [
-            "L",
-            "D",
-            "L",
-            "L",
-            "D"
-          ],
-          "zone": "relegation",
-          "gd": -17,
-          "r": "D"
-        },
-        {
-          "pos": 20,
           "team": "Crystal Palace",
           "played": 18,
           "wins": 3,
@@ -428,9 +407,42 @@
           "zone": "relegation",
           "gd": -18,
           "r": "L"
+        },
+        {
+          "pos": 20,
+          "team": "Ipswich Town",
+          "played": 18,
+          "wins": 3,
+          "draws": 4,
+          "losses": 11,
+          "gf": 18,
+          "ga": 39,
+          "points": 13,
+          "form": [
+            "D",
+            "L",
+            "L",
+            "D",
+            "L"
+          ],
+          "zone": "relegation",
+          "gd": -21,
+          "r": "L"
         }
       ],
       "lastMatches": [
+        {
+          "time": "30 Dec",
+          "match": "Aston Villa vs Liverpool",
+          "score": "2:5",
+          "status": "finished"
+        },
+        {
+          "time": "30 Dec",
+          "match": "Ipswich Town vs Chelsea",
+          "score": "0:4",
+          "status": "finished"
+        },
         {
           "time": "30 Dec",
           "match": "Coventry City vs Brentford",
@@ -740,7 +752,7 @@
       "country": "Spain",
       "name": "La Liga",
       "season": "2026/27 season",
-      "insightTitle": "La Liga winter break · checked 31 Dec",
+      "insightTitle": "La Liga winter break · checked 1 Jan",
       "insightText": "Official table and Matchday 17 results; the remaining Matchday 18 fixtures are on 2–4 January. Times are Europe/Tallinn.",
       "table": [
         {
@@ -1154,7 +1166,7 @@
       "country": "Italy",
       "name": "Serie A",
       "season": "2026/27 season",
-      "insightTitle": "Serie A winter break · checked 31 Dec",
+      "insightTitle": "Serie A winter break · checked 1 Jan",
       "insightText": "Official Matchday 16 table and results. The Italian Super Cup does not change league points. Matchday 17 returns on 2–3 January.",
       "table": [
         {

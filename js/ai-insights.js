@@ -2,37 +2,37 @@ ensureSiteSkinManager();
 function ensureSiteSkinManager(){if(document.querySelector('script[src^="/js/site-skin-manager.js"], script[src^="js/site-skin-manager.js"]'))return;const s=document.createElement("script");s.src="/js/site-skin-manager.js?v=38";s.defer=true;document.head.appendChild(s)}
 const insightsMatches=[
   {
-    "league": "Saudi Pro League · 31 Dec",
-    "match": "Al Ittihad vs Al Taawoun",
-    "summary": "How Ittihad can protect against the first pass after a turnover.",
-    "tip": "Original preview",
-    "score": "19:00 EET"
-  },
-  {
     "league": "Premier League · 1 Jan",
     "match": "Leeds United vs Everton",
-    "summary": "Where Leeds can find space against a compact side.",
-    "tip": "Original preview",
+    "summary": "Armstrong is fit and Grealish returns to the squad.",
+    "tip": "Updated preview",
     "score": "22:00 EET"
   },
   {
+    "league": "Saudi Pro League · 1 Jan",
+    "match": "Al Nassr vs Al Hilal",
+    "summary": "How the first switch can change the Riyadh derby.",
+    "tip": "Original preview",
+    "score": "18:30 EET"
+  },
+  {
+    "league": "Premier League · 2 Jan",
+    "match": "Brighton vs Manchester United",
+    "summary": "Can United stay compact when Brighton play the second pass?",
+    "tip": "Original preview",
+    "score": "14:30 EET"
+  },
+  {
     "league": "Premier League · 30 Dec",
-    "match": "Fulham 1–2 Arsenal",
-    "summary": "Arsenal reach 41 points.",
+    "match": "Aston Villa 2–5 Liverpool",
+    "summary": "Liverpool recovered from two goals down.",
     "tip": "Verified result",
     "score": "Final"
   },
   {
     "league": "Premier League · 30 Dec",
-    "match": "Manchester United 2–0 Sunderland",
-    "summary": "A second consecutive home win.",
-    "tip": "Verified result",
-    "score": "Final"
-  },
-  {
-    "league": "Primeira Liga · 29 Dec",
-    "match": "Benfica 3–1 Sporting CP",
-    "summary": "The previously pending derby score is now confirmed.",
+    "match": "Ipswich Town 0–4 Chelsea",
+    "summary": "Moisés Caicedo scored twice.",
     "tip": "Verified result",
     "score": "Final"
   }
@@ -246,11 +246,23 @@ const first=previewSection("preview-ittihad-taawoun-dec31","Al Ittihad vs Al Taa
 <p><strong>Sources:</strong> <a href="https://www.saff.com.sa/Match-Calendar?date=2026-12-31">Saudi federation calendar</a> · <a href="https://www.spa.gov.sa/en/N2768540">Coach’s briefing via Saudi Press Agency</a> · <a href="https://www.sportsmole.co.uk/football/al-ittihad/preview/al-ittihad-vs-al-taawoun-prediction-team-news-lineups_612050.html">Results and reported squad availability</a>.</p>`);
 const second=previewSection("preview-leeds-everton-jan1","Leeds United vs Everton: turning territory into chances at Elland Road","1 Jan · 22:00 EET",`
 <div><h3>Facts and recent form</h3><p>Leeds host Everton on 1 January at 20:00 GMT. Leeds lost 2–0 away at Aston Villa on Boxing Day, then won 5–0 away at Hull on 29 December. Everton lost 2–0 at home to Sunderland and held Manchester City 0–0 at the same ground three days later. The Hull win shows Leeds can punish a team that opens up; it is not evidence that Everton will offer the same spaces at Elland Road.</p></div>
-<div><h3>Availability</h3><p>Daniel Farke says Brenden Aaronson remains out and that the short turnaround will require late selection decisions. Everton’s final line-up had not been announced. Who starts in Leeds’ midfield matters because the press works best when the player behind it can close the gap quickly.</p></div>
+<div><h3>Availability</h3><p>Daniel Farke says Brenden Aaronson remains out and that the short turnaround will require late selection decisions. Everton confirm Harrison Armstrong is fit and Jack Grealish will return to the squad. That gives Everton more ways to hold the ball after escaping the press, although neither starting eleven had been announced. Who starts in Leeds’ midfield matters because the press works best when the player behind it can close the gap quickly.</p></div>
 <div><h3>Tactical question</h3><p>If Everton protect the middle, Leeds can pull their wide midfielder out with a pass toward the touchline and bring a second runner inside him. Timing matters: an early run is easy to hand over, but a run as the defender turns to face the ball can open a low cutback. Everton can break that pattern by keeping the nearest central midfielder in place and leaving a forward available for the outlet rather than sending everybody toward the ball.</p></div>
 <div><h3>Scenario and editorial lean</h3><p>Leeds have a narrow home edge if they make Everton defend attacks that arrive from different angles. A half-time stalemate, tired Leeds midfield legs or an Everton set-piece goal could favour a tighter game. The score and line-ups are not projected.</p></div>
-<p><strong>Sources:</strong> <a href="https://www.premierleague.com/en/match/2645380/leeds-united-vs-everton/info">Premier League fixture</a> · <a href="https://www.leedsunited.com/en/news/late-calls-to-be-made-admits-daniel-farke-ahead-of-everton-clash">Leeds team news</a> · <a href="https://www.reuters.com/sports/soccer/leeds-go-fourth-with-big-win-hull-brighton-draw-spurs-2026-12-29/">Tuesday’s results</a> · <a href="https://www.premierleague.com/en/matchweek/2026_18/blog">Boxing Day results</a>.</p>`);
+<p><strong>Sources:</strong> <a href="https://www.premierleague.com/en/match/2645380/leeds-united-vs-everton/info">Premier League fixture</a> · <a href="https://www.leedsunited.com/en/news/late-calls-to-be-made-admits-daniel-farke-ahead-of-everton-clash">Leeds team news</a> · <a href="https://www.premierleague.com/en/news/4814880/everton-team-news-for-2027-opener-at-leeds">Everton team news</a> · <a href="https://www.reuters.com/sports/soccer/leeds-go-fourth-with-big-win-hull-brighton-draw-spurs-2026-12-29/">Tuesday’s results</a> · <a href="https://www.premierleague.com/en/matchweek/2026_18/blog">Boxing Day results</a>.</p>`);
  document.getElementById("featured-insight")?.after(first,second);
 }
-function updateStaticInsightBlocks(){document.title="AI Sports Insights | Betforecast.ai";const set=(q,v)=>{const e=document.querySelector(q);if(e)e.textContent=v};set(".insights-hero-left .hero-badge","AI Sports Insights · 31 Dec 2026");set(".insights-hero-left h1","New Year’s Eve in Jeddah and New Year’s Day at Elland Road");set(".insights-hero-left p","Facts, form, availability uncertainty and tactical scenarios are separated from prediction. Missing metrics stay unavailable.");set(".insights-hero-card h3","Al Ittihad vs Al Taawoun");set(".insights-hero-card .ai-text","Saudi Pro League · 31 December · 19:00 EET.");set(".insights-hero-card .mini-label","Featured football preview");set(".insights-hero-card .mini-tag","Verified fixture");set("#featured-insight .panel-head h2","Featured verified match context");set(".featured-main-card .insight-kicker","Saudi Pro League · Matchweek 17");set(".featured-main-card h3","Al Ittihad vs Al Taawoun");set(".featured-main-card .featured-meta","31 December 2026 · 19:00 EET");set(".confidence-pill","Verified");set(".insight-summary h4","What is confirmed");set(".insight-summary p","The Saudi federation confirms the fixture in Jeddah. The starting teams and players undergoing fitness checks remain unconfirmed.");[".insights-hero-card .probabilities",".insights-hero-card .probability-bar",".featured-prob-grid",".featured-long-bar"].forEach(q=>{const e=document.querySelector(q);if(e)e.style.display="none"});const tags=document.querySelector(".factor-tags");if(tags)tags.innerHTML="<span>Thursday</span><span>Prince Abdullah Al-Faisal Sports City</span><span>19:00 EET</span><span>No invented odds</span>";const stats=document.querySelectorAll(".mini-stat-card"),vals=[["Status","Upcoming"],["Kick-off","19:00 EET"],["Source","Saudi Pro League / clubs"]];stats.forEach((card,i)=>{if(!vals[i])return;const a=card.querySelector("span"),b=card.querySelector("strong");if(a)a.textContent=vals[i][0];if(b)b.textContent=vals[i][1]})}
-document.addEventListener("DOMContentLoaded",()=>{updateStaticInsightBlocks();addArchivedPreviews();addArchivedDec21Previews();addArchivedDec22Previews();addArchivedDec23Previews();addArchivedDec24Previews();addEditorialPreviews();addSundayDec27Previews();addEdition27Previews();addEdition28Previews();addEdition29Previews();addEdition30Previews();addEdition31Previews();const c=document.getElementById("insights-cards");if(!c)return;c.innerHTML="";insightsMatches.forEach(item=>{const card=document.createElement("article");card.className="insight-card";card.innerHTML=`<div class="insight-card-cover"></div><div class="insight-card-body"><div class="league">${item.league}</div><h3>${item.match}</h3><p>${item.summary}</p><div class="insight-card-bottom"><span class="insight-small-pill">${item.tip}</span><span class="insight-small-score">${item.score}</span></div></div>`;c.appendChild(card)})});
+function addEditionJan1Previews(){
+ if(document.getElementById("preview-nassr-hilal-jan1"))return;
+const first=previewSection("preview-nassr-hilal-jan1","Al Nassr vs Al Hilal: the first switch after a turnover","1 Jan · 18:30 EET",`<div><h3>Facts and recent form</h3><p>The Riyadh derby starts at 19:30 Saudi time at Al-Awwal Park. Al Nassr beat Al Fayha 4–2 in their last league game and Al Ahli 3–1 in the Super Cup on 23 December, before losing 2–1 to Al Wasl on 27 December. Al Hilal beat Al Riyadh 4–0 on 21 December. Nassr have won all eight home league games; Hilal have taken 22 points from eight away. Neither record settles who controls transitions here.</p></div>
+<div><h3>Availability</h3><p>Sports Mole reports that Sultan Al-Ghannam and Iñigo Martínez are out for Al Nassr and Kingsley Coman is unlikely to play. Al Hilal’s Salem Al-Dawsari and Yusuf Akçiçek are reported to be under assessment. The starting elevens were not confirmed in the sources checked.</p></div>
+<div><h3>Tactical question</h3><p>When Nassr send an extra player forward on one flank, their far-side midfielder has to choose whether to close the player who recovers the ball or guard the receiver beyond him. If both midfielders chase the ball, Hilal can switch before the far-side full-back recovers. If someone stays in that passing lane, Hilal may need a slower exit and face a second wave of pressure.</p></div>
+<div><h3>Scenario and editorial lean</h3><p>The home and away records suggest a close contest. A draw is a reasonable lean if both sides protect the far side instead of chasing every turnover. An early goal or a makeshift flank that cannot close the second pass could open the game up.</p></div><p><strong>Sources:</strong> <a href="https://www.saff.com.sa/Match-Calendar?date=2027-01-01">Saudi federation calendar</a> · <a href="https://www.sportsmole.co.uk/football/al-nassr/preview/al-nassr-vs-al-hilal-prediction-team-news-lineups_612115.html">League form and reported squad availability</a>.</p>`);
+const second=previewSection("preview-brighton-man-united-jan2","Brighton vs Manchester United: can the away block survive the second pass?","2 Jan · 14:30 EET",`<div><h3>Facts and recent form</h3><p>Brighton host United at 12:30 GMT. They won 4–0 away at Fulham on Boxing Day and drew 1–1 at Tottenham on 29 December. United beat Nottingham Forest and Sunderland 2–0 at Old Trafford on 27 and 30 December, but had not won a league game away this season. The clean sheets matter; they do not prove United can defend just as well when the home team controls where the next attack starts.</p></div>
+<div><h3>Availability</h3><p>Sports Mole reports Lewis Dunk and Kaoru Mitoma remain unavailable for Brighton, and that Mason Mount and Manuel Ugarte are out for United. Matthijs de Ligt, Lisandro Martínez and Matheus Cunha are reported doubts, not confirmed absentees. The starting elevens were not confirmed.</p></div>
+<div><h3>Tactical question</h3><p>Brighton need not beat the whole block with one pass. They can draw United’s nearest midfielder toward a wide receiver and then pass inside to a second player before he recovers. United can leave their central midfielder in place and send a wide forward toward the first pass instead. The cost is that their forward then starts farther from goal after a recovery.</p></div>
+<div><h3>Scenario and editorial lean</h3><p>Brighton have the edge if that second pass keeps forcing United’s midfield to turn. A United lead or an away outlet that consistently holds the ball could give the visitors time to reset, making those recent clean sheets more relevant to this away test.</p></div><p><strong>Sources:</strong> <a href="https://www.brightonandhovealbion.com/fixtures-first-team-men">Brighton fixture and kickoff</a> · <a href="https://www.manutd.com/en/matches/mens-team/brighton-hove-albion-v-manchester-united-premier-league-20270102">Manchester United match centre</a> · <a href="https://www.sportsmole.co.uk/football/man-utd/preview/brighton-vs-man-utd-prediction-team-news-lineups_612221.html">Form and reported availability</a>.</p>`);
+ document.getElementById("featured-insight")?.after(first,second);
+}
+function updateStaticInsightBlocks(){document.title="AI Sports Insights | Betforecast.ai";const set=(q,v)=>{const e=document.querySelector(q);if(e)e.textContent=v};set(".insights-hero-left .hero-badge","AI Sports Insights · 1 Jan 2027");set(".insights-hero-left h1","New Year’s Day at Elland Road and in Riyadh");set(".insights-hero-left p","Facts, form, availability uncertainty and tactical scenarios are separated from prediction. Missing metrics stay unavailable.");set(".insights-hero-card h3","Leeds United vs Everton");set(".insights-hero-card .ai-text","Premier League · 1 January · 22:00 EET.");set(".insights-hero-card .mini-label","Featured football preview");set(".insights-hero-card .mini-tag","Verified fixture");set("#featured-insight .panel-head h2","Featured verified match context");set(".featured-main-card .insight-kicker","Premier League · Matchweek 19");set(".featured-main-card h3","Leeds United vs Everton");set(".featured-main-card .featured-meta","1 January 2027 · 22:00 EET");set(".confidence-pill","Verified");set(".insight-summary h4","What is confirmed");set(".insight-summary p","Everton confirm Harrison Armstrong is fit and Jack Grealish is back in the squad. Starting teams remain unconfirmed.");[".insights-hero-card .probabilities",".insights-hero-card .probability-bar",".featured-prob-grid",".featured-long-bar"].forEach(q=>{const e=document.querySelector(q);if(e)e.style.display="none"});const tags=document.querySelector(".factor-tags");if(tags)tags.innerHTML="<span>Friday</span><span>Elland Road</span><span>22:00 EET</span><span>No invented odds</span>";const stats=document.querySelectorAll(".mini-stat-card"),vals=[["Status","Upcoming"],["Kick-off","22:00 EET"],["Source","Premier League / clubs"]];stats.forEach((card,i)=>{if(!vals[i])return;const a=card.querySelector("span"),b=card.querySelector("strong");if(a)a.textContent=vals[i][0];if(b)b.textContent=vals[i][1]})}
+document.addEventListener("DOMContentLoaded",()=>{updateStaticInsightBlocks();addArchivedPreviews();addArchivedDec21Previews();addArchivedDec22Previews();addArchivedDec23Previews();addArchivedDec24Previews();addEditorialPreviews();addSundayDec27Previews();addEdition27Previews();addEdition28Previews();addEdition29Previews();addEdition30Previews();addEdition31Previews();addEditionJan1Previews();const c=document.getElementById("insights-cards");if(!c)return;c.innerHTML="";insightsMatches.forEach(item=>{const card=document.createElement("article");card.className="insight-card";card.innerHTML=`<div class="insight-card-cover"></div><div class="insight-card-body"><div class="league">${item.league}</div><h3>${item.match}</h3><p>${item.summary}</p><div class="insight-card-bottom"><span class="insight-small-pill">${item.tip}</span><span class="insight-small-score">${item.score}</span></div></div>`;c.appendChild(card)})});

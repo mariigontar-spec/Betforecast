@@ -1,5 +1,44 @@
 [
   {
+    "id": "editorial-20270101-ev",
+    "category": "Football",
+    "title": "Armstrong fit and Grealish back in Everton’s squad for Leeds",
+    "excerpt": "David Moyes says Harrison Armstrong is available; Jack Grealish can return after missing Manchester City.",
+    "source": "Everton via Premier League",
+    "sourceUrl": "https://www.premierleague.com/en/news/4814880/everton-team-news-for-2027-opener-at-leeds",
+    "date": "2026-12-31",
+    "content": [
+      "David Moyes says Harrison Armstrong is available; Jack Grealish can return after missing Manchester City.",
+      "Armstrong gives Everton a midfield option; Grealish gives them someone who can receive wide and slow the game down when Leeds press."
+    ]
+  },
+  {
+    "id": "editorial-20270101-ld",
+    "category": "Football",
+    "title": "Leeds bring a five-goal derby win into the Everton match",
+    "excerpt": "The 5–0 victory at Hull ended the Tigers’ unbeaten home league run.",
+    "source": "Leeds United",
+    "sourceUrl": "https://www.leedsunited.com/en/news/leeds-united-vs-everton-team-news-key-stats-and-everything-you-need-to-know",
+    "date": "2026-12-31",
+    "content": [
+      "The 5–0 victory at Hull ended the Tigers’ unbeaten home league run.",
+      "The challenge at Elland Road changes: Everton can defend the centre more patiently and make Leeds create from wider positions."
+    ]
+  },
+  {
+    "id": "editorial-20270101-liv",
+    "category": "Football",
+    "title": "Liverpool score five ahead of Coventry visit",
+    "excerpt": "Liverpool recovered from 2–0 down against ten-man Aston Villa.",
+    "source": "Liverpool FC",
+    "sourceUrl": "https://www.liverpoolfc.com/en-us/news/aston-villa-2-5-liverpool-premier-league-match-report",
+    "date": "2026-12-30",
+    "content": [
+      "Liverpool recovered from 2–0 down against ten-man Aston Villa.",
+      "The substitutes helped turn the match after the red card. The next test is whether those combinations produce chances against eleven."
+    ]
+  },
+  {
     "id": "editorial-20261231-leeds",
     "category": "Football",
     "title": "Farke will make late selection calls for Everton",

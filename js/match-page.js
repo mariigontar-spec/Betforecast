@@ -1,67 +1,5 @@
 const GLOBAL_MATCH_RADAR = [
   {
-    "id": "ittihad-taawoun-dec31",
-    "home": "Al Ittihad",
-    "away": "Al Taawoun",
-    "title": "Al Ittihad vs Al Taawoun",
-    "date": "31 Dec",
-    "kickoff": "2026-12-31T19:00:00+02:00",
-    "time": "19:00 EET",
-    "sport": "Football",
-    "type": "event",
-    "competition": "Saudi Pro League",
-    "stage": "Matchweek 17",
-    "sourceUrl": "https://www.saff.com.sa/Match-Calendar?date=2026-12-31",
-    "stadium": "Prince Abdullah Al-Faisal Sports City",
-    "featured": true,
-    "status": "Featured",
-    "signals": [
-      "20:00 Saudi time / 19:00 EET",
-      "Prince Abdullah Al-Faisal Sports City"
-    ],
-    "summary": "Al Ittihad return to league action against Al Taawoun in Jeddah; starting teams are not yet confirmed."
-  },
-  {
-    "id": "ettifaq-fayha-dec31",
-    "home": "Al Ettifaq",
-    "away": "Al Fayha",
-    "title": "Al Ettifaq vs Al Fayha",
-    "date": "31 Dec",
-    "kickoff": "2026-12-31T15:10:00+02:00",
-    "time": "15:10 EET",
-    "sport": "Football",
-    "type": "event",
-    "competition": "Saudi Pro League",
-    "stage": "Matchweek 17",
-    "sourceUrl": "https://www.saff.com.sa/Match-Calendar?date=2026-12-31",
-    "stadium": "Prince Mohamed bin Fahd Stadium",
-    "featured": false,
-    "status": "Upcoming",
-    "signals": [
-      "SAFF schedule · 15:10 EET"
-    ]
-  },
-  {
-    "id": "kholood-hazem-dec31",
-    "home": "Al Kholood",
-    "away": "Al Hazem",
-    "title": "Al Kholood vs Al Hazem",
-    "date": "31 Dec",
-    "kickoff": "2026-12-31T17:10:00+02:00",
-    "time": "17:10 EET",
-    "sport": "Football",
-    "type": "event",
-    "competition": "Saudi Pro League",
-    "stage": "Matchweek 17",
-    "sourceUrl": "https://www.saff.com.sa/Match-Calendar?date=2026-12-31",
-    "stadium": "Al Hazm Club Stadium",
-    "featured": false,
-    "status": "Upcoming",
-    "signals": [
-      "SAFF schedule · 17:10 EET"
-    ]
-  },
-  {
     "id": "epl-mw19-1jan-0",
     "home": "Leeds United",
     "away": "Everton",
@@ -75,12 +13,160 @@ const GLOBAL_MATCH_RADAR = [
     "stage": "Matchweek 19",
     "sourceUrl": "https://www.premierleague.com/en/match/2645380/leeds-united-vs-everton/info",
     "stadium": "Elland Road",
+    "status": "Featured",
+    "featured": true,
+    "signals": [
+      "20:00 GMT / 22:00 EET · Elland Road",
+      "Armstrong available; Grealish eligible again"
+    ],
+    "summary": "Leeds host Everton at Elland Road. David Moyes confirms Harrison Armstrong is fit and Jack Grealish returns to the squad."
+  },
+  {
+    "id": "abha-fateh-jan1",
+    "home": "Abha",
+    "away": "Al Fateh",
+    "title": "Abha vs Al Fateh",
+    "date": "1 Jan",
+    "kickoff": "2027-01-01T14:50:00+02:00",
+    "time": "14:50 EET",
+    "sport": "Football",
+    "type": "event",
+    "competition": "Saudi Pro League",
+    "stage": "Matchweek 17",
+    "sourceUrl": "https://www.saff.com.sa/Match-Calendar?date=2027-01-01",
+    "stadium": "Prince Sultan bin Abdul Aziz City Stadium",
+    "featured": false,
+    "status": "Upcoming",
+    "signals": [
+      "SAFF schedule · 14:50 EET"
+    ]
+  },
+  {
+    "id": "neom-ahli-jan1",
+    "home": "NEOM",
+    "away": "Al Ahli",
+    "title": "NEOM vs Al Ahli",
+    "date": "1 Jan",
+    "kickoff": "2027-01-01T16:00:00+02:00",
+    "time": "16:00 EET",
+    "sport": "Football",
+    "type": "event",
+    "competition": "Saudi Pro League",
+    "stage": "Matchweek 17",
+    "sourceUrl": "https://www.saff.com.sa/Match-Calendar?date=2027-01-01",
+    "stadium": "King Khalid Sport City Stadium",
+    "featured": false,
+    "status": "Upcoming",
+    "signals": [
+      "SAFF schedule · 16:00 EET"
+    ]
+  },
+  {
+    "id": "nassr-hilal-jan1",
+    "home": "Al Nassr",
+    "away": "Al Hilal",
+    "title": "Al Nassr vs Al Hilal",
+    "date": "1 Jan",
+    "kickoff": "2027-01-01T18:30:00+02:00",
+    "time": "18:30 EET",
+    "sport": "Football",
+    "type": "event",
+    "competition": "Saudi Pro League",
+    "stage": "Matchweek 17",
+    "sourceUrl": "https://www.saff.com.sa/Match-Calendar?date=2027-01-01",
+    "stadium": "Al-Awwal Park",
+    "featured": false,
+    "status": "Upcoming",
+    "signals": [
+      "SAFF schedule · 18:30 EET"
+    ],
+    "summary": "Riyadh derby at Al-Awwal Park; the final squads and elevens are unconfirmed."
+  },
+  {
+    "id": "epl-mw19-2jan-1",
+    "home": "Brighton",
+    "away": "Manchester United",
+    "title": "Brighton vs Manchester United",
+    "date": "2 Jan",
+    "kickoff": "2027-01-02T14:30:00+02:00",
+    "time": "14:30 EET",
+    "sport": "Football",
+    "type": "event",
+    "competition": "Premier League",
+    "stage": "Matchweek 19",
+    "sourceUrl": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-2026-27",
+    "stadium": "American Express Stadium",
     "status": "Upcoming",
     "featured": false,
     "signals": [
-      "Official league schedule · 22:00 EET"
+      "Official league schedule · 14:30 EET"
+    ]
+  },
+  {
+    "id": "ittihad-taawoun-dec31",
+    "home": "Al Ittihad",
+    "away": "Al Taawoun",
+    "title": "Al Ittihad vs Al Taawoun",
+    "date": "31 Dec",
+    "kickoff": "2026-12-31T19:00:00+02:00",
+    "time": "FT",
+    "sport": "Football",
+    "type": "event",
+    "competition": "Saudi Pro League",
+    "stage": "Matchweek 17",
+    "sourceUrl": "https://english.ajel.sa/sports/s35p07nt6",
+    "stadium": "Prince Abdullah Al-Faisal Sports City",
+    "featured": false,
+    "status": "Result",
+    "signals": [
+      "Al Taawoun equalised late."
     ],
-    "summary": "Leeds host Everton on New Year’s Day after a five-goal derby win."
+    "homeScore": "2",
+    "awayScore": "2"
+  },
+  {
+    "id": "ettifaq-fayha-dec31",
+    "home": "Al Ettifaq",
+    "away": "Al Fayha",
+    "title": "Al Ettifaq vs Al Fayha",
+    "date": "31 Dec",
+    "kickoff": "2026-12-31T15:10:00+02:00",
+    "time": "FT",
+    "sport": "Football",
+    "type": "event",
+    "competition": "Saudi Pro League",
+    "stage": "Matchweek 17",
+    "sourceUrl": "https://en.as.com/resultados/futbol/arabia_saudi/",
+    "stadium": "Prince Mohamed bin Fahd Stadium",
+    "featured": false,
+    "status": "Result",
+    "signals": [
+      "Al Ettifaq won 2–1."
+    ],
+    "homeScore": "2",
+    "awayScore": "1"
+  },
+  {
+    "id": "kholood-hazem-dec31",
+    "home": "Al Kholood",
+    "away": "Al Hazem",
+    "title": "Al Kholood vs Al Hazem",
+    "date": "31 Dec",
+    "kickoff": "2026-12-31T17:10:00+02:00",
+    "time": "FT",
+    "sport": "Football",
+    "type": "event",
+    "competition": "Saudi Pro League",
+    "stage": "Matchweek 17",
+    "sourceUrl": "https://en.as.com/resultados/futbol/arabia_saudi/",
+    "stadium": "Al Hazm Club Stadium",
+    "featured": false,
+    "status": "Result",
+    "signals": [
+      "Al Hazem won 3–1 away."
+    ],
+    "homeScore": "1",
+    "awayScore": "3"
   },
   {
     "id": "villa-liverpool-dec30",
@@ -89,18 +175,20 @@ const GLOBAL_MATCH_RADAR = [
     "title": "Aston Villa vs Liverpool",
     "date": "30 Dec",
     "kickoff": "2026-12-30T22:15:00+02:00",
-    "time": "Awaiting verification",
+    "time": "FT",
     "sport": "Football",
     "type": "event",
     "competition": "Premier League",
     "stage": "Matchweek 18",
-    "sourceUrl": "https://www.liverpoolfc.com/matches/mens-team/aston-villa-v-liverpool-english-premier-league-20261230",
+    "sourceUrl": "https://www.liverpoolfc.com/en-us/news/aston-villa-2-5-liverpool-premier-league-match-report",
     "stadium": "Villa Park",
-    "status": "Awaiting verified final score",
+    "status": "Result",
     "featured": false,
     "signals": [
-      "Awaiting a verified final score."
-    ]
+      "Liverpool came back from 2–0 down against ten-man Villa."
+    ],
+    "homeScore": "2",
+    "awayScore": "5"
   },
   {
     "id": "estoril-alverca-dec30",
@@ -109,18 +197,20 @@ const GLOBAL_MATCH_RADAR = [
     "title": "Estoril Praia vs FC Alverca",
     "date": "30 Dec",
     "kickoff": "2026-12-30T22:15:00+02:00",
-    "time": "Awaiting verification",
+    "time": "FT",
     "sport": "Football",
     "type": "event",
     "competition": "Primeira Liga",
     "stage": "Matchweek 16",
-    "sourceUrl": "https://www.abola.pt/futebol/jogo/estoril-alverca-11216391/liveblog",
+    "sourceUrl": "https://www.rtp.pt/noticias/desporto/estoril-alverca_e1788641",
     "stadium": "Estádio António Coimbra da Mota",
-    "status": "Awaiting verified final score",
+    "status": "Result",
     "featured": false,
     "signals": [
-      "Awaiting a verified final score."
-    ]
+      "Steven Baseya cancelled out Yanis Begraoui’s early opener."
+    ],
+    "homeScore": "1",
+    "awayScore": "1"
   },
   {
     "id": "everton-man-city-dec29",
@@ -415,18 +505,20 @@ const GLOBAL_MATCH_RADAR = [
     "title": "Ipswich Town vs Chelsea",
     "date": "30 Dec",
     "kickoff": "2026-12-30T22:15:00+02:00",
-    "time": "Awaiting verification",
+    "time": "FT",
     "sport": "Football",
     "type": "event",
     "competition": "Premier League",
     "stage": "Matchweek 18",
-    "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live",
+    "sourceUrl": "https://www.chelseafc.com/en/news/article/match-report-ipswich-town-0-4-chelsea",
     "stadium": "Portman Road",
-    "status": "Awaiting verified final score",
+    "status": "Result",
     "featured": false,
     "signals": [
-      "Awaiting a verified final score."
-    ]
+      "Moisés Caicedo scored twice."
+    ],
+    "homeScore": "0",
+    "awayScore": "4"
   },
   {
     "id": "palace-arsenal-dec27",
@@ -12267,7 +12359,7 @@ function renderEvent(event){
 }
 async function findArchivedEvent(matchId) {
   try {
-    const response = await fetch("/data/home-schedule.json?v=20261231a", { cache: "no-store" });
+    const response = await fetch("/data/home-schedule.json?v=20270101a", { cache: "no-store" });
     if (!response.ok) return;
     const { events } = await response.json();
     return events.find((event) => (
@@ -12314,7 +12406,7 @@ async function loadMatchPage() {
     ? GLOBAL_MATCH_RADAR.find((item) => normalizeAlias(item.id) === matchId)
     : GLOBAL_MATCH_RADAR[0];
 
-  if (event && !["coventry-brentford-dec30","palace-bournemouth-dec30","fulham-arsenal-dec30","man-united-sunderland-dec30","newcastle-forest-dec30","villa-liverpool-dec30","ipswich-chelsea-dec30","estoril-alverca-dec30","hull-leeds-dec29","spurs-brighton-dec29","everton-man-city-dec29","casa-pia-famalicao-dec29","benfica-sporting-dec29","maritimo-braga-dec28","gil-vicente-arouca-dec28","porto-nacional-dec28","raja-wydad-dec24","ceramica-al-ahly-dec24","besiktas-eskisehir-dec24","trabzonspor-sebat-dec24","goztepe-corum-dec24","keciorengucu-kocaeli-dec24","gaziantep-balikesir-dec24","olympiacos-aek-dec23","al-ahli-al-nassr-dec23","galatasaray-mus-dec23","sporting-estoril-dec22","shabab-al-wahda-dec25","al-jazira-al-dhafra-dec25","knicks-spurs-dec25","bears-packers-dec25","eagles-texans-dec25","newcastle-man-city-dec26","hull-liverpool-dec26","spurs-bournemouth-dec26","ipswich-brentford-dec26","fulham-brighton-dec26","everton-sunderland-dec26","villa-leeds-dec26","kilmarnock-rangers-dec26","celtic-motherwell-dec26","warriors-nuggets-dec26","seahawks-rams-dec26","timberwolves-thunder-dec26","lakers-sixers-dec26","broncos-bills-dec25","celtics-heat-dec25","palace-arsenal-dec27","man-united-forest-dec27","coventry-chelsea-dec27","hearts-hibs-dec27","santa-clara-estrela-dec27"].includes(event.id)) {
+  if (event && !["ettifaq-fayha-dec31","kholood-hazem-dec31","ittihad-taawoun-dec31","coventry-brentford-dec30","palace-bournemouth-dec30","fulham-arsenal-dec30","man-united-sunderland-dec30","newcastle-forest-dec30","villa-liverpool-dec30","ipswich-chelsea-dec30","estoril-alverca-dec30","hull-leeds-dec29","spurs-brighton-dec29","everton-man-city-dec29","casa-pia-famalicao-dec29","benfica-sporting-dec29","maritimo-braga-dec28","gil-vicente-arouca-dec28","porto-nacional-dec28","raja-wydad-dec24","ceramica-al-ahly-dec24","besiktas-eskisehir-dec24","trabzonspor-sebat-dec24","goztepe-corum-dec24","keciorengucu-kocaeli-dec24","gaziantep-balikesir-dec24","olympiacos-aek-dec23","al-ahli-al-nassr-dec23","galatasaray-mus-dec23","sporting-estoril-dec22","shabab-al-wahda-dec25","al-jazira-al-dhafra-dec25","knicks-spurs-dec25","bears-packers-dec25","eagles-texans-dec25","newcastle-man-city-dec26","hull-liverpool-dec26","spurs-bournemouth-dec26","ipswich-brentford-dec26","fulham-brighton-dec26","everton-sunderland-dec26","villa-leeds-dec26","kilmarnock-rangers-dec26","celtic-motherwell-dec26","warriors-nuggets-dec26","seahawks-rams-dec26","timberwolves-thunder-dec26","lakers-sixers-dec26","broncos-bills-dec25","celtics-heat-dec25","palace-arsenal-dec27","man-united-forest-dec27","coventry-chelsea-dec27","hearts-hibs-dec27","santa-clara-estrela-dec27"].includes(event.id)) {
     renderEvent(event);
     document.title = `${event.home} vs ${event.away} | Betforecast.ai`;
     return;
