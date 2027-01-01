@@ -36,12 +36,12 @@ document.addEventListener("DOMContentLoaded", () => {
 function updateNewsPageLabels() {
   document.title = "World Sports News | Betforecast.ai";
   const k=document.querySelector(".news-title-strip span"),t=document.querySelector(".news-title-strip h1");
-  if(k)k.textContent="World Sports News · 1 Jan 2027";
+  if(k)k.textContent="World Sports News · 2 Jan 2027";
   if(t)t.textContent="Match-impacting football news · verified updates";
   const heads=document.querySelectorAll(".news-sidebar-v2 .panel-head h2");if(heads[0])heads[0].textContent="Top Categories";if(heads[1])heads[1].textContent="Trending Now";if(heads[2])heads[2].textContent="News Focus";
   const c=document.querySelector(".league-list");if(c)c.innerHTML=`<a class="sidebar-link-card" href="news.html#football">Football</a><a class="sidebar-link-card" href="news.html#transfers">Transfers</a><a class="sidebar-link-card" href="news.html#ai-sports">AI Sports</a>`;
-  const tr=document.querySelector(".trending-list");if(tr)tr.innerHTML=`<a class="sidebar-link-card" href="match.html?id=epl-mw19-1jan-0">Leeds–Everton · 22:00 EET</a><a class="sidebar-link-card" href="match.html?id=nassr-hilal-jan1">Riyadh derby · 18:30 EET</a><a class="sidebar-link-card" href="ai-insights.html#preview-nassr-hilal-jan1">Original match previews</a><a class="sidebar-link-card" href="results.html">Latest verified results</a><a class="sidebar-link-card" href="standings.html">Premier League table</a>`;
-  const f=document.querySelector(".news-focus-box");if(f)f.innerHTML=`<strong>Everton regain midfield options at Leeds</strong><p>Harrison Armstrong is fit and Jack Grealish is back in the squad. That gives Everton more ways to keep the ball after getting through Leeds’ first press.</p>`;
+  const tr=document.querySelector(".trending-list");if(tr)tr.innerHTML=`<a class="sidebar-link-card" href="match.html?id=epl-mw19-2jan-1">Brighton–Man United · 14:30 EET</a><a class="sidebar-link-card" href="match.html?id=laliga-espanyol-barcelona-jan2">Espanyol–Barcelona · 22:00 EET</a><a class="sidebar-link-card" href="ai-insights.html#preview-liverpool-coventry-jan2">Original match previews</a><a class="sidebar-link-card" href="results.html">Latest verified results</a><a class="sidebar-link-card" href="standings.html">Premier League table</a>`;
+  const f=document.querySelector(".news-focus-box");if(f)f.innerHTML=`<strong>Barcelona recover options for the derby</strong><p>Hansi Flick says Lamine Yamal, Eric García and Joan García are available. Yamal gives Barcelona a natural option on the right, but the starting XI is not confirmed.</p>`;
 }
 async function loadCachedNews() {
   const f = document.getElementById("featured-story"),
@@ -52,7 +52,7 @@ async function loadCachedNews() {
   try {
     const [r, editorialResponse] = await Promise.all([
       fetch(`/data/news.json?v=${Date.now()}`, { cache: "no-store" }),
-      fetch("/data/editorial-news.json?v=20270101a", { cache: "no-store" }).catch(() => null),
+      fetch("/data/editorial-news.json?v=20270102a", { cache: "no-store" }).catch(() => null),
     ]);
     if (!r.ok) throw new Error(`news.json failed: ${r.status}`);
     const x = await r.json();

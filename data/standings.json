@@ -6,8 +6,8 @@
       "country": "England",
       "name": "Premier League",
       "season": "2026/27 season",
-      "insightTitle": "Matchweek 18 complete · checked 1 Jan",
-      "insightText": "All clubs have played 18 matches. Arsenal lead on 41 points, six ahead of Manchester City. Matchweek 19 opens at Elland Road.",
+      "insightTitle": "Matchweek 19 underway · checked 2 Jan",
+      "insightText": "Arsenal lead with 41 points. Leeds moved fourth on goal difference after beating Everton 3–1; Leeds and Everton have played 19 matches, the other clubs 18.",
       "table": [
         {
           "pos": 1,
@@ -74,6 +74,27 @@
         },
         {
           "pos": 4,
+          "team": "Leeds United",
+          "played": 19,
+          "wins": 9,
+          "draws": 6,
+          "losses": 4,
+          "gf": 30,
+          "ga": 15,
+          "points": 33,
+          "form": [
+            "D",
+            "W",
+            "L",
+            "W",
+            "W"
+          ],
+          "zone": "cl",
+          "gd": 15,
+          "r": "W"
+        },
+        {
+          "pos": 5,
           "team": "Liverpool",
           "played": 18,
           "wins": 9,
@@ -89,29 +110,8 @@
             "D",
             "W"
           ],
-          "zone": "cl",
-          "gd": 10,
-          "r": "W"
-        },
-        {
-          "pos": 5,
-          "team": "Leeds United",
-          "played": 18,
-          "wins": 8,
-          "draws": 6,
-          "losses": 4,
-          "gf": 27,
-          "ga": 14,
-          "points": 30,
-          "form": [
-            "W",
-            "D",
-            "W",
-            "L",
-            "W"
-          ],
           "zone": "safe",
-          "gd": 13,
+          "gd": 10,
           "r": "W"
         },
         {
@@ -285,23 +285,23 @@
         {
           "pos": 14,
           "team": "Everton",
-          "played": 18,
+          "played": 19,
           "wins": 4,
           "draws": 7,
-          "losses": 7,
-          "gf": 18,
-          "ga": 25,
+          "losses": 8,
+          "gf": 19,
+          "ga": 28,
           "points": 19,
           "form": [
-            "W",
             "L",
             "L",
             "L",
-            "D"
+            "D",
+            "L"
           ],
           "zone": "safe",
-          "gd": -7,
-          "r": "D"
+          "gd": -9,
+          "r": "L"
         },
         {
           "pos": 15,
@@ -431,6 +431,12 @@
         }
       ],
       "lastMatches": [
+        {
+          "time": "1 Jan",
+          "match": "Leeds United vs Everton",
+          "score": "3:1",
+          "status": "finished"
+        },
         {
           "time": "30 Dec",
           "match": "Aston Villa vs Liverpool",
@@ -686,12 +692,6 @@
       ],
       "upcomingMatches": [
         {
-          "time": "1 Jan · 22:00 EET",
-          "match": "Leeds United vs Everton",
-          "score": "",
-          "status": "upcoming"
-        },
-        {
           "time": "2 Jan · 14:30 EET",
           "match": "Brighton vs Manchester United",
           "score": "",
@@ -752,7 +752,7 @@
       "country": "Spain",
       "name": "La Liga",
       "season": "2026/27 season",
-      "insightTitle": "La Liga winter break · checked 1 Jan",
+      "insightTitle": "La Liga resumes · checked 2 Jan",
       "insightText": "Official table and Matchday 17 results; the remaining Matchday 18 fixtures are on 2–4 January. Times are Europe/Tallinn.",
       "table": [
         {
@@ -1166,7 +1166,7 @@
       "country": "Italy",
       "name": "Serie A",
       "season": "2026/27 season",
-      "insightTitle": "Serie A winter break · checked 1 Jan",
+      "insightTitle": "Serie A resumes · checked 2 Jan",
       "insightText": "Official Matchday 16 table and results. The Italian Super Cup does not change league points. Matchday 17 returns on 2–3 January.",
       "table": [
         {
@@ -1576,5 +1576,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-28T00:05:00+02:00"
+  "updatedAt": "2027-01-02T00:01:00+02:00"
 }

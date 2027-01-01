@@ -3,7 +3,7 @@ async function loadUpcomingFixtures() {
   if (!list) return;
 
   try {
-    const response = await fetch("/data/standings.json", { cache: "no-cache" });
+    const response = await fetch("/data/standings.json?v=20270102a", { cache: "no-cache" });
     if (!response.ok) return;
 
     const { leagues } = await response.json();

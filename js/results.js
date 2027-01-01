@@ -4,6 +4,10 @@
   const statusEl = document.getElementById("results-status");
   if (!grid) return;
   const GLOBAL_RESULTS = [
+{"round":"Football · Premier League","status":"FINAL","homeName":"Leeds United","awayName":"Everton","homeGoals":"3","awayGoals":"1","venue":"Elland Road","date":"1 Jan","href":"match.html?id=epl-mw19-1jan-0"},
+{"round":"Football · Saudi Pro League","status":"FINAL","homeName":"Abha","awayName":"Al Fateh","homeGoals":"2","awayGoals":"0","venue":"Prince Sultan bin Abdul Aziz City Stadium","date":"1 Jan","href":"match.html?id=abha-fateh-jan1"},
+{"round":"Football · Saudi Pro League","status":"FINAL","homeName":"NEOM","awayName":"Al Ahli","homeGoals":"2","awayGoals":"2","venue":"King Khalid Sport City Stadium","date":"1 Jan","href":"match.html?id=neom-ahli-jan1"},
+{"round":"Football · Saudi Pro League","status":"FINAL","homeName":"Al Nassr","awayName":"Al Hilal","homeGoals":"0","awayGoals":"1","venue":"Al-Awwal Park","date":"1 Jan","href":"match.html?id=nassr-hilal-jan1"},
 {"round":"Football · Saudi Pro League","status":"FINAL","homeName":"Al Ettifaq","awayName":"Al Fayha","homeGoals":"2","awayGoals":"1","venue":"Prince Mohamed bin Fahd Stadium","date":"31 Dec","href":"match.html?id=ettifaq-fayha-dec31"},
 {"round":"Football · Saudi Pro League","status":"FINAL","homeName":"Al Kholood","awayName":"Al Hazem","homeGoals":"1","awayGoals":"3","venue":"Al Hazm Club Stadium","date":"31 Dec","href":"match.html?id=kholood-hazem-dec31"},
 {"round":"Football · Saudi Pro League","status":"FINAL","homeName":"Al Ittihad","awayName":"Al Taawoun","homeGoals":"2","awayGoals":"2","venue":"Prince Abdullah Al-Faisal Sports City","date":"31 Dec","href":"match.html?id=ittihad-taawoun-dec31"},
@@ -6095,7 +6099,7 @@
   function render(items) {
     grid.className = "wc-results-grid";
     grid.innerHTML = items.map((item) => `<a class="wc-result-card" href="${esc(item.href || "news.html")}"><div class="wc-result-round"><span>${esc(item.round)}</span><strong class="wc-status-pill">${esc(item.status)}</strong></div><div class="wc-score-stack">${team(item.homeName, item.homeGoals)}${team(item.awayName, item.awayGoals)}</div><div class="wc-result-meta"><span>${esc(item.venue)}</span><span>${esc(item.date)}</span></div></a>`).join("");
-    setStatus("World sports results · checked 1 Jan 2027");
+    setStatus("World sports results · checked 2 Jan 2027");
   }
   function copy() {
     const badge = document.querySelector(".results-hero .hero-ai-badge");
@@ -6105,7 +6109,7 @@
     document.title = "World Sports Results | Betforecast.ai";
     if (badge) badge.textContent = "World sports results";
     if (title) title.textContent = "Latest verified results.";
-    if (intro) intro.textContent = "New Year’s Eve: Al Ettifaq 2–1 Al Fayha, Al Kholood 1–3 Al Hazem and Al Ittihad 2–2 Al Taawoun. The three outstanding 30 December scores are now confirmed.";
+    if (intro) intro.textContent = "New Year’s Day: Leeds United 3–1 Everton, Abha 2–0 Al Fateh, NEOM 2–2 Al Ahli and Al Nassr 0–1 Al Hilal.";
     if (heading) heading.textContent = "Global Sports Result Board";
   }
   function run() { copy(); render(GLOBAL_RESULTS); }

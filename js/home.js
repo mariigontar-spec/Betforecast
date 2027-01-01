@@ -35,11 +35,11 @@
   }
 
   function updateHomepageCopy() {
-    const lead=document.querySelector(".hero-lead"); if(lead) lead.textContent="Leeds host Everton to open the Premier League year. Saudi Arabia’s Friday programme includes the Riyadh derby between Al Nassr and Al Hilal. All times are Europe/Tallinn.";
-    const radar=document.querySelector(".hero-radar"); if(radar) radar.innerHTML="<div><strong>Featured</strong><span>Leeds–Everton · 22:00 EET</span></div><div><strong>Riyadh derby</strong><span>Al Nassr–Al Hilal · 18:30 EET</span></div><div><strong>Confirmed results</strong><span>Villa 2–5 Liverpool · Ipswich 0–4 Chelsea</span></div>";
-    const input=document.getElementById("home-search-input"); if(input) input.placeholder="Try: Leeds, Everton, Al Hilal";
-    const chips=document.querySelector(".search-chips"); if(chips) chips.innerHTML="<button type=\"button\" data-query=\"Leeds\">Leeds</button><button type=\"button\" data-query=\"Everton\">Everton</button><button type=\"button\" data-query=\"Al Hilal\">Al Hilal</button>";
-    const cards=[["match.html?id=epl-mw19-1jan-0","Leeds United vs Everton","1 Jan · Premier League · 22:00 EET","Featured"],["results.html","New Year’s Eve results","Three Saudi scores · final 30 December results","Results"],["ai-insights.html#preview-nassr-hilal-jan1","New match previews","Riyadh derby · Brighton–Man United","Analysis"],["standings.html","Premier League · Matchweek 18 complete","Arsenal 41 points · Manchester City 35","Table"]];
+    const lead=document.querySelector(".hero-lead"); if(lead) lead.textContent="Brighton host Manchester United to start Saturday’s Premier League programme. Liverpool welcome Coventry and Barcelona visit Espanyol in the evening derby. All times are Europe/Tallinn.";
+    const radar=document.querySelector(".hero-radar"); if(radar) radar.innerHTML="<div><strong>Featured</strong><span>Brighton–Man United · 14:30 EET</span></div><div><strong>Catalan derby</strong><span>Espanyol–Barcelona · 22:00 EET</span></div><div><strong>Confirmed results</strong><span>Leeds 3–1 Everton · Al Nassr 0–1 Al Hilal</span></div>";
+    const input=document.getElementById("home-search-input"); if(input) input.placeholder="Try: Brighton, Liverpool, Barcelona";
+    const chips=document.querySelector(".search-chips"); if(chips) chips.innerHTML="<button type=\"button\" data-query=\"Brighton\">Brighton</button><button type=\"button\" data-query=\"Liverpool\">Liverpool</button><button type=\"button\" data-query=\"Barcelona\">Barcelona</button>";
+    const cards=[["match.html?id=epl-mw19-2jan-1","Brighton vs Manchester United","2 Jan · Premier League · 14:30 EET","Featured"],["results.html","New Year’s Day results","Leeds 3–1 Everton · Al Nassr 0–1 Al Hilal","Results"],["ai-insights.html#preview-liverpool-coventry-jan2","New match previews","Liverpool–Coventry · Espanyol–Barcelona","Analysis"],["standings.html","Premier League · Matchweek 19","Arsenal 41 points · Leeds fourth","Table"]];
     document.querySelectorAll(".competition-line").forEach((line,i)=>{if(!cards[i])return;const [url,title,detail,tag]=cards[i];line.href=url;line.querySelector("strong").textContent=title;line.querySelector("small").textContent=detail;line.querySelector(".competition-tag").textContent=tag;});
   }
   function renderFeatured(event) {
@@ -163,7 +163,7 @@
     }
 
     container.innerHTML = events
-      .slice(0, 12)
+      .slice(0, Math.max(12, events.filter(event => event.kickoff?.split("T")[0] === events[0]?.kickoff?.split("T")[0]).length))
       .map(
         (event) => `
       <div class="schedule-row" role="row" data-event-id="${escapeHtml(event.id)}">
@@ -289,7 +289,7 @@
       const [standingsResponse, newsResponse, editorialResponse] = await Promise.all([
         fetch(`${standingsUrl}?v=3`, { cache: "no-store" }),
         fetch(`${newsUrl}?v=3`, { cache: "no-store" }),
-        fetch("data/editorial-news.json?v=20270101a", { cache: "no-store" }).catch(() => null),
+        fetch("data/editorial-news.json?v=20270102a", { cache: "no-store" }).catch(() => null),
       ]);
       if (!standingsResponse.ok || !newsResponse.ok)
         throw new Error("Premier League data request failed");
